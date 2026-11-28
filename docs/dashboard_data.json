@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:06:14.070090+00:00",
+  "generated_at": "2026-11-28T19:11:45.215047+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11107.87,
-    "reconciled_equity_usd": 11107.87,
+    "equity_usd": 11326.59,
+    "reconciled_equity_usd": 11326.59,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9243.22,
-    "positions_value_usd": 1864.65,
-    "deployed_pct": 16.79,
-    "total_pnl_usd": 1107.87,
-    "total_pnl_pct": 11.08,
-    "unrealized_pnl_usd": -175.5,
+    "positions_value_usd": 2083.37,
+    "deployed_pct": 18.39,
+    "total_pnl_usd": 1326.59,
+    "total_pnl_pct": 13.27,
+    "unrealized_pnl_usd": 43.22,
     "total_trades": 313,
     "win_rate_pct": 66.7,
     "max_drawdown_pct": -16.85,
@@ -28,14 +28,14 @@
     "brier_blind_score": 0.2457,
     "brier_market_score": 0.2111,
     "brier_unique_markets": 6,
-    "total_forecasts": 383,
+    "total_forecasts": 385,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "crypto": 814.12,
+    "crypto": 1032.84,
     "geopolitics": 492.77,
     "politics": 449.18,
-    "other": 108.58
+    "markets": 108.58
   },
   "equity_curve": [
     {
@@ -169,13 +169,6 @@
       "equity": 8640.85,
       "cash": 8640.85,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-27T00:31:35.381995+00:00",
-      "equity": 9914.58,
-      "cash": 7976.35,
-      "deployed_pct": 17.38,
-      "source": "bot"
     },
     {
       "ts": "2026-11-27T00:36:31.565429+00:00",
@@ -3927,6 +3920,13 @@
       "cash": 9243.22,
       "deployed_pct": 16.79,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-28T19:11:44.784265+00:00",
+      "equity": 11326.59,
+      "cash": 9243.22,
+      "deployed_pct": 18.39,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -3937,9 +3937,9 @@
       "outcome": "Yes",
       "quantity": 2430.2,
       "avg_entry_price": 0.1571,
-      "current_price": 0.335,
-      "current_value": 814.12,
-      "unrealized_pnl": 432.22,
+      "current_price": 0.425,
+      "current_value": 1032.84,
+      "unrealized_pnl": 650.94,
       "p_yes": 0.5768,
       "p_blended": 0.5768,
       "edge_net": 0.4368,
@@ -3993,7 +3993,7 @@
     {
       "market_id": "0xe4e863179f45e0fbfde0ddeb7d6e18b524f9409c84202166636a96e52a881062",
       "question": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in November?",
-      "category": "other",
+      "category": "markets",
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
@@ -4007,6 +4007,66 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 385,
+      "ts": "2026-11-28T19:11:44.782134+00:00",
+      "market_id": "0xc02b6d88da49729f9461451ce82d54dac0b39d756038c20fe0485f50e201aac5",
+      "question": "Will Bitcoin dip to $52,500 in November?",
+      "category": "crypto",
+      "end_date": "2026-12-01T05:00:00+00:00",
+      "market_price": "0.0470",
+      "p_blind": "0.0100",
+      "p_blended": "0.0292",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0198",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear price hit threshold during November 2026.",
+        "base_rate": 0.02,
+        "bull_case": "Fat-tailed crypto flash crashes can occur suddenly, covering an 11.4% gap in the remaining two days of November.",
+        "bear_case": "Bitcoin is currently trading near $59,258 with limited remaining time in November, requiring an improbable rapid drop of over 11.4% to reach $52,500.",
+        "summary_de": "Angesichts des aktuellen Preises von über 59.000 US-Dollar und der verbleibenden Zeit bis zum Monatsende ist ein Rücksetzer auf 52.500 US-Dollar extrem unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $59,258.80 (24h range: $58,890.00 - $60,203.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,500.00: -11.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-3.7%, distance = 3.25 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 384,
+      "ts": "2026-11-28T19:11:43.192024+00:00",
+      "market_id": "0xaa7e93dd8215e9819e80f30015e42d481ec4fb5f90cda7e6771524612b2cafa7",
+      "question": "Will Bitcoin reach $62,500 in November?",
+      "category": "crypto",
+      "end_date": "2026-12-01T05:00:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.1400",
+      "p_blended": "0.1505",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0095",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution checks if Bitcoin hits the $62,500 threshold at any point during November 2026 based on standard exchange aggregates.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto markets exhibit fat tails and rapid momentum shifts; a sudden 5.5% upward move within the remaining few days of November is well within historical volatility parameters.",
+        "bear_case": "Bitcoin is currently trading around $59,258 with only roughly 58 hours remaining until the end of November, making a 5.5% rally statistically unlikely given the recent tight 24h range.",
+        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Monats noch um rund 5,5 Prozent steigen, was angesichts der aktuellen Volatilität und der geringen verbleibenden Zeit unwahrscheinlich ist.",
+        "news_used": [
+          "Prediction Markets Put Bitcoin, Ether and Solana Under Year-End Pressure - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,258.80 (24h range: $58,890.00 - $60,203.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,500.00: +5.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-3.7%, distance = 1.43 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 383,
       "ts": "2026-11-28T18:56:49.688374+00:00",
@@ -4055,7 +4115,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:36.532489+00:00",
+      "last_checked_ts": "2026-11-28T19:10:47.465876+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official confirmation that a software or configuration error caused the specific FAA nationwide ground stop.",
@@ -4113,7 +4173,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die genauen Bedingungen und die Definition des Waffenstillstands zwischen Israel und Iran müssen exakt erfüllt sein, insbesondere im Hinblick auf laufende Grenzkonflikte.",
@@ -4148,7 +4208,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires defining the official start and status of a formal or informal ceasefire between Israel and Iran through December 15, 2026.",
@@ -4268,7 +4328,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.535396+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.607483+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auswertung basiert auf der genauen Anzahl der Tweets von Elon Musk im angegebenen Zeitraum.",
@@ -4296,7 +4356,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:50:46.674092+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.013461+00:00",
       "reasoning": {
         "model": "gemini-3.1-flash-lite",
         "resolution_note": "The contract asks if ETH reaches $1,700 in November; with only ~36 hours remaining, the window for volatility is extremely narrow.",
@@ -4329,7 +4389,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Es muss geprüft werden, wie eine formelle Waffenruhe zwischen Israel und dem Iran genau definiert ist und ob vereinzelte Zwischenfälle oder Proxy-Aktivitäten als Bruch gewertet werden.",
@@ -4399,7 +4459,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:50:46.297472+00:00",
+      "last_checked_ts": "2026-11-28T19:10:45.642657+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Monatsendabwicklung für November 2026, klare Preisberührung.",
@@ -4428,7 +4488,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires confirming whether an Israel-Iran ceasefire persists continuously through December 15, subject to precise definitions of ceasefire status.",
@@ -4492,7 +4552,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "A ceasefire must formally hold through December 15; ambiguous low-level skirmishes or proxy attacks could complicate definition of 'ceasefire continues'.",
@@ -4523,7 +4583,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the Israel-Iran ceasefire continues through December 15, 2026. Resolution depends on whether active hostilities resume before the deadline.",
@@ -4558,7 +4618,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:36.356580+00:00",
+      "last_checked_ts": "2026-11-28T19:10:47.304733+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Counts total tweets and replies by Elon Musk on X within the strict date range specified.",
@@ -4586,7 +4646,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:50:46.873681+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.247314+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Entscheidung der Bank of England über Zinserhöhungen im Dezember 2026.",
@@ -4621,7 +4681,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:50:45.852539+00:00",
+      "last_checked_ts": "2026-11-28T19:10:45.189748+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Counts total tweets and replies on Elon Musk's official X account within the exact specified date range.",
@@ -4649,7 +4709,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verifying whether a formal ceasefire remains intact through the exact deadline of December 15, 2026.",
@@ -4684,7 +4744,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.950359+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.928497+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires an effective ceasefire or pause between the US and Iran by the deadline, which is tightly defined and hard to verify if unofficial.",
@@ -4712,7 +4772,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T18:55:35.782679+00:00",
+      "last_checked_ts": "2026-11-28T19:10:46.765753+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires confirming that the ceasefire officially persists continuously through December 15 without a formal resumption of hostilities.",
@@ -4723,67 +4783,6 @@
         "news_used": [
           "Norse Atlantic ends flights: How Iran war continues to batter aviation"
         ]
-      }
-    },
-    {
-      "id": 360,
-      "ts": "2026-11-28T13:06:31.159736+00:00",
-      "market_id": "0xc02b6d88da49729f9461451ce82d54dac0b39d756038c20fe0485f50e201aac5",
-      "question": "Will Bitcoin dip to $52,500 in November?",
-      "category": "crypto",
-      "end_date": "2026-12-01T05:00:00+00:00",
-      "market_price": "0.0500",
-      "p_blind": "0.0100",
-      "p_blended": "0.0305",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0225",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-28T19:00:58.409786+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on whether Bitcoin hits or dips to $52,500 at any point during November 2026 UTC.",
-        "base_rate": 0.05,
-        "bull_case": "Sudden macro shocks, regulatory crackdowns, or massive exchange liquidations could trigger a sharp cascade of liquidations down to $52,500 within the remaining 3 days of November.",
-        "bear_case": "Bitcoin is currently trading near $59,192, requiring an ~11.3% drop in less than three days. With moderate volatility and only ~72 hours left, such a rapid plunge without any active macro catalysts is statistically unlikely.",
-        "summary_de": "Bitcoin müsste innerhalb von weniger als drei Tagen um über elf Prozent fallen, um die Marke von 52.500 US-Dollar zu erreichen. Angesichts des aktuellen Niveaus und der verbleibenden Zeit ist ein solcher Absturz äußerst unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $59,192.60 (24h range: $58,728.70 - $61,496.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,500.00: -11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-3.9%, distance = 3.06 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 359,
-      "ts": "2026-11-28T12:51:38.400436+00:00",
-      "market_id": "0xaa7e93dd8215e9819e80f30015e42d481ec4fb5f90cda7e6771524612b2cafa7",
-      "question": "Will Bitcoin reach $62,500 in November?",
-      "category": "crypto",
-      "end_date": "2026-12-01T05:00:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.2200",
-      "p_blended": "0.1774",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0274",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-28T19:05:30.911137+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if Bitcoin hits $62,500 in November, resolving based on standard spot index feeds before December 1.",
-        "base_rate": 0.2,
-        "bull_case": "Bitcoin trades near $59,165 with roughly 3 days left in November, needing a +5.6% move, which is well within normal crypto volatility ranges.",
-        "bear_case": "Bitcoin is currently in a sustained weekly losing streak down over 30%, making a sharp rebound to $62,500 within the remaining 72 hours less likely given downward momentum.",
-        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Novembers noch um gut fünf Prozent auf 62.500 US-Dollar steigen, was angesichts des anhaltenden Abwärtstrends zwar möglich, aber unwahrscheinlich ist.",
-        "news_used": [
-          "Prediction Markets: Bitcoin $62,500 Odds Up, B300 Rents Ease… - Longbridge",
-          "Bitcoin loses more than 30% of its value as weekly losing streak reaches eight weeks - www.tmgm.com"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,165.00 (24h range: $58,728.70 - $61,561.70, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,500.00: +5.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-3.9%, distance = 1.40 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -5791,6 +5790,18 @@
   ],
   "recent_runs": [
     {
+      "id": 641,
+      "ts": "2026-11-28T19:11:44.785122+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1147,
+      "candidates_found": 14,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.33,
+      "errors": []
+    },
+    {
       "id": 640,
       "ts": "2026-11-28T19:06:13.734181+00:00",
       "dry_run": 0,
@@ -6016,18 +6027,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 39.21,
-      "errors": []
-    },
-    {
-      "id": 621,
-      "ts": "2026-11-28T17:31:29.441468+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1167,
-      "candidates_found": 14,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 36.91,
       "errors": []
     }
   ]
