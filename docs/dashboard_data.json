@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:46:16.712877+00:00",
+  "generated_at": "2026-11-28T21:51:37.462288+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11337.94,
-    "reconciled_equity_usd": 11337.94,
+    "equity_usd": 11318.97,
+    "reconciled_equity_usd": 11318.97,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9243.22,
-    "positions_value_usd": 2094.72,
-    "deployed_pct": 18.48,
-    "total_pnl_usd": 1337.94,
-    "total_pnl_pct": 13.38,
-    "unrealized_pnl_usd": 54.57,
+    "positions_value_usd": 2075.75,
+    "deployed_pct": 18.34,
+    "total_pnl_usd": 1318.97,
+    "total_pnl_pct": 13.19,
+    "unrealized_pnl_usd": 35.6,
     "total_trades": 313,
     "win_rate_pct": 66.7,
     "max_drawdown_pct": -16.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2457,
     "brier_market_score": 0.2111,
     "brier_unique_markets": 6,
-    "total_forecasts": 392,
+    "total_forecasts": 393,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "crypto": 1008.53,
+    "crypto": 984.23,
     "geopolitics": 535.62,
-    "politics": 448.2,
+    "politics": 453.53,
     "other": 102.37
   },
   "equity_curve": [
@@ -187,13 +187,6 @@
       "equity": 8473.54,
       "cash": 8473.54,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-27T03:06:18.709988+00:00",
-      "equity": 9808.08,
-      "cash": 6600.06,
-      "deployed_pct": 18.78,
-      "source": "bot"
     },
     {
       "ts": "2026-11-27T03:11:29.956542+00:00",
@@ -3939,6 +3932,13 @@
       "cash": 9243.22,
       "deployed_pct": 18.48,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-28T21:51:36.932946+00:00",
+      "equity": 11318.97,
+      "cash": 9243.22,
+      "deployed_pct": 18.34,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -3949,9 +3949,9 @@
       "outcome": "Yes",
       "quantity": 2430.2,
       "avg_entry_price": 0.1571,
-      "current_price": 0.415,
-      "current_value": 1008.53,
-      "unrealized_pnl": 626.63,
+      "current_price": 0.405,
+      "current_value": 984.23,
+      "unrealized_pnl": 602.33,
       "p_yes": 0.5768,
       "p_blended": 0.5768,
       "edge_net": 0.4368,
@@ -3979,9 +3979,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.1315,
-      "current_value": 233.77,
-      "unrealized_pnl": 13.33,
+      "current_price": 0.1345,
+      "current_value": 239.1,
+      "unrealized_pnl": 18.66,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4019,6 +4019,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 393,
+      "ts": "2026-11-28T21:51:36.931116+00:00",
+      "market_id": "0x51cb05f3d4af8985141a29b81dcfdeec5081c4edc36640579823118ae91e516d",
+      "question": "Will Ethereum dip to $1,500 in November?",
+      "category": "crypto",
+      "end_date": "2026-12-01T05:00:00+00:00",
+      "market_price": "0.1260",
+      "p_blind": "0.0900",
+      "p_blended": "0.1146",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0124",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract based on major exchange feeds before the deadline.",
+        "base_rate": 0.12,
+        "bull_case": "Ethereum is currently trading around $1,641 and needs an 8.6% drop to reach $1,500; crypto markets exhibit high volatility and flash crashes can easily cover this distance within a few days.",
+        "bear_case": "With only roughly 54 hours remaining until the end of November and current volatility levels, an 8.6% downward move requires a significant bearish shock that is not currently priced in or indicated by recent trends.",
+        "summary_de": "Ethereum müsste in den verbleibenden Stunden des Novembers noch um rund 8,6 Prozent fallen, um die Marke von 1.500 US-Dollar zu erreichen, was bei der aktuellen Volatilität unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,641.36 (24h range: $1,633.41 - $1,671.00, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,500.00: -8.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-5.1%, distance = 1.75 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 392,
       "ts": "2026-11-28T21:16:24.634652+00:00",
@@ -4367,7 +4396,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T21:35:34.593813+00:00",
+      "last_checked_ts": "2026-11-28T21:50:43.544196+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves YES if the next White House Press Secretary is officially announced by November 30, 2026.",
@@ -4467,7 +4496,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T21:35:35.367818+00:00",
+      "last_checked_ts": "2026-11-28T21:50:44.742082+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit contract based on exchange spot feeds through end of November.",
@@ -4496,7 +4525,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T21:30:52.848840+00:00",
+      "last_checked_ts": "2026-11-28T21:50:42.614250+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Counting tweets by a specific user over a defined date range is standard and verifiable via X API.",
@@ -4524,7 +4553,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-28T21:30:52.747670+00:00",
+      "last_checked_ts": "2026-11-28T21:50:42.456409+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auswertung basiert auf der genauen Anzahl der von Elon Musk im angegebenen Zeitraum veröffentlichten Tweets gemäß der Plattform-Definition.",
@@ -4757,37 +4786,6 @@
         "summary_de": "Ethereum notiert kurz vor Monatsende bei rund 1.640 US-Dollar, weshalb ein plötzlicher Sturz auf 1.400 US-Dollar in den verbleibenden Tagen statistisch extrem unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "ETH/USD live spot (Kraken): $1,640.38 (24h range: $1,632.16 - $1,723.56, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,400.00: -14.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.6d (1-sigma move = +/-5.5%, distance = 2.89 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 368,
-      "ts": "2026-11-28T14:02:04.283763+00:00",
-      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
-      "question": "Israel x Iran ceasefire continues through December 15?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8750",
-      "p_blind": "0.2800",
-      "p_blended": "0.6608",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2092",
-      "strategy_type": "news_lag",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-28T21:45:41.085370+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "A ceasefire must formally hold through December 15; ambiguous low-level skirmishes or proxy attacks could complicate definition of 'ceasefire continues'.",
-        "base_rate": 0.35,
-        "bull_case": "International pressure and exhaustion from both sides create incentives to maintain a fragile status quo through mid-December.",
-        "bear_case": "Recent strikes involving Iranian drones in Kuwait and ongoing Strait of Hormuz disruptions show high volatility and active hostilities that easily break ceasefires.",
-        "summary_de": "Anhaltende regionale Spannungen und Zwischenfälle wie Drohnenangriffe deuten darauf hin, dass ein Waffenstillstand bis Mitte Dezember höchst gefährdet ist.",
-        "news_used": [
-          "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-          "Norse Atlantic ends flights: How Iran war continues to batter aviation"
-        ]
       }
     }
   ],
@@ -5795,6 +5793,18 @@
   ],
   "recent_runs": [
     {
+      "id": 673,
+      "ts": "2026-11-28T21:51:36.934388+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1263,
+      "candidates_found": 16,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.41,
+      "errors": []
+    },
+    {
       "id": 672,
       "ts": "2026-11-28T21:46:16.449722+00:00",
       "dry_run": 0,
@@ -6020,18 +6030,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 36.57,
-      "errors": []
-    },
-    {
-      "id": 653,
-      "ts": "2026-11-28T20:12:04.820323+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1256,
-      "candidates_found": 16,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.12,
       "errors": []
     }
   ]
