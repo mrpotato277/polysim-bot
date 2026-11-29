@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:26:21.073226+00:00",
+  "generated_at": "2026-11-29T04:32:00.147369+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11117.62,
-    "reconciled_equity_usd": 11117.62,
+    "equity_usd": 11141.92,
+    "reconciled_equity_usd": 11141.92,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9243.22,
-    "positions_value_usd": 1874.4,
-    "deployed_pct": 16.86,
-    "total_pnl_usd": 1117.62,
-    "total_pnl_pct": 11.18,
-    "unrealized_pnl_usd": -165.75,
+    "positions_value_usd": 1898.7,
+    "deployed_pct": 17.04,
+    "total_pnl_usd": 1141.92,
+    "total_pnl_pct": 11.42,
+    "unrealized_pnl_usd": -141.45,
     "total_trades": 313,
     "win_rate_pct": 66.7,
     "max_drawdown_pct": -16.85,
@@ -28,14 +28,14 @@
     "brier_blind_score": 0.2328,
     "brier_market_score": 0.3243,
     "brier_unique_markets": 9,
-    "total_forecasts": 414,
+    "total_forecasts": 415,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "crypto": 862.72,
+    "crypto": 887.02,
     "geopolitics": 492.77,
     "politics": 424.29,
-    "other": 94.62
+    "markets": 94.62
   },
   "equity_curve": [
     {
@@ -223,13 +223,6 @@
       "equity": 9676.71,
       "cash": 9676.71,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-27T09:31:39.228198+00:00",
-      "equity": 9709.21,
-      "cash": 5400.15,
-      "deployed_pct": 44.38,
-      "source": "bot"
     },
     {
       "ts": "2026-11-27T09:37:03.392212+00:00",
@@ -3981,6 +3974,13 @@
       "cash": 9243.22,
       "deployed_pct": 16.86,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-29T04:31:59.716437+00:00",
+      "equity": 11141.92,
+      "cash": 9243.22,
+      "deployed_pct": 17.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -3991,9 +3991,9 @@
       "outcome": "Yes",
       "quantity": 2430.2,
       "avg_entry_price": 0.1571,
-      "current_price": 0.355,
-      "current_value": 862.72,
-      "unrealized_pnl": 480.82,
+      "current_price": 0.365,
+      "current_value": 887.02,
+      "unrealized_pnl": 505.12,
       "p_yes": 0.5768,
       "p_blended": 0.5768,
       "edge_net": 0.4368,
@@ -4047,7 +4047,7 @@
     {
       "market_id": "0xe4e863179f45e0fbfde0ddeb7d6e18b524f9409c84202166636a96e52a881062",
       "question": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in November?",
-      "category": "other",
+      "category": "markets",
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
@@ -4061,6 +4061,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 415,
+      "ts": "2026-11-29T04:31:59.711930+00:00",
+      "market_id": "0x68f425a37a2bf693d43de418335b00841af699ef37cc5cb6634c83432c6541cd",
+      "question": "Will Bitcoin dip to $57,500 in November?",
+      "category": "crypto",
+      "end_date": "2026-12-01T05:00:00+00:00",
+      "market_price": "0.4050",
+      "p_blind": "0.2800",
+      "p_blended": "0.3672",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0328",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Betrachte den gesamten November 2026 bis zum Fristende.",
+        "base_rate": 0.35,
+        "bull_case": "Die historische Volatilität und der Abstand von nur 3% zum Spotpreis lassen einen Rücksetzer auf 57.500 USD während der verbleibenden Stunden im November durchaus noch möglich erscheinen.",
+        "bear_case": "Der aktuelle Spotpreis liegt bei 59.275 USD und das Zeitfenster schließt sich in wenigen Stunden, was einen Sturz unter die Marke bei geringer verbleibender Zeit unwahrscheinlicher macht.",
+        "summary_de": "Da der Bitcoin-Kurs kurz vor Monatsende knapp 3 Prozent über der Marke von 57.500 USD notiert und nur noch wenige Stunden verbleiben, ist ein Eintreffen des Dips zwar möglich, aber statistisch weniger wahrscheinlich.",
+        "news_used": [
+          "Golden Cross vs Death Cross: What Bitcoin and XRP Signals Mean Now - CoinGabbar",
+          "Bitcoin, Ethereum and the Best Crypto Presale to Buy in 2026: Why Are Quiet Wallets Taking 10,000 BTC? - openPR.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,275.70 (24h range: $58,890.00 - $59,991.00, 30d realized annualized vol: ~46%).\nDistance from live spot to $57,500.00: -3.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.0d (1-sigma move = +/-3.4%, distance = 0.89 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 414,
       "ts": "2026-11-29T04:06:41.465570+00:00",
@@ -4078,7 +4110,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T04:15:44.315580+00:00",
+      "last_checked_ts": "2026-11-29T04:30:53.095194+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
@@ -4262,7 +4294,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T04:05:36.217376+00:00",
+      "last_checked_ts": "2026-11-29T04:30:52.866883+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official outcome of the Test match between New Zealand and India.",
@@ -4537,7 +4569,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T04:05:34.932037+00:00",
+      "last_checked_ts": "2026-11-29T04:30:51.109510+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Counting tweets in a specific date range depends on exact API access and definition of retweets/replies, but is generally straightforward.",
@@ -4565,7 +4597,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T04:05:34.722137+00:00",
+      "last_checked_ts": "2026-11-29T04:30:50.851371+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Zählung basiert auf den offiziellen Tweets/Posts von Elon Musks X-Account im angegebenen Zeitraum.",
@@ -4793,37 +4825,6 @@
           "Prediction Markets Put Bitcoin, Ether and Solana Under Year-End Pressure - www.tokenpost.com"
         ],
         "market_data": "BTC/USD live spot (Kraken): $59,287.10 (24h range: $58,890.00 - $60,203.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,500.00: +5.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-3.7%, distance = 1.44 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 390,
-      "ts": "2026-11-28T20:56:11.415553+00:00",
-      "market_id": "0x68f425a37a2bf693d43de418335b00841af699ef37cc5cb6634c83432c6541cd",
-      "question": "Will Bitcoin dip to $57,500 in November?",
-      "category": "crypto",
-      "end_date": "2026-12-01T05:00:00+00:00",
-      "market_price": "0.4050",
-      "p_blind": "0.4200",
-      "p_blended": "0.4093",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0093",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-29T04:25:33.667330+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Prüft, ob Bitcoin im laufenden Monat November einen Tiefstand von exakt 57.500 USD oder weniger erreicht hat.",
-        "base_rate": 0.45,
-        "bull_case": "Der Kurs notiert nahe bei 59.273 USD und ist nur rund 3 % von der Marke bei 57.500 USD entfernt, was bei üblicher Krypto-Volatilität kurzfristig durch einen Flash-Crash oder Rücksetzer erreicht werden kann.",
-        "bear_case": "Es verbleiben nur noch wenige Tage bis zum Monatsende und der Kurs hält sich relativ stabil über der kritischen Unterstützungszone, wodurch ein Absinken in diesem engen Zeitfenster unwahrscheinlicher wird.",
-        "summary_de": "Bitcoin notiert nahe bei 59.273 USD und ist nur rund drei Prozent von der Zielmarke entfernt, jedoch verbleiben nur wenige Tage bis zum Monatsende.",
-        "news_used": [
-          "Bitcoin, Ethereum and the Best Crypto Presale to Buy in 2026: Why Are Quiet Wallets Taking 10,000 BTC? - openPR.com"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,273.60 (24h range: $58,890.00 - $60,203.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $57,500.00: -3.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-3.7%, distance = 0.83 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -5831,6 +5832,18 @@
   ],
   "recent_runs": [
     {
+      "id": 749,
+      "ts": "2026-11-29T04:31:59.717461+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1231,
+      "candidates_found": 12,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.74,
+      "errors": []
+    },
+    {
       "id": 748,
       "ts": "2026-11-29T04:26:20.640075+00:00",
       "dry_run": 0,
@@ -6056,18 +6069,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 49.73,
-      "errors": []
-    },
-    {
-      "id": 729,
-      "ts": "2026-11-29T02:36:39.566323+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1161,
-      "candidates_found": 19,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.1,
       "errors": []
     }
   ]
