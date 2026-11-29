@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:06:16.831797+00:00",
+  "generated_at": "2026-11-29T03:11:51.742564+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11062.71,
-    "reconciled_equity_usd": 11062.71,
+    "equity_usd": 11087.01,
+    "reconciled_equity_usd": 11087.01,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9243.22,
-    "positions_value_usd": 1819.49,
-    "deployed_pct": 16.45,
-    "total_pnl_usd": 1062.71,
-    "total_pnl_pct": 10.63,
-    "unrealized_pnl_usd": -220.66,
+    "positions_value_usd": 1843.79,
+    "deployed_pct": 16.63,
+    "total_pnl_usd": 1087.01,
+    "total_pnl_pct": 10.87,
+    "unrealized_pnl_usd": -196.36,
     "total_trades": 313,
     "win_rate_pct": 66.7,
     "max_drawdown_pct": -16.85,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2328,
     "brier_market_score": 0.3243,
     "brier_unique_markets": 9,
-    "total_forecasts": 408,
+    "total_forecasts": 409,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "crypto": 814.12,
+    "crypto": 838.42,
     "geopolitics": 492.77,
     "politics": 417.98,
     "other": 94.62
@@ -217,13 +217,6 @@
       "equity": 8837.52,
       "cash": 8837.52,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-27T08:26:20.159045+00:00",
-      "equity": 9527.75,
-      "cash": 5151.02,
-      "deployed_pct": 34.45,
-      "source": "bot"
     },
     {
       "ts": "2026-11-27T08:31:36.482489+00:00",
@@ -3975,6 +3968,13 @@
       "cash": 9243.22,
       "deployed_pct": 16.45,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-29T03:11:51.347598+00:00",
+      "equity": 11087.01,
+      "cash": 9243.22,
+      "deployed_pct": 16.63,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -3985,9 +3985,9 @@
       "outcome": "Yes",
       "quantity": 2430.2,
       "avg_entry_price": 0.1571,
-      "current_price": 0.335,
-      "current_value": 814.12,
-      "unrealized_pnl": 432.22,
+      "current_price": 0.345,
+      "current_value": 838.42,
+      "unrealized_pnl": 456.52,
       "p_yes": 0.5768,
       "p_blended": 0.5768,
       "edge_net": 0.4368,
@@ -4055,6 +4055,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 409,
+      "ts": "2026-11-29T03:11:51.345626+00:00",
+      "market_id": "0xaa7e93dd8215e9819e80f30015e42d481ec4fb5f90cda7e6771524612b2cafa7",
+      "question": "Will Bitcoin reach $62,500 in November?",
+      "category": "crypto",
+      "end_date": "2026-12-01T05:00:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.0800",
+      "p_blended": "0.1276",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0324",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag fragt, ob Bitcoin im November 2026 $62.500 erreicht.",
+        "base_rate": 0.15,
+        "bull_case": "Krypto-Märkte zeigen oft plötzliche Spikes und Volatilität, wodurch ein Anstieg um rund 5,3% innerhalb der verbleibenden weniger als zwei Tage theoretisch im Rahmen der statistischen Fat Tails liegt.",
+        "bear_case": "Der aktuelle Spotpreis liegt bei knapp unter $59.330 und das verbleibende Zeitfenster bis zum Monatsende beträgt weniger als 48 Stunden. Ein Anstieg von über 5% ohne nennenswerte bullische Katalysatoren ist statistisch sehr unwahrscheinlich.",
+        "summary_de": "Angesichts des aktuellen Spotpreises und der extrem kurzen Restlaufzeit von weniger als zwei Tagen ist ein Anstieg auf 62.500 US-Dollar statistisch sehr unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds - Cryptonews.net",
+          "Prediction Markets Put Bitcoin, Ether and Solana Under Year-End Pressure - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,326.80 (24h range: $58,890.00 - $60,018.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,500.00: +5.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.1d (1-sigma move = +/-3.5%, distance = 1.50 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 408,
       "ts": "2026-11-29T02:46:43.196279+00:00",
@@ -4197,7 +4229,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:50:41.397652+00:00",
+      "last_checked_ts": "2026-11-29T03:10:51.686572+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official winner of the PGL Major Singapore 2026.",
@@ -4255,7 +4287,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:50:41.230332+00:00",
+      "last_checked_ts": "2026-11-29T03:10:51.516969+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag fragt, ob Bitcoin im November 52.500 USD berührt. Die Frist endet am 1. Dezember 2026.",
@@ -4532,7 +4564,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:55:39.235983+00:00",
+      "last_checked_ts": "2026-11-29T03:10:52.612459+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit contract based on major exchange feeds before the deadline.",
@@ -4590,7 +4622,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:55:40.368506+00:00",
+      "last_checked_ts": "2026-11-29T03:10:53.730399+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Kontrakt fragt, ob Bitcoin im November einen Preis von 62.500 USD erreicht.",
@@ -4715,7 +4747,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:50:41.397652+00:00",
+      "last_checked_ts": "2026-11-29T03:10:51.686572+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag schließt eindeutig den Turniersieger des PGL Major Singapore 2026 bis zum Fristende ab.",
@@ -4773,7 +4805,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:50:41.230332+00:00",
+      "last_checked_ts": "2026-11-29T03:10:51.516969+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear price hit threshold during November 2026.",
@@ -4783,37 +4815,6 @@
         "summary_de": "Angesichts des aktuellen Preises von über 59.000 US-Dollar und der verbleibenden Zeit bis zum Monatsende ist ein Rücksetzer auf 52.500 US-Dollar extrem unwahrscheinlich.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $59,258.80 (24h range: $58,890.00 - $60,203.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,500.00: -11.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-3.7%, distance = 3.25 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 384,
-      "ts": "2026-11-28T19:11:43.192024+00:00",
-      "market_id": "0xaa7e93dd8215e9819e80f30015e42d481ec4fb5f90cda7e6771524612b2cafa7",
-      "question": "Will Bitcoin reach $62,500 in November?",
-      "category": "crypto",
-      "end_date": "2026-12-01T05:00:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.1400",
-      "p_blended": "0.1505",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0095",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-29T02:55:40.368506+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution checks if Bitcoin hits the $62,500 threshold at any point during November 2026 based on standard exchange aggregates.",
-        "base_rate": 0.15,
-        "bull_case": "Crypto markets exhibit fat tails and rapid momentum shifts; a sudden 5.5% upward move within the remaining few days of November is well within historical volatility parameters.",
-        "bear_case": "Bitcoin is currently trading around $59,258 with only roughly 58 hours remaining until the end of November, making a 5.5% rally statistically unlikely given the recent tight 24h range.",
-        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Monats noch um rund 5,5 Prozent steigen, was angesichts der aktuellen Volatilität und der geringen verbleibenden Zeit unwahrscheinlich ist.",
-        "news_used": [
-          "Prediction Markets Put Bitcoin, Ether and Solana Under Year-End Pressure - www.tokenpost.com"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,258.80 (24h range: $58,890.00 - $60,203.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,500.00: +5.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-3.7%, distance = 1.43 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -5821,6 +5822,18 @@
   ],
   "recent_runs": [
     {
+      "id": 736,
+      "ts": "2026-11-29T03:11:51.348068+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 20,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.78,
+      "errors": []
+    },
+    {
       "id": 735,
       "ts": "2026-11-29T03:06:16.246039+00:00",
       "dry_run": 0,
@@ -6046,18 +6059,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 43.29,
-      "errors": []
-    },
-    {
-      "id": 716,
-      "ts": "2026-11-29T01:31:32.875358+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1116,
-      "candidates_found": 18,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 43.25,
       "errors": []
     }
   ]
