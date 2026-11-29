@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:36:14.387591+00:00",
+  "generated_at": "2026-11-29T22:41:36.674475+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11442.04,
-    "reconciled_equity_usd": 10444.24,
-    "equity_discrepancy_usd": 997.8,
+    "equity_usd": 11445.03,
+    "reconciled_equity_usd": 10441.57,
+    "equity_discrepancy_usd": 1003.46,
     "cash_usd": 9077.39,
-    "positions_value_usd": 1366.85,
-    "deployed_pct": 11.95,
-    "total_pnl_usd": 1442.04,
-    "total_pnl_pct": 14.42,
-    "unrealized_pnl_usd": -1140.94,
+    "positions_value_usd": 1364.18,
+    "deployed_pct": 11.92,
+    "total_pnl_usd": 1445.03,
+    "total_pnl_pct": 14.45,
+    "unrealized_pnl_usd": -1143.61,
     "total_trades": 466,
     "win_rate_pct": 72.7,
     "max_drawdown_pct": -16.85,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2006,
     "brier_market_score": 0.2689,
     "brier_unique_markets": 11,
-    "total_forecasts": 472,
+    "total_forecasts": 473,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 715.19,
-    "politics": 606.68,
+    "politics": 604.01,
     "other": 44.98
   },
   "equity_curve": [
@@ -330,13 +330,6 @@
       "equity": 10616.27,
       "cash": 10616.27,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T03:32:14.865286+00:00",
-      "equity": 10666.02,
-      "cash": 6375.33,
-      "deployed_pct": 40.23,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T03:36:14.245940+00:00",
@@ -4088,6 +4081,13 @@
       "cash": 9077.39,
       "deployed_pct": 11.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-29T22:41:36.255740+00:00",
+      "equity": 11445.03,
+      "cash": 9077.39,
+      "deployed_pct": 11.92,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4116,10 +4116,10 @@
       "current_price": 0.38,
       "current_value": 598.76,
       "unrealized_pnl": -18.68,
-      "p_yes": 0.4144,
-      "p_blended": 0.5856,
-      "edge_net": 0.1656,
-      "rationale": "Trotz aktueller Gespräche zwischen Netanyahu und Eisenkot scheinen die Hürden für eine rasche Bildung einer neuen Regierung bis Mitte Dezember hoch zu sein."
+      "p_yes": 0.4638,
+      "p_blended": 0.5362,
+      "edge_net": 0.1462,
+      "rationale": "Trotz jüngster Gespräche über eine Einheitsregierung zwischen Netanjahu und Eisenkot blieben die Verhandlungen erfolglos, weshalb eine Regierungsbildung bis zum Fristablauf unwahrscheinlich bleibt."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4128,9 +4128,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.0025,
+      "current_value": 4.44,
+      "unrealized_pnl": -216.0,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4168,6 +4168,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 473,
+      "ts": "2026-11-29T22:41:35.748212+00:00",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.6200",
+      "p_blind": "0.2800",
+      "p_blended": "0.4638",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1462",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires the formal formation of a new Israeli government by December 15, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Recent high-level talks between Netanyahu and Eisenkot regarding a unity government indicate active negotiations to resolve the current political stalemate before the deadline.",
+        "bear_case": "Recent talks between Netanyahu and Eisenkot have already broken down with no unity deal reached, highlighting deep ideological divides that make forming a government within the tight timeframe unlikely.",
+        "summary_de": "Trotz jüngster Gespräche über eine Einheitsregierung zwischen Netanjahu und Eisenkot blieben die Verhandlungen erfolglos, weshalb eine Regierungsbildung bis zum Fristablauf unwahrscheinlich bleibt.",
+        "news_used": [
+          "Netanyahu and Gadi Eisenkot Talks End Without Unity Government Deal: how 15 outlets framed it - NewsCord",
+          "Israel's Eisenkot downplays unity government option after meeting Netanyahu - The Hindu",
+          "Israel's Eisenkot, Netanyahu Hold 'Unity Government' Talks - Tempo.co English",
+          "Israel leadership rivals find deep divide at coalition talks - HESPRESS English - Morocco News",
+          "Israel’s Netanyahu and Eisenkot meet to discuss forming unity government - WBTW",
+          "Israel Elections 2026 Row: Will the Country Have 2 Prime Ministers? Why Netanyahu Offered Rotational Deal to Rival Eisenkot? - Jagran Josh"
+        ]
+      }
+    },
     {
       "id": 472,
       "ts": "2026-11-29T22:32:11.592027+00:00",
@@ -4320,7 +4355,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Frage bezieht sich auf die formelle Bildung einer neuen israelischen Regierung bis zum Fristdatum.",
@@ -4355,7 +4390,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Clear definition based on official government formation.",
@@ -4455,7 +4490,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.275771+00:00",
+      "last_checked_ts": "2026-11-29T22:40:46.893788+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official outcome of the Test Match between New Zealand and India.",
@@ -4556,7 +4591,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.490537+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.083687+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official FIA race winner classification for the 2026 Qatar Grand Prix.",
@@ -4591,7 +4626,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:39.527577+00:00",
+      "last_checked_ts": "2026-11-29T22:40:44.788346+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
@@ -4759,7 +4794,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 6, 2026.",
@@ -4829,7 +4864,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Frage bezieht sich auf die formelle Bildung einer neuen israelischen Regierung bis zum Fristdatum.",
@@ -4864,7 +4899,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag verlangt die tatsächliche Bildung einer neuen israelischen Regierung bis zum 6. Dezember 2026.",
@@ -4899,7 +4934,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 6, 2026.",
@@ -4969,7 +5004,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:20:41.839057+00:00",
+      "last_checked_ts": "2026-11-29T22:40:47.409682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed and sworn in or established by December 6, 2026.",
@@ -4986,42 +5021,29 @@
           "Israel’s Netanyahu and Eisenkot met to discuss forming “national unity government” - Toronto Star"
         ]
       }
-    },
-    {
-      "id": 448,
-      "ts": "2026-11-29T14:06:08.175007+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6200",
-      "p_blind": "0.6500",
-      "p_blended": "0.6327",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0227",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-29T22:35:32.662624+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if a new Israeli government is officially formed and sworn in by December 15, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Recent high-level talks between Netanyahu and Eisenkot regarding a power-sharing unity government indicate serious negotiations and urgency to resolve the political deadlock.",
-        "bear_case": "Deep-seated political friction, coalition distrust, and fragile negotiations often collapse at the final hour, delaying actual government formation past the mid-December deadline.",
-        "summary_de": "Aktuelle Verhandlungen über eine Einheitsregierung zwischen Netanjahu und Eisenkot erhöhen die Wahrscheinlichkeit einer Regierungsbildung bis Mitte Dezember deutlich.",
-        "news_used": [
-          "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-          "Israel’s Netanyahu and Eisenkot meet to discuss forming unity government - WBTW",
-          "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government - The Washington Post",
-          "The Latest from Israel on Forming a New Government without Netanyahu - Daily Kos"
-        ]
-      }
     }
   ],
   "trade_journal": [
+    {
+      "id": 75,
+      "ts": "2026-11-29T22:41:36.254299+00:00",
+      "client_order_id": "psb-20261129-224135-3ed1fb66b2-buy-n-dd21f6",
+      "order_id": "1736768",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "outcome": "No",
+      "side": "BUY",
+      "order_mode": "marketable_limit",
+      "price": "0.39",
+      "quantity": "518.95",
+      "notional_usd": "202.39",
+      "est_fee_usd": "0.00",
+      "edge_net": "0.1462",
+      "strategy_type": "news_lag",
+      "status": "FILLED",
+      "dry_run": 0,
+      "rationale": "[news_lag] Trotz jüngster Gespräche über eine Einheitsregierung zwischen Netanjahu und Eisenkot blieben die Verhandlungen erfolglos, weshalb eine Regierungsbildung bis zum Fristablauf unwahrscheinlich bleibt."
+    },
     {
       "id": 74,
       "ts": "2026-11-29T22:32:12.035845+00:00",
@@ -6001,29 +6023,21 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Aufgrund anhaltender militärischer Drohungen und fortwährender Spannungen zwischen Israel und dem Iran ist ein Fortbestehen des Waffenstillstands bis zum 15. Dezember gefährdet."
-    },
-    {
-      "id": 25,
-      "ts": "2026-11-27T04:46:32.390773+00:00",
-      "client_order_id": "psb-20261127-044631-18c74c5f8c-buy-y-c648e1",
-      "order_id": "1734004",
-      "market_id": "0x18c74c5f8c9eb6ed04f45d4675272e680669a6c9e17c81150f90351a82383d1f",
-      "question": "Will Bitcoin dip to $58,000 November 23-29?",
-      "outcome": "Yes",
-      "side": "BUY",
-      "order_mode": "maker_limit",
-      "price": "0.14",
-      "quantity": "4102.65",
-      "notional_usd": "574.37",
-      "est_fee_usd": "0",
-      "edge_net": "0.4368",
-      "strategy_type": "news_lag",
-      "status": "PENDING",
-      "dry_run": 0,
-      "rationale": "[news_lag] Berichte bestätigen, dass Bitcoin im fraglichen Zeitraum bereits unter 58.000 US-Dollar gefallen ist, womit das Ziel erreicht wurde."
     }
   ],
   "recent_runs": [
+    {
+      "id": 960,
+      "ts": "2026-11-29T22:41:36.257101+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1186,
+      "candidates_found": 7,
+      "llm_calls": 1,
+      "trades_attempted": 1,
+      "trades_executed": 1,
+      "duration_sec": 53.96,
+      "errors": []
+    },
     {
       "id": 959,
       "ts": "2026-11-29T22:36:14.020475+00:00",
@@ -6250,18 +6264,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 36.41,
-      "errors": []
-    },
-    {
-      "id": 940,
-      "ts": "2026-11-29T21:01:50.947399+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1190,
-      "candidates_found": 5,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 55.0,
       "errors": []
     }
   ]
