@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:41:21.597737+00:00",
+  "generated_at": "2026-11-30T14:46:40.593402+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,14 +11,14 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11430.21,
-    "reconciled_equity_usd": 11040.91,
-    "equity_discrepancy_usd": 389.3,
-    "cash_usd": 8772.5,
+    "equity_usd": 11420.48,
+    "reconciled_equity_usd": 9908.62,
+    "equity_discrepancy_usd": 1511.86,
+    "cash_usd": 7640.21,
     "positions_value_usd": 2268.41,
-    "deployed_pct": 19.85,
-    "total_pnl_usd": 1430.21,
-    "total_pnl_pct": 14.3,
+    "deployed_pct": 19.86,
+    "total_pnl_usd": 1420.48,
+    "total_pnl_pct": 14.2,
     "unrealized_pnl_usd": -1106.23,
     "total_trades": 586,
     "win_rate_pct": 71.4,
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1677,
     "brier_market_score": 0.2099,
     "brier_unique_markets": 15,
-    "total_forecasts": 550,
+    "total_forecasts": 552,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -422,13 +422,6 @@
       "equity": 11204.64,
       "cash": 11204.64,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T18:46:17.586531+00:00",
-      "equity": 11099.78,
-      "cash": 9243.22,
-      "deployed_pct": 16.73,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T18:51:34.830314+00:00",
@@ -4186,6 +4179,13 @@
       "cash": 8772.5,
       "deployed_pct": 19.85,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T14:46:40.182536+00:00",
+      "equity": 11420.48,
+      "cash": 7640.21,
+      "deployed_pct": 19.86,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4259,10 +4259,10 @@
       "current_price": 0.195,
       "current_value": 35.69,
       "unrealized_pnl": -0.91,
-      "p_yes": 0.3612,
-      "p_blended": 0.3612,
-      "edge_net": 0.1596,
-      "rationale": "Angesichts der jüngsten Inflations- und Konjunkturtrends ist eine Zinspause der Bank of England im Dezember die wahrscheinlichste Option."
+      "p_yes": 0.4107,
+      "p_blended": 0.4107,
+      "edge_net": 0.2091,
+      "rationale": "Da keine drastischen Konjunkturdaten vorliegen, wird erwartet, dass die Bank of England die Zinsen bei der Dezember-Sitzung unverändert lässt."
     },
     {
       "market_id": "0xe4e863179f45e0fbfde0ddeb7d6e18b524f9409c84202166636a96e52a881062",
@@ -4282,6 +4282,74 @@
   ],
   "recent_forecasts": [
     {
+      "id": 552,
+      "ts": "2026-11-30T14:46:39.489657+00:00",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.1950",
+      "p_blind": "0.7500",
+      "p_blended": "0.4107",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2091",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The contract resolves YES if the Bank of England makes no change to interest rates at the December 2026 meeting.",
+        "base_rate": 0.7,
+        "bull_case": "Economic data leading into December 2026 points toward a steady inflation profile, making a hold the consensus choice for the Monetary Policy Committee.",
+        "bear_case": "Unexpected macroeconomic shocks or persistence in domestic wage growth could force a surprise rate adjustment.",
+        "summary_de": "Da keine drastischen Konjunkturdaten vorliegen, wird erwartet, dass die Bank of England die Zinsen bei der Dezember-Sitzung unverändert lässt.",
+        "news_used": [
+          "Sudden boost for homeowners selling up in UK as Bank of England issues update - The Mirror",
+          "Nationwide and Lloyds customers told to make checks as costs rise tomorrow - Glasgow Live",
+          "Bank of England Clarifies Non-Resident Reporting Guidance - JournalArta",
+          "Bank of England issues update for anyone with a mortgage ahead of base rate decision - GB News",
+          "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists - Vocal",
+          "British pounds holds at N1,793 as hawkish Bank of England offsets Naira’s stability - Nairametrics"
+        ]
+      }
+    },
+    {
+      "id": 551,
+      "ts": "2026-11-30T14:46:38.111024+00:00",
+      "market_id": "0xea5d0180be9494ba21cad0dbf434225e60abad2a85979d8d71cb25b1dcce7b1a",
+      "question": "Will the price of Bitcoin be above $52,000 on December 5?",
+      "category": "crypto",
+      "end_date": "2026-12-05T17:00:00+00:00",
+      "market_price": "0.9560",
+      "p_blind": "0.9300",
+      "p_blended": "0.9463",
+      "confidence": "0.8500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard binary resolution based on the specified price threshold on December 5.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is trading safely above $59,000, providing a robust ~12.4% buffer above the $52,000 strike with only a few days until expiration.",
+        "bear_case": "Severe crypto market volatility and sudden macro shocks could trigger a massive cascade, breaching the 12.4% safety margin within 5 days.",
+        "summary_de": "Bitcoin handelt mit rund 12 Prozent Puffer komfortabel über der Marke von 52.000 US-Dollar, wodurch ein Verfall unter diese Schwelle in den verbleibenden Tagen unwahrscheinlich erscheint.",
+        "news_used": [
+          "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+          "Here’s what happened in crypto today",
+          "Trader Killa Says Bitcoin Could Fall to $45,000 if Cycle Pattern Repeats - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,351.20 (24h range: $58,683.50 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,000.00: -12.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.1d (1-sigma move = +/-5.5%, distance = 2.42 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
       "id": 550,
       "ts": "2026-11-30T14:41:21.160272+00:00",
       "market_id": "0x8b939462138b3ad04fa1d011db8c0442cef815385f6e31f84662323dff72eda3",
@@ -4298,7 +4366,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T14:45:44.617769+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price check against the specified resolution source for December 3.",
@@ -4330,7 +4398,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T14:45:44.381819+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price threshold check against the specified resolution source on December 2.",
@@ -4429,7 +4497,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether Javokhir Sindarov wins Game 6 of the FIDE World Chess Championship 2026 on November 30, 2026.",
@@ -4464,7 +4532,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.228592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether the Bank of England changes its interest rates at the December 2026 meeting.",
@@ -4499,7 +4567,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether Javokhir Sindarov wins Game 6 on November 30, 2026, against Gukesh Dommaraju.",
@@ -4674,7 +4742,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.245483+00:00",
+      "last_checked_ts": "2026-11-30T14:45:45.204048+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026.",
@@ -4702,7 +4770,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:35.532099+00:00",
+      "last_checked_ts": "2026-11-30T14:45:47.062378+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition on Bitcoin price level above $58,000 at deadline, referencing standard spot exchange feeds.",
@@ -4734,7 +4802,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official outcome of Game 6 of the Gukesh vs. Sindarov World Chess Championship match on 2026-11-30.",
@@ -4769,7 +4837,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.228592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Kontrakt prüft, ob die Bank of England nach der Dezember-Sitzung 2026 den Leitzins unverändert belässt (keine Änderung).",
@@ -4804,7 +4872,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.228592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks whether there is no change in Bank of England interest rates following the December 2026 meeting.",
@@ -4839,7 +4907,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Javokhir Sindarov will win specifically on 2026-11-30 in Game 6 of the FIDE World Chess Championship 2026 against Gukesh.",
@@ -4874,7 +4942,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract explicitly asks if Javokhir Sindarov will win on 2026-11-30 at the FIDE World Chess Championship 2026 (Game 6).",
@@ -4937,7 +5005,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official outcome of Game 6 of the World Chess Championship 2026 match between Gukesh and Sindarov on November 30, 2026.",
@@ -4972,7 +5040,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:35.532099+00:00",
+      "last_checked_ts": "2026-11-30T14:45:47.062378+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the standard spot price matching the designated oracle threshold at the specified expiry time.",
@@ -5004,7 +5072,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
+      "last_checked_ts": "2026-11-30T14:45:46.035652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 of the FIDE World Chess Championship 2026 match between Gukesh and Sindarov on 2026-11-30.",
@@ -5039,7 +5107,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:35.532099+00:00",
+      "last_checked_ts": "2026-11-30T14:45:47.062378+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price threshold check against the specified resolution source on December 2.",
@@ -5052,79 +5120,29 @@
         ],
         "market_data": "BTC/USD live spot (Kraken): $59,573.10 (24h range: $58,656.50 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -2.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-3.6%, distance = 0.74 sigma): Gaussian one-touch ('dip/reach/hit"
       }
-    },
-    {
-      "id": 527,
-      "ts": "2026-11-30T11:06:22.519458+00:00",
-      "market_id": "0x3955502cf54b8292d193b8d83a6fb36c7ee115d31318e6df06cd2a78c8de6335",
-      "question": "Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?",
-      "category": "sports",
-      "end_date": "2026-12-07T14:00:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.3200",
-      "p_blended": "0.2318",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0618",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract resolves based on the outcome of Game 6 between Gukesh and Sindarov on 2026-11-30.",
-        "base_rate": 0.35,
-        "bull_case": "Sindarov just won Game 5 with black/white and holds psychological momentum heading into Game 6.",
-        "bear_case": "Gukesh as world championship caliber player is strong with the counter-punch, and draws or a win with white are historically very common in world championship matches.",
-        "summary_de": "Obwohl Sindarov kürzlich Spiel 5 gewonnen hat und momentum besitzt, bleibt Gukesh in Spiel 6 mit den weißen Steinen favorisiert, wodurch ein Sieg von Sindarov eher unwahrscheinlich ist.",
-        "news_used": [
-          "World Championship 2026, Game 5: Sindarov's win as a musical - Chess News | ChessBase",
-          "World Chess Championship 2026: Sindarov Takes Game 5, Gukesh To Counter In Game 6 - Sportscape Magazine",
-          "Daniel King goes over the first decisive game of the match in Geneva - Chess News | ChessBase",
-          "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase",
-          "Sindarov takes lead after Gukesh blunder in World Chess Championship - Free Press Kashmir",
-          "Sindarov gets presidential backing in world chess title bid - Kursiv Media Узбекистан"
-        ]
-      }
-    },
-    {
-      "id": 526,
-      "ts": "2026-11-30T10:31:56.065571+00:00",
-      "market_id": "0x3955502cf54b8292d193b8d83a6fb36c7ee115d31318e6df06cd2a78c8de6335",
-      "question": "Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?",
-      "category": "sports",
-      "end_date": "2026-12-07T14:00:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.2200",
-      "p_blended": "0.1940",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0240",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if Javokhir Sindarov will win specifically on 2026-11-30 in Game 6 of the FIDE World Chess Championship 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Sindarov just won Game 5 with the black pieces, showing strong form and capitalizing on Gukesh's mistakes, giving him momentum heading into Game 6 with white pieces.",
-        "bear_case": "Gukesh is an elite player and reigning champion/challenger favorite who rarely loses twice in a row, and classical chess games frequently end in draws (around 60-70% base rate).",
-        "summary_de": "Obwohl Sindarov kürzlich Spiel 5 gewonnen hat, enden klassische Schachpartien auf höchstem Niveau überwiegend unentschieden, was einen Sieg mit Schwarz oder Weiß in einer einzelnen Partie statistisch unwahrscheinlich macht.",
-        "news_used": [
-          "World Chess Championship 2026: Sindarov Takes Game 5, Gukesh To Counter In Game 6 - Sportscape Magazine",
-          "\"No Need To Panic\": D Gukesh Remains Calm After Javokhir Sindarov Hands Him First Defeat In World Chess Championship - NDTV Sports",
-          "Daniel King goes over the first decisive game of the match in Geneva - Chess News | ChessBase",
-          "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase",
-          "Sindarov takes lead after Gukesh blunder in World Chess Championship - Free Press Kashmir",
-          "Sindarov gets presidential backing in world chess title bid - Kursiv Media Узбекистан"
-        ]
-      }
     }
   ],
   "trade_journal": [
+    {
+      "id": 94,
+      "ts": "2026-11-30T14:46:40.180924+00:00",
+      "client_order_id": "psb-20261130-144639-c0b8c838c6-buy-y-440992",
+      "order_id": "1737503",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "outcome": "Yes",
+      "side": "BUY",
+      "order_mode": "marketable_limit",
+      "price": "0.2",
+      "quantity": "3308.65",
+      "notional_usd": "661.73",
+      "est_fee_usd": "0.29",
+      "edge_net": "0.2091",
+      "strategy_type": "news_lag",
+      "status": "FILLED",
+      "dry_run": 0,
+      "rationale": "[news_lag] Da keine drastischen Konjunkturdaten vorliegen, wird erwartet, dass die Bank of England die Zinsen bei der Dezember-Sitzung unverändert lässt."
+    },
     {
       "id": 93,
       "ts": "2026-11-30T14:41:21.355134+00:00",
@@ -6104,29 +6122,21 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.63 hat Fair Value 0.58 erreicht (Entry 0.16); Kapital wird für neue Chancen frei."
-    },
-    {
-      "id": 44,
-      "ts": "2026-11-27T14:51:39.032181+00:00",
-      "client_order_id": "psb-20261127-145138-c02b6d88da-buy-n-131108",
-      "order_id": "1734522",
-      "market_id": "0xc02b6d88da49729f9461451ce82d54dac0b39d756038c20fe0485f50e201aac5",
-      "question": "Will Bitcoin dip to $52,500 in November?",
-      "outcome": "No",
-      "side": "BUY",
-      "order_mode": "maker_limit",
-      "price": "0.936",
-      "quantity": "198.54",
-      "notional_usd": "185.83",
-      "est_fee_usd": "0",
-      "edge_net": "0.0255",
-      "strategy_type": "carry",
-      "status": "CANCELLED",
-      "dry_run": 0,
-      "rationale": "[carry] Bitcoin müsste innerhalb weniger Tage um über 11 Prozent fallen, was angesichts der aktuellen Volatilität und des Abstands zur Marke ein extrem unwahrscheinliches Szenario darstellt."
     }
   ],
   "recent_runs": [
+    {
+      "id": 1136,
+      "ts": "2026-11-30T14:46:40.183307+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1177,
+      "candidates_found": 13,
+      "llm_calls": 2,
+      "trades_attempted": 1,
+      "trades_executed": 1,
+      "duration_sec": 57.35,
+      "errors": []
+    },
     {
       "id": 1135,
       "ts": "2026-11-30T14:41:21.357684+00:00",
@@ -6353,18 +6363,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 35.81,
-      "errors": []
-    },
-    {
-      "id": 1116,
-      "ts": "2026-11-30T13:06:18.446417+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1228,
-      "candidates_found": 10,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 43.23,
       "errors": []
     }
   ]
