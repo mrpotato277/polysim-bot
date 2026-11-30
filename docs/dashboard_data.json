@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:16:33.631061+00:00",
+  "generated_at": "2026-11-30T02:21:27.142518+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11291.68,
-    "reconciled_equity_usd": 11104.87,
+    "equity_usd": 11320.41,
+    "reconciled_equity_usd": 11133.6,
     "equity_discrepancy_usd": 186.81,
     "cash_usd": 7812.2,
-    "positions_value_usd": 3292.67,
-    "deployed_pct": 29.16,
-    "total_pnl_usd": 1291.68,
-    "total_pnl_pct": 12.92,
-    "unrealized_pnl_usd": -1177.73,
+    "positions_value_usd": 3321.4,
+    "deployed_pct": 29.34,
+    "total_pnl_usd": 1320.41,
+    "total_pnl_pct": 13.2,
+    "unrealized_pnl_usd": -1149.0,
     "total_trades": 520,
     "win_rate_pct": 72.7,
     "max_drawdown_pct": -16.85,
@@ -28,14 +28,14 @@
     "brier_blind_score": 0.185,
     "brier_market_score": 0.2474,
     "brier_unique_markets": 12,
-    "total_forecasts": 490,
+    "total_forecasts": 491,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "sports": 981.06,
+    "sports": 1006.69,
     "geopolitics": 653.0,
     "politics": 1621.38,
-    "markets": 37.23
+    "markets": 40.33
   },
   "equity_curve": [
     {
@@ -349,13 +349,6 @@
       "equity": 10808.86,
       "cash": 10808.86,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T06:46:19.481629+00:00",
-      "equity": 10628.97,
-      "cash": 6375.33,
-      "deployed_pct": 40.02,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T06:51:20.507871+00:00",
@@ -4113,6 +4106,13 @@
       "cash": 7812.2,
       "deployed_pct": 29.16,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T02:21:26.787959+00:00",
+      "equity": 11320.41,
+      "cash": 7812.2,
+      "deployed_pct": 29.34,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4198,13 +4198,13 @@
       "outcome": "No",
       "quantity": 2563.02,
       "avg_entry_price": 0.27,
-      "current_price": 0.225,
-      "current_value": 576.68,
-      "unrealized_pnl": -115.34,
-      "p_yes": 0.5286,
-      "p_blended": 0.4714,
-      "edge_net": 0.2014,
-      "rationale": "Die Wahrscheinlichkeit für ein Unentschieden im Test-Cricket zwischen Neuseeland und Indien ist historisch eher gering, da moderne Mannschaften meist auf Sieg spielen, bleibt jedoch als Option im Testformat stets im einstelligen bis niedrigen zweistelligen Bereich möglich."
+      "current_price": 0.235,
+      "current_value": 602.31,
+      "unrealized_pnl": -89.71,
+      "p_yes": 0.5977,
+      "p_blended": 0.4023,
+      "edge_net": 0.1823,
+      "rationale": "Test-Cricket-Matches enden aufgrund von Wetter oder defensiver Spielweise gelegentlich unentschieden, jedoch führt die moderne Spielweise meist zu klaren Resultaten."
     },
     {
       "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
@@ -4228,9 +4228,9 @@
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
-      "current_price": 0.012,
-      "current_value": 37.23,
-      "unrealized_pnl": -504.61,
+      "current_price": 0.013,
+      "current_value": 40.33,
+      "unrealized_pnl": -501.51,
       "p_yes": 0.0453,
       "p_blended": 0.0453,
       "edge_net": 0.0,
@@ -4238,6 +4238,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 491,
+      "ts": "2026-11-30T02:21:26.548140+00:00",
+      "market_id": "0xb9745818a04a1e54fc79f7806dd0eb8bb3210df887103c15efb8dea83e1c1a6b",
+      "question": "Will the match end in a draw?",
+      "category": "sports",
+      "end_date": "2026-12-03T22:00:00+00:00",
+      "market_price": "0.7700",
+      "p_blind": "0.1500",
+      "p_blended": "0.5977",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1823",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The contract resolves based on whether the Test cricket match between New Zealand and India ends in a draw.",
+        "base_rate": 0.15,
+        "bull_case": "Test cricket matches frequently end in draws due to weather interruptions, slow pitch conditions, or defensive batting tactics on the final day.",
+        "bear_case": "Modern Test pitches tend to produce definitive results with fewer draws, and both New Zealand and India possess aggressive teams aiming for wins.",
+        "summary_de": "Test-Cricket-Matches enden aufgrund von Wetter oder defensiver Spielweise gelegentlich unentschieden, jedoch führt die moderne Spielweise meist zu klaren Resultaten.",
+        "news_used": [
+          "Mateo Chávez Shines on Defense as AZ Alkmaar Snags a Draw Against PEC Zwolle in Eredivisie Action - Soy Futbol",
+          "Universitario fans criticise Edison Flores and Bryan Reyna after 0-0 draw at Sport Huancayo - 懂球帝",
+          "Sindarov punishes Gukesh blunder to draw first blood in world chess title match - The Guardian",
+          "Universitario and Sport Huancayo draw 0-0 in playoff first leg after three red cards - 懂球帝",
+          "No penalty for handball, hair-pulling... Man City to complain about refereeing in Arsenal draw - Yahoo Sports",
+          "Petro Atlético Held by Nouadhibou, Al Hilal Draw with Horoya in CAF Champions League - 懂球帝"
+        ]
+      }
+    },
     {
       "id": 490,
       "ts": "2026-11-30T02:02:14.341180+00:00",
@@ -4558,7 +4593,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:01:08.330804+00:00",
+      "last_checked_ts": "2026-11-30T02:20:38.373629+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if the Federal Reserve implements another interest rate hike at any point during calendar year 2026.",
@@ -4659,7 +4694,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:01:08.013707+00:00",
+      "last_checked_ts": "2026-11-30T02:20:37.858517+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 15, 2026.",
@@ -4694,7 +4729,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:01:08.717246+00:00",
+      "last_checked_ts": "2026-11-30T02:20:38.988011+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
@@ -4827,7 +4862,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:01:08.013707+00:00",
+      "last_checked_ts": "2026-11-30T02:20:37.858517+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires the formal formation of a new Israeli government by December 15, 2026.",
@@ -4897,7 +4932,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:01:08.013707+00:00",
+      "last_checked_ts": "2026-11-30T02:20:37.858517+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Vertrag misst die formelle Bildung einer neuen Regierung in Israel bis zum 15. Dezember 2026.",
@@ -4932,7 +4967,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:01:08.013707+00:00",
+      "last_checked_ts": "2026-11-30T02:20:37.858517+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 15, 2026.",
@@ -5049,39 +5084,29 @@
           "Israeli unity government talks between Eisenkot and Netanyahu appear to collapse - The National"
         ]
       }
-    },
-    {
-      "id": 466,
-      "ts": "2026-11-29T18:51:47.048147+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1800",
-      "p_blended": "0.1534",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0134",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T02:15:42.303874+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag schließt eindeutig den Turniersieger des PGL Major Singapore 2026 ab.",
-        "base_rate": 0.15,
-        "bull_case": "Team Spirit gehört zu den weltweit führenden Counter-Strike-Organisationen und verfügt über ein extrem starkes Roster, das bei jedem Major zu den Top-Favoriten zählt.",
-        "bear_case": "Die Konkurrenz in der CS2-Szene ist extrem eng, und ein einzelnes Turnier wie ein Major beinhaltet zu viele Variablen und Knockout-Risiken, als dass ein Sieg als sicher gelten könnte.",
-        "summary_de": "Team Spirit gehört zu den Top-Anwärtern auf den Titel beim PGL Major Singapore 2026, jedoch bleibt die Konkurrenz im globalen Counter-Strike zu stark für eine höhere Wahrscheinlichkeit.",
-        "news_used": [
-          "Leo vs. Spirit Academy at CCT 2026 Europe Series 15 | See time, streams, etc. - Dust2.us"
-        ]
-      }
     }
   ],
   "trade_journal": [
+    {
+      "id": 80,
+      "ts": "2026-11-30T02:21:26.786454+00:00",
+      "client_order_id": "psb-20261130-022126-b9745818a0-buy-n-fb6e11",
+      "order_id": "1736934",
+      "market_id": "0xb9745818a04a1e54fc79f7806dd0eb8bb3210df887103c15efb8dea83e1c1a6b",
+      "question": "Will the match end in a draw?",
+      "outcome": "No",
+      "side": "BUY",
+      "order_mode": "maker_limit",
+      "price": "0.22",
+      "quantity": "864.17",
+      "notional_usd": "190.11",
+      "est_fee_usd": "0",
+      "edge_net": "0.1823",
+      "strategy_type": "news_lag",
+      "status": "PENDING",
+      "dry_run": 0,
+      "rationale": "[news_lag] Test-Cricket-Matches enden aufgrund von Wetter oder defensiver Spielweise gelegentlich unentschieden, jedoch führt die moderne Spielweise meist zu klaren Resultaten."
+    },
     {
       "id": 79,
       "ts": "2026-11-30T02:02:14.716683+00:00",
@@ -6061,29 +6086,21 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Da Bitcoin im Laufe des Monats November nachweislich bereits unter 60.000 USD gefallen ist, wird der Kontrakt mit an Sicherheit grenzender Wahrscheinlichkeit mit Ja (YES) abrechnen."
-    },
-    {
-      "id": 30,
-      "ts": "2026-11-27T07:26:17.516872+00:00",
-      "client_order_id": "psb-20261127-072616-3a0c86d7d9-buy-n-8afd96",
-      "order_id": "1734081",
-      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
-      "question": "Israel x Iran ceasefire continues through December 15?",
-      "outcome": "No",
-      "side": "BUY",
-      "order_mode": "maker_limit",
-      "price": "0.16",
-      "quantity": "1587.54",
-      "notional_usd": "254.00",
-      "est_fee_usd": "0",
-      "edge_net": "0.1005",
-      "strategy_type": "news_lag",
-      "status": "PENDING",
-      "dry_run": 0,
-      "rationale": "[news_lag] Aufgrund der historischen Instabilität im Nahen Osten und des hohen Risikos von Waffenstillstandsbrüchen wird die Wahrscheinlichkeit eines anhaltenden Friedens bis Mitte Dezember als eher gering eingestuft."
     }
   ],
   "recent_runs": [
+    {
+      "id": 996,
+      "ts": "2026-11-30T02:21:26.788792+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1130,
+      "candidates_found": 10,
+      "llm_calls": 1,
+      "trades_attempted": 1,
+      "trades_executed": 1,
+      "duration_sec": 51.57,
+      "errors": []
+    },
     {
       "id": 995,
       "ts": "2026-11-30T02:16:33.201982+00:00",
@@ -6310,18 +6327,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 52.44,
-      "errors": []
-    },
-    {
-      "id": 976,
-      "ts": "2026-11-30T00:11:31.011216+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1141,
-      "candidates_found": 8,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 50.47,
       "errors": []
     }
   ]
