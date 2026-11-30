@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:07:06.683656+00:00",
+  "generated_at": "2026-11-30T21:11:42.781954+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11151.16,
-    "reconciled_equity_usd": 10125.02,
-    "equity_discrepancy_usd": 1026.14,
+    "equity_usd": 11162.69,
+    "reconciled_equity_usd": 11162.69,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 8815.58,
-    "positions_value_usd": 1309.44,
-    "deployed_pct": 11.74,
-    "total_pnl_usd": 1151.16,
-    "total_pnl_pct": 11.51,
-    "unrealized_pnl_usd": -1349.02,
+    "positions_value_usd": 2347.11,
+    "deployed_pct": 21.03,
+    "total_pnl_usd": 1162.69,
+    "total_pnl_pct": 11.63,
+    "unrealized_pnl_usd": -1229.04,
     "total_trades": 614,
     "win_rate_pct": 70.6,
     "max_drawdown_pct": -16.85,
@@ -28,11 +28,12 @@
     "brier_blind_score": 0.1718,
     "brier_market_score": 0.1879,
     "brier_unique_markets": 23,
-    "total_forecasts": 588,
+    "total_forecasts": 589,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "politics": 901.41,
+    "geopolitics": 1026.14,
+    "politics": 912.94,
     "sports": 325.58,
     "economics": 76.25,
     "markets": 6.2
@@ -463,13 +464,6 @@
       "equity": 11245.39,
       "cash": 11245.39,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T01:11:30.150807+00:00",
-      "equity": 11268.15,
-      "cash": 9243.22,
-      "deployed_pct": 17.97,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T01:16:25.839388+00:00",
@@ -4227,9 +4221,31 @@
       "cash": 8815.58,
       "deployed_pct": 11.74,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T21:11:42.425116+00:00",
+      "equity": 11162.69,
+      "cash": 8815.58,
+      "deployed_pct": 21.03,
+      "source": "bot"
     }
   ],
   "open_positions": [
+    {
+      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "category": "geopolitics",
+      "outcome": "No",
+      "quantity": 6219.06,
+      "avg_entry_price": 0.1476,
+      "current_price": 0.165,
+      "current_value": 1026.14,
+      "unrealized_pnl": 108.45,
+      "p_yes": 0.7691,
+      "p_blended": 0.2309,
+      "edge_net": 0.0709,
+      "rationale": "Der Waffenstillstand zwischen Israel und Iran ist extrem volatil, hält jedoch mangels aktueller Störfaktoren voraussichtlich bis Mitte Dezember."
+    },
     {
       "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
       "question": "Next Israeli government formed by December 15, 2026?",
@@ -4312,9 +4328,9 @@
       "outcome": "Yes",
       "quantity": 384.41,
       "avg_entry_price": 0.19,
-      "current_price": 0.165,
-      "current_value": 63.43,
-      "unrealized_pnl": -9.61,
+      "current_price": 0.195,
+      "current_value": 74.96,
+      "unrealized_pnl": 1.92,
       "p_yes": 0.3217,
       "p_blended": 0.3217,
       "edge_net": 0.1604,
@@ -4337,6 +4353,36 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 589,
+      "ts": "2026-11-30T21:11:42.423234+00:00",
+      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
+      "question": "Will Spirit Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.1800",
+      "p_blended": "0.1614",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0114",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier entscheidet sich eindeutig durch den Turniersieger.",
+        "base_rate": 0.15,
+        "bull_case": "Team Spirit gehört zu den weltbesten CS2-Teams und hat das Potenzial, jedes Major zu gewinnen.",
+        "bear_case": "Die Konkurrenz im professionellen Counter-Strike ist extrem dicht, und es gibt viele Top-Anwärter neben Spirit.",
+        "summary_de": "Team Spirit gehört zu den starken Anwärtern auf den Major-Titel, allerdings ist das Teilnehmerfeld im E-Sport traditionell zu ausgeglichen für eine höhere Eintrittswahrscheinlichkeit.",
+        "news_used": [
+          "@fantasy7788 on Polymarket - Howl.Link"
+        ]
+      }
+    },
     {
       "id": 588,
       "ts": "2026-11-30T21:07:06.417000+00:00",
@@ -4412,7 +4458,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T21:10:45.592189+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the Federal Reserve increases the federal funds rate by 25 basis points at the December 2026 meeting.",
@@ -4475,7 +4521,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:45:40.829338+00:00",
+      "last_checked_ts": "2026-11-30T21:10:45.411860+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price check against the specified resolution source at the exact deadline date.",
@@ -4711,7 +4757,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:45:40.466855+00:00",
+      "last_checked_ts": "2026-11-30T21:10:45.062580+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit condition based on major exchange feeds.",
@@ -4838,7 +4884,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:50:44.262742+00:00",
+      "last_checked_ts": "2026-11-30T21:10:47.167982+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a formal announcement of resignation or removal by December 15, 2026, which is a clear binary event.",
@@ -4899,7 +4945,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:45:41.174857+00:00",
+      "last_checked_ts": "2026-11-30T21:10:45.774322+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
@@ -5084,7 +5130,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:50:45.020258+00:00",
+      "last_checked_ts": "2026-11-30T21:10:47.852560+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag fragt, ob der Bitcoin-Preis am 2. Dezember über 58.000 $ liegt.",
@@ -5099,41 +5145,6 @@
           "Bitcoin Eyes Upside Breakout Ahead of US July Nonfarm Payrolls? - TradingKey"
         ],
         "market_data": "BTC/USD live spot (Kraken): $58,823.40 (24h range: $58,378.00 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -1.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.0d (1-sigma move = +/-3.4%, distance = 0.41 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 564,
-      "ts": "2026-11-30T16:36:54.041065+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.3500",
-      "p_blended": "0.2634",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0734",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T21:00:59.160153+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Standard formation rules apply.",
-        "base_rate": 0.4,
-        "bull_case": "Intense political negotiations are ongoing following recent elections, with figures like Gadi Eisenkot and Benjamin Netanyahu racing to assemble a coalition.",
-        "bear_case": "Recent news confirms that unity talks between opposition figures and Netanyahu have broken down, signaling a prolonged deadlock or likely collapse of current formation efforts before the tight December 6 deadline.",
-        "summary_de": "Da die Einheitsgespräche zwischen Benjamin Netanyahu und Herausforderern wie Gadi Eisenkot kurzfristig gescheitert sind, sinkt die Wahrscheinlichkeit einer Regierungsbildung bis zum Fristdatum deutlich.",
-        "news_used": [
-          "PM hopeful Gadi Eisenkot says Israel unity talks with Netanyahu break down - The Straits Times",
-          "Trump urges Israel to hold off on Iran strikes until government formed - The National",
-          "Israeli opposition leader breaks off talks with Netanyahu to form government — spelling likely end of his reign as PM - New York Post",
-          "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
-          "Eisenkot says Israel unity talks with Netanyahu break down - France 24",
-          "Lieberman vows to 'end Netanyahu era' as Eisenkot presses to form government - Haaretz"
-        ]
       }
     }
   ],
@@ -6141,6 +6152,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1212,
+      "ts": "2026-11-30T21:11:42.425904+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1162,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.98,
+      "errors": []
+    },
+    {
       "id": 1211,
       "ts": "2026-11-30T21:07:06.418888+00:00",
       "dry_run": 0,
@@ -6366,18 +6389,6 @@
       "trades_attempted": 1,
       "trades_executed": 1,
       "duration_sec": 63.74,
-      "errors": []
-    },
-    {
-      "id": 1192,
-      "ts": "2026-11-30T19:31:45.149597+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1224,
-      "candidates_found": 12,
-      "llm_calls": 1,
-      "trades_attempted": 1,
-      "trades_executed": 1,
-      "duration_sec": 50.45,
       "errors": []
     }
   ]
