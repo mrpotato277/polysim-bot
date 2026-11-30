@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:21:42.904401+00:00",
+  "generated_at": "2026-11-30T14:26:16.469762+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,16 +11,16 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11435.69,
-    "reconciled_equity_usd": 11046.39,
-    "equity_discrepancy_usd": 389.3,
-    "cash_usd": 8809.39,
-    "positions_value_usd": 2237.0,
-    "deployed_pct": 19.56,
-    "total_pnl_usd": 1435.69,
-    "total_pnl_pct": 14.36,
-    "unrealized_pnl_usd": -1101.04,
-    "total_trades": 585,
+    "equity_usd": 11390.48,
+    "reconciled_equity_usd": 11049.84,
+    "equity_discrepancy_usd": 340.64,
+    "cash_usd": 8772.5,
+    "positions_value_usd": 2277.34,
+    "deployed_pct": 19.99,
+    "total_pnl_usd": 1390.48,
+    "total_pnl_pct": 13.9,
+    "unrealized_pnl_usd": -1097.3,
+    "total_trades": 586,
     "win_rate_pct": 71.4,
     "max_drawdown_pct": -16.85,
     "brier_score": 0.1748,
@@ -28,14 +28,15 @@
     "brier_blind_score": 0.1677,
     "brier_market_score": 0.2099,
     "brier_unique_markets": 15,
-    "total_forecasts": 545,
+    "total_forecasts": 547,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 839.57,
     "politics": 794.71,
     "sports": 565.49,
-    "markets": 37.23
+    "economics": 35.69,
+    "markets": 41.88
   },
   "equity_curve": [
     {
@@ -421,13 +422,6 @@
       "equity": 11204.64,
       "cash": 11204.64,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T18:26:11.198128+00:00",
-      "equity": 11149.93,
-      "cash": 9243.22,
-      "deployed_pct": 17.1,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T18:31:38.415652+00:00",
@@ -4185,6 +4179,13 @@
       "cash": 8809.39,
       "deployed_pct": 19.56,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T14:26:16.160875+00:00",
+      "equity": 11390.48,
+      "cash": 8772.5,
+      "deployed_pct": 19.99,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4249,15 +4250,30 @@
       "rationale": "Historische Basisraten für Test-Cricket-Spiele deuten darauf hin, dass ein Unentschieden ein relativ seltenes Ergebnis im Vergleich zu Sieg oder Niederlage ist."
     },
     {
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "outcome": "Yes",
+      "quantity": 183.0,
+      "avg_entry_price": 0.2,
+      "current_price": 0.195,
+      "current_value": 35.69,
+      "unrealized_pnl": -0.91,
+      "p_yes": 0.3612,
+      "p_blended": 0.3612,
+      "edge_net": 0.1596,
+      "rationale": "Angesichts der jüngsten Inflations- und Konjunkturtrends ist eine Zinspause der Bank of England im Dezember die wahrscheinlichste Option."
+    },
+    {
       "market_id": "0xe4e863179f45e0fbfde0ddeb7d6e18b524f9409c84202166636a96e52a881062",
       "question": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in November?",
       "category": "markets",
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
-      "current_price": 0.012,
-      "current_value": 37.23,
-      "unrealized_pnl": -504.61,
+      "current_price": 0.0135,
+      "current_value": 41.88,
+      "unrealized_pnl": -499.96,
       "p_yes": 0.0453,
       "p_blended": 0.0453,
       "edge_net": 0.0,
@@ -4265,6 +4281,73 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 547,
+      "ts": "2026-11-30T14:26:16.159554+00:00",
+      "market_id": "0x5db6b438dbd30b0e7817700893751b76870573f6f7aebda142b6bd56b953deb7",
+      "question": "Will the price of Bitcoin be above $54,000 on December 2?",
+      "category": "crypto",
+      "end_date": "2026-12-02T17:00:00+00:00",
+      "market_price": "0.9575",
+      "p_blind": "0.9600",
+      "p_blended": "0.9586",
+      "confidence": "0.8500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0026",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract resolves based on the price of Bitcoin at the specified date and time against the $54,000 threshold.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is currently trading near $58,983, providing an 8.4% cushion above the $54,000 strike with only about two days left until expiration.",
+        "bear_case": "Crypto markets exhibit extreme volatility and fat tails, meaning a rapid intraday flash crash or severe macroeconomic shock could theoretically breach the $54,000 level in 48 hours.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über dem Schwellenwert von 54.000 US-Dollar, weshalb die Wahrscheinlichkeit eines Absturzes in den verbleibenden zwei Tagen sehr gering ist.",
+        "news_used": [
+          "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+          "Here’s what happened in crypto today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $58,983.70 (24h range: $58,683.50 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -8.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.1d (1-sigma move = +/-3.5%, distance = 2.51 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 546,
+      "ts": "2026-11-30T14:26:14.663384+00:00",
+      "market_id": "0x3955502cf54b8292d193b8d83a6fb36c7ee115d31318e6df06cd2a78c8de6335",
+      "question": "Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?",
+      "category": "sports",
+      "end_date": "2026-12-07T14:00:00+00:00",
+      "market_price": "0.2300",
+      "p_blind": "0.2800",
+      "p_blended": "0.2524",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0224",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The contract resolves based on whether Javokhir Sindarov wins Game 6 of the FIDE World Chess Championship 2026 on November 30, 2026.",
+        "base_rate": 0.3,
+        "bull_case": "Sindarov just won Game 5 to take the lead in the match and may possess strong momentum and preparation with the white/black pieces for Game 6.",
+        "bear_case": "Gukesh is an elite world-class player and reigning/challenger powerhouse who is fully capable of bouncing back immediately with a win or holding a solid draw with the pieces he has in Game 6.",
+        "summary_de": "Javokhir Sindarov führt nach seinem Sieg in der fünften Runde zwar das Match an, gegen einen Top-Gegner wie Gukesh bleibt ein Sieg in der spezifischen sechsten Partie jedoch statistisch unwahrscheinlicher als ein Remis oder eine Niederlage.",
+        "news_used": [
+          "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final - Al Jazeera",
+          "D Gukesh vs Javokhir Sindarov Game 6 LIVE Streaming: When and Where to Watch World Chess Championship 2026 in India - The Sunday Guardian",
+          "How To Watch FIDE World Championship 2026 Game 6 - Chess.com",
+          "Javokhir Sindarov vs Gukesh Dommaraju — Game 5 | FIDE World Chess Championship 2026 - World Chess",
+          "Sindarov reveals the secret to his first victory over Gukesh: how he prepared for the championship match? - Zamin.uz",
+          "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase"
+        ]
+      }
+    },
     {
       "id": 545,
       "ts": "2026-11-30T14:21:41.755330+00:00",
@@ -4282,7 +4365,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether the Bank of England changes its interest rates at the December 2026 meeting.",
@@ -4520,7 +4603,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:05:32.342970+00:00",
+      "last_checked_ts": "2026-11-30T14:25:35.532099+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition on Bitcoin price level above $58,000 at deadline, referencing standard spot exchange feeds.",
@@ -4587,7 +4670,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:01:05.655655+00:00",
+      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Kontrakt prüft, ob die Bank of England nach der Dezember-Sitzung 2026 den Leitzins unverändert belässt (keine Änderung).",
@@ -4622,7 +4705,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:01:05.655655+00:00",
+      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks whether there is no change in Bank of England interest rates following the December 2026 meeting.",
@@ -4790,7 +4873,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:05:32.342970+00:00",
+      "last_checked_ts": "2026-11-30T14:25:35.532099+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the standard spot price matching the designated oracle threshold at the specified expiry time.",
@@ -4857,7 +4940,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:05:32.342970+00:00",
+      "last_checked_ts": "2026-11-30T14:25:35.532099+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price threshold check against the specified resolution source on December 2.",
@@ -4958,7 +5041,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:01:05.655655+00:00",
+      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Evaluates whether the Bank of England makes no change to interest rates at its December 2026 meeting.",
@@ -5043,76 +5126,6 @@
           "How To Watch FIDE World Championship 2026 Game 6 - Chess.com",
           "World Chess Championship Day 5: Why Gukesh lost to Sindarov - Kursiv Media Узбекистан",
           "Gukesh aims to bounce back with White in Game 6 - newstodaynet.com"
-        ]
-      }
-    },
-    {
-      "id": 522,
-      "ts": "2026-11-30T09:41:27.211359+00:00",
-      "market_id": "0x3955502cf54b8292d193b8d83a6fb36c7ee115d31318e6df06cd2a78c8de6335",
-      "question": "Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?",
-      "category": "sports",
-      "end_date": "2026-12-07T14:00:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.3500",
-      "p_blended": "0.2504",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0804",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:47.646124+00:00",
-      "reasoning": {
-        "model": "gemini-3.1-flash-lite",
-        "resolution_note": "The contract specifically asks about Game 6 on 2026-11-30; the resolution is binary based on the outcome of that specific game.",
-        "base_rate": 0.45,
-        "bull_case": "Sindarov has momentum after winning Game 5 and holds the psychological advantage, potentially forcing Gukesh to take excessive risks in Game 6.",
-        "bear_case": "Gukesh is a world-class player capable of immediate recovery; Game 6 is a new start, and draws are the most frequent outcome in high-level championship matches.",
-        "summary_de": "Obwohl Sindarov nach seinem Sieg in Spiel 5 psychologisch im Vorteil ist, bleibt ein Remis das statistisch wahrscheinlichste Ergebnis in einer hochkarätigen Schachweltmeisterschaftspartie.",
-        "news_used": [
-          "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase",
-          "Sindarov takes lead after Gukesh blunder in World Chess Championship - Free Press Kashmir",
-          "Under time pressure, Gukesh blunders to hand Sindarov win | Hindustan Times Delhi - newspaper - Magzter",
-          "Missed The Rook Endgame: Gukesh After First Defeat in World Championship - Deccan Chronicle",
-          "Sindarov gets presidential backing in world chess title bid - Kursiv Media Узбекистан",
-          "World Chess Championship: Gukesh blunders in Game 5 as Sindarov takes lead - Social News XYZ"
-        ]
-      }
-    },
-    {
-      "id": 521,
-      "ts": "2026-11-30T09:16:32.182472+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.6000",
-      "p_blended": "0.2761",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0861",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:01:05.655655+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag fragt, ob es nach der Dezember-Sitzung 2026 keine Änderung der Leitzinsen der Bank of England gibt (d.h. ob der Satz stabil bleibt).",
-        "base_rate": 0.65,
-        "bull_case": "Zentralbanken halten Zinsen vor Jahresendentscheidungen häufig stabil, wenn keine akuten Schocks auftreten.",
-        "bear_case": "Konjunkturdaten oder Inflationsüberraschungen können jederzeit eine Zinssenkung oder -erhöhung erzwingen.",
-        "summary_de": "Da keine außergewöhnlichen Zinsschritte für die Dezembersitzung der Bank of England eingepreist sind, bleibt eine Zinspause das wahrscheinlichste Szenario.",
-        "news_used": [
-          "Nationwide and Lloyds customers face extra charges tomorrow and 'should check' - The Mirror",
-          "Nationwide and Lloyds customers facing extra charges from tomorrow - Daily Express",
-          "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm? - The Dark Side Of The Boom",
-          "USD/JPY Price Forecast: Little changed as both currencies outpace peers - www.tmgm.com",
-          "Bank of England faces policy overhaul as four rate-setters depart in 2027 - Traders Union",
-          "USD/JPY Price Forecast: Trades flat, but both currencies outperform their peers - www.tmgm.com"
         ]
       }
     }
@@ -6121,6 +6134,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1132,
+      "ts": "2026-11-30T14:26:16.161662+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1103,
+      "candidates_found": 12,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 42.3,
+      "errors": []
+    },
+    {
       "id": 1131,
       "ts": "2026-11-30T14:21:42.533739+00:00",
       "dry_run": 0,
@@ -6346,18 +6371,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.71,
-      "errors": []
-    },
-    {
-      "id": 1112,
-      "ts": "2026-11-30T12:46:33.720317+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1206,
-      "candidates_found": 10,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.3,
       "errors": []
     }
   ]
