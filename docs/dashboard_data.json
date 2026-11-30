@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:56:11.860788+00:00",
+  "generated_at": "2026-11-30T18:01:41.819620+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11261.46,
-    "reconciled_equity_usd": 11261.46,
+    "equity_usd": 11257.76,
+    "reconciled_equity_usd": 11257.76,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 8844.82,
-    "positions_value_usd": 2416.64,
-    "deployed_pct": 21.46,
-    "total_pnl_usd": 1261.46,
-    "total_pnl_pct": 12.61,
-    "unrealized_pnl_usd": -1531.91,
+    "positions_value_usd": 2412.94,
+    "deployed_pct": 21.43,
+    "total_pnl_usd": 1257.76,
+    "total_pnl_pct": 12.58,
+    "unrealized_pnl_usd": -1535.61,
     "total_trades": 603,
     "win_rate_pct": 75.0,
     "max_drawdown_pct": -16.85,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.1547,
     "brier_market_score": 0.1871,
     "brier_unique_markets": 17,
-    "total_forecasts": 566,
+    "total_forecasts": 567,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 901.76,
-    "politics": 862.7,
+    "politics": 859.0,
     "sports": 550.3,
     "economics": 80.16,
     "markets": 21.72
@@ -446,13 +446,6 @@
       "equity": 11198.06,
       "cash": 11198.06,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T22:02:00.607772+00:00",
-      "equity": 11198.95,
-      "cash": 9243.22,
-      "deployed_pct": 17.46,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T22:06:24.383169+00:00",
@@ -4204,6 +4197,19 @@
       "cash": 8844.82,
       "deployed_pct": 21.46,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T18:00:00+00:00",
+      "equity": 11257.74,
+      "cash": 11257.74,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-11-30T18:01:41.093030+00:00",
+      "equity": 11257.76,
+      "cash": 8844.82,
+      "deployed_pct": 21.43,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4244,9 +4250,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0055,
-      "current_value": 9.78,
-      "unrealized_pnl": -210.66,
+      "current_price": 0.0045,
+      "current_value": 8.0,
+      "unrealized_pnl": -212.44,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4289,9 +4295,9 @@
       "outcome": "Yes",
       "quantity": 384.41,
       "avg_entry_price": 0.19,
-      "current_price": 0.165,
-      "current_value": 63.43,
-      "unrealized_pnl": -9.61,
+      "current_price": 0.16,
+      "current_value": 61.51,
+      "unrealized_pnl": -11.53,
       "p_yes": 0.2634,
       "p_blended": 0.2634,
       "edge_net": 0.0734,
@@ -4329,6 +4335,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 567,
+      "ts": "2026-11-30T18:01:41.062008+00:00",
+      "market_id": "0x84886ec33b665528d063b26768adbe2e08e3bb283098061a545f16592cee2505",
+      "question": "Will Bitcoin dip to $58,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.8350",
+      "p_blind": "0.8600",
+      "p_blended": "0.8425",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0125",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price-touch contract resolving based on exchange spot/oracle feeds during the specified weekly window.",
+        "base_rate": 0.84,
+        "bull_case": "Bitcoin is currently trading at $58,736, just 1.3% away from the $58,000 threshold with a full 6 days remaining in the tracking period, easily within normal weekly volatility ranges.",
+        "bear_case": "Momentum could reverse or stabilize above $58,500 without testing lower supports before the window closes, leaving the price just shy of the exact level.",
+        "summary_de": "Da Bitcoin nur rund 1,3 Prozent über der Marke von 58.000 US-Dollar handelt, ist ein Test dieses Niveaus innerhalb der kommenden Woche bei normaler Volatilität sehr wahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $58,736.10 (24h range: $58,378.00 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -1.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.5d (1-sigma move = +/-6.2%, distance = 0.20 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 566,
       "ts": "2026-11-30T17:51:31.139498+00:00",
@@ -4730,7 +4765,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T17:35:35.309466+00:00",
+      "last_checked_ts": "2026-11-30T18:01:01.056383+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag schließt eindeutig auf das Premier-League-Spiel AFC Bournemouth gegen Brighton & Hove Albion am 2. Dezember 2026 ab.",
@@ -4961,7 +4996,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T17:35:35.309466+00:00",
+      "last_checked_ts": "2026-11-30T18:01:01.056383+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag klärt sich eindeutig anhand des offiziellen Spielergebnisses des Premier-League-Spiels zwischen AFC Bournemouth und Brighton & Hove Albion am 02.12.2026.",
@@ -5148,41 +5183,6 @@
           "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase",
           "Daniel King goes over the first decisive game of the match in Geneva - Chess News | ChessBase",
           "Sindarov gets presidential backing in world chess title bid - Kursiv Media Узбекистан"
-        ]
-      }
-    },
-    {
-      "id": 542,
-      "ts": "2026-11-30T13:51:26.123252+00:00",
-      "market_id": "0x25c5b7a7b5f3362ad7a79b21f5a3ffa336fd7af197cd9c3a38fb0340f8a97ff5",
-      "question": "Will AFC Bournemouth win on 2026-12-02?",
-      "category": "sports",
-      "end_date": "2026-12-02T20:15:00+00:00",
-      "market_price": "0.4450",
-      "p_blind": "0.4200",
-      "p_blended": "0.4359",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0141",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T17:35:35.309466+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Spiel findet am 2. Dezember 2026 statt und das Marktresultat hängt vom offiziellen Spielergebnis ab.",
-        "base_rate": 0.4,
-        "bull_case": "Bournemouth zeigt starke Heimleistungen und geht laut aktuellen Analysen leicht favorisiert in die Begegnung gegen Brighton.",
-        "bear_case": "Brighton ist ein wettbewerbsfähiges Premier-League-Team, das jederzeit auswärts punkten kann, weshalb ein Sieg für Bournemouth keineswegs garantiert ist.",
-        "summary_de": "AFC Bournemouth trifft auf Brighton & Hove Albion in einem ausgeglichenen Premier-League-Duell, bei dem die Gäste schwer zu schlagen sind.",
-        "news_used": [
-          "Bournemouth vs Brighton predictions and betting tips: Bournemouth to make it seven - Squawka",
-          "AFC Bournemouth - Brighton & Hove Albion betting tip & best odds | 02.12.2026 - Futbol24",
-          "Hull City AFC - Nottingham Forest FC betting tip & best odds | 02.12.2026 - Futbol24",
-          "Let's overreact to Week 12: The Texans and Patriots are still alive in AFC playoff hunt?",
-          "Watch AFC Bournemouth vs Brighton & Hove Albion - TOD",
-          "Bournemouth vs. Brighton (2 Dec, 2026) Live Score - ESPN"
         ]
       }
     }
@@ -6191,6 +6191,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1175,
+      "ts": "2026-11-30T18:01:41.094497+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1153,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 41.93,
+      "errors": []
+    },
+    {
       "id": 1174,
       "ts": "2026-11-30T17:56:11.559642+00:00",
       "dry_run": 0,
@@ -6416,18 +6428,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 52.48,
-      "errors": []
-    },
-    {
-      "id": 1155,
-      "ts": "2026-11-30T16:21:25.813317+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1133,
-      "candidates_found": 15,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 43.09,
       "errors": []
     }
   ]
