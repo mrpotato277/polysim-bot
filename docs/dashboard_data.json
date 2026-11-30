@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:36:21.886352+00:00",
+  "generated_at": "2026-11-30T14:41:21.597737+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,14 +11,14 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11381.55,
+    "equity_usd": 11430.21,
     "reconciled_equity_usd": 11040.91,
-    "equity_discrepancy_usd": 340.64,
+    "equity_discrepancy_usd": 389.3,
     "cash_usd": 8772.5,
     "positions_value_usd": 2268.41,
-    "deployed_pct": 19.93,
-    "total_pnl_usd": 1381.55,
-    "total_pnl_pct": 13.82,
+    "deployed_pct": 19.85,
+    "total_pnl_usd": 1430.21,
+    "total_pnl_pct": 14.3,
     "unrealized_pnl_usd": -1106.23,
     "total_trades": 586,
     "win_rate_pct": 71.4,
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1677,
     "brier_market_score": 0.2099,
     "brier_unique_markets": 15,
-    "total_forecasts": 548,
+    "total_forecasts": 550,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -422,13 +422,6 @@
       "equity": 11204.64,
       "cash": 11204.64,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T18:41:51.961050+00:00",
-      "equity": 11093.56,
-      "cash": 9243.22,
-      "deployed_pct": 16.68,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T18:46:17.586531+00:00",
@@ -4186,6 +4179,13 @@
       "cash": 8772.5,
       "deployed_pct": 19.93,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T14:41:21.356717+00:00",
+      "equity": 11430.21,
+      "cash": 8772.5,
+      "deployed_pct": 19.85,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4282,6 +4282,70 @@
   ],
   "recent_forecasts": [
     {
+      "id": 550,
+      "ts": "2026-11-30T14:41:21.160272+00:00",
+      "market_id": "0x8b939462138b3ad04fa1d011db8c0442cef815385f6e31f84662323dff72eda3",
+      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
+      "category": "crypto",
+      "end_date": "2026-12-03T17:00:00+00:00",
+      "market_price": "0.9395",
+      "p_blind": "0.9600",
+      "p_blended": "0.9489",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0199",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price check against the specified resolution source for December 3.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is trading well above the $54,000 threshold at roughly $59,166, requiring a massive drop of over 8.7% in just three days to breach the level.",
+        "bear_case": "Severe crypto market volatility, sudden macro liquidations, or unexpected negative regulatory news could trigger a rapid flash crash below $54,000 within the 3-day window.",
+        "summary_de": "Der aktuelle Bitcoin-Preis liegt mit rund 59.166 USD komfortabel über der Marke von 54.000 USD, was einen drastischen Einbruch von fast 9 Prozent in nur drei Tagen erfordert.",
+        "news_used": [
+          "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+          "Here’s what happened in crypto today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,166.90 (24h range: $58,683.50 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -8.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.1d (1-sigma move = +/-4.3%, distance = 2.14 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 549,
+      "ts": "2026-11-30T14:41:19.575167+00:00",
+      "market_id": "0xfd17e89d807f1755418eba2e31a3023157bdbc4cb7ed55e8e0b929527739c9c9",
+      "question": "Will the price of Bitcoin be above $56,000 on December 2?",
+      "category": "crypto",
+      "end_date": "2026-12-02T17:00:00+00:00",
+      "market_price": "0.8850",
+      "p_blind": "0.9300",
+      "p_blended": "0.9004",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0204",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price threshold check against the specified resolution source on December 2.",
+        "base_rate": 0.9,
+        "bull_case": "Bitcoin is currently trading safely above $59,000, providing a comfortable buffer of over 5% above the $56,000 strike price with less than two days remaining until expiration.",
+        "bear_case": "Crypto markets exhibit extreme volatility and fat tails, meaning a sudden macro shock or heavy liquidation cascade could trigger a rapid flash crash below $56,000 within 48 hours.",
+        "summary_de": "Bitcoin handelt mit rund 59.160 US-Dollar deutlich über dem Schwellenwert von 56.000 US-Dollar, sodass bei einer verbleibenden Laufzeit von weniger als zwei Tagen ein Halten des Niveaus sehr wahrscheinlich ist.",
+        "news_used": [
+          "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+          "Here’s what happened in crypto today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,166.90 (24h range: $58,683.50 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $56,000.00: -5.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.1d (1-sigma move = +/-3.5%, distance = 1.57 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
       "id": 548,
       "ts": "2026-11-30T14:31:53.188053+00:00",
       "market_id": "0x25c5b7a7b5f3362ad7a79b21f5a3ffa336fd7af197cd9c3a38fb0340f8a97ff5",
@@ -4298,7 +4362,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T14:40:38.790417+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag klärt sich eindeutig anhand des offiziellen Spielergebnisses des Premier-League-Spiels zwischen AFC Bournemouth und Brighton & Hove Albion am 02.12.2026.",
@@ -4470,7 +4534,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:46.549198+00:00",
+      "last_checked_ts": "2026-11-30T14:40:40.232530+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves YES if Gukesh Dommaraju wins Game 6 of the FIDE World Chess Championship 2026 on 2026-11-30.",
@@ -4505,7 +4569,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:15:53.298357+00:00",
+      "last_checked_ts": "2026-11-30T14:40:38.790417+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Spiel findet am 2. Dezember 2026 statt und das Marktresultat hängt vom offiziellen Spielergebnis ab.",
@@ -4540,7 +4604,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:46.549198+00:00",
+      "last_checked_ts": "2026-11-30T14:40:40.232530+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 between Gukesh and Sindarov on 2026-11-30.",
@@ -4575,7 +4639,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:20:46.549198+00:00",
+      "last_checked_ts": "2026-11-30T14:40:40.232530+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 between Gukesh and Sindarov on November 30, 2026.",
@@ -5058,79 +5122,49 @@
           "Sindarov gets presidential backing in world chess title bid - Kursiv Media Узбекистан"
         ]
       }
-    },
-    {
-      "id": 525,
-      "ts": "2026-11-30T10:16:42.303374+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.6000",
-      "p_blended": "0.3333",
-      "confidence": "0.5500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1317",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:25:34.936028+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Evaluates whether the Bank of England makes no change to interest rates at its December 2026 meeting.",
-        "base_rate": 0.65,
-        "bull_case": "Central banks often hold rates steady at year-end meetings unless major economic shocks force immediate intervention, favoring a no-change outcome.",
-        "bear_case": "Persistent inflationary pressures or geopolitical tensions could prompt unexpected rate adjustments by the MPC.",
-        "summary_de": "Die Wahrscheinlichkeit ist hoch, dass die Bank of England ihre Zinssätze beim Dezember-Meeting unverändert lässt, sofern keine unvorhergesehenen Schocks auftreten.",
-        "news_used": [
-          "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists - Vocal",
-          "Nationwide and Lloyds customers face extra charges tomorrow and 'should check' - The Mirror",
-          "Nationwide and Lloyds customers facing extra charges from tomorrow - Daily Express",
-          "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm? - The Dark Side Of The Boom",
-          "USD/JPY Price Forecast: Little changed as both currencies outpace peers - www.tmgm.com",
-          "Bank of England faces policy overhaul as four rate-setters depart in 2027 - Traders Union"
-        ]
-      }
-    },
-    {
-      "id": 524,
-      "ts": "2026-11-30T09:56:08.798726+00:00",
-      "market_id": "0x25c5b7a7b5f3362ad7a79b21f5a3ffa336fd7af197cd9c3a38fb0340f8a97ff5",
-      "question": "Will AFC Bournemouth win on 2026-12-02?",
-      "category": "sports",
-      "end_date": "2026-12-02T20:15:00+00:00",
-      "market_price": "0.4450",
-      "p_blind": "0.3800",
-      "p_blended": "0.4285",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0215",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T14:15:53.298357+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract resolves based on the official outcome of the Premier League match between AFC Bournemouth and Brighton & Hove Albion on December 2, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Bournemouth holds home advantage at the Vitality Stadium and has shown strong competitive form against mid-table opponents.",
-        "bear_case": "Brighton & Hove Albion possesses a highly tactical squad and historical edge in head-to-head fixtures, making them a formidable opponent.",
-        "summary_de": "AFC Bournemouth trifft im Heimspiel auf Brighton & Hove Albion, wobei die Gäste leicht favorisiert in diese Premier-League-Partie gehen.",
-        "news_used": [
-          "AFC Bournemouth - Brighton & Hove Albion betting tip & best odds | 02.12.2026 - Futbol24",
-          "Hull City AFC - Nottingham Forest FC betting tip & best odds | 02.12.2026 - Futbol24",
-          "Bournemouth vs. Brighton (2 Dec, 2026) Live Score - ESPN",
-          "Brentford FC - Arsenal FC prediction & tips 02.12.2026 - Transfermarkt",
-          "AFC Bournemouth - Brighton & Hove Albion prediction & tips 02.12.2026 - Transfermarkt",
-          "Liverpool FC - Sunderland AFC prediction & tips 02.12.2026 - Transfermarkt"
-        ]
-      }
     }
   ],
   "trade_journal": [
+    {
+      "id": 93,
+      "ts": "2026-11-30T14:41:21.355134+00:00",
+      "client_order_id": "psb-20261130-144121-8b93946213-buy-y-d1c7ed",
+      "order_id": "1737502",
+      "market_id": "0x8b939462138b3ad04fa1d011db8c0442cef815385f6e31f84662323dff72eda3",
+      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
+      "outcome": "Yes",
+      "side": "BUY",
+      "order_mode": "maker_limit",
+      "price": "0.929",
+      "quantity": "758.67",
+      "notional_usd": "704.80",
+      "est_fee_usd": "0",
+      "edge_net": "0.0199",
+      "strategy_type": "carry",
+      "status": "PENDING",
+      "dry_run": 0,
+      "rationale": "[carry] Der aktuelle Bitcoin-Preis liegt mit rund 59.166 USD komfortabel über der Marke von 54.000 USD, was einen drastischen Einbruch von fast 9 Prozent in nur drei Tagen erfordert."
+    },
+    {
+      "id": 92,
+      "ts": "2026-11-30T14:41:19.894887+00:00",
+      "client_order_id": "psb-20261130-144119-fd17e89d80-buy-y-0d8093",
+      "order_id": "1737501",
+      "market_id": "0xfd17e89d807f1755418eba2e31a3023157bdbc4cb7ed55e8e0b929527739c9c9",
+      "question": "Will the price of Bitcoin be above $56,000 on December 2?",
+      "outcome": "Yes",
+      "side": "BUY",
+      "order_mode": "maker_limit",
+      "price": "0.88",
+      "quantity": "485.78",
+      "notional_usd": "427.48",
+      "est_fee_usd": "0",
+      "edge_net": "0.0204",
+      "strategy_type": "carry",
+      "status": "PENDING",
+      "dry_run": 0,
+      "rationale": "[carry] Bitcoin handelt mit rund 59.160 US-Dollar deutlich über dem Schwellenwert von 56.000 US-Dollar, sodass bei einer verbleibenden Laufzeit von weniger als zwei Tagen ein Halten des Niveaus sehr wahrscheinlich ist."
+    },
     {
       "id": 91,
       "ts": "2026-11-30T14:21:42.530746+00:00",
@@ -6090,49 +6124,21 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[carry] Bitcoin müsste innerhalb weniger Tage um über 11 Prozent fallen, was angesichts der aktuellen Volatilität und des Abstands zur Marke ein extrem unwahrscheinliches Szenario darstellt."
-    },
-    {
-      "id": 43,
-      "ts": "2026-11-27T14:46:20.186788+00:00",
-      "client_order_id": "psb-20261127-144619-989e60030a-buy-y-2cf6b3",
-      "order_id": "1734519",
-      "market_id": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
-      "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
-      "outcome": "Yes",
-      "side": "BUY",
-      "order_mode": "maker_limit",
-      "price": "0.26",
-      "quantity": "809.16",
-      "notional_usd": "210.38",
-      "est_fee_usd": "0",
-      "edge_net": "0.0693",
-      "strategy_type": "news_lag",
-      "status": "PENDING",
-      "dry_run": 0,
-      "rationale": "[news_lag] Trotz des engen Rennens und des Wahlkampfendes von Sánchez zeigen die Umfragen einen leichten Vorteil für die konservative Opposition bei der Parlamentswahl in Spanien."
-    },
-    {
-      "id": 42,
-      "ts": "2026-11-27T14:41:36.602499+00:00",
-      "client_order_id": "psb-20261127-144136-9d5472226e-buy-y-ec121d",
-      "order_id": "1734513",
-      "market_id": "0x9d5472226e73ca9c0c35c6df8625cd93e9f834feb22f8b3992759d1156507dfe",
-      "question": "Will New Zealand win?",
-      "outcome": "Yes",
-      "side": "BUY",
-      "order_mode": "maker_limit",
-      "price": "0.24",
-      "quantity": "876.74",
-      "notional_usd": "210.41",
-      "est_fee_usd": "0",
-      "edge_net": "0.0685",
-      "strategy_type": "news_lag",
-      "status": "CANCELLED",
-      "dry_run": 0,
-      "rationale": "[news_lag] Neuseeland befindet sich nach dem ersten Tag des Testspicits gegen Indien in einer wettbewerbsfähigen Ausgangslage, jedoch ist der Spielausgang noch völlig offen."
     }
   ],
   "recent_runs": [
+    {
+      "id": 1135,
+      "ts": "2026-11-30T14:41:21.357684+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1169,
+      "candidates_found": 14,
+      "llm_calls": 2,
+      "trades_attempted": 2,
+      "trades_executed": 2,
+      "duration_sec": 43.92,
+      "errors": []
+    },
     {
       "id": 1134,
       "ts": "2026-11-30T14:36:21.494145+00:00",
@@ -6359,18 +6365,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 43.23,
-      "errors": []
-    },
-    {
-      "id": 1115,
-      "ts": "2026-11-30T13:01:40.923674+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1228,
-      "candidates_found": 10,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 40.94,
       "errors": []
     }
   ]
