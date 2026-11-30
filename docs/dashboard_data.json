@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:06:35.294291+00:00",
+  "generated_at": "2026-11-30T20:11:50.286100+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11361.2,
-    "reconciled_equity_usd": 10063.65,
+    "equity_usd": 11358.1,
+    "reconciled_equity_usd": 10060.55,
     "equity_discrepancy_usd": 1297.55,
     "cash_usd": 8573.41,
-    "positions_value_usd": 1490.24,
-    "deployed_pct": 13.12,
-    "total_pnl_usd": 1361.2,
-    "total_pnl_pct": 13.61,
-    "unrealized_pnl_usd": -1138.25,
+    "positions_value_usd": 1487.14,
+    "deployed_pct": 13.09,
+    "total_pnl_usd": 1358.1,
+    "total_pnl_pct": 13.58,
+    "unrealized_pnl_usd": -1141.35,
     "total_trades": 603,
     "win_rate_pct": 70.6,
     "max_drawdown_pct": -16.85,
@@ -28,14 +28,14 @@
     "brier_blind_score": 0.1743,
     "brier_market_score": 0.1974,
     "brier_unique_markets": 21,
-    "total_forecasts": 579,
+    "total_forecasts": 580,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 871.92,
     "sports": 531.21,
     "economics": 76.25,
-    "markets": 10.86
+    "markets": 7.76
   },
   "equity_curve": [
     {
@@ -457,13 +457,6 @@
       "equity": 11167.09,
       "cash": 11167.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T00:11:38.090848+00:00",
-      "equity": 11126.4,
-      "cash": 9243.22,
-      "deployed_pct": 16.93,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T00:16:20.284433+00:00",
@@ -4221,6 +4214,13 @@
       "cash": 8573.41,
       "deployed_pct": 13.12,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T20:11:49.861976+00:00",
+      "equity": 11358.1,
+      "cash": 8573.41,
+      "deployed_pct": 13.09,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4306,9 +4306,9 @@
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
-      "current_price": 0.0035,
-      "current_value": 10.86,
-      "unrealized_pnl": -530.98,
+      "current_price": 0.0025,
+      "current_value": 7.76,
+      "unrealized_pnl": -534.08,
       "p_yes": 0.0453,
       "p_blended": 0.0453,
       "edge_net": 0.0,
@@ -4316,6 +4316,42 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 580,
+      "ts": "2026-11-30T20:11:49.860785+00:00",
+      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
+      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.2850",
+      "p_blind": "0.4200",
+      "p_blended": "0.3448",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0648",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard binary contract tracking whether Bitcoin hits $62,000 at any point during the specified weekly interval.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin recently traded near $60,000 with a 24h high around $60,567, requiring only a ~2.4% bounce to reach the $62,000 target within the next 6 days.",
+        "bear_case": "Live spot price has pulled back to $57,900, widening the gap to $62,000 to over 7%, while rising put options suggest near-term downside pressure.",
+        "summary_de": "Bitcoin handelt aktuell nahe 57.900 USD, benötigt jedoch nur einen moderaten Anstieg von rund 7 Prozent, um innerhalb der verbleibenden Tage die Marke von 62.000 USD zu erreichen.",
+        "news_used": [
+          "BTC Price Near $60,000 as Deribit Puts Outpace Calls and $58,000 Strike Holds $403 Million - FinanceFeeds",
+          "Crypto Market November Review and Outlook: Bitcoin Defends $60,000 Mark as Market Eyes December Fed Rate Decision - TradingKey",
+          "Bitcoin Price Today: BTC Maintains Key Levels Near $60,000 Ahead of December - The Crypto Times",
+          "Bitcoin News | Bitcoin Holds Near $59,000 as Traders Eye $61,000–$62,000 Breakout Level - Binance",
+          "BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk",
+          "Nvidia Drives Rebound as Bitcoin Holds $60,000; Fed to Set December Tone - ForkLog"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $57,900.10 (24h range: $57,898.10 - $60,567.20, 30d realized annualized vol: ~47%).\nDistance from live spot to $62,000.00: +7.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.4d (1-sigma move = +/-6.2%, distance = 1.10 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 579,
       "ts": "2026-11-30T20:06:34.863070+00:00",
@@ -4333,7 +4369,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T20:10:54.899638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official outcome of the Test match between New Zealand and India.",
@@ -4368,7 +4404,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T20:10:54.899638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Test match cricket resolution rules apply for a draw outcome.",
@@ -4612,7 +4648,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:45:42.231618+00:00",
+      "last_checked_ts": "2026-11-30T20:10:54.514336+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Kontraktziel ist klar definiert als der Turniersieger des PGL Major Singapore 2026.",
@@ -4642,7 +4678,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:45:42.231618+00:00",
+      "last_checked_ts": "2026-11-30T20:10:54.514336+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
@@ -4734,7 +4770,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:50:39.942606+00:00",
+      "last_checked_ts": "2026-11-30T20:10:56.402473+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktversprechen bezieht sich klar auf den Ausgang des Test Matches zwischen Neuseeland und Indien.",
@@ -5098,41 +5134,6 @@
           "Sindarov reveals the secret to his first victory over Gukesh: how he prepared for the championship match? - Zamin.uz",
           "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase",
           "Daniel King goes over the first decisive game of the match in Geneva - Chess News | ChessBase"
-        ]
-      }
-    },
-    {
-      "id": 555,
-      "ts": "2026-11-30T15:41:45.346161+00:00",
-      "market_id": "0x25c5b7a7b5f3362ad7a79b21f5a3ffa336fd7af197cd9c3a38fb0340f8a97ff5",
-      "question": "Will AFC Bournemouth win on 2026-12-02?",
-      "category": "sports",
-      "end_date": "2026-12-02T20:15:00+00:00",
-      "market_price": "0.4450",
-      "p_blind": "0.3800",
-      "p_blended": "0.4173",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0327",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:55:32.219189+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag schließt eindeutig auf das Premier-League-Spiel AFC Bournemouth gegen Brighton & Hove Albion am 2. Dezember 2026 ab.",
-        "base_rate": 0.4,
-        "bull_case": "Bournemouth spielt zu Hause im Vitality Stadium, was ihnen traditionell einen Heimvorteil und eine höhere Siegchance verleiht.",
-        "bear_case": "Brighton & Hove Albion ist ein starker und taktisch disziplinierter Premier-League-Gegner, der in direkten Duellen oft auf Augenhöhe agiert.",
-        "summary_de": "Bournemouth empfängt Brighton & Hove Albion im Premier-League-Spiel, wobei die Gäste leicht favorisiert sind, aber Heimvorteil die Chancen ausgleicht.",
-        "news_used": [
-          "Bournemouth vs Brighton & Hove Albion predictions: Premier League tips & 11/1 Bet Builder - Ladbrokes",
-          "AFC Bournemouth - Brighton & Hove Albion betting tip & best odds | 02.12.2026 - Futbol24",
-          "Hull City AFC - Nottingham Forest FC betting tip & best odds | 02.12.2026 - Futbol24",
-          "Bournemouth vs. Brighton (2 Dec, 2026) Live Score - ESPN",
-          "Brentford FC - Arsenal FC prediction & tips 02.12.2026 - Transfermarkt",
-          "AFC Bournemouth - Brighton & Hove Albion prediction & tips 02.12.2026 - Transfermarkt"
         ]
       }
     }
@@ -6141,6 +6142,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1200,
+      "ts": "2026-11-30T20:11:49.862399+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1176,
+      "candidates_found": 12,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.08,
+      "errors": []
+    },
+    {
       "id": 1199,
       "ts": "2026-11-30T20:06:34.865820+00:00",
       "dry_run": 0,
@@ -6366,18 +6379,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.67,
-      "errors": []
-    },
-    {
-      "id": 1180,
-      "ts": "2026-11-30T18:26:14.404841+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1239,
-      "candidates_found": 10,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 42.64,
       "errors": []
     }
   ]
