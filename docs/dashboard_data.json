@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:36:38.468849+00:00",
+  "generated_at": "2026-11-30T20:41:45.089455+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,28 +11,28 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11311.61,
-    "reconciled_equity_usd": 10030.18,
-    "equity_discrepancy_usd": 1281.43,
+    "equity_usd": 11359.48,
+    "reconciled_equity_usd": 10121.25,
+    "equity_discrepancy_usd": 1238.23,
     "cash_usd": 8573.41,
-    "positions_value_usd": 1456.77,
-    "deployed_pct": 12.88,
-    "total_pnl_usd": 1311.61,
-    "total_pnl_pct": 13.12,
-    "unrealized_pnl_usd": -1187.84,
-    "total_trades": 608,
+    "positions_value_usd": 1547.84,
+    "deployed_pct": 13.63,
+    "total_pnl_usd": 1359.48,
+    "total_pnl_pct": 13.59,
+    "unrealized_pnl_usd": -1139.97,
+    "total_trades": 613,
     "win_rate_pct": 70.6,
     "max_drawdown_pct": -16.85,
     "brier_score": 0.1745,
-    "brier_resolved_count": 103,
-    "brier_blind_score": 0.1743,
-    "brier_market_score": 0.1974,
-    "brier_unique_markets": 21,
-    "total_forecasts": 583,
+    "brier_resolved_count": 104,
+    "brier_blind_score": 0.1787,
+    "brier_market_score": 0.1952,
+    "brier_unique_markets": 22,
+    "total_forecasts": 584,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "politics": 877.38,
+    "politics": 968.45,
     "sports": 496.94,
     "economics": 76.25,
     "markets": 6.2
@@ -457,13 +457,6 @@
       "equity": 11167.09,
       "cash": 11167.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T00:41:13.881215+00:00",
-      "equity": 11244.94,
-      "cash": 9243.22,
-      "deployed_pct": 17.8,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T00:46:22.779186+00:00",
@@ -4221,6 +4214,13 @@
       "cash": 8573.41,
       "deployed_pct": 12.88,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T20:41:44.696224+00:00",
+      "equity": 11359.48,
+      "cash": 8573.41,
+      "deployed_pct": 13.63,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4231,9 +4231,9 @@
       "outcome": "No",
       "quantity": 2133.75,
       "avg_entry_price": 0.3903,
-      "current_price": 0.38,
-      "current_value": 810.83,
-      "unrealized_pnl": -22.01,
+      "current_price": 0.395,
+      "current_value": 842.83,
+      "unrealized_pnl": 9.99,
       "p_yes": 0.6811,
       "p_blended": 0.3189,
       "edge_net": 0.0611,
@@ -4244,11 +4244,11 @@
       "question": "Next Israeli government formed by December 15, 2026?",
       "category": "politics",
       "outcome": "Yes",
-      "quantity": 26.0,
+      "quantity": 95.68,
       "avg_entry_price": 0.62,
-      "current_price": 0.62,
-      "current_value": 16.12,
-      "unrealized_pnl": 0.0,
+      "current_price": 0.605,
+      "current_value": 57.89,
+      "unrealized_pnl": -1.43,
       "p_yes": 0.6811,
       "p_blended": 0.6811,
       "edge_net": 0.0611,
@@ -4306,9 +4306,9 @@
       "outcome": "Yes",
       "quantity": 384.41,
       "avg_entry_price": 0.19,
-      "current_price": 0.115,
-      "current_value": 44.21,
-      "unrealized_pnl": -28.83,
+      "current_price": 0.16,
+      "current_value": 61.51,
+      "unrealized_pnl": -11.53,
       "p_yes": 0.3217,
       "p_blended": 0.3217,
       "edge_net": 0.1604,
@@ -4331,6 +4331,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 584,
+      "ts": "2026-11-30T20:41:44.694071+00:00",
+      "market_id": "0x8b939462138b3ad04fa1d011db8c0442cef815385f6e31f84662323dff72eda3",
+      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
+      "category": "crypto",
+      "end_date": "2026-12-03T17:00:00+00:00",
+      "market_price": "0.9285",
+      "p_blind": "0.9300",
+      "p_blended": "0.9289",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0019",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price check against the specified resolution source at the exact deadline date.",
+        "base_rate": 0.9,
+        "bull_case": "Bitcoin is currently trading well above the $54,000 threshold at approximately $58,120, requiring a massive drop of over 7% in less than three days to breach the strike.",
+        "bear_case": "Cryptocurrency markets exhibit extreme volatility and fat tails, meaning a sudden flash crash or macroeconomic shock could theoretically erase the current buffer before expiry.",
+        "summary_de": "Da Bitcoin aktuell deutlich über der Marke von 54.000 USD notiert, ist ein Unterschreiten innerhalb von nur drei Tagen unwahrscheinlich, wenngleich Krypto-Märkte stets eine gewisse Restvolatilität aufweisen.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Strategy’s MSCI index exit may weigh on bitcoin’s price"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $58,120.40 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~47%).\nDistance from live spot to $54,000.00: -7.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-4.1%, distance = 1.78 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 583,
       "ts": "2026-11-30T20:36:38.055253+00:00",
@@ -4651,7 +4683,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:20:39.255018+00:00",
+      "last_checked_ts": "2026-11-30T20:40:51.301908+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "A full airspace closure requires official, sustained closure of all sovereign airspace by Iran authorities.",
@@ -5114,41 +5146,6 @@
           "Lieberman vows to 'end Netanyahu era' as Eisenkot presses to form government - Haaretz",
           "Trump says Israel should form government before new strikes on Iran: Axios - The Hill",
           "Trump: Israel shouldn't attack Iran before forming government - AzerNews"
-        ]
-      }
-    },
-    {
-      "id": 559,
-      "ts": "2026-11-30T16:02:04.948466+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6400",
-      "p_blind": "0.2500",
-      "p_blended": "0.4929",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.1471",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T20:30:55.101706+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if the next Israeli government is formed by December 15, 2026. Resolution depends on official government formation.",
-        "base_rate": 0.3,
-        "bull_case": "Political pressure from regional security challenges and international figures like Trump may accelerate coalition or unity government talks before the mid-December deadline.",
-        "bear_case": "Recent unity talks between Netanyahu and Eisenkot have already fizzled without agreement, and forming a stable Israeli government amidst deep political fragmentation remains notoriously difficult.",
-        "summary_de": "Trotz aktueller Gespräche über eine Einheitsregierung sind jüngste Verhandlungen gescheitert, und eine tatsächliche Regierungsbildung bis Mitte Dezember erscheint angesichts der politischen Blockaden unwahrscheinlich.",
-        "news_used": [
-          "Israel Should Not Strike Iran Before New Government Is Formed With Clear Mandate: Trump - UrduPoint",
-          "Trump advises Israel against attacking Iran until new government is formed - Apa.az",
-          "Israel's Eisenkot, Netanyahu Hold 'Unity Government' Talks - Tempo.co English",
-          "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - KSAT",
-          "Israel’s Netanyahu and Eisenkot met to discuss forming “national unity government” - WANE 15",
-          "Opinion | I went to Harvard Book Store and saw where Israel stands in America - Haaretz"
         ]
       }
     }
@@ -6157,6 +6154,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1206,
+      "ts": "2026-11-30T20:41:44.697149+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1217,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 57.72,
+      "errors": []
+    },
+    {
       "id": 1205,
       "ts": "2026-11-30T20:36:38.057972+00:00",
       "dry_run": 0,
@@ -6382,18 +6391,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 46.22,
-      "errors": []
-    },
-    {
-      "id": 1186,
-      "ts": "2026-11-30T18:56:19.555254+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1154,
-      "candidates_found": 9,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 37.03,
       "errors": []
     }
   ]
