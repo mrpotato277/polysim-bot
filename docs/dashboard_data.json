@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:11:39.398183+00:00",
+  "generated_at": "2026-11-30T12:16:31.680212+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11309.28,
-    "reconciled_equity_usd": 11309.28,
+    "equity_usd": 11340.45,
+    "reconciled_equity_usd": 11340.45,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 7808.89,
-    "positions_value_usd": 3500.39,
-    "deployed_pct": 30.95,
-    "total_pnl_usd": 1309.28,
-    "total_pnl_pct": 13.09,
-    "unrealized_pnl_usd": -949.74,
+    "positions_value_usd": 3531.56,
+    "deployed_pct": 31.14,
+    "total_pnl_usd": 1340.45,
+    "total_pnl_pct": 13.4,
+    "unrealized_pnl_usd": -918.57,
     "total_trades": 524,
     "win_rate_pct": 66.7,
     "max_drawdown_pct": -16.85,
@@ -28,14 +28,14 @@
     "brier_blind_score": 0.1677,
     "brier_market_score": 0.2099,
     "brier_unique_markets": 15,
-    "total_forecasts": 532,
+    "total_forecasts": 533,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "sports": 1004.14,
+    "sports": 1038.41,
     "geopolitics": 839.57,
     "politics": 1596.19,
-    "markets": 60.49
+    "markets": 57.39
   },
   "equity_curve": [
     {
@@ -409,13 +409,6 @@
       "equity": 11211.84,
       "cash": 11211.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-28T16:11:24.260506+00:00",
-      "equity": 11210.06,
-      "cash": 9243.22,
-      "deployed_pct": 17.55,
-      "source": "bot"
     },
     {
       "ts": "2026-11-28T16:16:28.174705+00:00",
@@ -4173,6 +4166,13 @@
       "cash": 7808.89,
       "deployed_pct": 30.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T12:16:31.363940+00:00",
+      "equity": 11340.45,
+      "cash": 7808.89,
+      "deployed_pct": 31.14,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4189,7 +4189,7 @@
       "p_yes": 0.2218,
       "p_blended": 0.2218,
       "edge_net": 0.0518,
-      "rationale": "Javokhir Sindarov spielt mit Schwarz in Game 6, nachdem er Game 5 gewonnen hat, aber Remis sind im klassischen Schach weiterhin das statistisch häufigste Ergebnis."
+      "rationale": "Nach seinem Sieg in Partie 5 führt Sindarov zwar die Weltmeisterschaft an, aber Gukesh wird in Partie 6 stark zurückschlagen wollen, weshalb ein erneuter Sieg von Sindarov eher unwahrscheinlich bleibt."
     },
     {
       "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
@@ -4243,9 +4243,9 @@
       "outcome": "No",
       "quantity": 3427.19,
       "avg_entry_price": 0.2574,
-      "current_price": 0.175,
-      "current_value": 599.76,
-      "unrealized_pnl": -282.37,
+      "current_price": 0.185,
+      "current_value": 634.03,
+      "unrealized_pnl": -248.1,
       "p_yes": 0.6518,
       "p_blended": 0.3482,
       "edge_net": 0.0,
@@ -4273,9 +4273,9 @@
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
-      "current_price": 0.0195,
-      "current_value": 60.49,
-      "unrealized_pnl": -481.35,
+      "current_price": 0.0185,
+      "current_value": 57.39,
+      "unrealized_pnl": -484.45,
       "p_yes": 0.0453,
       "p_blended": 0.0453,
       "edge_net": 0.0,
@@ -4283,6 +4283,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 533,
+      "ts": "2026-11-30T12:16:31.362020+00:00",
+      "market_id": "0x3955502cf54b8292d193b8d83a6fb36c7ee115d31318e6df06cd2a78c8de6335",
+      "question": "Will Javokhir Sindarov win on 2026-11-30 at FIDE World Chess Championship 2026?",
+      "category": "sports",
+      "end_date": "2026-12-07T14:00:00+00:00",
+      "market_price": "0.1750",
+      "p_blind": "0.3000",
+      "p_blended": "0.2218",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0518",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract explicitly asks if Javokhir Sindarov will win on 2026-11-30 at the FIDE World Chess Championship 2026 (Game 6).",
+        "base_rate": 0.35,
+        "bull_case": "Sindarov just won Game 5 to take the lead and has momentum going into Game 6 with the white pieces or aggressive form.",
+        "bear_case": "Gukesh is an elite player and world championship challenger who will fiercely counter with white/black in Game 6, and decisive games back-to-back are statistically rare.",
+        "summary_de": "Nach seinem Sieg in Partie 5 führt Sindarov zwar die Weltmeisterschaft an, aber Gukesh wird in Partie 6 stark zurückschlagen wollen, weshalb ein erneuter Sieg von Sindarov eher unwahrscheinlich bleibt.",
+        "news_used": [
+          "Game on: Sindarov breaks World Chess Championship deadlock with win over Gukesh - Malay Mail",
+          "World Championship: Sindarov wins game 5 to take the lead - Chess News | ChessBase",
+          "Daniel King goes over the first decisive game of the match in Geneva - Chess News | ChessBase",
+          "World Championship 2026, Game 5: Sindarov's win as a musical - Chess News | ChessBase",
+          "World Chess Championship 2026: Sindarov Takes Game 5, Gukesh To Counter In Game 6 - Sportscape Magazine",
+          "Sindarov takes lead after Gukesh blunder in World Chess Championship - Free Press Kashmir"
+        ]
+      }
+    },
     {
       "id": 532,
       "ts": "2026-11-30T12:11:38.991782+00:00",
@@ -4328,7 +4363,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official outcome of Game 6 of the World Chess Championship 2026 match between Gukesh and Sindarov on November 30, 2026.",
@@ -4395,7 +4430,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 of the FIDE World Chess Championship 2026 match between Gukesh and Sindarov on 2026-11-30.",
@@ -4461,7 +4496,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 between Gukesh and Sindarov on 2026-11-30.",
@@ -4496,7 +4531,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Javokhir Sindarov will win specifically on 2026-11-30 in Game 6 of the FIDE World Chess Championship 2026.",
@@ -4531,7 +4566,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.712821+00:00",
+      "last_checked_ts": "2026-11-30T12:15:41.059167+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Evaluates whether the Bank of England makes no change to interest rates at its December 2026 meeting.",
@@ -4601,7 +4636,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 of the FIDE World Chess Championship 2026 match between D Gukesh and Javokhir Sindarov on 2026-11-30.",
@@ -4636,7 +4671,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.1-flash-lite",
         "resolution_note": "The contract specifically asks about Game 6 on 2026-11-30; the resolution is binary based on the outcome of that specific game.",
@@ -4671,7 +4706,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.712821+00:00",
+      "last_checked_ts": "2026-11-30T12:15:41.059167+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag fragt, ob es nach der Dezember-Sitzung 2026 keine Änderung der Leitzinsen der Bank of England gibt (d.h. ob der Satz stabil bleibt).",
@@ -4706,7 +4741,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether Javokhir Sindarov wins Game 6 of the FIDE World Chess Championship 2026 on November 30, 2026.",
@@ -4741,7 +4776,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.291500+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.456270+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks whether the Fed will increase interest rates by 25 bps after the December 2026 meeting, resolving based on the official FOMC rate decision.",
@@ -4772,7 +4807,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the outcome of Game 6 of the FIDE World Chess Championship 2026 match between Gukesh and Sindarov on 2026-11-30.",
@@ -4807,7 +4842,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.712821+00:00",
+      "last_checked_ts": "2026-11-30T12:15:41.059167+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks whether the Bank of England leaves interest rates unchanged at the December 2026 meeting.",
@@ -4837,7 +4872,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether Javokhir Sindarov wins Game 6 of the FIDE World Chess Championship 2026 on November 30, 2026.",
@@ -4872,7 +4907,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Javokhir Sindarov will win Game 6 on November 30, 2026, playing with the black pieces against D Gukesh (who has White). Standard chess match game outcome resolution.",
@@ -4977,7 +5012,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Javokhir Sindarov will win Game 6 of the FIDE World Chess Championship 2026 on 2026-11-30.",
@@ -5047,7 +5082,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Javokhir Sindarov will win Game 6 on 2026-11-30 at the FIDE World Chess Championship 2026.",
@@ -5082,7 +5117,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.607128+00:00",
+      "last_checked_ts": "2026-11-30T12:15:40.858309+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether Javokhir Sindarov wins Game 6 of the FIDE World Chess Championship 2026 on November 30, 2026.",
@@ -5098,34 +5133,6 @@
           "Javohir Sindarov defeats Gukesh: World champion admits his mistake - Zamin.uz",
           "Javokhir Sindarov leads in World Chess Championship match after Gukesh's queen trade goes wrong - The Times of India"
         ]
-      }
-    },
-    {
-      "id": 508,
-      "ts": "2026-11-30T06:56:20.178139+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1650",
-      "p_blind": "0.2000",
-      "p_blended": "0.1735",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0135",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T11:55:32.405692+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
-        "base_rate": 0.15,
-        "bull_case": "Team Spirit remains one of the elite tier-1 organizations in Counter-Strike with top-tier roster firepower like donk, making them perennial favorites in major tournaments.",
-        "bear_case": "The competition in modern CS2 is extremely volatile, and even top favorites face high variance in single-elimination playoffs against other elite teams.",
-        "summary_de": "Team Spirit gehört zu den stärksten Teams im professionellen Counter-Strike, jedoch birgt die hohe Leistungsdichte im Turnierfeld ein beträchtliches Verlustrisiko im K.o.-System.",
-        "news_used": []
       }
     }
   ],
@@ -6133,6 +6140,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1106,
+      "ts": "2026-11-30T12:16:31.364754+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1155,
+      "candidates_found": 12,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 54.1,
+      "errors": []
+    },
+    {
       "id": 1105,
       "ts": "2026-11-30T12:11:38.994934+00:00",
       "dry_run": 0,
@@ -6358,18 +6377,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 49.35,
-      "errors": []
-    },
-    {
-      "id": 1086,
-      "ts": "2026-11-30T10:31:56.067342+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1122,
-      "candidates_found": 9,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.74,
       "errors": []
     }
   ]
