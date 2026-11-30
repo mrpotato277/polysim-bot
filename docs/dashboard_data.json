@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:56:20.897033+00:00",
+  "generated_at": "2026-11-30T20:01:46.497696+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11289.9,
-    "reconciled_equity_usd": 10054.54,
+    "equity_usd": 11299.01,
+    "reconciled_equity_usd": 10063.65,
     "equity_discrepancy_usd": 1235.36,
     "cash_usd": 8573.41,
-    "positions_value_usd": 1481.13,
-    "deployed_pct": 13.12,
-    "total_pnl_usd": 1289.9,
-    "total_pnl_pct": 12.9,
-    "unrealized_pnl_usd": -1147.36,
+    "positions_value_usd": 1490.24,
+    "deployed_pct": 13.19,
+    "total_pnl_usd": 1299.01,
+    "total_pnl_pct": 12.99,
+    "unrealized_pnl_usd": -1138.25,
     "total_trades": 603,
     "win_rate_pct": 70.6,
     "max_drawdown_pct": -16.85,
@@ -28,14 +28,14 @@
     "brier_blind_score": 0.1743,
     "brier_market_score": 0.1974,
     "brier_unique_markets": 21,
-    "total_forecasts": 577,
+    "total_forecasts": 578,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "politics": 861.26,
+    "politics": 871.92,
     "sports": 531.21,
     "economics": 76.25,
-    "markets": 12.41
+    "markets": 10.86
   },
   "equity_curve": [
     {
@@ -457,13 +457,6 @@
       "equity": 11167.09,
       "cash": 11167.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T00:02:04.533481+00:00",
-      "equity": 11179.23,
-      "cash": 9243.22,
-      "deployed_pct": 17.32,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T00:07:39.836475+00:00",
@@ -4215,6 +4208,19 @@
       "cash": 8573.41,
       "deployed_pct": 13.12,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T20:00:00+00:00",
+      "equity": 10063.65,
+      "cash": 10063.65,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-11-30T20:01:46.138602+00:00",
+      "equity": 11299.01,
+      "cash": 8573.41,
+      "deployed_pct": 13.19,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4225,9 +4231,9 @@
       "outcome": "No",
       "quantity": 2133.75,
       "avg_entry_price": 0.3903,
-      "current_price": 0.38,
-      "current_value": 810.83,
-      "unrealized_pnl": -22.01,
+      "current_price": 0.385,
+      "current_value": 821.49,
+      "unrealized_pnl": -11.35,
       "p_yes": 0.6811,
       "p_blended": 0.3189,
       "edge_net": 0.0611,
@@ -4258,10 +4264,10 @@
       "current_price": 0.155,
       "current_value": 531.21,
       "unrealized_pnl": -350.92,
-      "p_yes": 0.6518,
-      "p_blended": 0.3482,
-      "edge_net": 0.0,
-      "rationale": "Historische Basisraten für Test-Cricket-Spiele deuten darauf hin, dass ein Unentschieden ein relativ seltenes Ergebnis im Vergleich zu Sieg oder Niederlage ist."
+      "p_yes": 0.6706,
+      "p_blended": 0.3294,
+      "edge_net": 0.1794,
+      "rationale": "Testspiele im Cricket enden historisch selten unentschieden, weshalb ein Sieg oder eine Niederlage weitaus wahrscheinlicher ist als ein Remis."
     },
     {
       "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
@@ -4300,9 +4306,9 @@
       "outcome": "Yes",
       "quantity": 3102.25,
       "avg_entry_price": 0.1747,
-      "current_price": 0.004,
-      "current_value": 12.41,
-      "unrealized_pnl": -529.43,
+      "current_price": 0.0035,
+      "current_value": 10.86,
+      "unrealized_pnl": -530.98,
       "p_yes": 0.0453,
       "p_blended": 0.0453,
       "edge_net": 0.0,
@@ -4310,6 +4316,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 578,
+      "ts": "2026-11-30T20:01:46.136224+00:00",
+      "market_id": "0xb9745818a04a1e54fc79f7806dd0eb8bb3210df887103c15efb8dea83e1c1a6b",
+      "question": "Will the match end in a draw?",
+      "category": "sports",
+      "end_date": "2026-12-03T22:00:00+00:00",
+      "market_price": "0.8450",
+      "p_blind": "0.1200",
+      "p_blended": "0.6706",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1794",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Test match cricket resolution rules apply for a draw outcome.",
+        "base_rate": 0.1,
+        "bull_case": "Inclement weather or a resilient batting lineup could force a draw in a Test match.",
+        "bear_case": "Most modern Test matches between competitive sides achieve a decisive result rather than ending in a draw, especially with aggressive batting styles.",
+        "summary_de": "Testspiele im Cricket enden historisch selten unentschieden, weshalb ein Sieg oder eine Niederlage weitaus wahrscheinlicher ist als ein Remis.",
+        "news_used": []
+      }
+    },
     {
       "id": 577,
       "ts": "2026-11-30T19:36:38.356420+00:00",
@@ -4327,7 +4361,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:40:55.960294+00:00",
+      "last_checked_ts": "2026-11-30T20:00:59.648588+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit condition based on major exchange feeds.",
@@ -4484,7 +4518,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:35:38.329087+00:00",
+      "last_checked_ts": "2026-11-30T20:00:58.645961+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends on Bitcoin hitting or exceeding $64,000 between November 30 and December 6 based on standard exchange aggregates.",
@@ -4515,7 +4549,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:40:56.790804+00:00",
+      "last_checked_ts": "2026-11-30T20:01:00.305850+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
@@ -4601,7 +4635,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:35:38.987703+00:00",
+      "last_checked_ts": "2026-11-30T20:00:59.334294+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary contract on whether Bitcoin touches or dips to $58,000 between November 30 and December 6, 2026.",
@@ -4636,7 +4670,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:35:38.987703+00:00",
+      "last_checked_ts": "2026-11-30T20:00:59.334294+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch contract resolving based on exchange spot/oracle feeds during the specified weekly window.",
@@ -4839,7 +4873,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:40:57.166767+00:00",
+      "last_checked_ts": "2026-11-30T20:01:00.560852+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Javokhir Sindarov will win Game 6 on 2026-11-30 at the FIDE World Chess Championship 2026.",
@@ -5100,35 +5134,6 @@
           "Bank of England issues update for anyone with a mortgage ahead of base rate decision - GB News",
           "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists - Vocal"
         ]
-      }
-    },
-    {
-      "id": 553,
-      "ts": "2026-11-30T14:51:23.131166+00:00",
-      "market_id": "0x9ab6f08c10667d81cd969c11879a4163490351e612e18f66bdbaf2b842984962",
-      "question": "Will Bitcoin reach $68,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.0650",
-      "p_blind": "0.0600",
-      "p_blended": "0.0635",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0065",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-11-30T19:50:39.237285+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard price hit contract based on major exchange or oracle feeds.",
-        "base_rate": 0.08,
-        "bull_case": "Crypto markets exhibit fat tails and rapid momentum shifts, meaning a 15% rally within a week is entirely plausible during strong market phases.",
-        "bear_case": "Bitcoin is currently trading near $59,127, requiring a substantial +15% move in just under a week, which exceeds normal weekly expected volatility without a major sudden catalyst.",
-        "summary_de": "Bitcoin müsste innerhalb einer Woche um rund 15 Prozent steigen, um die Marke von 68.000 USD zu erreichen, was angesichts des aktuellen Niveaus von rund 59.125 USD und normaler Volatilität ein eher unwahrscheinliches Szenario darstellt.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $59,127.40 (24h range: $58,683.50 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $68,000.00: +15.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.6d (1-sigma move = +/-6.2%, distance = 2.25 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6136,6 +6141,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1198,
+      "ts": "2026-11-30T20:01:46.139408+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1163,
+      "candidates_found": 9,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 49.91,
+      "errors": []
+    },
+    {
       "id": 1197,
       "ts": "2026-11-30T19:56:20.479248+00:00",
       "dry_run": 0,
@@ -6361,18 +6378,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 54.18,
-      "errors": []
-    },
-    {
-      "id": 1178,
-      "ts": "2026-11-30T18:16:26.839890+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1184,
-      "candidates_found": 11,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 41.33,
       "errors": []
     }
   ]
