@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:06:11.654383+00:00",
+  "generated_at": "2026-11-30T22:11:52.655625+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 11308.47,
-    "reconciled_equity_usd": 11308.47,
+    "equity_usd": 11377.01,
+    "reconciled_equity_usd": 11377.01,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 8815.58,
-    "positions_value_usd": 2492.89,
-    "deployed_pct": 22.04,
-    "total_pnl_usd": 1308.47,
-    "total_pnl_pct": 13.08,
-    "unrealized_pnl_usd": -1083.26,
+    "positions_value_usd": 2561.43,
+    "deployed_pct": 22.51,
+    "total_pnl_usd": 1377.01,
+    "total_pnl_pct": 13.77,
+    "unrealized_pnl_usd": -1014.72,
     "total_trades": 614,
     "win_rate_pct": 70.6,
     "max_drawdown_pct": -16.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.1718,
     "brier_market_score": 0.1879,
     "brier_unique_markets": 23,
-    "total_forecasts": 591,
+    "total_forecasts": 592,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "geopolitics": 1026.14,
     "politics": 924.73,
-    "sports": 462.67,
+    "sports": 531.21,
     "economics": 76.25,
     "markets": 3.1
   },
@@ -470,13 +470,6 @@
       "equity": 11193.68,
       "cash": 11193.68,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T02:06:36.637810+00:00",
-      "equity": 11099.34,
-      "cash": 9243.22,
-      "deployed_pct": 16.72,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T02:11:19.967323+00:00",
@@ -4234,6 +4227,13 @@
       "cash": 8815.58,
       "deployed_pct": 22.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-11-30T22:11:52.262352+00:00",
+      "equity": 11377.01,
+      "cash": 8815.58,
+      "deployed_pct": 22.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4304,9 +4304,9 @@
       "outcome": "No",
       "quantity": 3427.19,
       "avg_entry_price": 0.2574,
-      "current_price": 0.135,
-      "current_value": 462.67,
-      "unrealized_pnl": -419.46,
+      "current_price": 0.155,
+      "current_value": 531.21,
+      "unrealized_pnl": -350.92,
       "p_yes": 0.7474,
       "p_blended": 0.2526,
       "edge_net": 0.0,
@@ -4359,6 +4359,42 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 592,
+      "ts": "2026-11-30T22:11:52.261029+00:00",
+      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
+      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.4150",
+      "p_blind": "0.4200",
+      "p_blended": "0.4169",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0069",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard exchange spot price or index used for determining if Bitcoin reaches $62,000 during the specified weekly period.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin is currently trading near $59,000 with recent daily highs around $60,567, requiring less than a 3% further upward push to hit $62,000 within the 7-day window.",
+        "bear_case": "Macro resistance around $60,000 remains firm, and recent outflows from major ETFs like IBIT could cap short-term momentum and keep prices range-bound below $62,000.",
+        "summary_de": "Bitcoin handelt nahe der Marke von 59.000 US-Dollar, benötigt jedoch einen weiteren Ausbruch von rund drei Prozent, um die Schwelle von 62.000 US-Dollar in dieser Woche zu erreichen.",
+        "news_used": [
+          "FBTC ETF Price Forecast — FBTC ($51.33) $53.90 Upside Target on Low Outflows Versus IBIT's $4.83B Exit - TradingNEWS",
+          "BTC Price Near $60,000 as Deribit Puts Outpace Calls and $58,000 Strike Holds $403 Million - FinanceFeeds",
+          "Crypto Market November Review and Outlook: Bitcoin Defends $60,000 Mark as Market Eyes December Fed Rate Decision - TradingKey",
+          "Bitcoin Price Today: BTC Maintains Key Levels Near $60,000 Ahead of December - The Crypto Times",
+          "Bitcoin News | Bitcoin Holds Near $59,000 as Traders Eye $61,000–$62,000 Breakout Level - Binance",
+          "BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,043.90 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +5.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-6.1%, distance = 0.80 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 591,
       "ts": "2026-11-30T22:02:11.287036+00:00",
@@ -4724,7 +4760,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T21:45:52.375055+00:00",
+      "last_checked_ts": "2026-11-30T22:10:54.901567+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard binary contract tracking whether Bitcoin hits $62,000 at any point during the specified weekly interval.",
@@ -4852,7 +4888,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-11-30T21:50:42.645319+00:00",
+      "last_checked_ts": "2026-11-30T22:10:55.287402+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Resolution depends on official formation/swearing-in by the deadline.",
@@ -5113,35 +5149,6 @@
           "Nvidia Drives Rebound as Bitcoin Holds $60,000; Fed to Set December Tone - ForkLog"
         ],
         "market_data": "BTC/USD live spot (Kraken): $58,591.20 (24h range: $58,378.00 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -1.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.5d (1-sigma move = +/-6.2%, distance = 0.16 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 567,
-      "ts": "2026-11-30T18:01:41.062008+00:00",
-      "market_id": "0x84886ec33b665528d063b26768adbe2e08e3bb283098061a545f16592cee2505",
-      "question": "Will Bitcoin dip to $58,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.8350",
-      "p_blind": "0.8600",
-      "p_blended": "0.8425",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0125",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": "Yes",
-      "brier_score": "0.024806",
-      "last_checked_ts": "2026-11-30T20:20:41.294049+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard price-touch contract resolving based on exchange spot/oracle feeds during the specified weekly window.",
-        "base_rate": 0.84,
-        "bull_case": "Bitcoin is currently trading at $58,736, just 1.3% away from the $58,000 threshold with a full 6 days remaining in the tracking period, easily within normal weekly volatility ranges.",
-        "bear_case": "Momentum could reverse or stabilize above $58,500 without testing lower supports before the window closes, leaving the price just shy of the exact level.",
-        "summary_de": "Da Bitcoin nur rund 1,3 Prozent über der Marke von 58.000 US-Dollar handelt, ist ein Test dieses Niveaus innerhalb der kommenden Woche bei normaler Volatilität sehr wahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $58,736.10 (24h range: $58,378.00 - $60,933.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -1.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.5d (1-sigma move = +/-6.2%, distance = 0.20 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6149,6 +6156,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1223,
+      "ts": "2026-11-30T22:11:52.262798+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1153,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.48,
+      "errors": []
+    },
+    {
       "id": 1222,
       "ts": "2026-11-30T22:06:11.412055+00:00",
       "dry_run": 0,
@@ -6374,18 +6393,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.09,
-      "errors": []
-    },
-    {
-      "id": 1203,
-      "ts": "2026-11-30T20:26:12.974193+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1265,
-      "candidates_found": 11,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 40.74,
       "errors": []
     }
   ]
