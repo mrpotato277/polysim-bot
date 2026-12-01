@@ -18,6 +18,8 @@ from bot.math_utils import bayesian_blend, clamp_prob
 
 log = logging.getLogger(__name__)
 
+PROMPT_VERSION = "v2.0-dec2026"
+
 FALLBACK_MODELS = (
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
@@ -40,6 +42,7 @@ class ForecastResult:
     model_used: str
     raw_reasoning: dict[str, Any]
     api_attempts: int = 1
+    prompt_text: str = ""
 
 
 class ForecastFailedError(RuntimeError):
@@ -235,4 +238,5 @@ Return ONLY valid JSON with these exact keys:
                 **({"market_data": market_context.strip()[:400]} if market_context.strip() else {}),
             },
             api_attempts=attempts,
+            prompt_text=prompt,
         )

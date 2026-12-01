@@ -35,8 +35,9 @@ jobs:
           POLYSIM_API_KEY: ${{ secrets.POLYSIM_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+          FORECAST_ONLY: "true"
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
-        run: python -m bot.orchestrator
+        run: python -m bot.orchestrator --forecast-only
 
       - name: Commit updated state and dashboard data
         run: |

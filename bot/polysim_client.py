@@ -72,8 +72,11 @@ class PolySimWrapper:
     def get_equity_history(self, limit: int = 200) -> list[dict[str, Any]]:
         return self.sdk.equity(limit=limit, wallet_id="api")
 
-    def get_trade_history(self, limit: int = 100) -> list[dict[str, Any]]:
-        return self.sdk.history(limit=limit, wallet_id="api")
+    def get_trade_history(self, limit: int = 100, offset: int = 0) -> list[dict[str, Any]]:
+        return self.sdk.history(limit=limit, offset=offset, wallet_id="api")
+
+    def get_order(self, order_id: str | int) -> dict[str, Any]:
+        return self.sdk.get_order(order_id)
 
     def get_settlements(self, limit: int = 100) -> list[dict[str, Any]]:
         resp = self.sdk.settlements(limit=limit, wallet_id="api")

@@ -46,6 +46,129 @@ class MarketCandidate:
     annualized_carry_yield: Decimal = Decimal("0")
     structural_note: str = ""
     score: float = 0.0
+    description: str = ""
+    context_status: str = "complete"
+    context_reason: str = ""
+    market_price_observed_at: str = ""
+
+
+_MATCHUP_REFERENT_RE = re.compile(
+    r"\b(?:"
+    r"the match|this match|the game|this game|the fight|this fight|the bout|this bout|"
+    r"the tie|this tie|the team|either team|both teams|the home team|the away team|"
+    r"end in a draw|win the match|win the game|both teams to score|clean sheet|overtime"
+    r")\b",
+    re.IGNORECASE,
+)
+
+_EVENT_REFERENT_RE = re.compile(
+    r"\b(?:"
+    r"the race|this race|the final|this final|the series|this series|"
+    r"the tournament|this tournament|the election|this election|the player|the club"
+    r")\b",
+    re.IGNORECASE,
+)
+
+_MATCHUP_RE = re.compile(
+    r"[A-Za-z0-9À-ÖØ-öø-ÿ][A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,40}"
+    r"(?:\s+[A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,40}){0,3}"
+    r"\s+(?:vs\.?|v\.?|against|@)\s+"
+    r"[A-Za-z0-9À-ÖØ-öø-ÿ][A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,40}",
+    re.IGNORECASE,
+)
+
+_DASH_MATCHUP_RE = re.compile(
+    r"\b[A-ZÀ-ÖØ-Þ][A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,30}(?:\s+[A-ZÀ-ÖØ-Þ][A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,30}){0,2}"
+    r"\s+[–-]\s+"
+    r"[A-ZÀ-ÖØ-Þ][A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,30}",
+)
+
+_BETWEEN_MATCHUP_RE = re.compile(
+    r"\bbetween\s+[A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{2,40}(?:\s+[A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{1,40}){0,2}"
+    r"\s+and\s+[A-Za-z0-9À-ÖØ-öø-ÿ.'&-]{2,40}",
+    re.IGNORECASE,
+)
+
+_GENERIC_CONTEXT_TOKENS = {
+    "a", "an", "and", "after", "am", "apr", "april", "at", "aug", "august", "away",
+    "be", "before", "both", "bout", "by", "cet", "cest", "clean", "club", "date",
+    "day", "days", "dec", "december", "draw", "edt", "either", "election", "end",
+    "ends", "est", "event", "feb", "february", "fight", "final", "football", "for",
+    "fri", "friday", "game", "gmt", "home", "hour", "hours", "if", "in", "is", "it",
+    "jan", "january", "jul", "july", "jun", "june", "mar", "march", "market", "match",
+    "may", "min", "minute", "minutes", "mon", "monday", "no", "nov", "november", "oct",
+    "october", "of", "official", "on", "or", "other", "outcome", "overtime", "pdt",
+    "player", "pm", "pst", "race", "regulation", "resolve", "resolved", "resolves",
+    "result", "rules", "sat", "saturday", "score", "sep", "sept", "september",
+    "series", "sheet", "soccer", "sport", "sports", "start", "starts", "sun",
+    "sunday", "team", "teams", "the", "this", "thu", "thursday", "tie", "time", "to",
+    "tournament", "tue", "tuesday", "utc", "wed", "wednesday", "will", "win", "with",
+    "yes",
+}
+
+
+def _has_explicit_matchup(text: str) -> bool:
+    norm = re.sub(r"\s+", " ", (text or "").strip())
+    if not norm:
+        return False
+    return bool(
+        _MATCHUP_RE.search(norm)
+        or _BETWEEN_MATCHUP_RE.search(norm)
+        or _DASH_MATCHUP_RE.search(norm)
+    )
+
+
+def _has_named_event(text: str) -> bool:
+    norm = re.sub(r"\s+", " ", (text or "").strip())
+    if not norm:
+        return False
+    tokens = re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-z0-9À-ÖØ-öø-ÿ'-]*", norm)
+    specific_named = [
+        t for t in tokens
+        if t.lower() not in _GENERIC_CONTEXT_TOKENS
+        and len(t) >= 2
+        and t[0].isupper()
+        and any(ch.isalpha() for ch in t)
+    ]
+    return len(specific_named) >= 2
+
+
+def evaluate_market_context(
+    question: str,
+    event_title: str = "",
+    rules: str = "",
+    end_date: Any = None,
+) -> tuple[str, str]:
+    """Verify that question + event_title + rules identify a forecastable subject/event."""
+    q_norm = re.sub(r"\s+", " ", (question or "").strip())
+    ev_norm = re.sub(r"\s+", " ", (event_title or "").strip())
+    ru_norm = re.sub(r"\s+", " ", (rules or "").strip())
+
+    if not q_norm:
+        return "context_incomplete", "missing_question"
+
+    if _MATCHUP_REFERENT_RE.search(q_norm) and not _has_explicit_matchup(q_norm):
+        if _has_explicit_matchup(ev_norm) or _has_explicit_matchup(ru_norm):
+            return "complete", ""
+        return (
+            "context_incomplete",
+            "missing_event_or_matchup_context: generic matchup question has no identifiable participants in question, event_title, or resolution rules",
+        )
+
+    if _EVENT_REFERENT_RE.search(q_norm) and not _has_explicit_matchup(q_norm):
+        if (
+            _has_explicit_matchup(ev_norm)
+            or _has_explicit_matchup(ru_norm)
+            or _has_named_event(ev_norm)
+            or _has_named_event(ru_norm)
+        ):
+            return "complete", ""
+        return (
+            "context_incomplete",
+            "missing_event_or_matchup_context: generic event question has no identifiable event in question, event_title, or resolution rules",
+        )
+
+    return "complete", ""
 
 
 def is_cumulative_deadline_question(question: str) -> bool:
@@ -182,6 +305,8 @@ class MarketScanner:
                 row.setdefault("category", ev.get("category"))
                 row.setdefault("event_title", ev.get("event_title"))
                 row.setdefault("event_group_id", eg_id)
+                if ev.get("description") or ev.get("rules"):
+                    row.setdefault("description", ev.get("description") or ev.get("rules"))
                 merged[cid] = row
 
         # 2. Fetch active markets (includes live_price, volume_24h, clob_token_ids)
@@ -349,6 +474,10 @@ class MarketScanner:
             if not strategy:
                 continue
 
+            observed_at = datetime.now(timezone.utc).isoformat()
+            rules_text = str(m.get("description") or m.get("rules") or "").strip()
+            ev_title = str(m.get("event_title") or "").strip()
+
             candidates.append(
                 MarketCandidate(
                     condition_id=cid,
@@ -359,7 +488,7 @@ class MarketScanner:
                     end_date=m["_end_dt"],
                     days_to_resolution=days,
                     event_group_id=str(m.get("event_group_id") or ""),
-                    event_title=str(m.get("event_title") or ""),
+                    event_title=ev_title,
                     outcomes=_extract_outcomes(m),
                     yes_token_id=yes_tid,
                     no_token_id=m["_no_tid"],
@@ -377,12 +506,27 @@ class MarketScanner:
                     suggested_outcome=suggested_outcome,
                     annualized_carry_yield=ann_yield,
                     score=score,
+                    description=rules_text,
+                    market_price_observed_at=observed_at,
                 )
             )
 
         # 6. Alpha-A: Structural Math & Monotonicity Scanner across complete event groups (0 LLM tokens)
         structural_hits = self._scan_structural_anomalies(merged, event_meta, market_categories)
         candidates.extend(structural_hits)
+
+        # Unified context completeness gate across ALL scanner paths (detail-enriched & skipped)
+        for cand in candidates:
+            ctx_status, ctx_reason = evaluate_market_context(
+                cand.question,
+                cand.event_title,
+                cand.description,
+                cand.end_date,
+            )
+            cand.context_status = ctx_status
+            cand.context_reason = ctx_reason
+            if not cand.market_price_observed_at:
+                cand.market_price_observed_at = datetime.now(timezone.utc).isoformat()
 
         candidates.sort(key=lambda c: (1 if c.strategy_type == "structural_arb" else 0, c.score), reverse=True)
         return candidates, market_categories, len(merged)
@@ -465,6 +609,8 @@ class MarketScanner:
                                             f"Multi-Outcome-Summe aller {len(group)} Ausgänge = {ask_sum:.3f} < {self.cfg.structural_arb_max_sum}."
                                         ),
                                         score=1_000_000.0,
+                                        description=str(m0.get("description") or m0.get("rules") or ev.get("description") or "").strip(),
+                                        market_price_observed_at=datetime.now(timezone.utc).isoformat(),
                                     )
                                 )
 
@@ -540,6 +686,8 @@ class MarketScanner:
                                         f"steht bei {p_early:.3f}, späterer bei {metrics['mid']:.3f}."
                                     ),
                                     score=1_000_000.0,
+                                    description=str(m_late.get("description") or m_late.get("rules") or ev.get("description") or "").strip(),
+                                    market_price_observed_at=datetime.now(timezone.utc).isoformat(),
                                 )
                             )
         return hits

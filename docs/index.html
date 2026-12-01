@@ -581,8 +581,8 @@
       wrap.innerHTML = `<table>
         <thead><tr>
           <th>Zeit</th><th>Modus</th><th>Aktion</th><th>Markt</th>
-          <th class="num">Preis</th><th class="num">Shares</th><th class="num">Notional</th>
-          <th class="num">Fee</th><th>Status</th><th>Begründung</th>
+          <th class="num">Limitpreis</th><th class="num">Angefragt</th><th class="num">Bestätigte Menge</th><th class="num">Auftragswert</th>
+          <th class="num">Gebühr (gemeldet/geschätzt)</th><th>Gemeldeter Status</th><th>Begründung</th>
         </tr></thead>
         <tbody>${rows.map((t) => `<tr>
           <td class="mono">${fmtTs(t.ts)}</td>
@@ -591,6 +591,7 @@
           <td>${esc(t.question)}</td>
           <td class="num">$${Number(t.price).toFixed(3)}</td>
           <td class="num">${Number(t.quantity).toFixed(2)}</td>
+          <td class="num">${t.filled_quantity == null ? "–" : Number(t.filled_quantity).toFixed(2)}</td>
           <td class="num">${fmtUsd(t.notional_usd)}</td>
           <td class="num">${fmtUsd(t.est_fee_usd)}</td>
           <td><span class="tag">${esc(t.status)}</span></td>

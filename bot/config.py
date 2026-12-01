@@ -2,9 +2,13 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import os
-from dataclasses import dataclass
+import subprocess
+from dataclasses import dataclass, fields
 from decimal import Decimal
+from functools import lru_cache
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -31,6 +35,7 @@ class BotConfig:
     polysim_base_url: str = "https://api.polysimulator.com/v1"
     gemini_model: str = "gemini-3.5-flash-lite"
     dry_run: bool = True
+    forecast_only: bool = False
 
     # Capital & Risk Limits (strictly enforced by Overseer — scaled balanced profile)
     max_total_exposure_pct: Decimal = Decimal("0.55")
@@ -76,16 +81,56 @@ class BotConfig:
         return False
 
     @classmethod
-    def from_env(cls, dry_run_override: bool | None = None) -> "BotConfig":
+    def from_env(
+        cls,
+        dry_run_override: bool | None = None,
+        forecast_only_override: bool | None = None,
+    ) -> "BotConfig":
         polysim_key = os.getenv("POLYSIM_API_KEY", "").strip()
         gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
         gemini_model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
         base_url = os.getenv("POLYSIM_API_URL", "https://api.polysimulator.com/v1").strip()
         dry_run = _parse_bool(os.getenv("DRY_RUN"), True) if dry_run_override is None else dry_run_override
+        forecast_only = (
+            _parse_bool(os.getenv("FORECAST_ONLY"), False)
+            if forecast_only_override is None
+            else forecast_only_override
+        )
         return cls(
             polysim_api_key=polysim_key,
             gemini_api_key=gemini_key,
             polysim_base_url=base_url,
             gemini_model=gemini_model,
             dry_run=dry_run,
+            forecast_only=forecast_only,
         )
+
+    def config_version_hash(self) -> str:
+        """Deterministic 16-char hash of non-secret strategy and operational settings."""
+        excluded = {"polysim_api_key", "gemini_api_key", "db_path", "dashboard_json_path"}
+        payload: dict[str, object] = {}
+        for f in fields(self):
+            if f.name in excluded:
+                continue
+            val = getattr(self, f.name)
+            payload[f.name] = str(val) if isinstance(val, Decimal) else val
+        canonical = json.dumps(payload, sort_keys=True, separators=(",", ":"))
+        return hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:16]
+
+
+@lru_cache(maxsize=1)
+def get_code_version() -> str:
+    """Return short git HEAD commit hash (or 'unknown' if unavailable)."""
+    try:
+        res = subprocess.run(
+            ["git", "rev-parse", "--short", "HEAD"],
+            cwd=PROJECT_ROOT,
+            capture_output=True,
+            text=True,
+            timeout=2,
+            check=True,
+        )
+        out = res.stdout.strip()
+        return out or "unknown"
+    except Exception:
+        return "unknown"
