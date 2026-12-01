@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:46:31.223521+00:00",
+  "generated_at": "2026-12-01T04:01:41.446722+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10729.98,
-    "reconciled_equity_usd": 10729.98,
+    "equity_usd": 10726.14,
+    "reconciled_equity_usd": 10726.14,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9175.23,
-    "positions_value_usd": 1554.75,
-    "deployed_pct": 14.49,
-    "total_pnl_usd": 729.98,
-    "total_pnl_pct": 7.3,
-    "unrealized_pnl_usd": -1124.38,
+    "positions_value_usd": 1550.91,
+    "deployed_pct": 14.46,
+    "total_pnl_usd": 726.14,
+    "total_pnl_pct": 7.26,
+    "unrealized_pnl_usd": -1128.22,
     "total_trades": 620,
     "win_rate_pct": 63.2,
     "max_drawdown_pct": -19.85,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.1703,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 26,
-    "total_forecasts": 615,
+    "total_forecasts": 616,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "geopolitics": 901.76,
-    "politics": 573.31,
+    "politics": 569.47,
     "sports": 3.43,
     "economics": 76.25
   },
@@ -499,13 +499,6 @@
       "equity": 10898.18,
       "cash": 10898.18,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T07:21:12.819713+00:00",
-      "equity": 10881.0,
-      "cash": 9243.22,
-      "deployed_pct": 15.05,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T07:26:25.119512+00:00",
@@ -4263,6 +4256,19 @@
       "cash": 9175.23,
       "deployed_pct": 14.49,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T04:00:00+00:00",
+      "equity": 10726.14,
+      "cash": 10726.14,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-01T04:01:41.146207+00:00",
+      "equity": 10726.14,
+      "cash": 9175.23,
+      "deployed_pct": 14.46,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4348,9 +4354,9 @@
       "outcome": "Yes",
       "quantity": 384.41,
       "avg_entry_price": 0.19,
-      "current_price": 0.175,
-      "current_value": 67.27,
-      "unrealized_pnl": -5.77,
+      "current_price": 0.165,
+      "current_value": 63.43,
+      "unrealized_pnl": -9.61,
       "p_yes": 0.3454,
       "p_blended": 0.3454,
       "edge_net": 0.1639,
@@ -4358,6 +4364,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 616,
+      "ts": "2026-12-01T04:01:41.143623+00:00",
+      "market_id": "0xd5f0019e17ef936a3ac9ea2ed69dd469f7f66be7c98aec3cbfd40920ee59157e",
+      "question": "Will Bitcoin dip to $52,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.0400",
+      "p_blended": "0.0688",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price-reaching contract based on exchange spot feeds during the specified weekly window.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto markets exhibit fat tails and high flash-crash propensity during holiday weeks, making a 14% drop entirely plausible within a 6-day window.",
+        "bear_case": "Bitcoin is currently trading near $60,432 with a 24h low well above $52,000, requiring a significant and sudden liquidity cascade to reach the target within the remaining 6 days.",
+        "summary_de": "Bitcoin handelt stabil über 60.000 US-Dollar, weshalb ein Rücksetzer auf 52.000 US-Dollar innerhalb der restlichen sechs Tage eine erhebliche, derzeit unwahrscheinliche Verkaufswelle erfordern würde.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $60,432.30 (24h range: $57,756.50 - $60,561.20, 30d realized annualized vol: ~47%).\nDistance from live spot to $52,000.00: -14.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.0d (1-sigma move = +/-6.0%, distance = 2.51 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 615,
       "ts": "2026-12-01T03:36:19.003095+00:00",
@@ -4848,7 +4883,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T03:25:31.549847+00:00",
+      "last_checked_ts": "2026-12-01T04:01:00.498245+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Kontrakt löst eindeutig basierend auf dem offiziellen Gewinner des PGL Major Singapore 2026 Turniers.",
@@ -5127,7 +5162,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T03:30:52.741585+00:00",
+      "last_checked_ts": "2026-12-01T04:01:00.931464+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch contract resolving based on exchange price feeds during the specified weekly window.",
@@ -5173,37 +5208,6 @@
           "BTC, ETH, SOL price news: Bitcoin drops to $59,000 - CoinDesk"
         ],
         "market_data": "BTC/USD live spot (Kraken): $59,043.90 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +5.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-6.1%, distance = 0.80 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 591,
-      "ts": "2026-11-30T22:02:11.287036+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.0800",
-      "p_blended": "0.1148",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0452",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T03:25:31.549847+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract resolves based on the official winner of the PGL Major Singapore 2026.",
-        "base_rate": 0.1,
-        "bull_case": "FURIA maintains a competitive roster and has momentum moving into the major cycle, supported by veteran presence like FalleN.",
-        "bear_case": "Counter-Strike is highly competitive with elite teams like NaVi, Vitality, and Spirit heavily favored over FURIA in tier-1 international tournaments.",
-        "summary_de": "Trotz stabiler Kaderplanung und erfahrener Spieler wie FalleN bleibt FURIA gegen die internationale Weltspitze bei Major-Turnieren nur ein Außenseiter.",
-        "news_used": [
-          "FalleN decides to keep playing with FURIA in 2027 - Pley.gg",
-          "FalleN Will Keep Playing in 2027, FURIA Confirms - Skin.Club"
-        ]
       }
     }
   ],
@@ -6211,6 +6215,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1281,
+      "ts": "2026-12-01T04:01:41.147138+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1151,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 42.49,
+      "errors": []
+    },
+    {
       "id": 1280,
       "ts": "2026-12-01T03:46:30.819824+00:00",
       "dry_run": 0,
@@ -6436,18 +6452,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 52.21,
-      "errors": []
-    },
-    {
-      "id": 1261,
-      "ts": "2026-12-01T01:41:20.720156+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1242,
-      "candidates_found": 11,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 40.0,
       "errors": []
     }
   ]
