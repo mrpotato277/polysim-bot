@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:31:48.351448+00:00",
+  "generated_at": "2026-12-01T12:41:23.778507+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1775,
     "brier_market_score": 0.1369,
     "brier_unique_markets": 35,
-    "total_forecasts": 665,
+    "total_forecasts": 666,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -534,13 +534,6 @@
       "equity": 11574.07,
       "cash": 11574.07,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T13:56:29.546828+00:00",
-      "equity": 11776.92,
-      "cash": 10813.35,
-      "deployed_pct": 6.16,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T14:00:00+00:00",
@@ -4316,6 +4309,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T12:41:23.526751+00:00",
+      "equity": 10817.14,
+      "cash": 9897.06,
+      "deployed_pct": 8.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4366,6 +4366,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 666,
+      "ts": "2026-12-01T12:41:23.523902+00:00",
+      "market_id": "0xbd5dfd2ac4051871dd74db42912eaeed74a33976b21358c3f089d33292e9baf0",
+      "question": "Will Bitcoin dip to $54,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.0600",
+      "p_blended": "0.0770",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0130",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit check based on exchange data within the specified date range.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto markets are notoriously volatile with flash crashes and liquidation cascades capable of driving sudden 12% drawdowns within a week.",
+        "bear_case": "Current spot is around $61,200, requiring a drop of nearly 12% in a few days while trading above recent 24h lows of $57,756, making a $54,000 touch unlikely without a major macro catalyst.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über dem Zielpreis von 54.000 US-Dollar, und ein so abrupter Rücksetzer innerhalb weniger Tage ist statistisch eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $61,199.10 (24h range: $57,756.50 - $61,457.40, 30d realized annualized vol: ~47%).\nDistance from live spot to $54,000.00: -11.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-5.9%, distance = 2.11 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 665,
       "ts": "2026-12-01T12:26:18.157781+00:00",
@@ -4760,7 +4789,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:01:03.801858+00:00",
+      "last_checked_ts": "2026-12-01T12:40:44.257206+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether the Federal Reserve increases interest rates by 25 bps after the December 2026 meeting (scheduled for December 8-9, 2026).",
@@ -5186,41 +5215,6 @@
           "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - 24/7 Wall St."
         ],
         "market_data": "BTC/USD live spot (Kraken): $60,574.40 (24h range: $57,756.50 - $60,675.30, 30d realized annualized vol: ~47%).\nDistance from live spot to $62,000.00: +2.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-5.9%, distance = 0.39 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 641,
-      "ts": "2026-12-01T07:51:42.551518+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.4000",
-      "p_blended": "0.2316",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0916",
-      "strategy_type": "news_lag",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:25:35.531194+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on whether a new government is officially formed by December 6, 2026. Coalition talks are ongoing with intense activity involving Eisenkot and Netanyahu.",
-        "base_rate": 0.35,
-        "bull_case": "Intense coalition talks are actively taking place this week, with Eisenkot speaking to Trump and attempting to finalize a new government amid pressure on Netanyahu.",
-        "bear_case": "Deep crises of trust, stalling tactics by figures like Naftali Bennett, and the collapse of recent unity government talks suggest negotiations could drag past the December 6 deadline.",
-        "summary_de": "Trotz intensiver Koalitionsgespräche und des Drucks zur Regierungsbildung erschweren anhaltende Krisen und Verzögerungen eine Einigung bis zur Frist.",
-        "news_used": [
-          "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power - South China Morning Post",
-          "Israel’s Eisenkot speaks with Trump as coalition talks gain steam - KELO-AM",
-          "How Naftali Bennett is stalling coalition talks and playing into Netanyahu's hands - The Jerusalem Post",
-          "Netanyahu Calls Rally As Talks To Form Israel Unity Government Collapse - Deccan Chronicle",
-          "‘Bennett is not with us’: crisis of trust threatens Eisenkot’s bid to form Israel’s next government - Ynetnews",
-          "Key players in Eisenkot's push to form new Israeli government this week - The National"
-        ]
       }
     }
   ],
@@ -6228,6 +6222,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1356,
+      "ts": "2026-12-01T12:41:23.527935+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1229,
+      "candidates_found": 15,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 42.49,
+      "errors": []
+    },
+    {
       "id": 1355,
       "ts": "2026-12-01T12:31:47.919121+00:00",
       "dry_run": 0,
@@ -6453,18 +6459,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 44.36,
-      "errors": []
-    },
-    {
-      "id": 1336,
-      "ts": "2026-12-01T09:51:19.975801+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1229,
-      "candidates_found": 14,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 38.22,
       "errors": []
     }
   ]
