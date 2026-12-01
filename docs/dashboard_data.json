@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:26:32.355526+00:00",
+  "generated_at": "2026-12-01T13:36:13.956538+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1802,
     "brier_market_score": 0.1316,
     "brier_unique_markets": 37,
-    "total_forecasts": 672,
+    "total_forecasts": 674,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -540,13 +540,6 @@
       "equity": 11536.0,
       "cash": 11536.0,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T14:36:16.636671+00:00",
-      "equity": 11736.86,
-      "cash": 10048.05,
-      "deployed_pct": 12.42,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T14:41:19.595044+00:00",
@@ -4322,6 +4315,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T13:36:13.632327+00:00",
+      "equity": 10817.32,
+      "cash": 9897.06,
+      "deployed_pct": 8.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4372,6 +4372,74 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 674,
+      "ts": "2026-12-01T13:36:13.630128+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.3350",
+      "p_blind": "0.8800",
+      "p_blended": "0.6638",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.3216",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. News indicates imminent formation.",
+        "base_rate": 0.3,
+        "bull_case": "Opposition leader Eisenkot has announced coalition agreements with all Change Bloc parties, including Bennett and Lapid, and is moving quickly to form the government.",
+        "bear_case": "Coalition deals can still face last-minute political hurdles, procedural delays, or collapse before official swearing-in.",
+        "summary_de": "Die israelische Opposition unter Führung von Eisenkot hat Koalitionsvereinbarungen getroffen und steht kurz vor der Regierungsbildung, was einen Erfolg der Ja-Option sehr wahrscheinlich macht.",
+        "news_used": [
+          "Israel's opposition reaches an agreement to form a government without Netanyahu - Diari ARA",
+          "Israel's Eisenkot announces coalition agreements with all Change Bloc parties ahead of government formation - Anadolu Ajansı",
+          "Setback for Netanyahu as rival Eisenkot seals Israeli coalition deal with ‌Bennett - The Indian Express",
+          "Eisenkot holds first phone call with Trump as new Israeli coalition govt takes shape - thecradle.co",
+          "Eisenkot to 'move quickly' to form government after coalition deals - L'Orient Today",
+          "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid - Al Jazeera"
+        ]
+      }
+    },
+    {
+      "id": 673,
+      "ts": "2026-12-01T13:36:12.495918+00:00",
+      "market_id": "0x02c04d56d6e4a07da4bdb2efab5ddf72526b1426b56e1246252736f14fc49032",
+      "question": "Will the price of Bitcoin be above $56,000 on December 3?",
+      "category": "crypto",
+      "end_date": "2026-12-03T17:00:00+00:00",
+      "market_price": "0.9565",
+      "p_blind": "0.9400",
+      "p_blended": "0.9503",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price threshold resolution based on recognized crypto exchanges/oracles at the specified deadline.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is currently trading near $60,717, providing a comfortable ~7.8% cushion above the $56,000 threshold with only ~2 days left until expiry.",
+        "bear_case": "High volatility in cryptocurrency markets could trigger a sudden flash crash or sharp correction exceeding 7.8% within the 48-hour window.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über dem Schwellenwert von 56.000 USD, wodurch die Wahrscheinlichkeit eines Absturzes unter diese Marke in den verbleibenden zwei Tagen gering ist.",
+        "news_used": [
+          "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+          "Here’s what happened in crypto today",
+          "Strategy’s MSCI index exit may weigh on bitcoin’s price"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $60,717.50 (24h range: $57,756.50 - $61,457.40, 30d realized annualized vol: ~47%).\nDistance from live spot to $56,000.00: -7.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.1d (1-sigma move = +/-3.6%, distance = 2.25 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 672,
       "ts": "2026-12-01T13:26:31.909730+00:00",
@@ -4459,7 +4527,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-01T13:35:36.146030+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit contract based on exchange data before the deadline.",
@@ -5154,72 +5222,6 @@
           "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
           "A Lone Woman With a Pro-Israel Placard: Germany's Protest Hero or Provocateur? - Haaretz",
           "Lieberman vows to 'end Netanyahu era' as Eisenkot presses to form government - Haaretz"
-        ]
-      }
-    },
-    {
-      "id": 649,
-      "ts": "2026-12-01T08:31:36.716572+00:00",
-      "market_id": "0x07a89cfef49d833861f73d526425d600660d9bdd5f8760100ba399d59fb378ea",
-      "question": "Will Bitcoin reach $66,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1800",
-      "p_blended": "0.1544",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0144",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T13:25:33.838995+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag fragt, ob Bitcoin im angegebenen Zeitraum einen Preis von 66.000 USD erreicht.",
-        "base_rate": 0.2,
-        "bull_case": "Krypto-Märkte neigen zu plötzlichen, heftigen Short-Squeezes und Volatilitätsschüben, die einen Anstieg um rund 8,9% in wenigen Tagen ermöglichen.",
-        "bear_case": "Der aktuelle Spot-Preis liegt bei rund 60.648 USD und ein Anstieg um fast 9% in nur wenigen verbleibenden Tagen erfordert einen signifikanten Katalysator, der derzeit fehlt.",
-        "summary_de": "Mit einem aktuellen Kurs von rund 60.648 USD und wenigen verbleibenden Tagen bis zum Fristende ist ein Anstieg auf 66.000 USD auf Basis der statistischen Volatilität unwahrscheinlich, wenngleich Krypto-Märkte zu plötzlichen Sprüngen neigen.",
-        "news_used": [
-          "Bitcoin vs Gold Prediction: Where Will BTC and XAU Be by the End of 2026? - CoinGape"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $60,648.10 (24h range: $57,756.50 - $60,849.90, 30d realized annualized vol: ~47%).\nDistance from live spot to $66,000.00: +8.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-5.9%, distance = 1.43 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 648,
-      "ts": "2026-12-01T08:21:30.207793+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.1500",
-      "p_blind": "0.4000",
-      "p_blended": "0.2411",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0911",
-      "strategy_type": "news_lag",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T13:25:34.075133+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Es muss geprüft werden, ob eine Regierungsbildung offiziell und formal abgeschlossen bzw. vereidigt sein muss bis zum 6. Dezember.",
-        "base_rate": 0.35,
-        "bull_case": "Intensive Koalitionsgespräche und Kontakte auf höchster Ebene (unter anderem mit Trump) deuten darauf hin, dass eine Regierungsbildung oder Einigung kurz bevorstehen könnte.",
-        "bear_case": "Trotz Gesprächen gibt es tiefe Misstrauenskrisen, Störmanöver (z.B. von Naftali Bennett) und gescheiterte Einheitsregierungsgespräche, die den Prozess stark verzögern können.",
-        "summary_de": "Die Koalitionsgespräche in Israel laufen auf Hochtouren, jedoch erschweren anhaltende Krisen und Misstrauen eine schnelle Regierungsbildung vor dem Fristende.",
-        "news_used": [
-          "Israel’s Eisenkot speaks with Trump amid push to form government - Al Jazeera",
-          "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power - South China Morning Post",
-          "How Naftali Bennett is stalling coalition talks and playing into Netanyahu's hands - The Jerusalem Post",
-          "Israel’s Eisenkot speaks with Trump as coalition talks gain steam - Al Arabiya English",
-          "Netanyahu Calls Rally As Talks To Form Israel Unity Government Collapse - Deccan Chronicle",
-          "‘Bennett is not with us’: crisis of trust threatens Eisenkot’s bid to form Israel’s next government - Ynetnews"
         ]
       }
     }
@@ -6228,6 +6230,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1364,
+      "ts": "2026-12-01T13:36:13.633166+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1235,
+      "candidates_found": 16,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 39.69,
+      "errors": []
+    },
+    {
       "id": 1363,
       "ts": "2026-12-01T13:26:31.912451+00:00",
       "dry_run": 0,
@@ -6453,18 +6467,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 41.67,
-      "errors": []
-    },
-    {
-      "id": 1344,
-      "ts": "2026-12-01T10:56:13.692934+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1300,
-      "candidates_found": 13,
-      "llm_calls": 0,
-      "trades_attempted": 1,
-      "trades_executed": 1,
-      "duration_sec": 42.68,
       "errors": []
     }
   ]
