@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:46:28.453692+00:00",
+  "generated_at": "2026-12-01T01:51:38.936729+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10876.99,
-    "reconciled_equity_usd": 10876.99,
+    "equity_usd": 10830.22,
+    "reconciled_equity_usd": 10830.22,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9175.23,
-    "positions_value_usd": 1701.76,
-    "deployed_pct": 15.65,
-    "total_pnl_usd": 876.99,
-    "total_pnl_pct": 8.77,
-    "unrealized_pnl_usd": -977.37,
+    "positions_value_usd": 1654.99,
+    "deployed_pct": 15.28,
+    "total_pnl_usd": 830.22,
+    "total_pnl_pct": 8.3,
+    "unrealized_pnl_usd": -1024.14,
     "total_trades": 620,
     "win_rate_pct": 63.2,
-    "max_drawdown_pct": -18.1,
+    "max_drawdown_pct": -18.29,
     "brier_score": 0.1613,
     "brier_resolved_count": 119,
     "brier_blind_score": 0.1646,
     "brier_market_score": 0.1807,
     "brier_unique_markets": 24,
-    "total_forecasts": 607,
+    "total_forecasts": 608,
     "circuit_breaker_active": true
   },
   "category_exposure": {
-    "geopolitics": 963.95,
+    "geopolitics": 901.76,
     "politics": 606.72,
-    "sports": 54.84,
+    "sports": 70.26,
     "economics": 76.25
   },
   "equity_curve": [
@@ -487,13 +487,6 @@
       "equity": 11128.85,
       "cash": 11128.85,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T05:41:37.801268+00:00",
-      "equity": 11011.92,
-      "cash": 9243.22,
-      "deployed_pct": 16.06,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T05:46:18.347744+00:00",
@@ -4251,6 +4244,13 @@
       "cash": 9175.23,
       "deployed_pct": 15.65,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T01:51:38.514250+00:00",
+      "equity": 10830.22,
+      "cash": 9175.23,
+      "deployed_pct": 15.28,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4261,9 +4261,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.155,
-      "current_value": 963.95,
-      "unrealized_pnl": 46.26,
+      "current_price": 0.145,
+      "current_value": 901.76,
+      "unrealized_pnl": -15.93,
       "p_yes": 0.7691,
       "p_blended": 0.2309,
       "edge_net": 0.0709,
@@ -4306,9 +4306,9 @@
       "outcome": "No",
       "quantity": 3427.19,
       "avg_entry_price": 0.2574,
-      "current_price": 0.016,
-      "current_value": 54.84,
-      "unrealized_pnl": -827.29,
+      "current_price": 0.0205,
+      "current_value": 70.26,
+      "unrealized_pnl": -811.87,
       "p_yes": 0.7474,
       "p_blended": 0.2526,
       "edge_net": 0.0,
@@ -4346,6 +4346,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 608,
+      "ts": "2026-12-01T01:51:38.479814+00:00",
+      "market_id": "0x07a89cfef49d833861f73d526425d600660d9bdd5f8760100ba399d59fb378ea",
+      "question": "Will Bitcoin reach $66,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.0800",
+      "p_blended": "0.0903",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0097",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract based on major exchange feeds.",
+        "base_rate": 0.12,
+        "bull_case": "High volatility in crypto allows for rapid 11.4% rallies over a multi-day window if a sudden bullish catalyst emerges.",
+        "bear_case": "Bitcoin is currently trading near $59,265 and requires an 11.4% increase within less than a week, making a touch of $66,000 statistically unlikely given current momentum and realized volatility.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um über 11 Prozent steigen, um die Marke von 66.000 US-Dollar zu erreichen, was angesichts des aktuellen Kurses von rund 59.265 US-Dollar statistisch unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $59,265.10 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~46%).\nDistance from live spot to $66,000.00: +11.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-5.9%, distance = 1.82 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 607,
       "ts": "2026-12-01T01:41:20.717104+00:00",
@@ -4559,7 +4588,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:46.240551+00:00",
+      "last_checked_ts": "2026-12-01T01:50:41.496450+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Kontrakt löst eindeutig basierend auf dem offiziellen Gewinner des PGL Major Singapore 2026 Turniers.",
@@ -4766,7 +4795,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:25:33.340868+00:00",
+      "last_checked_ts": "2026-12-01T01:50:43.768390+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard spot price tracking for whether Bitcoin hits the specified $62,000 threshold during the active date range.",
@@ -4802,7 +4831,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:25:33.340868+00:00",
+      "last_checked_ts": "2026-12-01T01:50:43.768390+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Bitcoin will reach $62,000 between November 30 and December 6 based on standard spot prices.",
@@ -4838,7 +4867,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:47.072224+00:00",
+      "last_checked_ts": "2026-12-01T01:50:42.350768+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch contract resolving based on exchange price feeds during the specified weekly window.",
@@ -4867,7 +4896,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:25:33.340868+00:00",
+      "last_checked_ts": "2026-12-01T01:50:43.768390+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard exchange spot price or index used for determining if Bitcoin reaches $62,000 during the specified weekly period.",
@@ -4903,7 +4932,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:46.240551+00:00",
+      "last_checked_ts": "2026-12-01T01:50:41.496450+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official winner of the PGL Major Singapore 2026.",
@@ -5021,7 +5050,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:46.579258+00:00",
+      "last_checked_ts": "2026-12-01T01:50:41.936955+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Test cricket match outcome resolution.",
@@ -5079,7 +5108,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:46.579258+00:00",
+      "last_checked_ts": "2026-12-01T01:50:41.936955+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether the Test cricket match between New Zealand and India ends in a draw.",
@@ -5127,41 +5156,6 @@
           "Strategy’s MSCI index exit may weigh on bitcoin’s price"
         ],
         "market_data": "BTC/USD live spot (Kraken): $58,120.40 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~47%).\nDistance from live spot to $54,000.00: -7.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-4.1%, distance = 1.78 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 583,
-      "ts": "2026-11-30T20:36:38.055253+00:00",
-      "market_id": "0xb9745818a04a1e54fc79f7806dd0eb8bb3210df887103c15efb8dea83e1c1a6b",
-      "question": "Will the match end in a draw?",
-      "category": "sports",
-      "end_date": "2026-12-03T22:00:00+00:00",
-      "market_price": "0.8550",
-      "p_blind": "0.1000",
-      "p_blended": "0.6713",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1887",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:46.579258+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract resolves based on whether the Test cricket match between New Zealand and India ends in a draw.",
-        "base_rate": 0.08,
-        "bull_case": "Test cricket matches frequently end in draws due to weather interruptions, slow over rates, or defensive batting on the final day.",
-        "bear_case": "Most modern Test matches between top-tier teams produce decisive results due to sporting pitches and aggressive batting tactics.",
-        "summary_de": "Test-Cricket-Matches enden aufgrund moderner, resultatorientierter Spielweisen und oft schnellerer Scoring-Raten selten unentschieden, obwohl Wetter und defensive Spielweisen eine geringe Remis-Wahrscheinlichkeit offenlassen.",
-        "news_used": [
-          "Universitario's Franco Velazco calls 0-0 draw positive, wants CONAR to act on Valoyes gesture - 懂球帝",
-          "World Darts Championship 2026-27: Schedule, draw, prize money, dates, more - ESPN",
-          "Nathan Aspinall v Jimmy van Schie: 2026/27 World Darts Championship draw - Dave.Sport",
-          "Michael van Gerwen v Jose Marques: 2026/27 World Darts Championship draw - Dave.Sport",
-          "World Darts Championship draw results 2026/27: all 64 first-round ties - Dave.Sport",
-          "Gian van Veen v Fred Krueger: 2026/27 World Darts Championship draw - Dave.Sport"
-        ]
       }
     }
   ],
@@ -6169,6 +6163,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1263,
+      "ts": "2026-12-01T01:51:38.541857+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1133,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.4,
+      "errors": []
+    },
+    {
       "id": 1262,
       "ts": "2026-12-01T01:46:28.087147+00:00",
       "dry_run": 0,
@@ -6394,18 +6400,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 38.95,
-      "errors": []
-    },
-    {
-      "id": 1243,
-      "ts": "2026-12-01T00:06:27.724982+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1113,
-      "candidates_found": 10,
-      "llm_calls": 2,
-      "trades_attempted": 1,
-      "trades_executed": 1,
-      "duration_sec": 52.21,
       "errors": []
     }
   ]
