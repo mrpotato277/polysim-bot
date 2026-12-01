@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:31:55.909759+00:00",
+  "generated_at": "2026-12-01T01:41:21.111707+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10909.54,
-    "reconciled_equity_usd": 10909.54,
+    "equity_usd": 10894.12,
+    "reconciled_equity_usd": 10894.12,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9175.23,
-    "positions_value_usd": 1734.31,
-    "deployed_pct": 15.9,
-    "total_pnl_usd": 909.54,
-    "total_pnl_pct": 9.1,
-    "unrealized_pnl_usd": -944.82,
+    "positions_value_usd": 1718.89,
+    "deployed_pct": 15.78,
+    "total_pnl_usd": 894.12,
+    "total_pnl_pct": 8.94,
+    "unrealized_pnl_usd": -960.24,
     "total_trades": 620,
     "win_rate_pct": 63.2,
     "max_drawdown_pct": -18.1,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.1646,
     "brier_market_score": 0.1807,
     "brier_unique_markets": 24,
-    "total_forecasts": 606,
+    "total_forecasts": 607,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "geopolitics": 963.95,
     "politics": 606.72,
-    "sports": 87.39,
+    "sports": 71.97,
     "economics": 76.25
   },
   "equity_curve": [
@@ -487,13 +487,6 @@
       "equity": 11128.85,
       "cash": 11128.85,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T05:31:31.459509+00:00",
-      "equity": 10980.5,
-      "cash": 9243.22,
-      "deployed_pct": 15.82,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T05:36:31.322816+00:00",
@@ -4251,6 +4244,13 @@
       "cash": 9175.23,
       "deployed_pct": 15.9,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T01:41:20.719265+00:00",
+      "equity": 10894.12,
+      "cash": 9175.23,
+      "deployed_pct": 15.78,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4306,9 +4306,9 @@
       "outcome": "No",
       "quantity": 3427.19,
       "avg_entry_price": 0.2574,
-      "current_price": 0.0255,
-      "current_value": 87.39,
-      "unrealized_pnl": -794.74,
+      "current_price": 0.021,
+      "current_value": 71.97,
+      "unrealized_pnl": -810.16,
       "p_yes": 0.7474,
       "p_blended": 0.2526,
       "edge_net": 0.0,
@@ -4346,6 +4346,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 607,
+      "ts": "2026-12-01T01:41:20.717104+00:00",
+      "market_id": "0x91a14b7bc74000a360293e5f24a34f879b09eab069abbf57ea86520f88c7c796",
+      "question": "Will Bitcoin dip to $56,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.3750",
+      "p_blind": "0.3200",
+      "p_blended": "0.3489",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0211",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract based on exchange data.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin has a strong buying wall at $50,000-$56,000 according to Glassnode, but heightened volatility could test the lower bound of the current weekly range.",
+        "bear_case": "Current spot is around $59,373, requiring a moderate drop of nearly 5.7% within the remaining days, while recent 24h lows have held above $57,750.",
+        "summary_de": "Bitcoin handelt derzeit bei etwa 59.370 US-Dollar und ein Rücksetzer auf 56.000 US-Dollar erfordert einen Kursverlust von fast sechs Prozent in den verbleibenden Tagen, was angesichts der aktuellen Spanne möglich, aber unwahrscheinlich ist.",
+        "news_used": [
+          "Glassnode: Bitcoin’s Largest Buying Wall Since July at $50,000–$56,000 - Bitcoin Sistemi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,373.50 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~46%).\nDistance from live spot to $56,000.00: -5.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-5.9%, distance = 0.99 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 606,
       "ts": "2026-12-01T01:16:39.643717+00:00",
@@ -4398,7 +4429,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-01T01:40:42.121462+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch contract based on major exchange feeds.",
@@ -4903,7 +4934,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:15:43.754874+00:00",
+      "last_checked_ts": "2026-12-01T01:40:43.149367+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch binary contract based on exchange data.",
@@ -4932,7 +4963,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:15:44.096268+00:00",
+      "last_checked_ts": "2026-12-01T01:40:43.388282+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier entscheidet sich eindeutig durch den Turniersieger.",
@@ -5020,7 +5051,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:15:43.921423+00:00",
+      "last_checked_ts": "2026-12-01T01:40:43.288140+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the Federal Reserve increases the federal funds rate by 25 basis points at the December 2026 meeting.",
@@ -5083,7 +5114,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:10:53.049156+00:00",
+      "last_checked_ts": "2026-12-01T01:40:42.993216+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price check against the specified resolution source at the exact deadline date.",
@@ -5128,41 +5159,6 @@
           "World Darts Championship 2026-27: Schedule, draw, prize money, dates, more - ESPN",
           "Nathan Aspinall v Jimmy van Schie: 2026/27 World Darts Championship draw - Dave.Sport",
           "Michael van Gerwen v Jose Marques: 2026/27 World Darts Championship draw - Dave.Sport",
-          "World Darts Championship draw results 2026/27: all 64 first-round ties - Dave.Sport",
-          "Gian van Veen v Fred Krueger: 2026/27 World Darts Championship draw - Dave.Sport"
-        ]
-      }
-    },
-    {
-      "id": 582,
-      "ts": "2026-11-30T20:21:26.752195+00:00",
-      "market_id": "0xb9745818a04a1e54fc79f7806dd0eb8bb3210df887103c15efb8dea83e1c1a6b",
-      "question": "Will the match end in a draw?",
-      "category": "sports",
-      "end_date": "2026-12-03T22:00:00+00:00",
-      "market_price": "0.8500",
-      "p_blind": "0.0800",
-      "p_blended": "0.6415",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.2185",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T01:20:46.579258+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract resolves based on whether the Test Match between New Zealand and India ends in a draw.",
-        "base_rate": 0.08,
-        "bull_case": "Test matches can end in draws due to weather interruptions, slow scoring, or resilient batting on Day 5.",
-        "bear_case": "Most modern Test matches feature a decisive result due to aggressive batting styles (e.g., Bazball-influenced play) and sporting pitches.",
-        "summary_de": "Unentschieden im Test-Cricket sind insgesamt selten, da moderne Spielweisen und Vorbereitungen meist einen Sieger hervorbringen.",
-        "news_used": [
-          "PDC World Darts Championship 2027: Draw, schedule, betting odds, results & live Sky Sports TV coverage for the Ally Pally showpiece - Sporti",
-          "Universitario's Franco Velazco calls 0-0 draw positive, wants CONAR to act on Valoyes gesture - 懂球帝",
-          "Michael van Gerwen v Jose Marques: 2026/27 World Darts Championship draw - Dave.Sport",
-          "Nathan Aspinall v Jimmy van Schie: 2026/27 World Darts Championship draw - Dave.Sport",
           "World Darts Championship draw results 2026/27: all 64 first-round ties - Dave.Sport",
           "Gian van Veen v Fred Krueger: 2026/27 World Darts Championship draw - Dave.Sport"
         ]
@@ -6173,6 +6169,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1261,
+      "ts": "2026-12-01T01:41:20.720156+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1242,
+      "candidates_found": 11,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 40.0,
+      "errors": []
+    },
+    {
       "id": 1260,
       "ts": "2026-12-01T01:31:55.425920+00:00",
       "dry_run": 0,
@@ -6398,18 +6406,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 47.25,
-      "errors": []
-    },
-    {
-      "id": 1241,
-      "ts": "2026-11-30T23:56:30.348013+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1113,
-      "candidates_found": 10,
-      "llm_calls": 2,
-      "trades_attempted": 1,
-      "trades_executed": 1,
-      "duration_sec": 54.48,
       "errors": []
     }
   ]
