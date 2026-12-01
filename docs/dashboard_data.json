@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:36:13.956538+00:00",
+  "generated_at": "2026-12-01T13:46:34.313126+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1802,
     "brier_market_score": 0.1316,
     "brier_unique_markets": 37,
-    "total_forecasts": 674,
+    "total_forecasts": 675,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -540,13 +540,6 @@
       "equity": 11536.0,
       "cash": 11536.0,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T14:41:19.595044+00:00",
-      "equity": 11730.15,
-      "cash": 9964.63,
-      "deployed_pct": 13.08,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T14:46:22.947541+00:00",
@@ -4322,6 +4315,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T13:46:33.925261+00:00",
+      "equity": 10817.32,
+      "cash": 9897.06,
+      "deployed_pct": 8.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4372,6 +4372,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 675,
+      "ts": "2026-12-01T13:46:33.922082+00:00",
+      "market_id": "0x91a14b7bc74000a360293e5f24a34f879b09eab069abbf57ea86520f88c7c796",
+      "question": "Will Bitcoin dip to $56,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.1950",
+      "p_blind": "0.2400",
+      "p_blended": "0.2119",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0219",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price-touch market verifying whether Bitcoin hits or dips to $56,000 during the specified weekly window.",
+        "base_rate": 0.22,
+        "bull_case": "Recent macro volatility and heavy buy walls around $50k-$56k indicate significant liquidity pockets below current spot, keeping a dip plausible within fat-tailed crypto dynamics.",
+        "bear_case": "Bitcoin is currently trading safely above $60,650 with the 24-hour low at $57,756, requiring an additional drop of nearly 8% in a short time frame against strong buying interest.",
+        "summary_de": "Bitcoin handelt stabil über 60.000 US-Dollar, weshalb ein Rücksetzer auf 56.000 US-Dollar im Laufe der Woche trotz hoher Krypto-Volatilität unwahrscheinlich, aber im Rahmen normaler Schwankungen möglich bleibt.",
+        "news_used": [
+          "Glassnode: Bitcoin’s Largest Buying Wall Since July at $50,000–$56,000 - Bitcoin Sistemi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $60,650.60 (24h range: $57,756.50 - $61,457.40, 30d realized annualized vol: ~47%).\nDistance from live spot to $56,000.00: -7.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.6d (1-sigma move = +/-5.8%, distance = 1.37 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 674,
       "ts": "2026-12-01T13:36:13.630128+00:00",
@@ -4424,7 +4455,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-01T13:45:43.173422+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price threshold resolution based on recognized crypto exchanges/oracles at the specified deadline.",
@@ -5069,7 +5100,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T13:05:41.566948+00:00",
+      "last_checked_ts": "2026-12-01T13:45:43.384436+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on whether the Federal Reserve increases interest rates by 25 bps after the December 2026 meeting (scheduled for December 8-9, 2026).",
@@ -5188,41 +5219,6 @@
           "Bitcoin Reaches $60,000 in Dec. 1 Market Snapshot With 0.04% Gain - www.tokenpost.com"
         ],
         "market_data": "BTC/USD live spot (Kraken): $60,748.50 (24h range: $57,756.50 - $60,849.90, 30d realized annualized vol: ~47%).\nDistance from live spot to $62,000.00: +2.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.8d (1-sigma move = +/-5.9%, distance = 0.34 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 650,
-      "ts": "2026-12-01T08:41:25.626054+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.4750",
-      "p_blind": "0.6500",
-      "p_blended": "0.5503",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0803",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Prüft, ob bis zum 15. Dezember 2026 offiziell eine neue israelische Regierung gebildet wird.",
-        "base_rate": 0.45,
-        "bull_case": "Aktuelle Medienberichte zeigen rasch voranschreitende Koalitionsgespräche der Opposition und den potenziellen Ausschluss von Netanjahu.",
-        "bear_case": "Koalitionsverhandlungen in Israel sind notorisch volatil; der Zusammenbruch erster Gespräche zeigt, dass Verzögerungen oder Neuwahlen drohen.",
-        "summary_de": "Da die Oppositionsverhandlungen über eine Regierungsbildung vorankommen, steigt die Wahrscheinlichkeit einer neuen israelischen Regierung vor dem Fristdatum.",
-        "news_used": [
-          "Israel coalition talks collapse; Netanyahu to attend protest rally - 联合早报",
-          "Israeli opposition coalition talks advance as Yashar, Together parties near deal - 巴士的報",
-          "Israel, towards the new government coalition: Likud will be in opposition - jiji press",
-          "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-          "A Lone Woman With a Pro-Israel Placard: Germany's Protest Hero or Provocateur? - Haaretz",
-          "Lieberman vows to 'end Netanyahu era' as Eisenkot presses to form government - Haaretz"
-        ]
       }
     }
   ],
@@ -6230,6 +6226,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1365,
+      "ts": "2026-12-01T13:46:33.927456+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1171,
+      "candidates_found": 14,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 52.45,
+      "errors": []
+    },
+    {
       "id": 1364,
       "ts": "2026-12-01T13:36:13.633166+00:00",
       "dry_run": 0,
@@ -6455,18 +6463,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.25,
-      "errors": []
-    },
-    {
-      "id": 1345,
-      "ts": "2026-12-01T11:01:38.079531+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1293,
-      "candidates_found": 13,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 41.67,
       "errors": []
     }
   ]
