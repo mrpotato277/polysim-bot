@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:46:19.904719+00:00",
+  "generated_at": "2026-12-01T14:56:17.674724+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10848.42,
-    "reconciled_equity_usd": 10848.42,
+    "equity_usd": 10850.37,
+    "reconciled_equity_usd": 10850.37,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 951.36,
-    "deployed_pct": 8.77,
-    "total_pnl_usd": 848.42,
-    "total_pnl_pct": 8.48,
-    "unrealized_pnl_usd": -264.97,
+    "positions_value_usd": 953.31,
+    "deployed_pct": 8.79,
+    "total_pnl_usd": 850.37,
+    "total_pnl_pct": 8.5,
+    "unrealized_pnl_usd": -263.02,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -19.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.1767,
     "brier_market_score": 0.1282,
     "brier_unique_markets": 38,
-    "total_forecasts": 688,
+    "total_forecasts": 689,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "geopolitics": 870.67,
     "politics": 4.44,
-    "other": 76.25
+    "other": 78.2
   },
   "equity_curve": [
     {
@@ -546,13 +546,6 @@
       "equity": 11670.51,
       "cash": 11670.51,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T15:36:06.606430+00:00",
-      "equity": 11678.04,
-      "cash": 9902.69,
-      "deployed_pct": 15.2,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T15:41:35.716115+00:00",
@@ -4328,6 +4321,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.77,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T14:56:17.405687+00:00",
+      "equity": 10850.37,
+      "cash": 9897.06,
+      "deployed_pct": 8.79,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4368,9 +4368,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.195,
-      "current_value": 76.25,
-      "unrealized_pnl": -1.95,
+      "current_price": 0.2,
+      "current_value": 78.2,
+      "unrealized_pnl": 0.0,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4378,6 +4378,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 689,
+      "ts": "2026-12-01T14:56:17.403908+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.3600",
+      "p_blind": "0.8800",
+      "p_blended": "0.7005",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.3181",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.1-flash-lite",
+        "resolution_note": "The contract requires the government to be formed by Dec 6, 2026. News indicates agreements are finalized, which typically precedes the formal swearing-in process.",
+        "base_rate": 0.35,
+        "bull_case": "Multiple credible sources report that Gadi Eisenkot has secured coalition agreements with all Change Bloc parties, signaling imminent government formation.",
+        "bear_case": "Formal government formation in Israel requires a Knesset vote of confidence; procedural delays or last-minute political friction could push the timeline past the Dec 6 deadline.",
+        "summary_de": "Da Gadi Eisenkot bereits Koalitionsvereinbarungen mit allen Partnern des 'Change Bloc' unterzeichnet hat, ist die Regierungsbildung vor dem Stichtag am 6. Dezember sehr wahrscheinlich.",
+        "news_used": [
+          "Eisenkot one step closer to forming Israel’s 38th government - The Independent",
+          "Eisenkot inks deal with Bennett: Can he form a government now? - Al Jazeera",
+          "Israel's Eisenkot ready to form government after deal with coalition partners - TRT World",
+          "Israeli opposition leader determined to oust Netanyahu says agreement reached on new coalition government - CBS News",
+          "Gadi Eisenkot secures coalition agreement with Bennett's B'Yachad party - The Jerusalem Post",
+          "Israel's Eisenkot announces coalition agreements with all Change Bloc parties ahead of government formation - Anadolu Ajansı"
+        ]
+      }
+    },
     {
       "id": 688,
       "ts": "2026-12-01T14:41:22.286363+00:00",
@@ -5014,7 +5049,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T14:30:57.048078+00:00",
+      "last_checked_ts": "2026-12-01T14:55:35.930330+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit contract based on exchange data before the deadline.",
@@ -5194,41 +5229,6 @@
           "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power - South China Morning Post",
           "How Naftali Bennett is stalling coalition talks and playing into Netanyahu's hands - The Jerusalem Post",
           "Israel’s Eisenkot speaks with Trump as coalition talks gain steam - The Straits Times"
-        ]
-      }
-    },
-    {
-      "id": 664,
-      "ts": "2026-12-01T12:26:16.207946+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6100",
-      "p_blind": "0.7200",
-      "p_blended": "0.6634",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0534",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T14:40:44.517475+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 15, 2026.",
-        "base_rate": 0.65,
-        "bull_case": "Recent news indicates intense coalition negotiations and deadlines closing in for figures like Eisenkot and opposition parties, pushing towards a new government formation.",
-        "bear_case": "Israeli coalition politics are notoriously fractured and unpredictable, meaning last-minute collapses remain a significant threat right up to the deadline.",
-        "summary_de": "Aktuelle Verhandlungen und Berichte über Koalitionsgespräche deuten stark darauf hin, dass bis Mitte Dezember eine neue israelische Regierung gebildet werden könnte.",
-        "news_used": [
-          "Trump and Eisenkot discuss the future of Gaza: What plan is Israel preparing? - Zamin.uz",
-          "Israel coalition talks collapse; Netanyahu to attend protest rally - 联合早报",
-          "Israeli opposition coalition talks advance as Yashar, Together parties near deal - 巴士的報",
-          "Deadline looms for Eisenkot, navigating Israel's fractured politics in prime minister bid - NBC 15 WPMI",
-          "Israel, towards the new government coalition: Likud will be in opposition - jiji press",
-          "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
         ]
       }
     }
@@ -6237,6 +6237,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1376,
+      "ts": "2026-12-01T14:56:17.406539+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 15,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 44.0,
+      "errors": []
+    },
+    {
       "id": 1375,
       "ts": "2026-12-01T14:46:19.652357+00:00",
       "dry_run": 0,
@@ -6462,18 +6474,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 60.26,
-      "errors": []
-    },
-    {
-      "id": 1356,
-      "ts": "2026-12-01T12:41:23.527935+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1229,
-      "candidates_found": 15,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 42.49,
       "errors": []
     }
   ]
