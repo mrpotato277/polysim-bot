@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:06:23.636059+00:00",
+  "generated_at": "2026-12-01T08:11:38.073063+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10855.42,
-    "reconciled_equity_usd": 10855.42,
+    "equity_usd": 10853.5,
+    "reconciled_equity_usd": 10853.5,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9812.5,
-    "positions_value_usd": 1042.92,
-    "deployed_pct": 9.61,
-    "total_pnl_usd": 855.42,
-    "total_pnl_pct": 8.55,
-    "unrealized_pnl_usd": -246.45,
+    "positions_value_usd": 1041.0,
+    "deployed_pct": 9.59,
+    "total_pnl_usd": 853.5,
+    "total_pnl_pct": 8.54,
+    "unrealized_pnl_usd": -248.37,
     "total_trades": 669,
     "win_rate_pct": 61.9,
     "max_drawdown_pct": -19.85,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.1775,
     "brier_market_score": 0.1391,
     "brier_unique_markets": 34,
-    "total_forecasts": 645,
+    "total_forecasts": 646,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "geopolitics": 901.76,
-    "politics": 64.91,
+    "politics": 62.99,
     "economics": 76.25
   },
   "equity_curve": [
@@ -516,13 +516,6 @@
       "equity": 10974.48,
       "cash": 10974.48,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T10:41:16.702492+00:00",
-      "equity": 11560.28,
-      "cash": 9491.89,
-      "deployed_pct": 12.96,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T10:46:13.440613+00:00",
@@ -4292,6 +4285,13 @@
       "cash": 9812.5,
       "deployed_pct": 9.61,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T08:11:37.611044+00:00",
+      "equity": 10853.5,
+      "cash": 9812.5,
+      "deployed_pct": 9.59,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4347,9 +4347,9 @@
       "outcome": "Yes",
       "quantity": 384.41,
       "avg_entry_price": 0.19,
-      "current_price": 0.155,
-      "current_value": 59.58,
-      "unrealized_pnl": -13.46,
+      "current_price": 0.15,
+      "current_value": 57.66,
+      "unrealized_pnl": -15.38,
       "p_yes": 0.2558,
       "p_blended": 0.2558,
       "edge_net": 0.1058,
@@ -4357,6 +4357,42 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 646,
+      "ts": "2026-12-01T08:11:37.607622+00:00",
+      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
+      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.7050",
+      "p_blind": "0.6200",
+      "p_blended": "0.6668",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0432",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract asks if Bitcoin hits $62,000 between Nov 30 and Dec 6, 2026. Standard exchange price checking.",
+        "base_rate": 0.55,
+        "bull_case": "Bitcoin has already reclaimed $60,000 as of Dec 1, and needs less than a 2.5% move upward over the remaining 5+ days to touch $62,000 amid high volatility.",
+        "bear_case": "Bitcoin recently suffered a massive monthly drop in November and is hovering near $60,500; macro pressure or lack of immediate strong catalysts could keep it range-bound below $62k.",
+        "summary_de": "Da Bitcoin bereits wieder bei rund 60.500 USD notiert, ist ein Anstieg um knapp 2,5 % auf 62.000 USD innerhalb der nächsten Tage bei der üblichen Krypto-Volatilität gut möglich.",
+        "news_used": [
+          "Bitcoin Starts December Below $60,000 After Losing Over $350 Billion in November - FinanceFeeds",
+          "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical - CoinDesk",
+          "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade - Bloomberg.com",
+          "Bitcoin briefly surpasses $60,000 mark with a 1.87% daily gain on Dec 1 - Pluang",
+          "Bitcoin edges above $60,000 with a 0.04% gain i... - Pluang",
+          "Bitcoin Reaches $60,000 in Dec. 1 Market Snapshot With 0.04% Gain - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $60,549.10 (24h range: $57,756.50 - $60,849.90, 30d realized annualized vol: ~47%).\nDistance from live spot to $62,000.00: +2.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-5.9%, distance = 0.40 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 645,
       "ts": "2026-12-01T08:06:23.235695+00:00",
@@ -4409,7 +4445,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-01T08:10:42.601065+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed and sworn in by December 15, 2026.",
@@ -4544,7 +4580,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-01T08:10:42.601065+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if a new Israeli government is formed by December 15, 2026. Standard political formation rules apply.",
@@ -4742,7 +4778,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T07:40:40.362048+00:00",
+      "last_checked_ts": "2026-12-01T08:10:42.958326+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch resolution based on major exchange or oracle feeds during the specified weekly window.",
@@ -4877,7 +4913,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T07:40:39.983650+00:00",
+      "last_checked_ts": "2026-12-01T08:10:42.601065+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingung verlangt, dass bis zum 15. Dezember 2026 eine neue israelische Regierung formell gebildet wird, was genaue Kriterien für die Vereidigung erfordert.",
@@ -5129,7 +5165,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T07:25:41.843584+00:00",
+      "last_checked_ts": "2026-12-01T08:10:40.744896+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a formal announcement of resignation or removal by Dec 15, 2026, which is straightforward to verify via SEC filings or official press releases.",
@@ -5140,37 +5176,6 @@
         "news_used": [
           "Yale Removes Mention of Jensen Huang’s Honors as Nvidia Reinstates Him - The Buckley Beacon",
           "Nvidia considers board shakeup amid CEO controversy and US scrutiny - Crypto Briefing"
-        ]
-      }
-    },
-    {
-      "id": 621,
-      "ts": "2026-12-01T05:01:58.827258+00:00",
-      "market_id": "0x6de8e2164b364eb87838b2289db8622fab81b5ce5931bb325e1b3a679314f1a7",
-      "question": "US announces end of Iranian blockade by December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.0550",
-      "p_blind": "0.1000",
-      "p_blended": "0.0729",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T07:40:40.541217+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a formal US announcement regarding the end of an Iranian blockade by December 15, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Escalation could reach a rapid diplomatic breakthrough or de-escalation deal, prompting a formal announcement from Washington.",
-        "bear_case": "Current headlines show Iran vowing new naval steps to counter the US blockade, indicating ongoing military confrontation rather than an imminent end.",
-        "summary_de": "Aktuelle Berichte über neue iranische Militärschritte gegen die Seeblockade machen eine diplomatische Einigung bis Mitte Dezember sehr unwahrscheinlich.",
-        "news_used": [
-          "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
-          "U.S. Central Command Media | Official Photos and Videos - U.S. Central Command (.mil)"
         ]
       }
     }
@@ -6179,6 +6184,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1320,
+      "ts": "2026-12-01T08:11:37.611889+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1255,
+      "candidates_found": 15,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.93,
+      "errors": []
+    },
+    {
       "id": 1319,
       "ts": "2026-12-01T08:06:23.237871+00:00",
       "dry_run": 0,
@@ -6404,18 +6421,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.07,
-      "errors": []
-    },
-    {
-      "id": 1300,
-      "ts": "2026-12-01T05:56:30.700119+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1194,
-      "candidates_found": 15,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.52,
       "errors": []
     }
   ]
