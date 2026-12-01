@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:06:31.331567+00:00",
+  "generated_at": "2026-12-01T13:16:39.379312+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1734,
     "brier_market_score": 0.1337,
     "brier_unique_markets": 36,
-    "total_forecasts": 668,
+    "total_forecasts": 670,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -540,13 +540,6 @@
       "equity": 11536.0,
       "cash": 11536.0,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T14:21:23.835091+00:00",
-      "equity": 11787.18,
-      "cash": 10149.42,
-      "deployed_pct": 11.87,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T14:26:33.486614+00:00",
@@ -4322,6 +4315,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T13:16:38.952026+00:00",
+      "equity": 10817.32,
+      "cash": 9897.06,
+      "deployed_pct": 8.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4372,6 +4372,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 670,
+      "ts": "2026-12-01T13:16:38.950406+00:00",
+      "market_id": "0xc2b38821074c3e070aea021d96ee388698b07c9c0f5aa5b71fb5e967f3cb85fd",
+      "question": "Will Bitcoin reach $64,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.4050",
+      "p_blind": "0.3800",
+      "p_blended": "0.3980",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0120",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract based on exchange data before the deadline.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin is currently at $60,931 and needs a 5% move upward over the next 5 days, which is well within normal weekly volatility ranges and supported by bullish technical signals.",
+        "bear_case": "Macro headwinds and recent rejection near $61,500 suggest resistance is strong, making a rapid push to $64,000 before December 6 less likely without a major fresh catalyst.",
+        "summary_de": "Bitcoin liegt derzeit rund 5 Prozent unter der Marke von 64.000 US-Dollar, was innerhalb der üblichen Volatilität in den kommenden Tagen erreichbar ist, jedoch einen spürbaren Preisanstieg erfordert.",
+        "news_used": [
+          "Bitcoin Just Flashed a Rare Signal That Could Trigger a 40% Rally - TradingView"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $60,931.80 (24h range: $57,756.50 - $61,457.40, 30d realized annualized vol: ~47%).\nDistance from live spot to $64,000.00: +5.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-5.9%, distance = 0.84 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 669,
+      "ts": "2026-12-01T13:16:36.939673+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.3100",
+      "p_blind": "0.7500",
+      "p_blended": "0.5207",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1985",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if the next Israeli government is officially formed by December 6, 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Gadi Eisenkot, Naftali Bennett, and Yair Lapid have just reached a coalition deal, representing a major step toward forming a new government within the deadline.",
+        "bear_case": "Coalition agreements can face last-minute hurdles, defections, or procedural delays before the government is formally sworn in.",
+        "summary_de": "Nach aktuellen Berichten haben führende Oppositionskräfte wie Eisenkot und Bennett eine Koalitionsvereinbarung getroffen, was die Wahrscheinlichkeit einer Regierungsbildung bis zum Fristende deutlich erhöht.",
+        "news_used": [
+          "What could happen next to form an Israeli government? Adam Parsons explains - Sky News",
+          "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid - Al Jazeera",
+          "Eisenkot announces Israeli coalition deal in major step towards forming new government - The Independent",
+          "Eisenkot, Bennett parties sign agreement in major step toward forming gov't - Haaretz",
+          "Israeli opposition leader Bennett ‘visited UAE’ amid government talks - Al Jazeera",
+          "Israel’s Eisenkot speaks with Trump amid push to form government - Al Jazeera"
+        ]
+      }
+    },
     {
       "id": 668,
       "ts": "2026-12-01T13:02:07.390285+00:00",
@@ -4424,7 +4490,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official formation of a new Israeli government by December 15, 2026, which depends on coalition agreements and swearing-in.",
@@ -4523,7 +4589,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 15, 2026.",
@@ -4724,7 +4790,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 15, 2026.",
@@ -4759,7 +4825,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 15, 2026. Resolution depends on official formation and swearing-in.",
@@ -4897,7 +4963,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Definition prüft, ob bis zum 15. Dezember 2026 offiziell eine neue israelische Regierung gebildet wurde.",
@@ -4932,7 +4998,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if a new Israeli government is formed by December 15, 2026.",
@@ -5003,7 +5069,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Prüft, ob bis zum 15. Dezember 2026 offiziell eine neue israelische Regierung gebildet wird.",
@@ -5104,7 +5170,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
+      "last_checked_ts": "2026-12-01T13:15:44.821638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if a new Israeli government is formed by December 15, 2026. Resolution depends on official formation and swearing-in.",
@@ -5156,76 +5222,6 @@
           "Bitcoin Reaches $60,000 in Dec. 1 Market Snapshot With 0.04% Gain - www.tokenpost.com"
         ],
         "market_data": "BTC/USD live spot (Kraken): $60,549.10 (24h range: $57,756.50 - $60,849.90, 30d realized annualized vol: ~47%).\nDistance from live spot to $62,000.00: +2.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-5.9%, distance = 0.40 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 645,
-      "ts": "2026-12-01T08:06:23.235695+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.4500",
-      "p_blended": "0.2558",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1058",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T13:01:08.203894+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on whether a new Israeli government is officially formed by December 6, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Intense coalition talks involving Gadi Eisenkot and Donald Trump's involvement indicate active momentum towards forming a new government before the deadline.",
-        "bear_case": "Deep political rifts, crises of trust (e.g., regarding Naftali Bennett), and stalling tactics by Netanyahu create significant obstacles to forming a government within the tight timeframe.",
-        "summary_de": "Intensive Koalitionsgespräche und internationale Kontakte erhöhen die Dynamik, jedoch erschweren tiefgreifende politische Krisen und Misstrauen eine schnelle Regierungsbildung.",
-        "news_used": [
-          "Israel’s Eisenkot speaks with Trump amid push to form government - Al Jazeera",
-          "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power - South China Morning Post",
-          "Israel’s Eisenkot speaks with Trump as coalition talks gain steam - KELO-AM",
-          "How Naftali Bennett is stalling coalition talks and playing into Netanyahu's hands - The Jerusalem Post",
-          "Netanyahu Calls Rally As Talks To Form Israel Unity Government Collapse - Deccan Chronicle",
-          "‘Bennett is not with us’: crisis of trust threatens Eisenkot’s bid to form Israel’s next government - Ynetnews"
-        ]
-      }
-    },
-    {
-      "id": 644,
-      "ts": "2026-12-01T08:06:21.790774+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.4650",
-      "p_blind": "0.6500",
-      "p_blended": "0.5445",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0845",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T12:50:44.567224+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if a new Israeli government is officially formed and sworn in by December 15, 2026.",
-        "base_rate": 0.6,
-        "bull_case": "Opposition parties and alternative coalition builders (such as Eisenkot, Lieberman, and various factions) are actively advancing talks and nearing deals following Netanyahu's coalition collapse.",
-        "bear_case": "Israeli coalition negotiations are notoriously volatile and prone to last-minute collapses, meaning talks advancing now may still fail to result in a fully formed government by the mid-December deadline.",
-        "summary_de": "Die Verhandlungen über eine neue israelische Regierung und Oppositionsbündnisse machen Fortschritte, angesichts anhaltender politischer Turbulenzen bleibt jedoch ein Restrisiko für eine Fristüberschreitung.",
-        "news_used": [
-          "Israel coalition talks collapse; Netanyahu to attend protest rally - 联合早报",
-          "Israeli opposition coalition talks advance as Yashar, Together parties near deal - 巴士的報",
-          "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-          "Eisenkot Weighs Ra'am-Backed Backup Coalition Plan - JFeed",
-          "Series of Israeli Strikes in Gaza Fueled U.S. Pressure to Bring in Int'l Force, Security Sources Say - Haaretz",
-          "Lieberman vows to 'end Netanyahu era' as Eisenkot presses to form government - Haaretz"
-        ]
       }
     }
   ],
@@ -6233,6 +6229,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1361,
+      "ts": "2026-12-01T13:16:38.952802+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1137,
+      "candidates_found": 15,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.42,
+      "errors": []
+    },
+    {
       "id": 1360,
       "ts": "2026-12-01T13:06:30.979572+00:00",
       "dry_run": 0,
@@ -6458,18 +6466,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 43.26,
-      "errors": []
-    },
-    {
-      "id": 1341,
-      "ts": "2026-12-01T10:31:28.466192+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1174,
-      "candidates_found": 15,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 39.08,
       "errors": []
     }
   ]
