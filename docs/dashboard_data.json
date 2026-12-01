@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:51:16.417451+00:00",
+  "generated_at": "2026-12-01T04:56:29.716181+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1703,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 26,
-    "total_forecasts": 618,
+    "total_forecasts": 620,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -505,13 +505,6 @@
       "equity": 10977.61,
       "cash": 10977.61,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-29T08:01:34.352436+00:00",
-      "equity": 10956.19,
-      "cash": 9243.22,
-      "deployed_pct": 15.63,
-      "source": "bot"
     },
     {
       "ts": "2026-11-29T08:06:56.002208+00:00",
@@ -4269,6 +4262,13 @@
       "cash": 9175.23,
       "deployed_pct": 14.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-01T04:56:29.090363+00:00",
+      "equity": 10732.64,
+      "cash": 9175.23,
+      "deployed_pct": 14.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4297,10 +4297,10 @@
       "current_price": 0.39,
       "current_value": 507.21,
       "unrealized_pnl": -0.42,
-      "p_yes": 0.5295,
-      "p_blended": 0.4705,
-      "edge_net": 0.0905,
-      "rationale": "Aktuelle Berichte deuten auf politische Sondierungen zur Regierungsbildung hin, jedoch bleibt die israelische Koalitionsbildung traditionell schwierig und langwierig."
+      "p_yes": 0.5383,
+      "p_blended": 0.4617,
+      "edge_net": 0.0717,
+      "rationale": "Aktuelle Regierungsgespräche und Koalitionsplanungen erhöhen die Wahrscheinlichkeit einer Regierungsbildung, jedoch bleibt die israelische Politik traditionell komplex und zeitlich unvorhersehbar."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4357,13 +4357,83 @@
       "current_price": 0.165,
       "current_value": 63.43,
       "unrealized_pnl": -9.61,
-      "p_yes": 0.3454,
-      "p_blended": 0.3454,
-      "edge_net": 0.1639,
-      "rationale": "Aktuelle Berichte deuten auf intensive Bemühungen zur Regierungsbildung hin, allerdings bleibt die israelische Koalitionspolitik bis zur Frist hochgradig unvorhersehbar."
+      "p_yes": 0.2704,
+      "p_blended": 0.2704,
+      "edge_net": 0.1104,
+      "rationale": "Trotz intensiver Regierungsbildungsgespräche unter der Führung der Opposition droht der enge Zeitplan bis zum 6. Dezember an internen Konflikten und Verzögerungstaktiken zu scheitern."
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 620,
+      "ts": "2026-12-01T04:56:29.085293+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.4500",
+      "p_blended": "0.2704",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1104",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if a new Israeli government is officially formed by December 6, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Active coalition talks led by Gadi Eisenkot and opposition leaders are reaching a critical phase this week with strong pressure to replace Netanyahu.",
+        "bear_case": "Deep trust crises among opposition figures (e.g., regarding Bennett) and Netanyahu's blocking tactics could stall agreement before the tight December 6 deadline.",
+        "summary_de": "Trotz intensiver Regierungsbildungsgespräche unter der Führung der Opposition droht der enge Zeitplan bis zum 6. Dezember an internen Konflikten und Verzögerungstaktiken zu scheitern.",
+        "news_used": [
+          "‘Bennett is not with us’: crisis of trust threatens Eisenkot’s bid to form Israel’s next government - Ynetnews",
+          "Key players in Eisenkot's push to form new Israeli government this week - The National",
+          "Netanyahu revives 2021 playbook to block Eisenkot from forming Israel’s next government - Ynetnews",
+          "Israeli opposition leader breaks off talks, spelling likely end of Netanyahu’s reign as PM - News24",
+          "Trump warns Israel not to attack Iran until new government formed, report says - MS NOW",
+          "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
+        ]
+      }
+    },
+    {
+      "id": 619,
+      "ts": "2026-12-01T04:56:27.739632+00:00",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.6100",
+      "p_blind": "0.4000",
+      "p_blended": "0.5383",
+      "confidence": "0.6000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0717",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires the formation of a new Israeli government by December 15, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Recent political maneuvers, such as Eisenkot considering a Ra'am-backed backup coalition plan, indicate active negotiations to replace the current government.",
+        "bear_case": "Israeli coalition politics are notoriously unstable and protracted; forming a government within a tight two-week window remains difficult despite ongoing talks.",
+        "summary_de": "Aktuelle Regierungsgespräche und Koalitionsplanungen erhöhen die Wahrscheinlichkeit einer Regierungsbildung, jedoch bleibt die israelische Politik traditionell komplex und zeitlich unvorhersehbar.",
+        "news_used": [
+          "Is Israel's Eisenkot close to forming a government? - https://dailyasianage.com/",
+          "Father was asleep in playhouse when toddler drowned in pool on Thanksgiving, police say - NBC 15 WPMI",
+          "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+          "Eisenkot Weighs Ra'am-Backed Backup Coalition Plan - JFeed",
+          "Kyle, Leah and Marco never showed up: How El Niño quieted the Atlantic - NBC 15 WPMI",
+          "Prosecutors Close Rape and Sexual Assault Case Against Far-Right Israeli Rabbi - Haaretz"
+        ]
+      }
+    },
     {
       "id": 618,
       "ts": "2026-12-01T04:41:21.820657+00:00",
@@ -4445,7 +4515,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T04:30:53.399573+00:00",
+      "last_checked_ts": "2026-12-01T04:55:35.960632+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-reaching contract based on exchange spot feeds during the specified weekly window.",
@@ -4817,7 +4887,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-01T04:20:48.271284+00:00",
+      "last_checked_ts": "2026-12-01T04:55:34.621524+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch contract based on major exchange feeds.",
@@ -5135,78 +5205,6 @@
           "Espanyol vs Getafe Tips & Live Stream – Getafe's Road Woes to Continue in La Liga - FreeTips",
           "Real Club Deportivo de A Coruña vs FC Barcelona - Where to Watch, Stream Info, TV Channel, and Live Updates (November 29, 2026) - Fubo"
         ]
-      }
-    },
-    {
-      "id": 595,
-      "ts": "2026-11-30T23:16:14.043778+00:00",
-      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
-      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.5250",
-      "p_blind": "0.4800",
-      "p_blended": "0.5088",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0212",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T04:40:43.165628+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard spot price tracking for whether Bitcoin hits the specified $62,000 threshold during the active date range.",
-        "base_rate": 0.52,
-        "bull_case": "Bitcoin is hovering near $59,600 and has tested over $60,500 recently, needing only a modest ~4% upward push to touch $62,000 amid typical crypto volatility over the 6-day window.",
-        "bear_case": "Significant resistance near $60,000 and a $403M put wall at $58,000 expiring around December 4 may cap upside pressure and keep prices range-bound below $62,000.",
-        "summary_de": "Bitcoin handelt nahe der Marke von 59.600 USD und benötigt einen moderaten Anstieg von rund 4 %, um 62.000 USD zu erreichen, stößt jedoch kurzfristig auf starken Widerstand.",
-        "news_used": [
-          "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - 24/7 Wall St.",
-          "FBTC ETF Price Forecast — FBTC ($51.33) $53.90 Upside Target on Low Outflows Versus IBIT's $4.83B Exit - TradingNEWS",
-          "IBIT ETF Price Forecast — IBIT ($33.28) $35.10 Upside Target on Bitcoin ETF Outflow Exhaustion - TradingNEWS",
-          "BTC Price: $403M Put Wall at $58K Ahead of Dec 4 Expiry - FinanceFeeds",
-          "Crypto Market November Review and Outlook: Bitcoin Defends $60,000 Mark as Market Eyes December Fed Rate Decision - TradingKey",
-          "Bitcoin Price Today: BTC Maintains Key Levels Near $60,000 Ahead of December - The Crypto Times"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,600.10 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +4.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-6.0%, distance = 0.65 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 594,
-      "ts": "2026-11-30T23:11:18.633830+00:00",
-      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
-      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.5050",
-      "p_blind": "0.5200",
-      "p_blended": "0.5107",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0107",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-01T04:40:43.165628+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if Bitcoin will reach $62,000 between November 30 and December 6 based on standard spot prices.",
-        "base_rate": 0.5,
-        "bull_case": "Bitcoin is currently trading near $59,500 and has touched $60,567 recently, requiring only a ~4.2% upside move to hit $62,000 within the 6-day window, with technical traders eyeing $61,000-$62,000 resistance levels.",
-        "bear_case": "A $403M put wall at $58,000 ahead of upcoming options expiry introduces downward pressure, and the asset remains capped below $61,000 in recent sessions.",
-        "summary_de": "Bitcoin handelt nahe der Marke von 59.500 US-Dollar und benötigt einen Anstieg von rund 4,2 Prozent, um innerhalb der verbleibenden Tage die 62.000-Dollar-Schwelle zu erreichen.",
-        "news_used": [
-          "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - 24/7 Wall St.",
-          "FBTC ETF Price Forecast — FBTC ($51.33) $53.90 Upside Target on Low Outflows Versus IBIT's $4.83B Exit - TradingNEWS",
-          "BTC Price: $403M Put Wall at $58K Ahead of Dec 4 Expiry - FinanceFeeds",
-          "Crypto Market November Review and Outlook: Bitcoin Defends $60,000 Mark as Market Eyes December Fed Rate Decision - TradingKey",
-          "Bitcoin Price Today: BTC Maintains Key Levels Near $60,000 Ahead of December - The Crypto Times",
-          "Bitcoin News | Bitcoin Holds Near $59,000 as Traders Eye $61,000–$62,000 Breakout Level - Binance"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,495.80 (24h range: $57,756.50 - $60,567.20, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +4.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-6.0%, distance = 0.68 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6214,6 +6212,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1288,
+      "ts": "2026-12-01T04:56:29.092781+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1141,
+      "candidates_found": 11,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.71,
+      "errors": []
+    },
+    {
       "id": 1287,
       "ts": "2026-12-01T04:51:16.055500+00:00",
       "dry_run": 0,
@@ -6439,18 +6449,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.02,
-      "errors": []
-    },
-    {
-      "id": 1268,
-      "ts": "2026-12-01T02:21:21.498414+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 11,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 40.01,
       "errors": []
     }
   ]
