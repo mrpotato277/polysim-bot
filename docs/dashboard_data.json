@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:46:50.958974+00:00",
+  "generated_at": "2026-12-02T14:02:13.596984+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1593,
     "brier_market_score": 0.1142,
     "brier_unique_markets": 44,
-    "total_forecasts": 904,
+    "total_forecasts": 906,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -690,13 +690,6 @@
       "equity": 10312.5,
       "cash": 10312.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T15:21:36.188108+00:00",
-      "equity": 11342.23,
-      "cash": 7603.32,
-      "deployed_pct": 23.83,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T15:26:49.436248+00:00",
@@ -4466,6 +4459,19 @@
       "cash": 9897.06,
       "deployed_pct": 8.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T14:00:00+00:00",
+      "equity": 10828.7,
+      "cash": 10828.7,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-02T14:02:12.707685+00:00",
+      "equity": 10828.7,
+      "cash": 9897.06,
+      "deployed_pct": 8.6,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4516,6 +4522,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 906,
+      "ts": "2026-12-02T14:02:12.689735+00:00",
+      "market_id": "0x91a14b7bc74000a360293e5f24a34f879b09eab069abbf57ea86520f88c7c796",
+      "question": "Will Bitcoin dip to $56,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.2250",
+      "p_blind": "0.2200",
+      "p_blended": "0.2236",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0064",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear rules based on Binance 1-minute BTC/USDT low price candles during the specified UTC date range.",
+        "base_rate": 0.25,
+        "bull_case": "Significant downside volatility and a strong buying wall noted in the $50k-$56k range mean a sharp wick could trigger the $56k low during a correction.",
+        "bear_case": "Current spot price is near $59,786, requiring a further ~6.3% drop within the remaining timeframe, while volatility measures suggest a low probability of hitting that precise level.",
+        "summary_de": "Der Bitcoin-Kurs notiert aktuell bei rund 59.780 USD, sodass ein Rücksetzer auf 56.000 USD innerhalb der verbleibenden Frist eine deutliche Korrektur von über 6 Prozent erfordern würde.",
+        "news_used": [
+          "Glassnode: Bitcoin’s Largest Buying Wall Since July at $50,000–$56,000 - Bitcoin Sistemi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,786.90 (24h range: $59,452.70 - $61,249.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $56,000.00: -6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-5.2%, distance = 1.27 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 905,
+      "ts": "2026-12-02T14:02:06.750448+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1500",
+      "p_blind": "0.2200",
+      "p_blended": "0.1784",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0284",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier wird auf HLTV getrackt und hat eindeutige Regeln für den Gewinner.",
+        "base_rate": 0.15,
+        "bull_case": "FURIA ist laut aktuellen Berichten das weltweit Nummer-1-Team und ist in Stage 3 des PGL Major Singapore 2026 gestartet.",
+        "bear_case": "Counter-Strike Majors sind extrem umkämpft, und selbst das top-gerankte Team steht starker Konkurrenz von Organisationen wie Vitality, G2 und NAVI gegenüber.",
+        "summary_de": "FURIA geht als starkes Weltranglistenerstes in die entscheidende Phase des PGL Major Singapore 2026, doch die Konkurrenz in der Playoffs- und Stage-3-Phase bleibt enorm.",
+        "news_used": [
+          "NAVI vs Legacy 2-0: b1t Leads Win at PGL Major Singapore Stage 3 - EGamersWorld",
+          "FalleN reverses retirement plan and will keep leading world No. 1 FURIA in 2027 - Esports.net",
+          "FURIA vs. Ninjas in Pyjamas at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "PGL Major Singapore 2026 Stage 3 Pick'em: Predictions & Opinions - EGamersWorld",
+          "PGL Major Singapore 2026: Stage 3 Teams, Match Schedule and Format Overview - EGamersWorld",
+          "Singapore Major Stage 3 day one: FURIA vs NIP and Vitality vs G2 lead eight Bo3s - Pley.gg"
+        ]
+      }
+    },
     {
       "id": 904,
       "ts": "2026-12-02T13:46:50.435463+00:00",
@@ -4568,7 +4640,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:01:06.436450+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves cleanly based on the official tournament winner as reported by HLTV for the PGL Major Singapore 2026.",
@@ -4673,7 +4745,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:01:07.434988+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolutionskriterium bezieht sich klar auf den offiziellen HLTV-Sieger des PGL Major Singapore 2026.",
@@ -4811,7 +4883,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:20:42.396348+00:00",
+      "last_checked_ts": "2026-12-02T14:01:07.620929+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auswertung basiert auf der genauen Anzahl der Tweets von Elon Musk im angegebenen Zeitraum.",
@@ -4870,7 +4942,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:20:42.173547+00:00",
+      "last_checked_ts": "2026-12-02T14:01:07.434988+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official winner of the PGL Major Singapore 2026 tournament, with clear tournament rules.",
@@ -5005,7 +5077,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:20:41.578017+00:00",
+      "last_checked_ts": "2026-12-02T14:01:06.869698+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit contract, resolved via standard exchange oracle.",
@@ -5105,7 +5177,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:25:43.871788+00:00",
+      "last_checked_ts": "2026-12-02T14:01:08.873729+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auswertung basiert auf der genauen Zählung der Tweets von Elon Musk im angegebenen Zeitraum.",
@@ -5289,74 +5361,6 @@
           "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in ",
           "Norway warns Gaza ceasefire remains “extremely fragile” | Europe News - Yeni Safak English"
         ]
-      }
-    },
-    {
-      "id": 881,
-      "ts": "2026-12-02T12:06:36.173389+00:00",
-      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
-      "question": "Israel x Iran ceasefire continues through December 15?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8650",
-      "p_blind": "0.6000",
-      "p_blended": "0.8170",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0530",
-      "strategy_type": "news_lag",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:25:45.531379+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verifying if active hostilities resume between Israel and Iran specifically, distinct from Lebanon or Gaza contexts.",
-        "base_rate": 0.65,
-        "bull_case": "Direct military engagements between Israel and Iran have remained subdued since previous de-escalation arrangements, with neither side currently signaling an immediate return to direct strikes.",
-        "bear_case": "The regional environment remains extremely volatile with ongoing strikes in neighboring theaters, raising the risk of sudden escalation or miscalculation that could break the ceasefire.",
-        "summary_de": "Obwohl die regionalen Spannungen hoch bleiben, gibt es derzeit keine akuten Anzeichen für einen unmittelbaren Bruch des Waffenstillstands zwischen Israel und Iran vor dem Fristende.",
-        "news_used": [
-          "Israel’s ‘religious war’ threatens Christian survival in the Holy Land",
-          "Iran vs. the U.S.: Who Is Winning the Battle for Global Sea Trade? - TV7 Israel News",
-          "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers - RG.org",
-          "UN slams Israeli 'war crimes' in Lebanon - HESPRESS English - Morocco News",
-          "Norway warns Gaza ceasefire remains “extremely fragile” | Europe News - Yeni Safak English",
-          "As Israeli strikes continue to kill civilians, Trump’s “Board of Peace” prepares troop deployment in Gaza - World Socialist Web Site"
-        ]
-      }
-    },
-    {
-      "id": 880,
-      "ts": "2026-12-02T11:51:35.957353+00:00",
-      "market_id": "0x68c16ad62eaaf339ee629a0fda84ed2896a0454782faaec17c826baec85b439f",
-      "question": "Will the price of Bitcoin be above $56,000 on December 5?",
-      "category": "crypto",
-      "end_date": "2026-12-05T17:00:00+00:00",
-      "market_price": "0.9250",
-      "p_blind": "0.9200",
-      "p_blended": "0.9229",
-      "confidence": "0.8500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:25:43.540053+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard price check against the specified USD threshold at the December 5 deadline.",
-        "base_rate": 0.9,
-        "bull_case": "Bitcoin is currently trading near $59,971, giving a substantial cushion of roughly 6.6% above the $56,000 threshold with only 3 days left until resolution.",
-        "bear_case": "Crypto markets exhibit extreme volatility and fat tails, meaning a sharp, sudden macro downturn or liquidation cascade could theoretically wipe out a 6.6% buffer in under 72 hours.",
-        "summary_de": "Bitcoin handelt stabil bei rund 59.970 USD und weist somit einen komfortablen Puffer über der Marke von 56.000 USD bei einer Restlaufzeit von nur drei Tagen auf.",
-        "news_used": [
-          "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-          "Here’s what happened in crypto today",
-          "Bitcoin price rebounds to $61K after worst monthly loss since June 2022"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,971.70 (24h range: $59,452.70 - $61,328.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $56,000.00: -6.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.2d (1-sigma move = +/-4.3%, distance = 1.59 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6514,6 +6518,20 @@
   ],
   "recent_runs": [
     {
+      "id": 1643,
+      "ts": "2026-12-02T14:02:12.708482+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 25,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.86,
+      "errors": [
+        "Forecaster error for 0x44f0238fb7aeb53740312139893c5c09d16a4b8f5fd5b6cf1e176b88384011d1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 1642,
       "ts": "2026-12-02T13:46:50.455134+00:00",
       "dry_run": 0,
@@ -6739,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.0,
-      "errors": []
-    },
-    {
-      "id": 1623,
-      "ts": "2026-12-02T12:06:36.190424+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 26,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 63.03,
       "errors": []
     }
   ]
