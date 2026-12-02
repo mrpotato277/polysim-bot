@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:41:27.390927+00:00",
+  "generated_at": "2026-12-02T02:46:45.181187+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1696,
     "brier_market_score": 0.122,
     "brier_unique_markets": 41,
-    "total_forecasts": 792,
+    "total_forecasts": 794,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -618,13 +618,6 @@
       "equity": 10911.36,
       "cash": 10911.36,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T03:46:17.806576+00:00",
-      "equity": 11127.61,
-      "cash": 7612.18,
-      "deployed_pct": 29.82,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T03:51:16.541776+00:00",
@@ -4400,6 +4393,13 @@
       "cash": 9897.06,
       "deployed_pct": 9.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T02:46:44.736261+00:00",
+      "equity": 10888.93,
+      "cash": 9897.06,
+      "deployed_pct": 9.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4450,6 +4450,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 794,
+      "ts": "2026-12-02T02:46:44.696396+00:00",
+      "market_id": "0x07a89cfef49d833861f73d526425d600660d9bdd5f8760100ba399d59fb378ea",
+      "question": "Will Bitcoin reach $66,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.1200",
+      "p_blended": "0.0859",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract, resolved via standard exchange oracle feeds specified by Polymarket.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility, meaning a rapid 10.3% upward spike within a 5-day window is entirely feasible on unexpected macro news or short squeezes.",
+        "bear_case": "Bitcoin is currently trading near $59,810, requiring a substantial 10.3% rally in less than 5 days against recent sluggish momentum, making a touch of $66,000 statistically improbable.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um über zehn Prozent steigen, um die Marke von 66.000 US-Dollar zu erreichen, was angesichts der aktuellen Marktlage unwahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin vs Gold Prediction: Where Will BTC and XAU Be by the End of 2026? - CoinGape"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,810.60 (24h range: $59,481.40 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $66,000.00: +10.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.1d (1-sigma move = +/-5.4%, distance = 1.82 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 793,
+      "ts": "2026-12-02T02:46:42.881051+00:00",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.7850",
+      "p_blind": "0.7800",
+      "p_blended": "0.7830",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0070",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.1-flash-lite",
+        "resolution_note": "The contract resolves based on the formation of a government by Dec 15, 2026; 'formed' typically implies a successful vote of confidence in the Knesset.",
+        "base_rate": 0.35,
+        "bull_case": "Multiple credible reports indicate Gadi Eisenkot is in advanced stages of coalition building with Likud excluded, suggesting a deal is imminent.",
+        "bear_case": "Coalition negotiations in Israel are notoriously volatile and prone to last-minute collapses, even when reports suggest a deal is near.",
+        "summary_de": "Berichte über fortgeschrittene Koalitionsverhandlungen unter Gadi Eisenkot deuten auf eine hohe Wahrscheinlichkeit einer Regierungsbildung vor der Frist hin, obwohl politische Instabilität ein Restrisiko bleibt.",
+        "news_used": [
+          "Israel’s Eisenkot Poised to Form New Government Without Netanyahu - The New York Times",
+          "UN says it believes Israel may have committed crimes against humanity in Lebanon - KSBW",
+          "Israeli settler arson at West Bank churches draws international condemnation - Haaretz",
+          "After key deal, Gadi Eisenkot says he's close to forming new Israeli government - KSAT",
+          "Trump holds first call with Israeli opposition leader Gadi Eisenkot, and other Mideast news - WPLG Local 10",
+          "Israel, towards the new government coalition: Likud will be in opposition - jiji press"
+        ]
+      }
+    },
     {
       "id": 792,
       "ts": "2026-12-02T02:31:39.917107+00:00",
@@ -4502,7 +4568,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a new Israeli government is officially formed and sworn in or declared by the deadline.",
@@ -4728,7 +4794,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.187248+00:00",
+      "last_checked_ts": "2026-12-02T02:45:46.906913+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Bitcoin hits $62,000 between Nov 30 and Dec 6, 2026. Standard exchange price checks apply.",
@@ -4764,7 +4830,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingung ist die formelle Regierungsbildung bis zum 6. Dezember 2026; maßgeblich ist die offizielle Angelobung oder Zustimmung der Knesset laut Standarddefinitionen für Regierungswechsel.",
@@ -4799,7 +4865,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. News indicates an active coalition formation process led by Gadi Eisenkot.",
@@ -4869,7 +4935,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Frage bezieht sich auf die formelle Regierungsbildung bis zum 6. Dezember 2026.",
@@ -4974,7 +5040,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Resolution depends on an official government formation being completed.",
@@ -5009,7 +5075,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Clear binary outcome based on official formation.",
@@ -5044,7 +5110,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Resolution depends on an official government formation/swearing-in or coalition deal finalization by that date.",
@@ -5079,7 +5145,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends on a new Israeli government being officially formed by December 6, 2026.",
@@ -5213,7 +5279,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:25:40.641161+00:00",
+      "last_checked_ts": "2026-12-02T02:45:47.536094+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Event resolves YES if a new Israeli government is officially formed by December 6, 2026.",
@@ -5228,76 +5294,6 @@
           "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran - Pittsburgh Post-Gazette",
           "Israel’s Eisenkot poised to take power, shunting Netanyahu - AFR",
           "Israel's Eisenkot likely to announce government formed within 24 hours - ANI News"
-        ]
-      }
-    },
-    {
-      "id": 769,
-      "ts": "2026-12-01T22:16:34.412215+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.1000",
-      "p_blended": "0.1184",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0216",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:20:40.663695+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Event ist klar definiert als der Turniersieger des PGL Major Singapore 2026 gemäß offiziellen Turnierergebnissen.",
-        "base_rate": 0.12,
-        "bull_case": "FURIA hat sich erfolgreich für die entscheidende Stage 3 des PGL Major Singapore 2026 qualifiziert und gehört zu den starken Top-Teilnehmern mit solider Turnierform.",
-        "bear_case": "Das Teilnehmerfeld beim Major ist extrem eng und stark besetzt, wodurch Konkurrenten wie Spirit, Vitality und G2 statistisch gesehen höhere Titelchancen besitzen als FURIA allein.",
-        "summary_de": "Obwohl FURIA in der entscheidenden Turnierphase des PGL Majors in Singapur steht, ist die Konkurrenz durch andere Top-Teams im Feld statistisch überlegen.",
-        "news_used": [
-          "Singapore Major 2026 Stage 3 Pick'Em: Our Picks and Expert Predictions - EGamersWorld",
-          "PGL Major Singapore 2026: Stage 3 Teams, Match Schedule and Format Overview - EGamersWorld",
-          "Singapore Major Stage 3 day one: FURIA vs NIP and Vitality vs G2 lead eight Bo3s - Pley.gg",
-          "PGL Major Singapore qualifiers prediction: Spirit is overpriced - Spilled",
-          "CS2 Major Pick’em Guide: Our PGL Singapore Stage 3 Picks (2026) - Everything Edinburgh",
-          "CS2 Singapore Major 2026 Pick’em: Stage 3 picks and predictions - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 768,
-      "ts": "2026-12-01T22:16:32.738805+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.2000",
-      "p_blended": "0.1973",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0073",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T02:40:44.884217+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution criteria based on whether a funding lapse or government shutdown occurs by the December 12 deadline.",
-        "base_rate": 0.25,
-        "bull_case": "Congress faces a tight December 11/12 deadline with ongoing partisan fiscal disputes, raising the genuine risk of a brief funding lapse.",
-        "bear_case": "Historically, short-term continuing resolutions or last-minute bipartisan deals are typically passed to avert actual government shutdowns.",
-        "summary_de": "Trotz des engen Budgetschnitttermins im Dezember vermeiden Kongress und Regierung in der Regel durch kurzfristige Verlängerungen einen echten Stillstand.",
-        "news_used": [
-          "Will there be a government shutdown in December 2026? What odds show - Delawareonline.com",
-          "Senator James Lankford Pushes to End Government Shutdowns Ahead of December 12 Fiscal Cliff - Oklahoma Farm Report",
-          "Government Shutdown 2026: Kalshi Government Shutdown Odds Ahead of the Dec. 12 Deadline - Action Network",
-          "Modi government's bills to expand parliament clear first hurdle",
-          "Congress faces Dec. 11 deadline to avoid another government shutdown - WJLA",
-          "Why a Government Shutdown Can Happen: Dec. 11 Deadline - MyFederalRetirement"
         ]
       }
     }
@@ -6456,6 +6452,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1511,
+      "ts": "2026-12-02T02:46:44.737033+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1107,
+      "candidates_found": 18,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.93,
+      "errors": []
+    },
+    {
       "id": 1510,
       "ts": "2026-12-02T02:41:26.948826+00:00",
       "dry_run": 0,
@@ -6681,18 +6689,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 47.98,
-      "errors": []
-    },
-    {
-      "id": 1491,
-      "ts": "2026-12-02T01:06:26.846298+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1120,
-      "candidates_found": 21,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.23,
       "errors": []
     }
   ]
