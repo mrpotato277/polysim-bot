@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:16:39.339660+00:00",
+  "generated_at": "2026-12-02T17:31:38.798309+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10704.32,
-    "reconciled_equity_usd": 10704.32,
+    "equity_usd": 10640.35,
+    "reconciled_equity_usd": 10640.35,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 807.26,
-    "deployed_pct": 7.54,
-    "total_pnl_usd": 704.32,
-    "total_pnl_pct": 7.04,
-    "unrealized_pnl_usd": -409.07,
+    "positions_value_usd": 743.29,
+    "deployed_pct": 6.99,
+    "total_pnl_usd": 640.35,
+    "total_pnl_pct": 6.4,
+    "unrealized_pnl_usd": -473.04,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -19.85,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.1593,
     "brier_market_score": 0.1142,
     "brier_unique_markets": 44,
-    "total_forecasts": 943,
+    "total_forecasts": 946,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 715.19,
-    "politics": 8.0,
+    "geopolitics": 653.0,
+    "politics": 6.22,
     "other": 84.07
   },
   "equity_curve": [
@@ -696,13 +696,6 @@
       "equity": 10539.87,
       "cash": 10539.87,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T16:26:27.496691+00:00",
-      "equity": 11137.69,
-      "cash": 7615.58,
-      "deployed_pct": 30.95,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T16:31:53.515504+00:00",
@@ -4490,6 +4483,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.54,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T17:31:38.517983+00:00",
+      "equity": 10640.35,
+      "cash": 9897.06,
+      "deployed_pct": 6.99,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4500,9 +4500,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.115,
-      "current_value": 715.19,
-      "unrealized_pnl": -202.5,
+      "current_price": 0.105,
+      "current_value": 653.0,
+      "unrealized_pnl": -264.69,
       "p_yes": 0.8316,
       "p_blended": 0.1684,
       "edge_net": 0.0384,
@@ -4515,9 +4515,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0045,
-      "current_value": 8.0,
-      "unrealized_pnl": -212.44,
+      "current_price": 0.0035,
+      "current_value": 6.22,
+      "unrealized_pnl": -214.22,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4540,6 +4540,98 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 946,
+      "ts": "2026-12-02T17:31:38.515330+00:00",
+      "market_id": "0xcd426e350bd6147f5717764d568ae9663839e589737e926178f05b9058c4621a",
+      "question": "Will Ethereum reach $1,800 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3400",
+      "p_blended": "0.2228",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0428",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is strictly determined by Binance 1-minute candle high prices for ETH/USDT between Nov 30 and Dec 6.",
+        "base_rate": 0.35,
+        "bull_case": "High crypto volatility (~65% annualized) means a ~7.9% upward move is well within typical weekly tails, and any sharp macro catalyst or short squeeze could spike the Binance 1-minute high above $1,800.",
+        "bear_case": "ETH is currently trading around $1,668 with a recent 24-hour high below $1,700, and with only a few days left in the window, a ~7.9% rally without fresh bullish catalysts is statistically unlikely.",
+        "summary_de": "Ethereum müsste bis zum 6. Dezember von rund 1.668 USD um knapp 8% steigen, um die 1.800-USD-Marke auf Binance zu berühren. Angesichts der verbleibenden Zeit und der aktuellen Marktvolatilität bleibt dieses Szenario unwahrscheinlich, wenn auch durch Krypto-typische Ausschläge möglich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,667.84 (24h range: $1,648.12 - $1,696.55, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,800.00: +7.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-7.2%, distance = 1.06 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 945,
+      "ts": "2026-12-02T17:31:36.734450+00:00",
+      "market_id": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
+      "question": "US x Iran effective ceasefire continues through December 7, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-07T20:29:00+00:00",
+      "market_price": "0.8150",
+      "p_blind": "0.9000",
+      "p_blended": "0.8429",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0329",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions are specific regarding qualifying military actions (airstrikes, surface-to-surface missile strikes directly impacting Iran), excluding proxies, naval gunfire, cyber, and intercepted munitions.",
+        "base_rate": 0.85,
+        "bull_case": "Current geopolitical tensions are managed without direct US kinetic strikes against Iranian territory, and the very short timeframe (5 days until Dec 7) favors status quo persistence.",
+        "bear_case": "Sudden escalation or regional proxy incidents triggering direct US retaliatory airstrikes or missile strikes on Iranian soil before December 7.",
+        "summary_de": "Angesichts der kurzen Restlaufzeit von nur wenigen Tagen ist ein direkter US-Luft- oder Raketenangriff auf den iranischen Boden ohne akute Vorwarnung oder jüngste Eskalationssignale unwahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 944,
+      "ts": "2026-12-02T17:31:35.369646+00:00",
+      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
+      "question": "Will Vitality Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.2700",
+      "p_blind": "0.2200",
+      "p_blended": "0.2470",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0130",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "HLTV results-based resolution; standard tournament winner market.",
+        "base_rate": 0.25,
+        "bull_case": "Team Vitality remains one of the top elite Counter-Strike rosters globally and retains a strong path through the tournament despite an opening loss in Stage 3.",
+        "bear_case": "Vitality suffered an opening defeat to G2 (2-1) in Stage 3 of the PGL Major Singapore 2026, dropping to the lower bracket and complicating their tournament run.",
+        "summary_de": "Vitality startete mit einer Auftaktniederlage gegen G2 in die Stage 3 des PGL Major Singapore 2026, wodurch ihre Chancen auf den Turniersieg gesunken sind.",
+        "news_used": [
+          "G2 Edges Vitality 2-1 at PGL Singapore Major - Wisevoter",
+          "FURIA and NAVI Meet Tomorrow at PGL Major Singapore 2026 - Skin.Club Community",
+          "PGL Major Singapore 2026 Stage 3 Day 1 Recap: G2 Stun Vitality, FUT Beat MOUZ - EGamersWorld",
+          "Stage 3 gets underway at $1.25M PGL Major Singapore - Field Level Media",
+          "G2 Beat Vitality at PGL Major Singapore 2026 - Skin.Club Community",
+          "PGL Major Singapore 2026 Stage 3 Results Day 1: Vitality Fall To Opening Loss - Hotspawn"
+        ]
+      }
+    },
     {
       "id": 943,
       "ts": "2026-12-02T17:16:39.016966+00:00",
@@ -5285,111 +5377,6 @@
         "bear_case": "A range of 20 tweets (400-419) is quite narrow; minor deviations in his daily posting habits easily push the total above or below this bucket.",
         "summary_de": "Da die Zielspanne von 400 bis 419 Tweets sehr eng ist, liegt die Wahrscheinlichkeit für exakt diesen Ausgang statistisch unter dem Durchschnitt breiterer Intervalle.",
         "news_used": []
-      }
-    },
-    {
-      "id": 921,
-      "ts": "2026-12-02T15:46:52.532115+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.0590",
-      "p_blind": "0.3500",
-      "p_blended": "0.1340",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T17:15:45.442613+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt entscheidet sich eindeutig anhand des HLTV-Ergebnisses für das PGL Major Singapore 2026.",
-        "base_rate": 0.2,
-        "bull_case": "Natus Vincere zeigt starke Leistungen in Stage 3 des PGL Major Singapore 2026 und hat wichtige Spiele gegen Teams wie Legacy und The MongolZ gewonnen.",
-        "bear_case": "Das Turnier befindet sich noch in der entscheidenden Phase (Stage 3) und es gibt mehrere hochkarätige Top-Teams, die ebenfalls um den Titel konkurrieren.",
-        "summary_de": "Natus Vincere zeigt beim PGL Major Singapore 2026 solide Leistungen in Stage 3, allerdings ist das Feld der verbleibenden Top-Konkurrenten stark besetzt.",
-        "news_used": [
-          "Most popular esports tournaments of November 2026: Worlds 2026 leads, mobile esports takes three top-five spots - Esports Charts",
-          "Natus Vincere Defeats Legacy in PGL Major Singapore 2026 - Skin.Club Community",
-          "NAVI vs Legacy 2-0: b1t Leads Win at PGL Major Singapore Stage 3 - EGamersWorld",
-          "NAVI vs The MongolZ elimination decider drives PGL Major Singapore Stage 2 to 671K peak - Esports Charts",
-          "Legacy vs. Natus Vincere at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "PGL Major Singapore 2026 Stage 3 begins! - Natus Vincere"
-        ]
-      }
-    },
-    {
-      "id": 920,
-      "ts": "2026-12-02T15:46:50.725783+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.2800",
-      "p_blended": "0.2236",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0436",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T16:31:00.768408+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresultat hängt vom offiziellen Turniersieger laut HLTV ab, wobei es im Falle eines unklaren Endes klare Bestimmungen gibt.",
-        "base_rate": 0.2,
-        "bull_case": "Team Spirit gehört zu den dominantesten Teams der CS2-Szene und ist stark in die entscheidende Turnierphase (Stage 3) gestartet.",
-        "bear_case": "Die Konkurrenz beim PGL Major Singapore ist extrem eng und stark, und selbst Top-Favoriten müssen sich gegen formstarke Herausforderer behaupten.",
-        "summary_de": "Team Spirit zeigt sich in starker Verfassung beim PGL Major Singapore, ist aber in einem hochkarätigen Teilnehmerfeld kein garantierter Sieger.",
-        "news_used": [
-          "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results - Esports.gg",
-          "Spirit vs. Nemiga at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "Natus Vincere Defeats Legacy in PGL Major Singapore 2026 - Skin.Club Community",
-          "Spirit Defeats Astralis in PGL Major Singapore 2026 - Skin.Club Community",
-          "FUT Esports sweep top-ranked MOUZ to open PGL Major Singapore Stage 3 - Esports News UK",
-          "Spirit recover from 6-11 on Mirage to beat Astralis 2-0 - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 919,
-      "ts": "2026-12-02T15:46:48.412721+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.2200",
-      "p_blended": "0.1632",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0332",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T17:01:03.465116+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a formal lapse in appropriations resulting in a suspension of non-excepted federal operations by December 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress faces a tight December 12 deadline amid partisan gridlock and shrinking Treasury borrowing room, raising the risk of a brief funding lapse.",
-        "bear_case": "Senators are actively closing in on a funding agreement, and congressional leadership typically prefers to pass stopgap measures or full bills to avoid costly shutdowns.",
-        "summary_de": "Obwohl eine drohende Haushaltsfrist am 12. Dezember besteht, deuten aktuelle Berichte über Einigungen im Senat darauf hin, dass ein Shutdown voraussichtlich abgewendet wird.",
-        "news_used": [
-          "Preparing for a Possible Government Shutdown: What to Know - International Legal and Business Services Group",
-          "Senators closing in on government funding agreement - The Hill",
-          "Will there be a government shutdown in December 2026? What odds show - Delawareonline.com",
-          "Senator James Lankford Pushes to End Government Shutdowns Ahead of December 12 Fiscal Cliff - Oklahoma Farm Report",
-          "Government Shutdown 2026: Kalshi Government Shutdown Odds Ahead of the Dec. 12 Deadline - Action Network",
-          "Congress now has 10 days to avoid the fourth shutdown of Trump’s second term, as Treasury’s borrowing room shrinks by about $8 billion a day"
-        ]
       }
     }
   ],
@@ -6547,6 +6534,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1656,
+      "ts": "2026-12-02T17:31:38.518782+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1105,
+      "candidates_found": 23,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 48.17,
+      "errors": []
+    },
+    {
       "id": 1655,
       "ts": "2026-12-02T17:16:39.030131+00:00",
       "dry_run": 0,
@@ -6776,18 +6775,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.95,
-      "errors": []
-    },
-    {
-      "id": 1636,
-      "ts": "2026-12-02T13:11:30.556077+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1124,
-      "candidates_found": 26,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 47.26,
       "errors": []
     }
   ]
