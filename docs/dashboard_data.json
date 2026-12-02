@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:46:24.842784+00:00",
+  "generated_at": "2026-12-02T09:51:26.379433+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1619,
     "brier_market_score": 0.1164,
     "brier_unique_markets": 43,
-    "total_forecasts": 864,
+    "total_forecasts": 865,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -666,13 +666,6 @@
       "equity": 11013.96,
       "cash": 11013.96,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T11:26:19.060380+00:00",
-      "equity": 11017.05,
-      "cash": 7808.89,
-      "deployed_pct": 29.12,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T11:31:49.657465+00:00",
@@ -4442,6 +4435,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.59,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T09:51:26.081977+00:00",
+      "equity": 10826.74,
+      "cash": 9897.06,
+      "deployed_pct": 8.59,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4492,6 +4492,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 865,
+      "ts": "2026-12-02T09:51:26.000729+00:00",
+      "market_id": "0xc480ba7c9e4542a3fcf7a11c96dd275668069dfec6ee6647046bd38d39a939e8",
+      "question": "Will the price of Bitcoin be above $54,000 on December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-06T17:00:00+00:00",
+      "market_price": "0.9555",
+      "p_blind": "0.9300",
+      "p_blended": "0.9464",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price check against the specified resolution source for Bitcoin on December 6.",
+        "base_rate": 0.88,
+        "bull_case": "Bitcoin is currently trading near $59,645, providing a comfortable buffer of roughly 9.5% above the $54,000 threshold with only about 4 days remaining until expiration.",
+        "bear_case": "Cryptocurrency markets exhibit heavy fat tails and high volatility; a sudden severe macro shock or exchange liquidity cascade could trigger a rapid flash crash below $54,000.",
+        "summary_de": "Bitcoin liegt aktuell komfortabel bei rund 59.600 USD und hat somit einen ausreichenden Puffer über der Marke von 54.000 USD bei einer verbleibenden Laufzeit von wenigen Tagen.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Bitcoin price rebounds to $61K after worst monthly loss since June 2022"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,645.30 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -9.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-5.0%, distance = 2.00 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 864,
       "ts": "2026-12-02T09:46:24.544196+00:00",
@@ -5320,34 +5352,6 @@
           "Israeli opposition parties near final agreement on coalition to oust Netanyahu - The Washington Post",
           "After key deal, Eisenkot says he's close to forming new Israeli government - TelegraphHerald.com"
         ]
-      }
-    },
-    {
-      "id": 840,
-      "ts": "2026-12-02T08:16:40.890336+00:00",
-      "market_id": "0xbec594f6c0b59e55bb837ede7072c9ab3187a70bf020ce6db9ff19fad76a9bf4",
-      "question": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-04T17:00:00+00:00",
-      "market_price": "0.1120",
-      "p_blind": "0.0800",
-      "p_blended": "0.1028",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0102",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T09:25:46.072389+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Anzahl der Tweets von Elon Musk im angegebenen Zeitraum lässt sich anhand der offiziellen X-API oder des Profils eindeutig zählen.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk postet regelmäßig hunderte Tweets pro Woche, sodass ein Wert von 300-319 in eine aktive Periode fallen kann.",
-        "bear_case": "Eine Spanne von nur 20 Tweets (300-319) ist extrem präzise und daher statistisch schwer genau zu treffen, da seine Aktivität stark schwankt.",
-        "summary_de": "Die Wahrscheinlichkeit, dass die genaue Anzahl seiner Tweets in eine so schmale Spanne von nur zwanzig Posts fällt, ist historisch und statistisch eher gering.",
-        "news_used": []
       }
     }
   ],
@@ -6505,6 +6509,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1596,
+      "ts": "2026-12-02T09:51:26.083006+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1141,
+      "candidates_found": 27,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 45.2,
+      "errors": []
+    },
+    {
       "id": 1595,
       "ts": "2026-12-02T09:46:24.572701+00:00",
       "dry_run": 0,
@@ -6730,18 +6746,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.33,
-      "errors": []
-    },
-    {
-      "id": 1576,
-      "ts": "2026-12-02T08:11:43.749090+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1159,
-      "candidates_found": 23,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.38,
       "errors": []
     }
   ]
