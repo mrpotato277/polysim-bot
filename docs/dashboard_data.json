@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:11:30.713077+00:00",
+  "generated_at": "2026-12-02T02:16:21.814278+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1696,
     "brier_market_score": 0.122,
     "brier_unique_markets": 41,
-    "total_forecasts": 790,
+    "total_forecasts": 791,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -618,13 +618,6 @@
       "equity": 10911.36,
       "cash": 10911.36,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T03:11:37.735965+00:00",
-      "equity": 11346.49,
-      "cash": 7622.08,
-      "deployed_pct": 29.5,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T03:16:13.464662+00:00",
@@ -4400,6 +4393,13 @@
       "cash": 9897.06,
       "deployed_pct": 9.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T02:16:21.537767+00:00",
+      "equity": 10888.93,
+      "cash": 9897.06,
+      "deployed_pct": 9.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4450,6 +4450,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 791,
+      "ts": "2026-12-02T02:16:21.523844+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.1900",
+      "p_blind": "0.7800",
+      "p_blended": "0.4685",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2669",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if a new Israeli government is officially formed and sworn in or declared by the deadline.",
+        "base_rate": 0.35,
+        "bull_case": "Opposition leader Gadi Eisenkot and coalition partners claim to have the necessary votes to oust Netanyahu and form a new government immediately.",
+        "bear_case": "Negotiations can stall at the final hour, or Netanyahu may deploy tactical delays to prevent the coalition from finalizing the government before December 6.",
+        "summary_de": "Die israelische Opposition unter Gadi Eisenkot steht kurz vor dem Abschluss einer Koalitionsvereinbarung, um Benjamin Netanjahu abzulösen, was eine Regierungsbildung vor Ablauf der Frist sehr wahrscheinlich macht.",
+        "news_used": [
+          "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
+          "Israeli opposition parties near final agreement on coalition to oust Netanyahu - The Washington Post",
+          "Israeli opposition leader Gadi Eisenkot says he has votes to oust Netanyahu, form new government - New York Post",
+          "Israeli opposition leader says bloc ready to form new government - PBS",
+          "Trump calls Eisenkot about forming Israeli government - NewsNation",
+          "Trump says he and Israeli opposition leader Eisenkot are on the 'same wavelength' on Iran - KSL"
+        ]
+      }
+    },
     {
       "id": 790,
       "ts": "2026-12-02T01:51:27.652805+00:00",
@@ -5076,7 +5111,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T01:55:37.103782+00:00",
+      "last_checked_ts": "2026-12-02T02:15:41.537049+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official announcement of a board member's resignation or removal by Dec 15, 2026. Standard corporate governance event.",
@@ -5264,35 +5299,6 @@
           "Israel, towards the new government coalition: Likud will be in opposition - jiji press",
           "Trump says Israel should refrain from Iran strikes until government formed | America News - Yeni Safak English"
         ]
-      }
-    },
-    {
-      "id": 766,
-      "ts": "2026-12-01T22:11:24.646855+00:00",
-      "market_id": "0xd5f0019e17ef936a3ac9ea2ed69dd469f7f66be7c98aec3cbfd40920ee59157e",
-      "question": "Will Bitcoin dip to $52,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.0550",
-      "p_blind": "0.0200",
-      "p_blended": "0.0410",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0190",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T01:50:39.361390+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard price-touch market referencing major crypto price feeds.",
-        "base_rate": 0.05,
-        "bull_case": "Crypto markets exhibit fat tails and rapid flash crashes, meaning a sudden 13.6% drop to $52,000 remains within the realm of possibility over the remaining multi-day period.",
-        "bear_case": "Bitcoin is currently trading near $60,200 with low immediate macro volatility, requiring a steep and sudden decline of over 13% within days to touch $52,000, which sits more than 2.6 standard deviations away.",
-        "summary_de": "Bitcoin handelt stabil bei rund 60.200 US-Dollar, sodass ein plötzlicher Rücksetzer um 13,6 % auf 52.000 US-Dollar innerhalb der restlichen Tage statistisch unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $60,206.50 (24h range: $58,715.20 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,000.00: -13.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-5.6%, distance = 2.63 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6450,6 +6456,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1505,
+      "ts": "2026-12-02T02:16:21.538557+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1224,
+      "candidates_found": 20,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 42.17,
+      "errors": []
+    },
+    {
       "id": 1504,
       "ts": "2026-12-02T02:11:30.297381+00:00",
       "dry_run": 0,
@@ -6675,18 +6693,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 38.54,
-      "errors": []
-    },
-    {
-      "id": 1485,
-      "ts": "2026-12-02T00:36:22.594832+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1121,
-      "candidates_found": 20,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 52.6,
       "errors": []
     }
   ]
