@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:51:31.085610+00:00",
+  "generated_at": "2026-12-02T12:56:28.830919+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1593,
     "brier_market_score": 0.1142,
     "brier_unique_markets": 44,
-    "total_forecasts": 890,
+    "total_forecasts": 891,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -684,13 +684,6 @@
       "equity": 10894.63,
       "cash": 10894.63,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T14:31:53.190225+00:00",
-      "equity": 11476.55,
-      "cash": 8772.5,
-      "deployed_pct": 19.91,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T14:36:21.492665+00:00",
@@ -4460,6 +4453,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T12:56:28.493723+00:00",
+      "equity": 10828.7,
+      "cash": 9897.06,
+      "deployed_pct": 8.6,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4511,6 +4511,35 @@
   ],
   "recent_forecasts": [
     {
+      "id": 891,
+      "ts": "2026-12-02T12:56:28.485024+00:00",
+      "market_id": "0xbd5dfd2ac4051871dd74db42912eaeed74a33976b21358c3f089d33292e9baf0",
+      "question": "Will Bitcoin dip to $54,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.0700",
+      "p_blended": "0.0805",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price-touch contract resolving based on specified exchange feeds during the exact dates Nov 30 - Dec 6.",
+        "base_rate": 0.08,
+        "bull_case": "A rapid macro sell-off or sudden liquidation cascade could push BTC down nearly 10% from current levels (~$59,947) within the remaining days before December 6.",
+        "bear_case": "Bitcoin is currently trading near $60,000, requiring a ~10% drop to reach $54,000 with only a few days left and moderate volatility.",
+        "summary_de": "Da Bitcoin aktuell bei rund 60.000 US-Dollar handelt und der Kurs für einen Gewinn des Ja-Lagers um fast zehn Prozent fallen müsste, ist ein Absinken auf 54.000 US-Dollar in der verbleibenden kurzen Frist eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $59,947.40 (24h range: $59,452.70 - $61,249.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -9.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-5.2%, distance = 2.01 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
       "id": 890,
       "ts": "2026-12-02T12:51:30.769604+00:00",
       "market_id": "0xd5f0019e17ef936a3ac9ea2ed69dd469f7f66be7c98aec3cbfd40920ee59157e",
@@ -4527,7 +4556,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T12:55:43.253744+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price hit contract, resolved via standard exchange oracle.",
@@ -5326,41 +5355,6 @@
           "Bitcoin climbs back above $60,000 after Anthropic's encryption scare fades - Startup Fortune"
         ],
         "market_data": "BTC/USD live spot (Kraken): $59,534.70 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +4.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.8d (1-sigma move = +/-5.2%, distance = 0.77 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 866,
-      "ts": "2026-12-02T10:21:49.020766+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.1800",
-      "p_blind": "0.8500",
-      "p_blended": "0.5353",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.3438",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T12:45:42.709711+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. News indicates opposition leader (Eisenkot) is on the verge of forming it now.",
-        "base_rate": 0.3,
-        "bull_case": "Multiple major news reports confirm opposition leader Gadi Eisenkot is actively courting ultra-Orthodox parties and is on the verge of announcing/forming the new government immediately.",
-        "bear_case": "Last-minute coalition negotiations with ultra-Orthodox parties could collapse or stall past the December 6 deadline.",
-        "summary_de": "Aktuelle Berichte zeigen, dass die Bildung einer neuen israelischen Regierung unter Oppositionsführer Eisenkot unmittelbar bevorsteht und wahrscheinlich vor der Frist abgeschlossen wird.",
-        "news_used": [
-          "Israel's Eisenkot courts ultra-Orthodox parties before new government announcement - The Standard (HK)",
-          "Trump says he and Israel's Eisenkot are on the 'same wavelength' on Iran - Naharnet",
-          "Israeli opposition leader on the verge of forming new government - The Spec",
-          "Israeli opposition leader on the verge of forming new government - AP News",
-          "Israeli opposition leader on the verge of forming new government - Bozeman Daily Chronicle",
-          "Israeli opposition leader on the verge of forming new government - Ottumwa Courier"
-        ]
       }
     }
   ],
@@ -6518,6 +6512,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1633,
+      "ts": "2026-12-02T12:56:28.494126+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 26,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 48.21,
+      "errors": []
+    },
+    {
       "id": 1632,
       "ts": "2026-12-02T12:51:30.775603+00:00",
       "dry_run": 0,
@@ -6743,18 +6749,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.42,
-      "errors": []
-    },
-    {
-      "id": 1613,
-      "ts": "2026-12-02T11:16:49.866135+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1121,
-      "candidates_found": 23,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.74,
       "errors": []
     }
   ]
