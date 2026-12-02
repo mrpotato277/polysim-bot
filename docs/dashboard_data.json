@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:21:42.461854+00:00",
+  "generated_at": "2026-12-02T04:26:14.943535+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1657,
     "brier_market_score": 0.1191,
     "brier_unique_markets": 42,
-    "total_forecasts": 808,
+    "total_forecasts": 809,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -630,13 +630,6 @@
       "equity": 10911.45,
       "cash": 10911.45,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T05:26:27.416485+00:00",
-      "equity": 10887.6,
-      "cash": 7808.89,
-      "deployed_pct": 28.28,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T05:31:39.383480+00:00",
@@ -4412,6 +4405,13 @@
       "cash": 9897.06,
       "deployed_pct": 9.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T04:26:14.545573+00:00",
+      "equity": 10888.93,
+      "cash": 9897.06,
+      "deployed_pct": 9.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4462,6 +4462,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 809,
+      "ts": "2026-12-02T04:26:14.530673+00:00",
+      "market_id": "0xd5f0019e17ef936a3ac9ea2ed69dd469f7f66be7c98aec3cbfd40920ee59157e",
+      "question": "Will Bitcoin dip to $52,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0500",
+      "p_blind": "0.0200",
+      "p_blended": "0.0383",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0117",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends on Bitcoin hitting or dipping to $52,000 on major exchanges during the specified window.",
+        "base_rate": 0.03,
+        "bull_case": "Crypto markets exhibit fat tails and sudden flash crashes, meaning a rapid 13.4% correction from $60,000 is structurally possible within a short timeframe.",
+        "bear_case": "Bitcoin is currently trading near $60,014 with moderate volatility (~46% annualized), requiring a 2.66-sigma move downwards in just a few days, making a touch of $52,000 unlikely under standard distributions.",
+        "summary_de": "Bitcoin handelt stabil bei rund 60.000 USD, weshalb ein plötzlicher Rücksetzer auf 52.000 USD innerhalb der verbleibenden Frist statistisch unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $60,014.90 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,000.00: -13.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.0d (1-sigma move = +/-5.4%, distance = 2.66 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 808,
       "ts": "2026-12-02T04:11:25.518402+00:00",
@@ -4514,7 +4543,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T04:25:34.942766+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolutionskriterium ist eindeutig an den offiziellen Gewinner des PGL Major Singapore 2026 gebunden.",
@@ -5269,42 +5298,6 @@
         "summary_de": "Bitcoin liegt derzeit deutlich über der Marke von 54.000 US-Dollar, weshalb ein plötzlicher Rücksetzer in diesem kurzen Zeitraum angesichts der aktuellen Volatilität eher unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $59,692.50 (24h range: $59,200.10 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -9.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.2d (1-sigma move = +/-5.5%, distance = 1.84 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 784,
-      "ts": "2026-12-02T00:01:43.351331+00:00",
-      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
-      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.4850",
-      "p_blind": "0.5200",
-      "p_blended": "0.5013",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0213",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T04:10:38.612800+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Contract asks if Bitcoin hits $62,000 between Nov 30 and Dec 6, 2026. Standard exchange price checks apply.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin recently traded above $61,400 within the last 24 hours, remaining within striking distance of $62,000 with high volatility.",
-        "bear_case": "Current spot price has pulled back below $60,000, and downward momentum or macroeconomic headwinds could prevent a retest of $62,000 before the Dec 6 deadline.",
-        "summary_de": "Bitcoin liegt derzeit knapp unter 60.000 US-Dollar, war aber in den letzten Tagen bereits nahe an der Marke von 62.000 US-Dollar, weshalb ein erneuter Test bei anhaltender Volatilität durchaus möglich ist.",
-        "news_used": [
-          "Bitcoin fell below $60,000 on Binance, reaching $59,898 at 5:39 p.m. ET on Dec. 1. - Pluang",
-          "Bitcoin climbs back above $60,000 after Anthropic's encryption scare fades - Startup Fortune",
-          "Bitcoin ETF options saw put volume reach about ... - Pluang",
-          "Bitcoin remains in the $62,000-$66,000 zone as realized losses reach levels last seen near past cycle lows. - Pluang",
-          "Bitcoin reclaims $60,000 after $6.2B in ETF outflows - Crypto News",
-          "Bitcoin Price Prediction December 2026: BTC Fell in Four of the Last Five Decembers, So What Now? - Cryptonews.net"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,693.20 (24h range: $59,200.10 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +3.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.2d (1-sigma move = +/-5.5%, distance = 0.69 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6462,6 +6455,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1531,
+      "ts": "2026-12-02T04:26:14.546295+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1139,
+      "candidates_found": 21,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 42.34,
+      "errors": []
+    },
+    {
       "id": 1530,
       "ts": "2026-12-02T04:21:41.765106+00:00",
       "dry_run": 0,
@@ -6687,18 +6692,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 44.67,
-      "errors": []
-    },
-    {
-      "id": 1511,
-      "ts": "2026-12-02T02:46:44.737033+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1107,
-      "candidates_found": 18,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 60.93,
       "errors": []
     }
   ]
