@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:46:29.918746+00:00",
+  "generated_at": "2026-12-02T12:51:31.085610+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1593,
     "brier_market_score": 0.1142,
     "brier_unique_markets": 44,
-    "total_forecasts": 887,
+    "total_forecasts": 890,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -684,13 +684,6 @@
       "equity": 10894.63,
       "cash": 10894.63,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T14:26:16.160875+00:00",
-      "equity": 11390.48,
-      "cash": 8772.5,
-      "deployed_pct": 19.99,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T14:31:53.190225+00:00",
@@ -4460,6 +4453,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T12:51:30.774741+00:00",
+      "equity": 10828.7,
+      "cash": 9897.06,
+      "deployed_pct": 8.6,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4510,6 +4510,106 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 890,
+      "ts": "2026-12-02T12:51:30.769604+00:00",
+      "market_id": "0xd5f0019e17ef936a3ac9ea2ed69dd469f7f66be7c98aec3cbfd40920ee59157e",
+      "question": "Will Bitcoin dip to $52,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0470",
+      "p_blind": "0.0200",
+      "p_blended": "0.0364",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0106",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract, resolved via standard exchange oracle.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility, meaning sudden flash crashes can bridge a 13.3% gap within a few days.",
+        "bear_case": "Bitcoin is currently trading near $60,000, requiring a significant 13.3% drop in a short window while current realized volatility suggests a much lower probability of reaching $52,000.",
+        "summary_de": "Der Bitcoin-Preis liegt aktuell bei rund 60.000 US-Dollar, sodass ein Rücksetzer auf 52.000 US-Dollar innerhalb der verbleibenden Tage eine statistisch unwahrscheinliche Bewegung erfordert.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $59,962.20 (24h range: $59,452.70 - $61,328.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,000.00: -13.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-5.2%, distance = 2.74 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 889,
+      "ts": "2026-12-02T12:51:29.539372+00:00",
+      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
+      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.4950",
+      "p_blind": "0.6200",
+      "p_blended": "0.5540",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0640",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract asks if Bitcoin hits $62,000 between November 30 and December 6, 2026. Standard exchange price checking.",
+        "base_rate": 0.55,
+        "bull_case": "Bitcoin has already traded up to around $61,328 during the current period, meaning it only needs another ~1.1% gain to touch $62,000 with several days remaining until Dec 6.",
+        "bear_case": "BTC is currently trading near $60,000 and struggling below resistance with recent downward momentum following November losses and macroeconomic headwinds.",
+        "summary_de": "Bitcoin handelt nahe 60.000 US-Dollar und hat im Beobachtungszeitraum bereits die Marke von 61.328 US-Dollar berührt, sodass ein Erreichen von 62.000 US-Dollar bis zum 6. Dezember durchaus wahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin Price Today 2 December 2026: BTC Stuck Near $60,000 - Admirals",
+          "Bitcoin fell below $60,000 on Dec. 2 after Nove... - Pluang",
+          "Bitcoin Starts December Near $60,000 as November Losses Raise Liquidation Risk - www.tokenpost.com",
+          "BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk",
+          "Bitcoin fell below $60,000 on Binance, reaching $59,898 at 5:39 p.m. ET on Dec. 1. - Pluang",
+          "Bitcoin climbs back above $60,000 after Anthropic's encryption scare fades - Startup Fortune"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,962.20 (24h range: $59,452.70 - $61,328.10, 30d realized annualized vol: ~46%).\nDistance from live spot to $62,000.00: +3.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-5.2%, distance = 0.64 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 888,
+      "ts": "2026-12-02T12:51:28.071540+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.7500",
+      "p_blended": "0.3660",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2248",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. News indicates active coalition negotiations with deadlines expiring very soon.",
+        "base_rate": 0.5,
+        "bull_case": "Recent news reports show opposition leaders like Eisenkot nearing a majority and actively courting parties to finalize government formation before the December 6 deadline.",
+        "bear_case": "Israeli coalition building is notoriously protracted, and Netanyahu or opponents may face last-minute hurdles, failing to officially form the government in time.",
+        "summary_de": "Aktuelle Berichte deuten darauf hin, dass die israelische Opposition kurz vor der Bildung einer neuen Regierung steht und die Frist voraussichtlich einhalten wird.",
+        "news_used": [
+          "Israeli defense minister accuses opposition of rushing to form Arab-backed government amid Iran tensions - Anadolu Ajansı",
+          "Israeli opposition leader nears majority to form government, unseat Netanyahu - The Business Standard",
+          "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
+          "Who Will Be Israel’s Next Prime Minister? Eisenkot, Netanyahu and What’s Next - Bloomberg.com",
+          "The race to form Israel’s next government: A referendum on Netanyahu - EU Reporter",
+          "Israel's Eisenkot courts ultra-Orthodox parties before new government announcement - The Standard (HK)"
+        ]
+      }
+    },
     {
       "id": 887,
       "ts": "2026-12-02T12:36:24.972958+00:00",
@@ -5260,103 +5360,6 @@
           "Israeli opposition leader on the verge of forming new government - AP News",
           "Israeli opposition leader on the verge of forming new government - Bozeman Daily Chronicle",
           "Israeli opposition leader on the verge of forming new government - Ottumwa Courier"
-        ]
-      }
-    },
-    {
-      "id": 865,
-      "ts": "2026-12-02T09:51:26.000729+00:00",
-      "market_id": "0xc480ba7c9e4542a3fcf7a11c96dd275668069dfec6ee6647046bd38d39a939e8",
-      "question": "Will the price of Bitcoin be above $54,000 on December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-06T17:00:00+00:00",
-      "market_price": "0.9555",
-      "p_blind": "0.9300",
-      "p_blended": "0.9464",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T12:35:35.663234+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard price check against the specified resolution source for Bitcoin on December 6.",
-        "base_rate": 0.88,
-        "bull_case": "Bitcoin is currently trading near $59,645, providing a comfortable buffer of roughly 9.5% above the $54,000 threshold with only about 4 days remaining until expiration.",
-        "bear_case": "Cryptocurrency markets exhibit heavy fat tails and high volatility; a sudden severe macro shock or exchange liquidity cascade could trigger a rapid flash crash below $54,000.",
-        "summary_de": "Bitcoin liegt aktuell komfortabel bei rund 59.600 USD und hat somit einen ausreichenden Puffer über der Marke von 54.000 USD bei einer verbleibenden Laufzeit von wenigen Tagen.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Bitcoin price rebounds to $61K after worst monthly loss since June 2022"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $59,645.30 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -9.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-5.0%, distance = 2.00 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 864,
-      "ts": "2026-12-02T09:46:24.544196+00:00",
-      "market_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
-      "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-15T20:29:00+00:00",
-      "market_price": "0.5750",
-      "p_blind": "0.7500",
-      "p_blended": "0.6243",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0543",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T12:25:40.735727+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Definition des effektiven Waffenstillstands hängt vom Ausbleiben schwerer militärischer Eskalationen zwischen den USA und dem Iran bis zum Stichtag ab.",
-        "base_rate": 0.7,
-        "bull_case": "Bisherige Deeskalationsbemühungen und das Fehlen unmittelbarer Anzeichen eines bevorstehenden Konflikts stützen die Fortdauer der Waffenruhe.",
-        "bear_case": "Die anhaltenden Spannungen im Nahen Osten und das Risiko von Stellvertreterkonflikten oder unvorhergesehenen Zwischenfällen gefährden den Waffenstillstand.",
-        "summary_de": "Trotz geopolitischer Spannungen im Nahen Osten bleibt ein effektiver Waffenstillstand zwischen den USA und dem Iran mangels akuter Eskalationssignale bis Mitte Dezember der wahrscheinlichste Ausgang.",
-        "news_used": [
-          "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in "
-        ]
-      }
-    },
-    {
-      "id": 863,
-      "ts": "2026-12-02T09:46:23.306225+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.2100",
-      "p_blind": "0.8200",
-      "p_blended": "0.5150",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2933",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T12:45:42.709711+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Frage prüft, ob bis zum 6. Dezember 2026 eine neue israelische Regierung gebildet wird.",
-        "base_rate": 0.35,
-        "bull_case": "Aktuelle Nachrichtenberichte (AP News u.a.) deuten darauf hin, dass ein israelischer Oppositionsführer kurz vor der Bildung einer neuen Regierung steht.",
-        "bear_case": "Regierungsbildungen in Israel sind notorisch volatil, und kurzfristige Koalitionsverhandlungen können in letzter Minute scheitern.",
-        "summary_de": "Aktuelle Berichte deuten darauf hin, dass ein israelischer Oppositionsführer kurz vor der Regierungsbildung steht, was die Wahrscheinlichkeit eines positiven Ausgangs bis zum Fristdatum erhöht.",
-        "news_used": [
-          "Israeli opposition leader on the verge of forming new government - The Spec",
-          "Trump says he and Israel's Eisenkot are on the 'same wavelength' on Iran - Naharnet",
-          "Israeli opposition leader on the verge of forming new government - AP News",
-          "Israeli opposition leader on the verge of forming new government - Bozeman Daily Chronicle",
-          "Israeli opposition leader on the verge of forming new government - Ottumwa Courier",
-          "Israeli opposition leader on the verge of forming new government - Herald Bulletin"
         ]
       }
     }
@@ -6515,6 +6518,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1632,
+      "ts": "2026-12-02T12:51:30.775603+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 31,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 51.16,
+      "errors": []
+    },
+    {
       "id": 1631,
       "ts": "2026-12-02T12:46:29.492626+00:00",
       "dry_run": 0,
@@ -6740,18 +6755,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.74,
-      "errors": []
-    },
-    {
-      "id": 1612,
-      "ts": "2026-12-02T11:11:41.451896+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1121,
-      "candidates_found": 23,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.75,
       "errors": []
     }
   ]
