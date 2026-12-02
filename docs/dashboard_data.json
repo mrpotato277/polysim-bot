@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:11:52.435337+00:00",
+  "generated_at": "2026-12-02T07:16:33.715697+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1657,
     "brier_market_score": 0.1191,
     "brier_unique_markets": 42,
-    "total_forecasts": 832,
+    "total_forecasts": 833,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -648,13 +648,6 @@
       "equity": 10969.48,
       "cash": 10969.48,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T08:41:32.212712+00:00",
-      "equity": 10930.85,
-      "cash": 7808.89,
-      "deployed_pct": 28.56,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T08:46:30.124363+00:00",
@@ -4430,6 +4423,13 @@
       "cash": 9897.06,
       "deployed_pct": 9.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T07:16:33.424151+00:00",
+      "equity": 10888.93,
+      "cash": 9897.06,
+      "deployed_pct": 9.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4480,6 +4480,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 833,
+      "ts": "2026-12-02T07:16:33.421814+00:00",
+      "market_id": "0x7f28a3e7209abf07fa7865360d68a2d8fbaba638ee02b97141f512fccb66fc73",
+      "question": "Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-04T17:00:00+00:00",
+      "market_price": "0.2450",
+      "p_blind": "0.1200",
+      "p_blended": "0.2060",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0440",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Auswertung basiert auf der offiziellen Gesamtzahl der Tweets von Elon Musk im angegebenen Zeitraum.",
+        "base_rate": 0.15,
+        "bull_case": "Musk ist für eine extrem hohe tägliche Tweet-Frequenz bekannt, die bei intensiven Phasen leicht in diesen Zielbereich fallen kann.",
+        "bear_case": "Eine Spanne von nur 20 Tweets (320-339) über den Zeitraum ist sehr eng, wodurch Abweichungen nach oben oder unten die Wahrscheinlichkeit für das Eintreffen mindern.",
+        "summary_de": "Da der Zielbereich für Elon Musks Tweet-Anzahl extrem scharf abgegrenzt ist, liegt die Wahrscheinlichkeit für exakt dieses Segment historisch bedingt eher niedrig.",
+        "news_used": []
+      }
+    },
     {
       "id": 832,
       "ts": "2026-12-02T07:11:51.988449+00:00",
@@ -4564,7 +4592,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T07:15:42.100689+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Bitcoin will hit $64,000 between November 30 and December 6 based on standard spot exchange feeds.",
@@ -5139,7 +5167,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:50:47.941804+00:00",
+      "last_checked_ts": "2026-12-02T07:15:42.422410+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag fragt, ob die Fed nach der Dezembersitzung 2026 den Leitzins um 50+ bps erhöht hat.",
@@ -5174,7 +5202,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:50:47.941804+00:00",
+      "last_checked_ts": "2026-12-02T07:15:42.422410+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official post-meeting rate decision by the Federal Reserve in December 2026.",
@@ -5272,7 +5300,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:55:38.844391+00:00",
+      "last_checked_ts": "2026-12-02T07:15:43.271396+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends on Bitcoin hitting or dipping to $52,000 on major exchanges during the specified window.",
@@ -5282,41 +5310,6 @@
         "summary_de": "Bitcoin handelt stabil bei rund 60.000 USD, weshalb ein plötzlicher Rücksetzer auf 52.000 USD innerhalb der verbleibenden Frist statistisch unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $60,014.90 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,000.00: -13.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.0d (1-sigma move = +/-5.4%, distance = 2.66 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 808,
-      "ts": "2026-12-02T04:11:25.518402+00:00",
-      "market_id": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
-      "question": "US x Iran effective ceasefire continues through December 7, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-07T20:29:00+00:00",
-      "market_price": "0.7550",
-      "p_blind": "0.8200",
-      "p_blended": "0.7823",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0323",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T07:05:36.006853+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires the effective ceasefire between the US and Iran to persist continuously through December 7, 2026.",
-        "base_rate": 0.85,
-        "bull_case": "Diplomatic channels remain active via Qatar, and no major direct military escalations or strikes have shattered the fragile deterrence within the short 5-day horizon.",
-        "bear_case": "Recent threats from Iran regarding US data centers and warnings of economic loss indicate high baseline friction, leaving a sudden escalatory flare-up as a tangible risk.",
-        "summary_de": "Trotz anhaltender Spannungen und iranischer Drohungen bleibt der Waffenstillstand kurz vor dem Fristende voraussichtlich stabil, da diplomatische Bemühungen anhalten.",
-        "news_used": [
-          "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in ",
-          "Qatar: Efforts continue to revive US-Iran talks - Egyptian Gazette",
-          "Crude oil is caught between Middle East tensions and weakening demand risks - investingLive",
-          "An Iran-US deal is still possible - Al Jazeera",
-          "Iran Threatens U.S. Data Centres if War Continues - Greater Belize Media",
-          "Iran warns US of 'biggest economic loss' if it resumes war - The New Arab"
-        ]
       }
     }
   ],
@@ -6474,6 +6467,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1565,
+      "ts": "2026-12-02T07:16:33.425147+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1114,
+      "candidates_found": 20,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 52.91,
+      "errors": []
+    },
+    {
       "id": 1564,
       "ts": "2026-12-02T07:11:52.005028+00:00",
       "dry_run": 0,
@@ -6699,18 +6704,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 42.74,
-      "errors": []
-    },
-    {
-      "id": 1545,
-      "ts": "2026-12-02T05:36:14.836014+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1107,
-      "candidates_found": 20,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 43.68,
       "errors": []
     }
   ]
