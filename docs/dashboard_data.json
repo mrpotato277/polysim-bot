@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:51:33.817932+00:00",
+  "generated_at": "2026-12-02T07:56:35.244224+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1657,
     "brier_market_score": 0.1191,
     "brier_unique_markets": 42,
-    "total_forecasts": 835,
+    "total_forecasts": 836,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -654,13 +654,6 @@
       "equity": 10957.42,
       "cash": 10957.42,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T09:21:38.698731+00:00",
-      "equity": 10973.25,
-      "cash": 7808.89,
-      "deployed_pct": 21.31,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T09:31:49.644142+00:00",
@@ -4430,6 +4423,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.59,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T07:56:34.805169+00:00",
+      "equity": 10826.74,
+      "cash": 9897.06,
+      "deployed_pct": 8.59,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4480,6 +4480,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 836,
+      "ts": "2026-12-02T07:56:34.762413+00:00",
+      "market_id": "0x91a14b7bc74000a360293e5f24a34f879b09eab069abbf57ea86520f88c7c796",
+      "question": "Will Bitcoin dip to $56,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.1900",
+      "p_blind": "0.2400",
+      "p_blended": "0.2030",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0130",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear price-touch market with standard crypto exchange aggregation.",
+        "base_rate": 0.22,
+        "bull_case": "Glassnode identifies a strong buying wall at $50k-$56k, indicating potential volatility spikes or sudden liquidity tests near the lower boundary amid ongoing market corrections.",
+        "bear_case": "Bitcoin is currently trading above $60,000, requiring a drop of nearly 7% within just a few days, which is outside the typical 1-sigma move given current realized volatility.",
+        "summary_de": "Bitcoin handelt derzeit über 60.000 US-Dollar, sodass ein Rücksetzer auf 56.000 US-Dollar in der verbleibenden kurzen Zeitspanne eine erhebliche negative Kursbewegung erfordern würde.",
+        "news_used": [
+          "Glassnode: Bitcoin’s Largest Buying Wall Since July at $50,000–$56,000 - Bitcoin Sistemi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $60,106.80 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $56,000.00: -6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.9d (1-sigma move = +/-5.3%, distance = 1.33 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 835,
       "ts": "2026-12-02T07:51:33.344017+00:00",
@@ -4662,7 +4693,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T07:35:35.334126+00:00",
+      "last_checked_ts": "2026-12-02T07:55:42.181158+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Bitcoin will hit $64,000 between November 30 and December 6 based on standard spot exchange feeds.",
@@ -5144,7 +5175,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T07:30:52.672771+00:00",
+      "last_checked_ts": "2026-12-02T07:55:39.112187+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the Israel-Iran ceasefire continues through December 11, 2026. Clear temporal bounds.",
@@ -5179,7 +5210,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T07:30:52.775360+00:00",
+      "last_checked_ts": "2026-12-02T07:55:39.295775+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires defining an 'effective ceasefire' between the US and Iran through December 15, 2026, which is subjective if minor skirmishes or proxy conflicts occur.",
@@ -5281,41 +5312,6 @@
         "bear_case": "Historical norms and current economic trajectories strongly favor modest 25 bps adjustments or pauses, making a 50 bps hike extremely rare outside of major crises.",
         "summary_de": "Eine Zinserhöhung der Fed um 50 Basispunkte oder mehr im Dezember 2026 ist historisch unwahrscheinlich und wird von den aktuellen Markterwartungen nicht gestützt.",
         "news_used": []
-      }
-    },
-    {
-      "id": 811,
-      "ts": "2026-12-02T04:46:26.569749+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.7650",
-      "p_blind": "0.7500",
-      "p_blended": "0.7597",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0103",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T07:45:48.182095+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a new Israeli government to be officially formed by December 15, 2026.",
-        "base_rate": 0.3,
-        "bull_case": "Recent news indicates Gadi Eisenkot has reached key political deals and is poised to form a new government without Netanyahu imminently.",
-        "bear_case": "Israeli coalition politics are notoriously fragile, and last-minute collapses or Netanyahu's maneuvers could stall or prevent formal government formation before the December 15 deadline.",
-        "summary_de": "Aktuelle Berichte deuten darauf hin, dass Gadi Eisenkot kurz vor der Bildung einer neuen Regierung ohne Netanyahu steht, was die Wahrscheinlichkeit eines positiven Ausgangs bis Mitte Dezember erhöht.",
-        "news_used": [
-          "Israel’s Eisenkot Poised to Form New Government Without Netanyahu - The New York Times",
-          "Arab Israeli Man Dies After Being Arrested While Hospitalized for Brain Injury - Haaretz",
-          "Israel completes 'Yellow Line' barrier marking IDF-occupied territory in Gaza - Haaretz",
-          "Israel Pledges Funds for One of Three West Bank Holy Sites Hit in Settler Attack - Haaretz",
-          "UN says it believes Israel may have committed crimes against humanity in Lebanon - KSBW",
-          "After key deal, Gadi Eisenkot says he's close to forming new Israeli government - KSAT"
-        ]
       }
     }
   ],
@@ -6473,6 +6469,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1573,
+      "ts": "2026-12-02T07:56:34.805927+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1141,
+      "candidates_found": 22,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 57.57,
+      "errors": []
+    },
+    {
       "id": 1572,
       "ts": "2026-12-02T07:51:33.484773+00:00",
       "dry_run": 0,
@@ -6698,18 +6706,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 39.76,
-      "errors": []
-    },
-    {
-      "id": 1553,
-      "ts": "2026-12-02T06:16:26.025755+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1166,
-      "candidates_found": 18,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 39.5,
       "errors": []
     }
   ]
