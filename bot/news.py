@@ -76,9 +76,32 @@ STOPWORDS = {
 }
 
 
+def normalize_news_title(title: str) -> str:
+    """Normalize headline text across Google News publisher suffixes, apostrophes, and punctuation."""
+    s = (title or "").strip()
+    if not s:
+        return ""
+    s = (
+        s.replace("\u2019", "'")
+        .replace("\u2018", "'")
+        .replace("\u201b", "'")
+        .replace("\u201c", '"')
+        .replace("\u201d", '"')
+    )
+    for sep in (" - ", " | "):
+        if sep in s:
+            head, tail = s.rsplit(sep, 1)
+            if len(head.strip()) >= 20 and len(tail.strip()) <= 50:
+                s = head
+                break
+    return re.sub(r"[\W_]+", "", s.lower())[:90]
+
+
 def build_news_query(question: str, event_title: str | None = None) -> str:
     """Extract crisp keywords from a Polymarket question for Google News RSS search."""
     text = question.strip()
+    if re.search(r"\bfed\b", text, re.IGNORECASE) and "federal" not in text.lower():
+        text = re.sub(r"\bfed\b", "Federal Reserve", text, flags=re.IGNORECASE)
     tokens = re.findall(r"[\$€£%]?[^\W_]+(?:[,\.\-'\$/%][^\W_]+)*", text)
     keywords: list[str] = []
     seen: set[str] = set()
@@ -94,7 +117,10 @@ def build_news_query(question: str, event_title: str | None = None) -> str:
             break
 
     if len(keywords) < 2 and event_title:
-        for tok in re.findall(r"[^\W_]+(?:[\.\-'][^\W_]+)*", event_title):
+        ev_text = event_title.strip()
+        if re.search(r"\bfed\b", ev_text, re.IGNORECASE) and "federal" not in ev_text.lower():
+            ev_text = re.sub(r"\bfed\b", "Federal Reserve", ev_text, flags=re.IGNORECASE)
+        for tok in re.findall(r"[^\W_]+(?:[\.\-'][^\W_]+)*", ev_text):
             clean = tok.strip(".,?!:;\"'()[]")
             low = clean.lower()
             if clean and low not in STOPWORDS and low not in seen:
@@ -328,7 +354,7 @@ def fetch_market_news(
     seen_titles: set[str] = set()
     deduped: list[dict[str, Any]] = []
     for art in combined:
-        norm_title = re.sub(r"[\W_]+", "", str(art.get("title") or "").lower())[:90]
+        norm_title = normalize_news_title(str(art.get("title") or ""))
         if not norm_title or norm_title in seen_titles:
             continue
         seen_titles.add(norm_title)

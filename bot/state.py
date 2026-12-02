@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from bot.math_utils import to_decimal
+from bot.news import normalize_news_title
 
 
 _CONFIRMED_JOURNAL_STATUSES = {"PENDING", "FILLED", "SUBMITTED", "PARTIALLY_FILLED", "OPEN", "CANCELLED"}
@@ -254,6 +255,12 @@ class StateStore:
                 market_id TEXT PRIMARY KEY,
                 last_checked_ts TEXT NOT NULL
             );
+
+            CREATE TABLE IF NOT EXISTS market_rules_cache (
+                market_id TEXT PRIMARY KEY,
+                rules TEXT NOT NULL,
+                fetched_at TEXT NOT NULL
+            );
             """
         )
         eval_columns = {row["name"] for row in cur.execute("PRAGMA table_info(candidate_evaluations)")}
@@ -293,7 +300,37 @@ class StateStore:
             pass
         self.conn.commit()
 
+    # ── Market rules cache ─────────────────────────────────────────────
+
+    def get_cached_market_rules(self, market_id: str) -> str | None:
+        row = self.conn.execute(
+            "SELECT rules FROM market_rules_cache WHERE market_id = ?",
+            (market_id,),
+        ).fetchone()
+        return str(row["rules"]) if row is not None else None
+
+    def set_cached_market_rules(self, market_id: str, rules: str) -> None:
+        with self.conn:
+            self.conn.execute(
+                """
+                INSERT INTO market_rules_cache (market_id, rules, fetched_at)
+                VALUES (?, ?, ?)
+                ON CONFLICT(market_id) DO UPDATE SET
+                    rules = excluded.rules,
+                    fetched_at = excluded.fetched_at
+                """,
+                (market_id, str(rules or ""), utc_now_iso()),
+            )
+
     # ── News deduplication ─────────────────────────────────────────────
+
+    @staticmethod
+    def _news_dedup_keys(market_id: str, art: dict[str, Any]) -> tuple[str, str | None]:
+        key_basis = art.get("link") or art.get("title") or ""
+        url_hash = hash_text(f"{market_id}::{key_basis}")
+        norm_title = normalize_news_title(str(art.get("title") or ""))
+        title_hash = hash_text(f"{market_id}::title::{norm_title}") if norm_title else None
+        return url_hash, title_hash
 
     def annotate_news(
         self, market_id: str, articles: list[dict[str, Any]]
@@ -302,11 +339,27 @@ class StateStore:
         cur = self.conn.cursor()
         new_count = 0
         annotated: list[dict[str, Any]] = []
+        batch_seen_keys: set[str] = set()
         for art in articles:
-            key_basis = art.get("link") or art.get("title") or ""
-            h = hash_text(f"{market_id}::{key_basis}")
-            row = cur.execute("SELECT 1 FROM seen_news WHERE url_hash = ?", (h,)).fetchone()
-            is_new = row is None
+            url_hash, title_hash = self._news_dedup_keys(market_id, art)
+            if url_hash in batch_seen_keys or (title_hash and title_hash in batch_seen_keys):
+                is_new = False
+            elif title_hash:
+                row = cur.execute(
+                    "SELECT 1 FROM seen_news WHERE url_hash = ? OR url_hash = ? LIMIT 1",
+                    (url_hash, title_hash),
+                ).fetchone()
+                is_new = row is None
+            else:
+                row = cur.execute(
+                    "SELECT 1 FROM seen_news WHERE url_hash = ? LIMIT 1",
+                    (url_hash,),
+                ).fetchone()
+                is_new = row is None
+
+            batch_seen_keys.add(url_hash)
+            if title_hash:
+                batch_seen_keys.add(title_hash)
             if is_new:
                 new_count += 1
             item = dict(art)
@@ -315,20 +368,33 @@ class StateStore:
         return annotated, new_count
 
     def mark_news_seen(self, market_id: str, articles: list[dict[str, Any]]) -> int:
-        """Persist articles into seen_news after evaluation. Returns inserted row count."""
+        """Persist articles into seen_news after evaluation. Returns count of newly seen articles."""
         cur = self.conn.cursor()
         now_iso = utc_now_iso()
         inserted = 0
+        any_sql_insert = False
         for art in articles:
-            key_basis = art.get("link") or art.get("title") or ""
-            h = hash_text(f"{market_id}::{key_basis}")
+            url_hash, title_hash = self._news_dedup_keys(market_id, art)
+            title_str = str(art.get("title", ""))[:300]
+            pub_at = art.get("published_at")
             cur.execute(
                 "INSERT OR IGNORE INTO seen_news (url_hash, market_id, title, published_at, first_seen_at) "
                 "VALUES (?, ?, ?, ?, ?)",
-                (h, market_id, str(art.get("title", ""))[:300], art.get("published_at"), now_iso),
+                (url_hash, market_id, title_str, pub_at, now_iso),
             )
-            inserted += int(cur.rowcount > 0)
-        if inserted:
+            url_added = cur.rowcount > 0
+            title_added = False
+            if title_hash and title_hash != url_hash:
+                cur.execute(
+                    "INSERT OR IGNORE INTO seen_news (url_hash, market_id, title, published_at, first_seen_at) "
+                    "VALUES (?, ?, ?, ?, ?)",
+                    (title_hash, market_id, title_str, pub_at, now_iso),
+                )
+                title_added = cur.rowcount > 0
+            if url_added or title_added:
+                inserted += 1
+                any_sql_insert = True
+        if any_sql_insert:
             self.conn.commit()
         return inserted
 

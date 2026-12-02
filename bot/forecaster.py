@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import math
+import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from decimal import Decimal
@@ -18,7 +19,7 @@ from bot.math_utils import bayesian_blend, clamp_prob
 
 log = logging.getLogger(__name__)
 
-PROMPT_VERSION = "v2.0-dec2026"
+PROMPT_VERSION = "v2.1-dec2026"
 
 FALLBACK_MODELS = (
     "gemini-3.5-flash-lite",
@@ -170,13 +171,19 @@ Return ONLY valid JSON with these exact keys:
   "summary_de": "Kurze deutsche Begründung."
 }}"""
 
-        ordered_models = [self.cfg.gemini_model] + [m for m in FALLBACK_MODELS if m != self.cfg.gemini_model]
+        if getattr(self.cfg, "forecast_only", False):
+            # In Forecast-Only measurement mode, stay strictly on the pinned baseline model (no silent fallback)
+            ordered_models = [self.cfg.gemini_model, self.cfg.gemini_model]
+        else:
+            ordered_models = [self.cfg.gemini_model] + [m for m in FALLBACK_MODELS if m != self.cfg.gemini_model]
         parsed: dict[str, Any] | None = None
         used_model = self.cfg.gemini_model
         last_exc: Exception | None = None
         attempts = 0
 
-        for model_id in ordered_models:
+        for idx, model_id in enumerate(ordered_models):
+            if idx > 0 and getattr(self.cfg, "forecast_only", False):
+                time.sleep(1.5)
             attempts += 1
             try:
                 resp = self.client.models.generate_content(

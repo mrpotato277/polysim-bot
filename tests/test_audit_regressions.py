@@ -2925,3 +2925,282 @@ def test_atomic_forecast_bundle_crash_rollback_and_partial_link_repair(
         assert len(evals) == 1
         assert evals[0]["outcome_action"] == "forecasted"
         assert evals[0]["forecast_record_id"] == orphan_id
+
+
+def test_news_title_dedup_across_rotating_google_urls_and_top6_alignment(
+    tmp_path: Any,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import bot.orchestrator as orch
+
+    db_path = tmp_path / "news_top6.db"
+    dash_path = tmp_path / "news_top6_dash.json"
+
+    # Batch 1: two same-headline syndicated articles (curly quote + publisher suffix)
+    batch1 = [
+        {
+            "title": "After key deal, Israel's opposition leader nears coalition - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiAAA111",
+            "published_at": "2026-12-02T10:00:00+00:00",
+        },
+        {
+            "title": "After key deal, Israel\u2019s opposition leader nears coalition - AP News",
+            "link": "https://news.google.com/rss/articles/CBMiBBB222",
+            "published_at": "2026-12-02T10:05:00+00:00",
+        },
+    ]
+    with StateStore(db_path) as state:
+        ann1, cnt1 = state.annotate_news("mkt-dedup", batch1)
+        assert cnt1 == 1
+        assert ann1[0]["is_new"] is True
+        assert ann1[1]["is_new"] is False
+        assert state.mark_news_seen("mkt-dedup", ann1) >= 1
+
+        # Next run: Google rotates the redirect URL for the same headline -> still recognized as seen
+        rotated = [
+            {
+                "title": "After key deal, Israel's opposition leader nears coalition - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMiCCC333",
+                "published_at": "2026-12-02T10:15:00+00:00",
+            }
+        ]
+        ann2, cnt2 = state.annotate_news("mkt-dedup", rotated)
+        assert cnt2 == 0
+        assert ann2[0]["is_new"] is False
+
+    # End-to-end Top-6 alignment: an unseen headline at index 6 (7th item) must NOT trigger re-forecast
+    now = datetime.now(timezone.utc)
+    end_iso = (now + timedelta(days=5)).isoformat()
+    top6_seen = [
+        {
+            "title": f"Seen top headline {i} on European inflation policy - Wire{i}",
+            "link": f"https://news.example/seen-{i}",
+            "published_at": "2026-12-02T09:00:00+00:00",
+        }
+        for i in range(6)
+    ]
+    with StateStore(db_path) as state:
+        state.mark_news_seen("mkt-top6", top6_seen)
+        state.record_forecast(
+            {
+                "ts": (now - timedelta(minutes=20)).isoformat(),
+                "market_id": "mkt-top6",
+                "question": "Will Eurozone inflation stay above 2.0% in December 2026?",
+                "category": "economics",
+                "end_date": end_iso,
+                "market_price": "0.5600",
+                "p_blind": "0.6000",
+                "p_blended": "0.5800",
+                "confidence": "0.7000",
+                "catalyst_freshness": "recent_24h",
+                "edge_net": "0.0200",
+                "strategy_type": "news_lag",
+                "resolution_risk": "low",
+                "reasoning": {},
+            }
+        )
+
+    StubClient = _make_cycle_test_client(
+        active_markets=[
+            {
+                "condition_id": "mkt-top6",
+                "question": "Will Eurozone inflation stay above 2.0% in December 2026?",
+                "category": "economics",
+                "event_group_id": "eg-top6",
+                "event_title": "Eurozone December 2026 Inflation",
+                "description": "Resolves Yes if Eurozone CPI > 2.0%.",
+                "end_date": end_iso,
+                "clob_token_ids": ["tok-t6-y", "tok-t6-n"],
+                "volume_total": "40000",
+                "volume_24h": "7000",
+                "live_price": {"buy": "0.56"},
+                "active": True,
+            }
+        ]
+    )
+    llm_calls = {"count": 0}
+
+    class ShouldNotForecast:
+        def __init__(self, _cfg: Any) -> None:
+            pass
+
+        def forecast(self, **_kwargs: Any) -> Any:
+            llm_calls["count"] += 1
+            raise AssertionError("Position #7 unseen news must not re-trigger top-6 LLM forecast")
+
+    articles_with_7th_new = [
+        dict(a, link=f"https://news.example/rotated-{i}") for i, a in enumerate(top6_seen)
+    ] + [
+        {
+            "title": "Brand new headline at index 7 outside prompt limit - Wire7",
+            "link": "https://news.example/unseen-7",
+            "published_at": "2026-12-02T11:00:00+00:00",
+        }
+    ]
+    cfg = BotConfig(
+        polysim_api_key="x",
+        gemini_api_key="y",
+        dry_run=False,
+        forecast_only=True,
+        db_path=db_path,
+        dashboard_json_path=dash_path,
+    )
+    monkeypatch.setattr(orch.BotConfig, "from_env", classmethod(lambda cls, **_kw: cfg))
+    monkeypatch.setattr(orch, "PolySimWrapper", StubClient)
+    monkeypatch.setattr(orch, "Superforecaster", ShouldNotForecast)
+    monkeypatch.setattr(orch, "fetch_market_news", lambda *_a, **_kw: list(articles_with_7th_new))
+
+    assert orch.run_cycle(forecast_only_override=True, cycle_key="top6-check") == 0
+    assert llm_calls["count"] == 0
+    with StateStore(db_path) as state:
+        evals = state.get_candidate_evaluations(cycle_key="top6-check")
+        assert len(evals) == 1
+        assert evals[0]["outcome_action"] == "skipped_cooldown"
+
+
+def test_build_news_query_expands_fed_to_federal_reserve() -> None:
+    q = build_news_query("Will the Fed increase interest rates by 25 bps after the December 2026 meeting?")
+    assert "Federal Reserve" in q
+    assert "Pedro" in build_news_query("Will Pedro Sánchez open the library?")
+
+
+def test_forecast_only_stays_on_pinned_model_without_silent_fallback(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import bot.forecaster as fc_mod
+
+    models_called: list[str] = []
+    monkeypatch.setattr(fc_mod.time, "sleep", lambda _sec: None)
+
+    class Always503Client:
+        def __init__(self, **_kwargs: Any) -> None:
+            self.models = SimpleNamespace(generate_content=self._gen)
+
+        def _gen(self, *, model: str, contents: str, config: Any) -> Any:
+            models_called.append(model)
+            raise RuntimeError("503 UNAVAILABLE")
+
+    monkeypatch.setattr(fc_mod.genai, "Client", Always503Client)
+
+    cfg = BotConfig(
+        polysim_api_key="x",
+        gemini_api_key="y",
+        gemini_model="gemini-3.5-flash-lite",
+        forecast_only=True,
+    )
+    fc = Superforecaster(cfg)
+    with pytest.raises(ForecastFailedError) as exc_info:
+        fc.forecast(
+            question="Will pinned model avoid silent fallback?",
+            description="Clear rules",
+            end_date_iso="2026-12-10T00:00:00+00:00",
+            market_price_yes=Decimal("0.50"),
+            news_articles=[],
+        )
+    assert exc_info.value.api_attempts == 2
+    assert models_called == ["gemini-3.5-flash-lite", "gemini-3.5-flash-lite"]
+
+
+def test_gamma_rules_enrichment_cached_and_idle_cooldown_skips_commit(
+    tmp_path: Any,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import bot.orchestrator as orch
+
+    db_path = tmp_path / "gamma_idle.db"
+    dash_path = tmp_path / "gamma_idle_dash.json"
+    now = datetime.now(timezone.utc)
+    end_iso = (now + timedelta(days=5)).isoformat()
+    rules_calls = {"count": 0}
+    captured_prompts: list[str] = []
+
+    BaseStubClient = _make_cycle_test_client(
+        active_markets=[
+            {
+                "condition_id": "mkt-gamma-1",
+                "slug": "israel-gov-dec-6",
+                "question": "Next Israeli government formed by December 6, 2026?",
+                "category": "politics",
+                "event_group_id": "eg-isr-1",
+                "event_title": "Next Israeli government formed by...?",
+                # PolySim deliberately omits description/rules
+                "end_date": end_iso,
+                "clob_token_ids": ["tok-isr-y", "tok-isr-n"],
+                "volume_total": "50000",
+                "volume_24h": "9000",
+                "live_price": {"buy": "0.145"},
+                "active": True,
+            }
+        ],
+        market_details={
+            "mkt-gamma-1": {
+                "condition_id": "mkt-gamma-1",
+                "event_title": "Next Israeli government formed by...?",
+            }
+        },
+    )
+
+    class GammaAwareClient(BaseStubClient):  # type: ignore[valid-type, misc]
+        def get_market_rules(self, condition_id: str, slug: str = "", timeout: float = 5.0) -> str:
+            rules_calls["count"] += 1
+            return "Resolves Yes only if a new Government of Israel is officially sworn in by Dec 6, 2026."
+
+    class CapturingForecaster:
+        def __init__(self, cfg: Any) -> None:
+            self.cfg = cfg
+
+        def forecast(self, **kwargs: Any) -> Any:
+            prompt = f"Q={kwargs['question']}\nDESC={kwargs['description']}"
+            captured_prompts.append(prompt)
+            return SimpleNamespace(
+                p_blind=Decimal("0.1800"),
+                p_blended=Decimal("0.1550"),
+                confidence=Decimal("0.7500"),
+                catalyst_freshness="recent_24h",
+                resolution_risk="low",
+                resolution_note="Requires official swearing-in.",
+                base_rate=Decimal("0.1500"),
+                bull_case="Coalition talks",
+                bear_case="Swearing-in takes longer",
+                summary_de="Vereidigung bis 6. Dez bleibt knapp.",
+                model_used=self.cfg.gemini_model,
+                raw_reasoning={"summary_de": "Vereidigung bis 6. Dez bleibt knapp."},
+                api_attempts=1,
+                prompt_text=prompt,
+            )
+
+    cfg = BotConfig(
+        polysim_api_key="x",
+        gemini_api_key="y",
+        dry_run=False,
+        forecast_only=True,
+        db_path=db_path,
+        dashboard_json_path=dash_path,
+    )
+    monkeypatch.setattr(orch.BotConfig, "from_env", classmethod(lambda cls, **_kw: cfg))
+    monkeypatch.setattr(orch, "PolySimWrapper", GammaAwareClient)
+    monkeypatch.setattr(orch, "Superforecaster", CapturingForecaster)
+    monkeypatch.setattr(orch, "fetch_market_news", lambda *_a, **_kw: [])
+
+    # Run 1: fetches Gamma rules once, caches them, embeds in prompt, writes dashboard JSON
+    assert orch.run_cycle(forecast_only_override=True, cycle_key="gamma-r1") == 0
+    assert rules_calls["count"] == 1
+    assert len(captured_prompts) == 1
+    assert "officially sworn in by Dec 6, 2026" in captured_prompts[0]
+    assert dash_path.exists()
+    first_mtime_ns = dash_path.stat().st_mtime_ns
+    first_content = dash_path.read_text(encoding="utf-8")
+
+    with StateStore(db_path) as state:
+        recs = state.get_forecast_records("mkt-gamma-1")
+        assert len(recs) == 1
+        assert "officially sworn in by Dec 6, 2026" in recs[0]["context_used"]["rules"]
+        assert "officially sworn in by Dec 6, 2026" in recs[0]["context_used"]["prompt_text"]
+        assert state.get_cached_market_rules("mkt-gamma-1") is not None
+
+    # Run 2 (new cycle 5 min later, cooldown idle, no new news/fills/resolutions): skips dashboard rewrite
+    dash_path.write_text("{\"sentinel\":true}", encoding="utf-8")
+    assert orch.run_cycle(forecast_only_override=True, cycle_key="gamma-r2") == 0
+    assert rules_calls["count"] == 1
+    assert dash_path.read_text(encoding="utf-8") == "{\"sentinel\":true}"
+    assert first_mtime_ns >= 0 and first_content  # Run 1 produced real dashboard payload

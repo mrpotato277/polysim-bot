@@ -6,6 +6,7 @@ import logging
 from decimal import Decimal
 from typing import Any
 
+import httpx
 from polysim_sdk import ApiError, PolySimClient, PolySimError
 
 from bot.config import BotConfig
@@ -123,6 +124,36 @@ class PolySimWrapper:
 
     def get_market(self, condition_id: str) -> dict[str, Any]:
         return self.sdk.get_market(condition_id)
+
+    def get_market_rules(self, condition_id: str, slug: str = "", timeout: float = 5.0) -> str:
+        """Fetch real Polymarket resolution description + resolutionSource from public Gamma API (best-effort)."""
+        queries: list[dict[str, str]] = []
+        if condition_id:
+            queries.append({"condition_ids": condition_id})
+        if slug:
+            queries.append({"slug": slug})
+        for params in queries:
+            try:
+                resp = httpx.get("https://gamma-api.polymarket.com/markets", params=params, timeout=timeout)
+                if resp.status_code != 200:
+                    continue
+                data = resp.json()
+                if not isinstance(data, list) or not data:
+                    continue
+                row = data[0]
+                if not isinstance(row, dict):
+                    continue
+                desc = str(row.get("description") or "").strip()
+                src = str(row.get("resolutionSource") or "").strip()
+                if desc and src and src.lower() not in desc.lower():
+                    return f"{desc}\nResolution source: {src}"
+                if desc:
+                    return desc
+                if src:
+                    return f"Resolution source: {src}"
+            except Exception as exc:
+                log.debug("Gamma market rules lookup failed for %s (%s): %s", condition_id, params, exc)
+        return ""
 
     def get_orderbook(self, condition_id: str, *, outcome: str | None = None, depth: int = 20) -> dict[str, Any]:
         return self.sdk.get_book(condition_id, outcome=outcome, depth=depth)

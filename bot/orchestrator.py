@@ -476,7 +476,7 @@ def run_cycle(
         llm_calls = pos_llm
         trades_attempted = pos_att
         trades_executed = pos_exec + synced_executed
-        eval_decisions_logged = 0
+        meaningful_eval_logged = 0
         immutable_forecasts_logged = 0
 
         open_order_markets = {
@@ -495,15 +495,14 @@ def run_cycle(
 
         # Record coverage decision for every candidate beyond top 25
         for cand in unique_candidates[25:]:
-            if _record_skip_decision(
+            _record_skip_decision(
                 state=state,
                 cand=cand,
                 effective_cycle_key=effective_cycle_key,
                 scanner_rank=rank_by_mid.get(cand.condition_id),
                 outcome_action="skipped_rank_cutoff",
                 context_reason=cand.context_reason or "rank_above_25",
-            ):
-                eval_decisions_logged += 1
+            )
 
         # 5. Enforce unified context gate, filter capped/cooldown markets, and annotate news read-only
         now = datetime.now(timezone.utc)
@@ -523,7 +522,7 @@ def run_cycle(
                     event_title=cand.event_title,
                     rules=cand.description,
                 ):
-                    eval_decisions_logged += 1
+                    meaningful_eval_logged += 1
                 continue
             if state.has_candidate_evaluation(eval_dedup_key):
                 continue
@@ -536,7 +535,7 @@ def run_cycle(
                     scanner_rank=cand_rank,
                     outcome_action="skipped_context_incomplete",
                 ):
-                    eval_decisions_logged += 1
+                    meaningful_eval_logged += 1
                 log.info(
                     "Context gate skipped %s (%s): %s",
                     cand.condition_id,
@@ -547,34 +546,31 @@ def run_cycle(
 
             if not cfg.forecast_only:
                 if cand.condition_id in open_order_markets:
-                    if _record_skip_decision(
+                    _record_skip_decision(
                         state=state,
                         cand=cand,
                         effective_cycle_key=effective_cycle_key,
                         scanner_rank=cand_rank,
                         outcome_action="skipped_open_order",
-                    ):
-                        eval_decisions_logged += 1
+                    )
                     continue
                 if by_market.get(cand.condition_id, Decimal("0")) >= single_cap_95:
-                    if _record_skip_decision(
+                    _record_skip_decision(
                         state=state,
                         cand=cand,
                         effective_cycle_key=effective_cycle_key,
                         scanner_rank=cand_rank,
                         outcome_action="skipped_market_cap",
-                    ):
-                        eval_decisions_logged += 1
+                    )
                     continue
                 if cand.event_group_id and by_event_group.get(cand.event_group_id, Decimal("0")) >= single_cap_95:
-                    if _record_skip_decision(
+                    _record_skip_decision(
                         state=state,
                         cand=cand,
                         effective_cycle_key=effective_cycle_key,
                         scanner_rank=cand_rank,
                         outcome_action="skipped_event_group_cap",
-                    ):
-                        eval_decisions_logged += 1
+                    )
                     continue
 
             latest_fc = state.get_latest_forecast(cand.condition_id)
@@ -589,14 +585,13 @@ def run_cycle(
                         if rej_dt.tzinfo is None:
                             rej_dt = rej_dt.replace(tzinfo=timezone.utc)
                         if (now - rej_dt) < timedelta(hours=12):
-                            if _record_skip_decision(
+                            _record_skip_decision(
                                 state=state,
                                 cand=cand,
                                 effective_cycle_key=effective_cycle_key,
                                 scanner_rank=cand_rank,
                                 outcome_action="skipped_rejected_cooldown",
-                            ):
-                                eval_decisions_logged += 1
+                            )
                             continue
                     except ValueError:
                         pass
@@ -607,8 +602,10 @@ def run_cycle(
                 continue
             q_str = build_news_query(cand.question, cand.event_title)
             raw_arts = fetch_market_news(q_str, category=cand.category, max_age_hours=48, max_items=10)
-            arts, new_cnt = state.annotate_news(cand.condition_id, raw_arts)
-            enriched_news[cand.condition_id] = (arts, new_cnt)
+            arts, _ = state.annotate_news(cand.condition_id, raw_arts)
+            top_arts = arts[:6]
+            new_cnt = sum(1 for a in top_arts if a.get("is_new"))
+            enriched_news[cand.condition_id] = (top_arts, new_cnt)
 
         # Prioritize: structural_arb > candidates with new unseen news > high-score carry/news_lag
         def _priority_key(c: MarketCandidate) -> tuple[int, int, float]:
@@ -623,24 +620,22 @@ def run_cycle(
         for cand in ranked:
             cand_rank = rank_by_mid.get(cand.condition_id)
             if not cfg.forecast_only and new_buys_executed >= cfg.max_new_buys_per_run:
-                if _record_skip_decision(
+                _record_skip_decision(
                     state=state,
                     cand=cand,
                     effective_cycle_key=effective_cycle_key,
                     scanner_rank=cand_rank,
                     outcome_action="skipped_buy_pace_cap",
-                ):
-                    eval_decisions_logged += 1
+                )
                 continue
             if not cfg.forecast_only and cand.condition_id in open_order_markets:
-                if _record_skip_decision(
+                _record_skip_decision(
                     state=state,
                     cand=cand,
                     effective_cycle_key=effective_cycle_key,
                     scanner_rank=cand_rank,
                     outcome_action="skipped_open_order",
-                ):
-                    eval_decisions_logged += 1
+                )
                 continue
 
             arts, new_cnt = enriched_news.get(cand.condition_id, ([], 0))
@@ -651,23 +646,21 @@ def run_cycle(
 
             if cand.strategy_type == "structural_arb":
                 if cfg.forecast_only:
-                    if _record_skip_decision(
+                    _record_skip_decision(
                         state=state,
                         cand=cand,
                         effective_cycle_key=effective_cycle_key,
                         scanner_rank=cand_rank,
                         outcome_action="skipped_structural_forecast_only",
-                    ):
-                        eval_decisions_logged += 1
+                    )
                     continue
-                if _record_skip_decision(
+                _record_skip_decision(
                     state=state,
                     cand=cand,
                     effective_cycle_key=effective_cycle_key,
                     scanner_rank=cand_rank,
                     outcome_action="evaluated_structural_arb",
-                ):
-                    eval_decisions_logged += 1
+                )
                 # Pure mathematical anomaly -> construct maker buy without LLM tokens
                 entry_price = maker_buy_price(cand.best_bid, cand.best_ask, cand.tick_size)
                 # Conservative implied fair probability for structural monotonicity/bundle edge
@@ -701,7 +694,7 @@ def run_cycle(
                         event_title=cand.event_title,
                         rules=cand.description,
                     ):
-                        eval_decisions_logged += 1
+                        meaningful_eval_logged += 1
                     log.info(
                         "Skipping duplicate forecast within same cycle_key=%s for %s",
                         effective_cycle_key,
@@ -716,20 +709,19 @@ def run_cycle(
                         scanner_rank=cand_rank,
                         outcome_action="skipped_budget",
                     ):
-                        eval_decisions_logged += 1
+                        meaningful_eval_logged += 1
                     continue
                 if recently_forecasted and new_cnt == 0:
-                    if _record_skip_decision(
+                    _record_skip_decision(
                         state=state,
                         cand=cand,
                         effective_cycle_key=effective_cycle_key,
                         scanner_rank=cand_rank,
                         outcome_action="skipped_cooldown",
-                    ):
-                        eval_decisions_logged += 1
+                    )
                     continue
 
-                # Enrich full event title & rules without discarding scanner context, then verify context gate
+                # Enrich full event title & rules (PolySim detail -> SQLite cache -> Polymarket Gamma API)
                 eff_event_title = cand.event_title
                 eff_rules = cand.description
                 try:
@@ -739,6 +731,19 @@ def run_cycle(
                         eff_rules = str(detail.get("description") or detail.get("rules") or eff_rules or "").strip()
                 except Exception:
                     pass
+                if not eff_rules:
+                    cached_rules = state.get_cached_market_rules(cand.condition_id)
+                    if cached_rules is not None:
+                        eff_rules = cached_rules
+                    elif hasattr(client, "get_market_rules"):
+                        try:
+                            fetched_rules = str(
+                                client.get_market_rules(cand.condition_id, slug=cand.slug) or ""
+                            ).strip()
+                            state.set_cached_market_rules(cand.condition_id, fetched_rules)
+                            eff_rules = fetched_rules
+                        except Exception:
+                            pass
 
                 ctx_status, ctx_reason = evaluate_market_context(
                     cand.question,
@@ -758,7 +763,7 @@ def run_cycle(
                         eff_event_title=eff_event_title,
                         eff_rules=eff_rules,
                     ):
-                        eval_decisions_logged += 1
+                        meaningful_eval_logged += 1
                     continue
 
                 combined_parts: list[str] = []
@@ -803,7 +808,7 @@ def run_cycle(
                         eff_event_title=eff_event_title,
                         eff_rules=eff_rules,
                     ):
-                        eval_decisions_logged += 1
+                        meaningful_eval_logged += 1
                     continue
 
                 if fc.resolution_risk == "high":
@@ -991,22 +996,27 @@ def run_cycle(
         snap_stale = True
         equity_changed = True
         if last_snap is not None:
+            stale_window = timedelta(minutes=30) if cfg.forecast_only else timedelta(minutes=12)
             try:
                 last_dt = datetime.fromisoformat(str(last_snap["ts"]).replace("Z", "+00:00"))
                 if last_dt.tzinfo is None:
                     last_dt = last_dt.replace(tzinfo=timezone.utc)
-                snap_stale = (now_snap - last_dt) >= timedelta(minutes=12)
+                snap_stale = (now_snap - last_dt) >= stale_window
             except ValueError:
                 snap_stale = True
             last_eq = to_decimal(last_snap.get("equity_usd"))
+            cur_eq = equity_usd.quantize(Decimal("0.01"))
             last_pos = int(last_snap.get("open_positions_count") or 0)
-            equity_changed = (last_eq != equity_usd.quantize(Decimal("0.01"))) or (last_pos != len(positions))
+            if cfg.forecast_only:
+                equity_changed = (abs(last_eq - cur_eq) >= Decimal("25.00")) or (last_pos != len(positions))
+            else:
+                equity_changed = (last_eq != cur_eq) or (last_pos != len(positions))
 
         should_persist = (
             llm_calls > 0
             or trades_attempted > 0
             or brier_updates > 0
-            or eval_decisions_logged > 0
+            or meaningful_eval_logged > 0
             or immutable_forecasts_logged > 0
             or fill_sync["new_executions"] > 0
             or fill_sync["attributions_repaired"] > 0
