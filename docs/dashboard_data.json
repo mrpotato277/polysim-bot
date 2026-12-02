@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:46:27.685755+00:00",
+  "generated_at": "2026-12-02T06:51:39.381780+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1657,
     "brier_market_score": 0.1191,
     "brier_unique_markets": 42,
-    "total_forecasts": 828,
+    "total_forecasts": 829,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -648,13 +648,6 @@
       "equity": 10969.48,
       "cash": 10969.48,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T08:01:40.075672+00:00",
-      "equity": 10908.84,
-      "cash": 7808.89,
-      "deployed_pct": 28.42,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T08:06:13.265083+00:00",
@@ -4424,6 +4417,13 @@
       "cash": 9897.06,
       "deployed_pct": 9.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T06:51:38.921344+00:00",
+      "equity": 10888.93,
+      "cash": 9897.06,
+      "deployed_pct": 9.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4474,6 +4474,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 829,
+      "ts": "2026-12-02T06:51:38.904285+00:00",
+      "market_id": "0xbd5dfd2ac4051871dd74db42912eaeed74a33976b21358c3f089d33292e9baf0",
+      "question": "Will Bitcoin dip to $54,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.0800",
+      "p_blended": "0.0905",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0095",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard price hit contract based on exchange data.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto markets are notoriously volatile with sudden liquidation cascades that could quickly spike down nearly 10% to touch $54,000.",
+        "bear_case": "Bitcoin is currently trading near $59,818 with only a few days remaining until the December 6 deadline, making a ~10% drop statistically unlikely based on current implied and realized volatility.",
+        "summary_de": "Bitcoin handelt stabil über 59.800 USD und ein Rücksetzer um fast 10% auf 54.000 USD innerhalb der wenigen verbleibenden Tage ist angesichts der aktuellen Volatilität unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $59,818.20 (24h range: $59,452.70 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $54,000.00: -9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.9d (1-sigma move = +/-5.3%, distance = 1.92 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 828,
       "ts": "2026-12-02T06:46:27.349722+00:00",
@@ -4947,7 +4976,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:25:36.834939+00:00",
+      "last_checked_ts": "2026-12-02T06:50:45.203204+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires defining an 'effective ceasefire' between the US and Iran through December 15, 2026, which is subjective if minor skirmishes or proxy conflicts occur.",
@@ -5005,7 +5034,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:31:00.438415+00:00",
+      "last_checked_ts": "2026-12-02T06:50:47.941804+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag fragt, ob die Fed nach der Dezembersitzung 2026 den Leitzins um 50+ bps erhöht hat.",
@@ -5040,7 +5069,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:31:00.438415+00:00",
+      "last_checked_ts": "2026-12-02T06:50:47.941804+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official post-meeting rate decision by the Federal Reserve in December 2026.",
@@ -5281,41 +5310,6 @@
         "bear_case": "Unpredictable geopolitical tensions or sudden escalations between the US and Iran could break the ceasefire unexpectedly.",
         "summary_de": "Da keine aktuellen Eskalationen bekannt sind und der Zeitraum bis zum 7. Dezember 2026 sehr kurz ist, ist die Fortsetzung des Waffenstillstands der wahrscheinlichste Ausgang.",
         "news_used": []
-      }
-    },
-    {
-      "id": 804,
-      "ts": "2026-12-02T03:36:41.254752+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.0550",
-      "p_blind": "0.1800",
-      "p_blended": "0.0948",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T06:45:42.187238+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier entscheidet eindeutig über den Sieger des PGL Major Singapore 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Natus Vincere hat sich soeben für die entscheidende Stage 3 qualifiziert und gehört zu den absoluten Top-Teams im CS-Circuit.",
-        "bear_case": "Das Major hat gerade erst Stage 3 erreicht, und die Konkurrenz im Turnier ist extrem stark, wodurch die Wahrscheinlichkeit eines Gesamtsiegs statistisch gering bleibt.",
-        "summary_de": "Natus Vincere hat sich erfolgreich für Stage 3 des PGL Major Singapore 2026 qualifiziert, trifft jedoch in der verbleibenden Turnierphase auf hochkarätige Konkurrenz.",
-        "news_used": [
-          "Legacy vs. Natus Vincere at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "PGL Major Singapore 2026 Stage 3 begins! - Natus Vincere",
-          "December 2, 2026: Natus Vincere vs. Legacy: Map 1 Winner Esports Prediction Market - Robinhood",
-          "PGL Major Singapore qualifiers prediction: Spirit is overpriced - Spilled",
-          "Nemiga, 100 Thieves, NaVi grab final Stage 3 spots at PGL Major Singapore - Field Level Media",
-          "The One Astralis and Ninjas in Pyjamas Reach Stage 3 at PGL Major Singapore After Round 4 Wins - The Daily Scrum News"
-        ]
       }
     }
   ],
@@ -6473,6 +6467,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1560,
+      "ts": "2026-12-02T06:51:38.922223+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1152,
+      "candidates_found": 20,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.41,
+      "errors": []
+    },
+    {
       "id": 1559,
       "ts": "2026-12-02T06:46:27.363055+00:00",
       "dry_run": 0,
@@ -6698,18 +6704,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 42.01,
-      "errors": []
-    },
-    {
-      "id": 1540,
-      "ts": "2026-12-02T05:11:28.011411+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1224,
-      "candidates_found": 20,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 51.8,
       "errors": []
     }
   ]
