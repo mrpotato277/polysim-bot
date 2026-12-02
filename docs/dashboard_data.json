@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:16:53.680165+00:00",
+  "generated_at": "2026-12-02T21:31:47.290994+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1593,
     "brier_market_score": 0.1142,
     "brier_unique_markets": 44,
-    "total_forecasts": 965,
+    "total_forecasts": 968,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -702,13 +702,6 @@
       "equity": 11334.05,
       "cash": 11334.05,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T17:36:14.085900+00:00",
-      "equity": 11224.16,
-      "cash": 8826.53,
-      "deployed_pct": 21.2,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T17:41:19.372054+00:00",
@@ -4514,6 +4507,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.53,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T21:31:47.011217+00:00",
+      "equity": 10702.54,
+      "cash": 9897.06,
+      "deployed_pct": 7.53,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4565,6 +4565,109 @@
   ],
   "recent_forecasts": [
     {
+      "id": 968,
+      "ts": "2026-12-02T21:31:47.009090+00:00",
+      "market_id": "0x44f0238fb7aeb53740312139893c5c09d16a4b8f5fd5b6cf1e176b88384011d1",
+      "question": "Will Bitcoin dip to $58,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.5800",
+      "p_blind": "0.5800",
+      "p_blended": "0.5800",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low prices through December 6, 11:59 PM ET.",
+        "base_rate": 0.65,
+        "bull_case": "Bitcoin is currently trading near $59,322, just 2.2% away from the $58,000 threshold, with high volatility and large ETF outflows creating persistent downside risk over the remaining days.",
+        "bear_case": "Bitcoin recently rebounded above $60,000 and $61,000 as leverage returns and quantum fears ease, showing strong support above the $58,000 level.",
+        "summary_de": "Da Bitcoin aktuell nahe 59.322 USD und somit nur rund 2,2 Prozent über der Marke von 58.000 USD gehandelt wird, ist ein Rücksetzer bei der anhaltenden Volatilität sehr gut möglich.",
+        "news_used": [
+          "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? - BeInCrypto",
+          "Bitcoin rallies past $60,000 as quantum fears ease - Crypto Briefing",
+          "Bitcoin (BTC) price tops $61,000 as leverage returns and put options unwind - CoinDesk"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,322.00 (24h range: $59,151.30 - $60,682.30, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -2.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-5.0%, distance = 0.45 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 967,
+      "ts": "2026-12-02T21:31:45.823555+00:00",
+      "market_id": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
+      "question": "US x Iran effective ceasefire continues through December 7, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-07T20:29:00+00:00",
+      "market_price": "0.6400",
+      "p_blind": "0.9000",
+      "p_blended": "0.7384",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0984",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a direct US air strike or surface-to-surface missile strike impacting Iran before Dec 7, 2026, 11:59 PM IRST; intercepted munitions, cyber, naval gunfire, or ground actions do not count.",
+        "base_rate": 0.85,
+        "bull_case": "Diplomatic efforts by intermediaries like Qatar continue, and there are no current signs of imminent direct US strikes on Iranian soil within the short 5-day window until the deadline.",
+        "bear_case": "Tensions remain high regarding proxies and regional conflicts (Yemen, Lebanon), creating a tail risk that an escalation triggers a direct US kinetic strike on Iran.",
+        "summary_de": "Da keine akuten Anzeichen für unmittelbare US-Luft- oder Raketenangriffe auf den Iran vorliegen und die verbleibende Frist nur wenige Tage beträgt, bleibt der Waffenstillstand voraussichtlich intakt.",
+        "news_used": [
+          "Prediction Market Trades - Quiver Quantitative",
+          "How Yemen and Lebanon Can Spoil U.S.–Iran Peace - The American Conservative",
+          "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in ",
+          "Qatar: Efforts continue to revive US-Iran talks - Egyptian Gazette",
+          "Crude oil is caught between Middle East tensions and weakening demand risks - investingLive",
+          "An Iran-US deal is still possible - Al Jazeera"
+        ]
+      }
+    },
+    {
+      "id": 966,
+      "ts": "2026-12-02T21:31:44.565749+00:00",
+      "market_id": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-09T23:59:00+00:00",
+      "market_price": "0.9505",
+      "p_blind": "0.1800",
+      "p_blended": "0.7060",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official FOMC statement after the December 8-9, 2026 meeting regarding the upper bound of the target federal funds rate.",
+        "base_rate": 0.15,
+        "bull_case": "Recent commentary from officials like Waller and research notes suggest persistent inflation pressures could provoke an unexpected rate hike cycle or a 25-50 bps increase.",
+        "bear_case": "Historically, rate hikes during December meetings against established market consensus are extremely rare, and standard easing or pausing baselines strongly favor no hike.",
+        "summary_de": "Obwohl einige Analysten und FOMC-Mitglieder angesichts anhaltender Inflation Zinserhöhungen ins Gespräch bringen, bleibt ein tatsächlicher Zinsschritt um 25 Basispunkte im Dezember ein historisch unwahrscheinliches Szenario.",
+        "news_used": [
+          "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
+          "A trader just placed a $18K bet on a Fed rate increase after the January 2027 meeting - Quiver Quantitative",
+          "Fed should raise rates 50 bps, but AI risks may restrain tightening: TS Lombard (SPY:NYSEARCA) - Seeking Alpha",
+          "Fed should raise rates 50 bps, but AI risks may restrain tightening: TS Lombard - TradingView",
+          "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow",
+          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters"
+        ]
+      }
+    },
+    {
       "id": 965,
       "ts": "2026-12-02T21:16:53.298469+00:00",
       "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
@@ -4581,7 +4684,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T21:30:57.456480+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle high price during Nov 30 to Dec 6. Check if target of $62,000 has already been reached or not in that window.",
@@ -4652,7 +4755,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T21:30:59.015276+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by US air or surface-to-surface missile strikes directly impacting Iran, excluding intercepts and cyber operations.",
@@ -4682,7 +4785,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T21:30:57.456480+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based on Binance 1-minute candle high reaching or exceeding $62,000 between Nov 30 and Dec 6, 2026.",
@@ -4718,7 +4821,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T21:30:58.678621+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Binance 1-minute candle low price check for BTC/USDT during the specified date range.",
@@ -5081,7 +5184,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T20:00:59.353862+00:00",
+      "last_checked_ts": "2026-12-02T21:30:57.759957+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag schließt eindeutig auf Basis der Binance 1-Minuten-Kerzen für das BTC/USDT-Paar zwischen dem 30. November und dem 6. Dezember ab.",
@@ -5113,7 +5216,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T20:01:00.214489+00:00",
+      "last_checked_ts": "2026-12-02T21:30:58.377680+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV or credible consensus source for the winner of PGL Major Singapore 2026.",
@@ -5275,7 +5378,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T20:01:00.214489+00:00",
+      "last_checked_ts": "2026-12-02T21:30:58.377680+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV results-based resolution; standard tournament winner market.",
@@ -5290,111 +5393,6 @@
           "Stage 3 gets underway at $1.25M PGL Major Singapore - Field Level Media",
           "G2 Beat Vitality at PGL Major Singapore 2026 - Skin.Club Community",
           "PGL Major Singapore 2026 Stage 3 Results Day 1: Vitality Fall To Opening Loss - Hotspawn"
-        ]
-      }
-    },
-    {
-      "id": 943,
-      "ts": "2026-12-02T17:16:39.016966+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.3000",
-      "p_blended": "0.2287",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0487",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T20:31:12.490874+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on official HLTV winner of the PGL Major Singapore 2026.",
-        "base_rate": 0.22,
-        "bull_case": "Team Spirit remains one of the top elite CS2 rosters with dominant star power capable of winning the entire tournament.",
-        "bear_case": "The tournament features a deep, highly competitive field including top contenders like Vitality, G2, and NaVi, making any single team's path to the championship difficult.",
-        "summary_de": "Team Spirit gehört zu den Top-Favoriten des Turniers, muss sich jedoch in der hart umkämpften Endphase gegen starke Konkurrenten wie Vitality und NaVi durchsetzen.",
-        "news_used": [
-          "PGL Major Singapore 2026 Stage 3 Day 1 Recap: G2 Stun Vitality, FUT Beat MOUZ - EGamersWorld",
-          "Stage 3 gets underway at $1.25M PGL Major Singapore - Field Level Media",
-          "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results - Esports.gg",
-          "Spirit vs. Nemiga at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "Natus Vincere Defeats Legacy in PGL Major Singapore 2026 - Skin.Club Community",
-          "Spirit recover from 6-11 on Mirage to beat Astralis 2-0 - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 942,
-      "ts": "2026-12-02T17:16:37.808218+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.0785",
-      "p_blind": "0.1200",
-      "p_blended": "0.0949",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T20:45:52.356873+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV getrackt und folgt klaren Regeln für den Gesamtsieger.",
-        "base_rate": 0.08,
-        "bull_case": "FUT Esports ist stark in Stage 3 gestartet und hat den Top-Favoriten MOUZ im Auftaktspiel geschlagen.",
-        "bear_case": "Trotz des starken Starts in Stage 3 bleibt die Konkurrenz mit Teams wie Spirit, Vitality und G2 extrem hoch, weshalb FUT historisch gesehen ein Außenseiter auf den Gesamtsieg bleibt.",
-        "summary_de": "FUT Esports hat das Auftaktspiel in Stage 3 gegen MOUZ überraschend gewonnen, bleibt aber im starken Teilnehmerfeld des PGL Majors ein Außenseiter.",
-        "news_used": [
-          "PGL Major Singapore 2026 Stage 3 Day 1 Recap: G2 Stun Vitality, FUT Beat MOUZ - EGamersWorld",
-          "Stage 3 gets underway at $1.25M PGL Major Singapore - Field Level Media",
-          "PGL Singapore Major 2026 Stage 3 Begins as G2 Stuns Vitality - Insider Gaming",
-          "Spirit Defeats Astralis in PGL Major Singapore 2026 - Skin.Club Community",
-          "FUT Defeats MOUZ in PGL Major Singapore 2026 - Skin.Club Community",
-          "FUT Esports sweep top-ranked MOUZ to open PGL Major Singapore Stage 3 - Esports News UK"
-        ]
-      }
-    },
-    {
-      "id": 941,
-      "ts": "2026-12-02T17:16:36.370118+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2700",
-      "p_blind": "0.2200",
-      "p_blended": "0.2470",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0230",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T20:01:00.214489+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV geregelt; Standard-Regeln für CS-Majors greifen.",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality gehört zu den absoluten Top-Favoriten des Turniers und verfügt über immense individuelle Klasse, auch wenn sie das Auftaktspiel in Stage 3 gegen G2 verloren haben.",
-        "bear_case": "Vitality hat ihr Auftaktspiel in Stage 3 gegen G2 überraschend verloren und steht unter Druck, was den Weg zum Turniersieg im stark besetzten Feld erschwert.",
-        "summary_de": "Nach einer überraschenden Auftaktniederlage gegen G2 in Stage 3 des PGL Major Singapore 2026 ist der Weg für Vitality zum Turniersieg komplizierter geworden, wenngleich sie weiterhin zum erweiterten Favoritenkreis zählen.",
-        "news_used": [
-          "FURIA and NAVI Meet Tomorrow at PGL Major Singapore 2026 - Skin.Club Community",
-          "PGL Major Singapore 2026 Stage 3 Day 1 Recap: G2 Stun Vitality, FUT Beat MOUZ - EGamersWorld",
-          "Stage 3 gets underway at $1.25M PGL Major Singapore - Field Level Media",
-          "G2 Beat Vitality at PGL Major Singapore 2026 - Skin.Club Community",
-          "Vitality vs. Astralis at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "PGL Singapore Major 2026 Stage 3 Begins as G2 Stuns Vitality - Insider Gaming"
         ]
       }
     }
@@ -6553,6 +6551,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1670,
+      "ts": "2026-12-02T21:31:47.012160+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1183,
+      "candidates_found": 25,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 50.9,
+      "errors": []
+    },
+    {
       "id": 1669,
       "ts": "2026-12-02T21:16:53.303652+00:00",
       "dry_run": 0,
@@ -6779,20 +6789,6 @@
       "trades_executed": 0,
       "duration_sec": 63.46,
       "errors": []
-    },
-    {
-      "id": 1650,
-      "ts": "2026-12-02T16:01:54.564734+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1131,
-      "candidates_found": 31,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 53.06,
-      "errors": [
-        "Forecaster error for 0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
