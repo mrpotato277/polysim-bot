@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:16:50.114223+00:00",
+  "generated_at": "2026-12-02T14:31:49.857601+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1593,
     "brier_market_score": 0.1142,
     "brier_unique_markets": 44,
-    "total_forecasts": 909,
+    "total_forecasts": 912,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -690,13 +690,6 @@
       "equity": 10312.5,
       "cash": 10312.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T15:31:47.264722+00:00",
-      "equity": 11376.96,
-      "cash": 7603.32,
-      "deployed_pct": 23.81,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T15:36:35.336496+00:00",
@@ -4472,6 +4465,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T14:31:49.490335+00:00",
+      "equity": 10828.7,
+      "cash": 9897.06,
+      "deployed_pct": 8.6,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4523,6 +4523,105 @@
   ],
   "recent_forecasts": [
     {
+      "id": 912,
+      "ts": "2026-12-02T14:31:49.484453+00:00",
+      "market_id": "0xbec594f6c0b59e55bb837ede7072c9ab3187a70bf020ce6db9ff19fad76a9bf4",
+      "question": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-04T17:00:00+00:00",
+      "market_price": "0.1525",
+      "p_blind": "0.2200",
+      "p_blended": "0.1675",
+      "confidence": "0.5500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0165",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on the official xtracker.polymarket.com post counter for the exact timeframe.",
+        "base_rate": 0.25,
+        "bull_case": "Elon Musk's average daily tweet rate aligns well with landing in the 300-319 range over an 8-day period.",
+        "bear_case": "Tweet volume can fluctuate wildly due to unexpected events, interviews, or changes in posting habits, pushing the total outside this specific 20-tweet window.",
+        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk genau zwischen 300 und 319 Tweets im angegebenen Zeitraum absetzt, ist moderat, da solche engen Intervalle anfällig für Schwankungen im täglichen Posting-Verhalten sind.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 911,
+      "ts": "2026-12-02T14:31:48.151611+00:00",
+      "market_id": "0x44f0238fb7aeb53740312139893c5c09d16a4b8f5fd5b6cf1e176b88384011d1",
+      "question": "Will Bitcoin dip to $58,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.5650",
+      "p_blind": "0.9500",
+      "p_blended": "0.8094",
+      "confidence": "0.9000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2494",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary market resolves YES if Binance 1-minute low candle hits or dips below $58,000 between Nov 30 and Dec 6, 2026.",
+        "base_rate": 0.6,
+        "bull_case": "Recent news headlines indicate Bitcoin already briefly fell below $58,000 within the specified date range (Nov 30 - Dec 6) due to encryption rumors and put option walls.",
+        "bear_case": "Current live spot is around $59,585 and bouncing back up, and if the dip already occurred before market creation or if price holds above $58,000 for the remainder of the period, it could resolve NO.",
+        "summary_de": "Da Bitcoin in den aktuellen Nachrichten bereits unter 58.000 US-Dollar gefallen ist und die Bedingung für das Erreichen dieses Tiefpunkts im angegebenen Zeitraum somit erfüllt wurde, steht ein Ja-Ergebnis hochwahrscheinlich fest.",
+        "news_used": [
+          "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? - BeInCrypto",
+          "Bitcoin rallies past $60,000 as quantum fears ease - Crypto Briefing",
+          "Bitcoin (BTC) price tops $61,000 as leverage returns and put options unwind - CoinDesk",
+          "Bitcoin fell below $58,000 on encryption rumors... - Pluang",
+          "Bitcoin Briefly Falls Below $58,000 - bloomingbit",
+          "BTC Price: $403M Put Wall at $58K Ahead of Dec 4 Expiry - FinanceFeeds"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,585.80 (24h range: $59,164.20 - $61,249.90, 30d realized annualized vol: ~46%).\nDistance from live spot to $58,000.00: -2.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-5.1%, distance = 0.52 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 910,
+      "ts": "2026-12-02T14:31:46.535397+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.1300",
+      "p_blind": "0.7800",
+      "p_blended": "0.4116",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2704",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 6, 2026, 11:59 PM ET.",
+        "base_rate": 0.45,
+        "bull_case": "Recent news indicates Eisenkot is actively sealing coalition pacts (e.g., with Bennett) and is on the verge of forming a government without Netanyahu.",
+        "bear_case": "Coalition negotiations in Israel are notoriously volatile at the last minute and can collapse before the official Knesset swearing-in occurs.",
+        "summary_de": "Aktuelle Berichte deuten darauf hin, dass die Opposition kurz vor dem Abschluss eines Koalitionsvertrags zur Regierungsbildung steht, weshalb eine Vereidigung bis zum Fristende sehr wahrscheinlich ist.",
+        "news_used": [
+          "EU senior officials expect to improve relations with the new government in Israel - Laodong.vn",
+          "Israeli opposition leader on the verge of forming new government without Netanyahu - WRAL",
+          "Yashar says MKs unwilling to back government formed by Eisenkot must resign from Knesset — reports - The Times of Israel",
+          "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
+          "Eisenkot seals coalition pact with Naftali Bennet, inches closer to forming government in Israel without Netanyahu - BusinessLine",
+          "Israeli defense minister accuses opposition of rushing to form Arab-backed government amid Iran tensions - Anadolu Ajansı"
+        ]
+      }
+    },
+    {
       "id": 909,
       "ts": "2026-12-02T14:16:49.653191+00:00",
       "market_id": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
@@ -4567,7 +4666,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:30:56.282642+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based on Binance 1-minute candle high price.",
@@ -4603,7 +4702,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:30:56.741653+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 6, 2026, 11:59 PM ET.",
@@ -4667,7 +4766,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:30:55.353053+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier wird auf HLTV getrackt und hat eindeutige Regeln für den Gewinner.",
@@ -4772,7 +4871,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:30:56.741653+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 6, 2026, 11:59 PM ET.",
@@ -4807,7 +4906,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-02T14:30:56.439267+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV serves as the primary resolution source for the tournament winner.",
@@ -4877,7 +4976,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:31:09.459943+00:00",
+      "last_checked_ts": "2026-12-02T14:30:57.331618+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 tournament.",
@@ -5074,7 +5173,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:29:47.544228+00:00",
+      "last_checked_ts": "2026-12-02T14:30:56.282642+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag fragt, ob Bitcoin im Zeitraum 30. November bis 6. Dezember 2026 den Preis von 62.000 USD erreicht.",
@@ -5110,7 +5209,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:29:47.701991+00:00",
+      "last_checked_ts": "2026-12-02T14:30:56.439267+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official tournament winner of the PGL Major Singapore 2026.",
@@ -5203,7 +5302,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:29:47.544228+00:00",
+      "last_checked_ts": "2026-12-02T14:30:56.282642+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if Bitcoin hits $62,000 between November 30 and December 6, 2026. Standard exchange price checking.",
@@ -5239,7 +5338,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:31:08.760107+00:00",
+      "last_checked_ts": "2026-12-02T14:30:56.741653+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. News indicates active coalition negotiations with deadlines expiring very soon.",
@@ -5254,104 +5353,6 @@
           "Who Will Be Israel’s Next Prime Minister? Eisenkot, Netanyahu and What’s Next - Bloomberg.com",
           "The race to form Israel’s next government: A referendum on Netanyahu - EU Reporter",
           "Israel's Eisenkot courts ultra-Orthodox parties before new government announcement - The Standard (HK)"
-        ]
-      }
-    },
-    {
-      "id": 887,
-      "ts": "2026-12-02T12:36:24.972958+00:00",
-      "market_id": "0xeb6593a6a75ab34a67fc959fe04575ae0300e9b88b17c16156e3145910d16fcd",
-      "question": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-04T17:00:00+00:00",
-      "market_price": "0.2755",
-      "p_blind": "0.1200",
-      "p_blended": "0.2259",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0501",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T14:01:08.873729+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Auswertung basiert auf der genauen Zählung der Tweets von Elon Musk im angegebenen Zeitraum.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk postet in manchen Wochen extrem aktiv und erreicht dabei hohe zweistellige oder dreistellige Tweet-Zahlen pro Tag, was ein solches Volumen ermöglichen könnte.",
-        "bear_case": "Eine Summe von 340 bis 359 Tweets in exakt 8 Tagen (im Schnitt ca. 42 bis 45 Tweets pro Tag) erfordert ein extrem hohes und überdurchschnittliches Tweet-Aufkommen, das historisch gesehen nur selten genau in diesem engen Fenster landet.",
-        "summary_de": "Das exakte Tweet-Fenster von 340 bis 359 Posts über acht Tage stellt eine sehr spezifische Anforderung dar, die statistisch unwahrscheinlicher ist als höhere oder niedrigere Aktivitäten.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 886,
-      "ts": "2026-12-02T12:36:23.208958+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.7500",
-      "p_blended": "0.3816",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2404",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:31:08.760107+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on an Israeli government formally being formed and sworn in by December 6, 2026.",
-        "base_rate": 0.6,
-        "bull_case": "Recent news headlines indicate that opposition leaders like Eisenkot are actively courting parties and are on the verge of forming a government and unseating Netanyahu within days.",
-        "bear_case": "Coalition negotiations in Israel are notoriously volatile and can collapse at the last minute, delaying government formation past the strict December 6 deadline.",
-        "summary_de": "Aktuelle Berichte deuten darauf hin, dass die israelische Opposition kurz vor der Bildung einer neuen Regierung steht, was die Wahrscheinlichkeit eines erfolgreichen Abschlusses bis zum Stichtag erhöht.",
-        "news_used": [
-          "Israeli opposition leader nears majority to form government, unseat Netanyahu - The Business Standard",
-          "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
-          "Who Will Be Israel’s Next Prime Minister? Eisenkot, Netanyahu and What’s Next - Bloomberg.com",
-          "The race to form Israel’s next government: A referendum on Netanyahu - EU Reporter",
-          "Israel's Eisenkot courts ultra-Orthodox parties before new government announcement - The Standard (HK)",
-          "Israeli opposition leader on the verge of forming new government - The Spec"
-        ]
-      }
-    },
-    {
-      "id": 885,
-      "ts": "2026-12-02T12:21:24.046580+00:00",
-      "market_id": "0x4c9768a3b6d895257862abf73f2afda865f97015ae7393ea1ed26698cc9a7170",
-      "question": "Will MOUZ Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.1200",
-      "p_blended": "0.1378",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0222",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T13:29:47.701991+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract resolves based on whether MOUZ wins the PGL Major Singapore 2026 according to official tournament results.",
-        "base_rate": 0.15,
-        "bull_case": "MOUZ entered Stage 3 as a top-ranked team and maintains strong underlying roster talent capable of deep tournament runs.",
-        "bear_case": "MOUZ suffered an unexpected, sweeping defeat to FUT Esports in their opening match of Stage 3, indicating potential vulnerabilities.",
-        "summary_de": "Nach einer deutlichen Auftaktniederlage gegen FUT Esports in Stage 3 sind die Chancen von MOUZ auf den Turniersieg gesunken.",
-        "news_used": [
-          "FUT Esports sweep top-ranked MOUZ to open PGL Major Singapore Stage 3 - Esports News UK",
-          "FUT sweep MOUZ with a fourth straight Ancient win against them - Pley.gg",
-          "PGL Major Singapore 2026 Stage 3 Preview & Predictions - Skin.Club Community",
-          "PGL Major Singapore 2026: Stage 3 Teams, Match Schedule and Format Overview - EGamersWorld",
-          "MOUZ vs. FUT at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "CS2 Major Pick’em Guide: Our PGL Singapore Stage 3 Picks (2026) - Everything Edinburgh"
         ]
       }
     }
@@ -6510,6 +6511,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1645,
+      "ts": "2026-12-02T14:31:49.491193+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1181,
+      "candidates_found": 26,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.45,
+      "errors": []
+    },
+    {
       "id": 1644,
       "ts": "2026-12-02T14:16:49.665733+00:00",
       "dry_run": 0,
@@ -6737,18 +6750,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 45.86,
-      "errors": []
-    },
-    {
-      "id": 1625,
-      "ts": "2026-12-02T12:16:46.464877+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1105,
-      "candidates_found": 25,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 65.63,
       "errors": []
     }
   ]
