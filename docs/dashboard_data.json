@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:46:21.861886+00:00",
+  "generated_at": "2026-12-02T01:51:28.029328+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1726,
     "brier_market_score": 0.1244,
     "brier_unique_markets": 40,
-    "total_forecasts": 789,
+    "total_forecasts": 790,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -612,13 +612,6 @@
       "equity": 11217.66,
       "cash": 11217.66,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T02:41:42.779512+00:00",
-      "equity": 11445.27,
-      "cash": 7622.08,
-      "deployed_pct": 30.11,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T02:46:17.477301+00:00",
@@ -4394,6 +4387,13 @@
       "cash": 9897.06,
       "deployed_pct": 9.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T01:51:27.663251+00:00",
+      "equity": 10888.93,
+      "cash": 9897.06,
+      "deployed_pct": 9.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4444,6 +4444,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 790,
+      "ts": "2026-12-02T01:51:27.652805+00:00",
+      "market_id": "0x91a14b7bc74000a360293e5f24a34f879b09eab069abbf57ea86520f88c7c796",
+      "question": "Will Bitcoin dip to $56,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.2650",
+      "p_blind": "0.3100",
+      "p_blended": "0.2815",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0215",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract asks if Bitcoin hits $56,000 during the specified calendar week based on standard price feeds.",
+        "base_rate": 0.28,
+        "bull_case": "A strong buying wall exists between $50k-$56k, and standard crypto volatility over a multi-day window leaves a ~6.2% downside breach within normal statistical tail risks.",
+        "bear_case": "Bitcoin is currently stable near $59,671 with limited downward momentum, making a swift 6.2% drop within the remaining few days less probable.",
+        "summary_de": "Bitcoin handelt derzeit stabil um 59.671 US-Dollar, was einen Rücksetzer auf 56.000 US-Dollar innerhalb der verbleibenden Tage unwahrscheinlicher macht, wenngleich volatile Kryptomärkte ein solches Tief nicht ausschließen.",
+        "news_used": [
+          "Glassnode: Bitcoin’s Largest Buying Wall Since July at $50,000–$56,000 - Bitcoin Sistemi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $59,671.80 (24h range: $59,253.50 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $56,000.00: -6.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.1d (1-sigma move = +/-5.4%, distance = 1.17 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 789,
       "ts": "2026-12-02T01:36:21.686419+00:00",
@@ -4528,7 +4559,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T01:25:35.716304+00:00",
+      "last_checked_ts": "2026-12-02T01:50:37.853285+00:00",
       "reasoning": {
         "model": "gemini-3.1-flash-lite",
         "resolution_note": "The contract specifies a price hit between Nov 30 and Dec 6; standard exchange spot pricing applies.",
@@ -5007,7 +5038,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T01:25:36.268804+00:00",
+      "last_checked_ts": "2026-12-02T01:50:38.355598+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price check against exchange reference indices at the exact resolution deadline.",
@@ -5246,7 +5277,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T01:30:51.520307+00:00",
+      "last_checked_ts": "2026-12-02T01:50:39.361390+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price-touch market referencing major crypto price feeds.",
@@ -5256,36 +5287,6 @@
         "summary_de": "Bitcoin handelt stabil bei rund 60.200 US-Dollar, sodass ein plötzlicher Rücksetzer um 13,6 % auf 52.000 US-Dollar innerhalb der restlichen Tage statistisch unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $60,206.50 (24h range: $58,715.20 - $61,457.40, 30d realized annualized vol: ~46%).\nDistance from live spot to $52,000.00: -13.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-5.6%, distance = 2.63 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 765,
-      "ts": "2026-12-01T22:06:28.605648+00:00",
-      "market_id": "0xdc738460652d488aadba749f8ec540afcbf1011bb004aea01d065a289e494630",
-      "question": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
-      "category": "technology",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.2800",
-      "p_blended": "0.2302",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0302",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T01:30:53.065141+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal announcement of resignation or removal of another NVIDIA board member before December 15, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Recent media reports indicate Nvidia is considering a board shakeup amid ongoing executive and regulatory scrutiny.",
-        "bear_case": "Board member resignations or removals are rare at stable, highly successful tech giants like NVIDIA, and rumors do not guarantee an official announcement within the tight two-week window.",
-        "summary_de": "Aktuelle Medienberichte deuten auf mögliche Veränderungen im Nvidia-Aufsichtsrat hin, was die Wahrscheinlichkeit eines kurzfristigen Rücktritts erhöht.",
-        "news_used": [
-          "Nvidia considers board shakeup amid CEO controversy and US scrutiny - Crypto Briefing"
-        ]
       }
     }
   ],
@@ -6443,6 +6444,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1500,
+      "ts": "2026-12-02T01:51:27.663979+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1132,
+      "candidates_found": 20,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 51.29,
+      "errors": []
+    },
+    {
       "id": 1499,
       "ts": "2026-12-02T01:46:21.368781+00:00",
       "dry_run": 0,
@@ -6668,18 +6681,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 60.13,
-      "errors": []
-    },
-    {
-      "id": 1480,
-      "ts": "2026-12-02T00:11:37.429600+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1166,
-      "candidates_found": 20,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 55.81,
       "errors": []
     }
   ]
