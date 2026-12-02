@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:06:36.600492+00:00",
+  "generated_at": "2026-12-02T12:11:53.124759+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1619,
     "brier_market_score": 0.1164,
     "brier_unique_markets": 43,
-    "total_forecasts": 881,
+    "total_forecasts": 883,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -678,13 +678,6 @@
       "equity": 10842.28,
       "cash": 10842.28,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T13:46:40.736337+00:00",
-      "equity": 11398.0,
-      "cash": 7796.33,
-      "deployed_pct": 27.17,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T13:51:26.125085+00:00",
@@ -4460,6 +4453,13 @@
       "cash": 9897.06,
       "deployed_pct": 8.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-02T12:11:52.660249+00:00",
+      "equity": 10828.7,
+      "cash": 9897.06,
+      "deployed_pct": 8.6,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4473,10 +4473,10 @@
       "current_price": 0.135,
       "current_value": 839.57,
       "unrealized_pnl": -78.12,
-      "p_yes": 0.817,
-      "p_blended": 0.183,
-      "edge_net": 0.053,
-      "rationale": "Obwohl die regionalen Spannungen hoch bleiben, gibt es derzeit keine akuten Anzeichen für einen unmittelbaren Bruch des Waffenstillstands zwischen Israel und Iran vor dem Fristende."
+      "p_yes": 0.8069,
+      "p_blended": 0.1931,
+      "edge_net": 0.0631,
+      "rationale": "Obwohl die Lage im Nahen Osten extrem volatil ist, bleibt die aktuelle Waffenruhe vorerst bestehen, da beide Seiten ein sofortiges Wiederaufflammen des Konflikts meiden."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4510,6 +4510,76 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 883,
+      "ts": "2026-12-02T12:11:52.652614+00:00",
+      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-07T04:59:00+00:00",
+      "market_price": "0.1500",
+      "p_blind": "0.7500",
+      "p_blended": "0.3820",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2106",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract asks if the next Israeli government is formed by December 6, 2026. Resolution depends on official announcement/formation of the government.",
+        "base_rate": 0.4,
+        "bull_case": "Recent news reports indicate that opposition figures like Eisenkot are actively courting parties and are on the verge of forming a new government.",
+        "bear_case": "Israeli coalition politics are notoriously volatile, and last-minute negotiations can easily stall or collapse before the December 6 deadline.",
+        "summary_de": "Aktuelle Berichte deuten darauf hin, dass die Oppositionsführung kurz vor der Regierungsbildung steht, wodurch die Wahrscheinlichkeit eines positiven Ausgangs bis zum Fristdatum gestiegen ist.",
+        "news_used": [
+          "Opposition leader on verge of forming new govt in Israel - RTE.ie",
+          "Who Will Be Israel’s Next Prime Minister? Eisenkot, Netanyahu and What’s Next - Bloomberg.com",
+          "The race to form Israel’s next government: A referendum on Netanyahu - EU Reporter",
+          "EU hopes for better ties with new Israel government - The Straits Times",
+          "Israel's Eisenkot courts ultra-Orthodox parties before new government announcement - The Standard (HK)",
+          "Trump says he and Israel's Eisenkot are on the 'same wavelength' on Iran - Naharnet"
+        ]
+      }
+    },
+    {
+      "id": 882,
+      "ts": "2026-12-02T12:11:48.624587+00:00",
+      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.8650",
+      "p_blind": "0.5500",
+      "p_blended": "0.8069",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0631",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires the Israel-Iran ceasefire to remain in effect through December 15, 2026.",
+        "base_rate": 0.6,
+        "bull_case": "Regional deterrence and diplomatic pressure from international actors have held major escalations in check.",
+        "bear_case": "The fragile nature of Middle Eastern ceasefires leaves them vulnerable to sudden retaliatory strikes or proxy escalations at any moment.",
+        "summary_de": "Obwohl die Lage im Nahen Osten extrem volatil ist, bleibt die aktuelle Waffenruhe vorerst bestehen, da beide Seiten ein sofortiges Wiederaufflammen des Konflikts meiden.",
+        "news_used": [
+          "Israel’s ‘religious war’ threatens Christian survival in the Holy Land",
+          "Iran vs. the U.S.: Who Is Winning the Battle for Global Sea Trade? - TV7 Israel News",
+          "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers - RG.org",
+          "UN slams Israeli 'war crimes' in Lebanon - HESPRESS English - Morocco News",
+          "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in ",
+          "Norway warns Gaza ceasefire remains “extremely fragile” | Europe News - Yeni Safak English"
+        ]
+      }
+    },
     {
       "id": 881,
       "ts": "2026-12-02T12:06:36.173389+00:00",
@@ -4868,7 +4938,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T11:50:41.113789+00:00",
+      "last_checked_ts": "2026-12-02T12:10:54.986057+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Event wird eindeutig durch den Turniersieger des offiziellen PGL Major Singapore 2026 bestimmt.",
@@ -5077,7 +5147,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T11:50:40.250407+00:00",
+      "last_checked_ts": "2026-12-02T12:10:54.217542+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard price check against the specified resolution source for Bitcoin on December 6.",
@@ -5209,7 +5279,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T11:50:41.113789+00:00",
+      "last_checked_ts": "2026-12-02T12:10:54.986057+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Resolution erfolgt eindeutig basierend auf dem offiziellen Gewinner des PGL Major Singapore 2026 Turniers.",
@@ -5279,7 +5349,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-02T11:50:40.959923+00:00",
+      "last_checked_ts": "2026-12-02T12:10:54.767547+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Prüft, ob die Fed auf der Sitzung im Dezember 2026 den Leitzins um 25 Basispunkte erhöht.",
@@ -5294,76 +5364,6 @@
           "New Zealand Dollar gathers strength despite December Fed hike bets - FXStreet",
           "Mortgage rates edge lower ahead of expected Fed rate hike - HousingWire",
           "Experts Assessed the Outlook for Bitcoin and the Stock Market Ahead of the Fed Meeting - Incrypted"
-        ]
-      }
-    },
-    {
-      "id": 858,
-      "ts": "2026-12-02T09:21:55.900770+00:00",
-      "market_id": "0x4c9768a3b6d895257862abf73f2afda865f97015ae7393ea1ed26698cc9a7170",
-      "question": "Will MOUZ Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.1200",
-      "p_blended": "0.1415",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0185",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T12:01:08.205791+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 CS2 tournament.",
-        "base_rate": 0.15,
-        "bull_case": "MOUZ enters Stage 3 as a strong contender with solid recent form and consistent top-tier tier-1 tournament performances.",
-        "bear_case": "The CS2 Major field is extremely competitive with multiple elite teams like Vitality, FaZe, and Spirit capable of taking the title.",
-        "summary_de": "MOUZ gehört zu den starken Anwärtern in der entscheidenden Turnierphase des PGL Major Singapore 2026, trifft jedoch auf hochkarätige Konkurrenz im gesamten Teilnehmerfeld.",
-        "news_used": [
-          "PGL Major Singapore 2026 Stage 3 Preview & Predictions - Skin.Club Community",
-          "PGL Major Singapore 2026: Stage 3 Teams, Match Schedule and Format Overview - EGamersWorld",
-          "MOUZ vs. FUT at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "CS2 Major Pick’em Guide: Our PGL Singapore Stage 3 Picks (2026) - Everything Edinburgh",
-          "CS2 Singapore Major 2026 Pick’em: Stage 3 picks and predictions - Pley.gg",
-          "PGL Major Singapore 2026 MVP prediction: ZywOo is fairly priced - Spilled"
-        ]
-      }
-    },
-    {
-      "id": 857,
-      "ts": "2026-12-02T09:21:54.522148+00:00",
-      "market_id": "0x9c1bad3331003ebe29adc5b703bef33ac1b4f30839f7f014cb90777913d0d9e5",
-      "question": "Israel x Iran ceasefire continues through December 5?",
-      "category": "geopolitics",
-      "end_date": "2026-12-06T04:59:00+00:00",
-      "market_price": "0.9565",
-      "p_blind": "0.6500",
-      "p_blended": "0.9037",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-02T12:05:35.118246+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires defining the precise start and continuation parameters of an Israel-Iran ceasefire up to December 5, 2026, which can be prone to ambiguous reporting.",
-        "base_rate": 0.6,
-        "bull_case": "Ongoing diplomatic efforts and tentative regional de-escalation frameworks create strong incentives for both sides to maintain a fragile quiet through early December.",
-        "bear_case": "Historical volatility, proxy tensions, and ongoing localized strikes indicate that any declared ceasefire remains exceptionally brittle and prone to sudden collapse.",
-        "summary_de": "Obwohl diplomatische Bemühungen und regionale Deeskalationssignale eine Fortsetzung des Waffenstillstands begünstigen, bleibt die Lage aufgrund anhaltender Spannungen und historischer Volatilität fragil.",
-        "news_used": [
-          "Trump’s Gaza peace plan tested as Israeli genocide persists - Muslim Network TV",
-          "Analysis: What’s behind Israel’s Continued Assassinations Targeting Gaza Commanders? - ABNA English",
-          "The genocide that continued through the ceasefire - Middle East Monitor",
-          "Trump backs Baghdad’s oil smuggling crackdown, Iran continues oil exports to Iraq - Iran International",
-          "Iran vs. the U.S.: Who Is Winning the Battle for Global Sea Trade? - TV7 Israel News",
-          "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers - RG.org"
         ]
       }
     }
@@ -6522,6 +6522,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1624,
+      "ts": "2026-12-02T12:11:52.660634+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1105,
+      "candidates_found": 25,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 62.0,
+      "errors": []
+    },
+    {
       "id": 1623,
       "ts": "2026-12-02T12:06:36.190424+00:00",
       "dry_run": 0,
@@ -6747,18 +6759,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.49,
-      "errors": []
-    },
-    {
-      "id": 1604,
-      "ts": "2026-12-02T10:31:41.152869+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1119,
-      "candidates_found": 24,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 50.97,
       "errors": []
     }
   ]
