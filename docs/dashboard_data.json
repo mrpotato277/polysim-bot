@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:46:34.109282+00:00",
+  "generated_at": "2026-12-03T21:02:34.336120+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10644.08,
-    "reconciled_equity_usd": 10644.08,
+    "equity_usd": 10642.13,
+    "reconciled_equity_usd": 10642.13,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 747.02,
-    "deployed_pct": 7.02,
-    "total_pnl_usd": 644.08,
-    "total_pnl_pct": 6.44,
-    "unrealized_pnl_usd": -469.31,
+    "positions_value_usd": 745.07,
+    "deployed_pct": 7.0,
+    "total_pnl_usd": 642.13,
+    "total_pnl_pct": 6.42,
+    "unrealized_pnl_usd": -471.26,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -19.85,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2005,
     "brier_market_score": 0.1572,
     "brier_unique_markets": 52,
-    "total_forecasts": 1187,
+    "total_forecasts": 1190,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 653.0,
     "politics": 8.0,
-    "other": 86.02
+    "other": 84.07
   },
   "equity_curve": [
-    {
-      "ts": "2026-11-26T21:00:00+00:00",
-      "equity": 9228.77,
-      "cash": 9228.77,
-      "source": "polysim"
-    },
     {
       "ts": "2026-11-26T22:00:00+00:00",
       "equity": 9249.62,
@@ -642,13 +636,6 @@
       "equity": 10952.38,
       "cash": 10952.38,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T01:01:41.804980+00:00",
-      "equity": 10952.38,
-      "cash": 9175.23,
-      "deployed_pct": 16.23,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T01:06:16.751360+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 7.02,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-03T21:00:00+00:00",
+      "equity": 10642.13,
+      "cash": 10642.13,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-03T21:02:33.884452+00:00",
+      "equity": 10642.13,
+      "cash": 9897.06,
+      "deployed_pct": 7.0,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.22,
-      "current_value": 86.02,
-      "unrealized_pnl": 7.82,
+      "current_price": 0.215,
+      "current_value": 84.07,
+      "unrealized_pnl": 5.87,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,98 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1190,
+      "ts": "2026-12-03T21:02:33.869443+00:00",
+      "market_id": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
+      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0505",
+      "p_blind": "0.0100",
+      "p_blended": "0.0307",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0213",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT High candles during the specified date range.",
+        "base_rate": 0.05,
+        "bull_case": "High crypto volatility allows for sudden spikes, and Bitcoin has previously shown rapid upward momentum over short multi-day windows.",
+        "bear_case": "Bitcoin is currently trading around $52,392, requiring an 18.3% increase within a very narrow remaining timeframe to reach $62,000, which is statistically improbable given current volatility.",
+        "summary_de": "Der aktuelle Bitcoin-Kurs liegt zu weit unter der Zielmarke von 62.000 USD, als dass ein Erreichen in der verbleibenden Zeit wahrscheinlich wäre.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $52,392.30 (24h range: $50,731.90 - $59,557.20, 30d realized annualized vol: ~59%).\nDistance from live spot to $62,000.00: +18.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-5.6%, distance = 3.00 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1189,
+      "ts": "2026-12-03T21:02:32.020288+00:00",
+      "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-09T23:59:00+00:00",
+      "market_price": "0.0445",
+      "p_blind": "0.0100",
+      "p_blended": "0.0281",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0169",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt basiert klar auf der FOMC-Erklärung nach der Sitzung vom 8.–9. Dezember 2026 hinsichtlich der Änderung der oberen Zinsbandgrenze.",
+        "base_rate": 0.02,
+        "bull_case": "Eine unerwartet stark anziehende Inflation oder eine überhitzte Wirtschaft könnten das FOMC zu einem aggressiven Zinsschritt von 50 bps oder mehr zwingen.",
+        "bear_case": "Zinserhöhungen um 50 bps sind historisch sehr selten, und die Federal Reserve bewegt sich in der Regel in 25-bps-Schritten oder hält die Zinsen konstant.",
+        "summary_de": "Eine Zinserhöhung der Federal Reserve um 50 Basispunkte oder mehr bei der Dezember-Sitzung 2026 ist äußerst unwahrscheinlich, da die Geldpolitik in der Regel konservativere Anpassungen vornimmt.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1188,
+      "ts": "2026-12-03T21:02:19.497756+00:00",
+      "market_id": "0x2b578840a32bc4322d4ab51e33ca94b704a04023cadd03d3bfd8fcf0498ad464",
+      "question": "Will Arsenal FC win on 2026-12-06?",
+      "category": "sports",
+      "end_date": "2026-12-06T16:30:00+00:00",
+      "market_price": "0.4950",
+      "p_blind": "0.3600",
+      "p_blended": "0.4452",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0548",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Premier League match resolution rules apply; game scheduled for December 6, 2026.",
+        "base_rate": 0.38,
+        "bull_case": "Arsenal remains a top-tier title contender with high overall squad quality despite recent dropped points.",
+        "bear_case": "Tottenham away is a notoriously difficult North London derby fixture, and Arsenal recently dropped points at Brentford, indicating a slight dip in momentum.",
+        "summary_de": "Arsenal tritt auswärts im Nordderby gegen Tottenham an, wobei die historische Auswärtswahrscheinlichkeit und die jüngste Punkteteilung gegen Brentford die Siegchancen dämpfen.",
+        "news_used": [
+          "KK Bosna vs Cluj-Napoca prediction - Footboom",
+          "Tottenham Hotspur - Arsenal FC prediction & tips 06.12.2026 - Transfermarkt",
+          "Everton FC - Fulham FC prediction & tips 06.12.2026 - Transfermarkt",
+          "Newcastle United - Sunderland AFC prediction & tips 06.12.2026 - Transfermarkt",
+          "Arsenal prepare improved offer for 17-year-old Brazilian wonderkid - fc-arsenal.com",
+          "Arsenal drop points at Brentford as Premier League lead shrinks to four points - Citi Sports Online"
+        ]
+      }
+    },
     {
       "id": 1187,
       "ts": "2026-12-03T20:46:33.766837+00:00",
@@ -4611,7 +4703,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T21:01:04.784570+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based on Binance ETH/USDT 1-minute high prices between Nov 30 and Dec 6. Current time is Dec 3, meaning we are mid-way through the window with the market already partially elapsed.",
@@ -4640,7 +4732,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T21:01:04.579562+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Premier League match resolution rules apply; game scheduled for Dec 6, 2026.",
@@ -4928,7 +5020,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T21:01:06.876906+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves clearly based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
@@ -5328,109 +5420,6 @@
           "Prediction Market Trades - Quiver Quantitative"
         ],
         "market_data": "BTC/USD live spot (Kraken): $51,918.80 (24h range: $50,731.90 - $59,773.90, 30d realized annualized vol: ~61%).\nDistance from live spot to $50,000.00: -3.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-5.9%, distance = 0.64 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1165,
-      "ts": "2026-12-03T18:31:55.911021+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.7850",
-      "p_blind": "0.2200",
-      "p_blended": "0.5261",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2421",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T19:31:04.163244+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.15,
-        "bull_case": "Unprecedented pre-sales and tracking indicate massive hype and potential to challenge or break all-time domestic opening weekend records ($250M-$350M+), pushing the upper tail toward the $400M threshold.",
-        "bear_case": "A $400M domestic opening weekend would shatter the current all-time record (Avengers: Endgame's $357M) by over 12%, an extremely high bar that even massive blockbusters rarely clear.",
-        "summary_de": "Obwohl starkes Vorverkaufsinteresse auf Rekordzahlen hindeutet, bleibt die Marke von 400 Millionen US-Dollar für ein einzelnes Startwochenende historisch fast unerreichbar und übertrifft selbst Avengers: Endgame deutlich.",
-        "news_used": [
-          "'Avengers: Doomsday' Leaves 'Spider-Man: Brand New Day' Behind in Overseas Presales as an Opening Record Wobbles - Comic Basics",
-          "Marvel's Avengers: Doomsday Might Have The Biggest Box Office Opening Weekend Ever - IMDb",
-          "'Avengers: Doomsday' Box Office Tracking Points to a Possible Record-Breaking Opening for Marvel - Comic Basics",
-          "Avengers: Doomsday Box Office: Worldwide Pre-Sales Alone May Have Surpassed MCU's Lowest-Grossing Film Ever - Koimoi",
-          "'Avengers: Doomsday' Box Office Already Breaking Records 3 Weeks Ahead of Release - IMDb",
-          "Could \"Avengers: Doomsday\" surpass the box office record of \"Spider-Man: No Way Home\"? - Vietnam.vn"
-        ]
-      }
-    },
-    {
-      "id": 1164,
-      "ts": "2026-12-03T18:31:50.801273+00:00",
-      "market_id": "0x01b6572be1ef8d9180bb28f25c783ad14b000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $50,000 on December 9?",
-      "category": "crypto",
-      "end_date": "2026-12-09T17:00:00+00:00",
-      "market_price": "0.6280",
-      "p_blind": "0.6800",
-      "p_blended": "0.6472",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0312",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T20:15:47.678309+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the specific Binance BTC/USDT 1-minute candle close at noon ET on December 9, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin is currently trading above $51,800, providing a buffer above the $50,000 threshold with only several days left until expiration.",
-        "bear_case": "High crypto volatility (~61% annualized) and recent sharp liquidations show downside risk remains significant enough to breach $50,000 within a week.",
-        "summary_de": "Bitcoin handelt derzeit über 51.800 US-Dollar und liegt damit über der kritischen Marke von 50.000 US-Dollar, angesichts hoher Volatilität bleibt jedoch ein Restrisiko für einen Kursrutsch bis zum Fristablauf.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-          "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $51,878.00 (24h range: $50,731.90 - $59,773.90, 30d realized annualized vol: ~61%).\nDistance from live spot to $50,000.00: -3.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-7.8%, distance = 0.47 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1163,
-      "ts": "2026-12-03T18:16:40.386564+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2200",
-      "p_blind": "0.3500",
-      "p_blended": "0.2730",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0530",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T19:45:48.729935+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV eindeutig getrackt und der Gewinner bestimmt.",
-        "base_rate": 0.25,
-        "bull_case": "Team Spirit hat in Stage 3 einen 2-0-Start hingelegt, gilt als eines der weltbesten Teams und steht kurz vor dem Einzug in die Playoffs.",
-        "bear_case": "In einem großen CS2-Major gibt es starke Konkurrenz und in den Playoffs entscheidet oft die tagesformabhängige Leistung gegen andere Top-Favoriten.",
-        "summary_de": "Team Spirit zeigt beim PGL Major Singapore starke Leistungen und steuert souverän auf die Playoffs zu, was ihre Siegchancen im Turnier untermauert.",
-        "news_used": [
-          "Stage 3 action continues at $1.25M PGL Major Singapore - Big News Network.com",
-          "Singapore Major Stage 3 round three: FURIA vs THE ONE and FUT vs Spirit for the playoffs - Pley.gg",
-          "Team Spirit, FURIA, FUT Esports, and The One improve to 2-0 records at CS2 Singapore Major Stage 3 - GosuGamers",
-          "FURIA, Spirit, FUT, and 1win are One Win Away From PGL Singapore Major Playoffs - Insider Gaming",
-          "PGL Major Singapore 2026 live: Stage 3 day two, round 2 - Pley.gg",
-          "Spirit pull away late on Cache and Nuke to beat Nemiga 2-0 - Pley.gg"
-        ]
       }
     }
   ],
@@ -6588,6 +6577,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1754,
+      "ts": "2026-12-03T21:02:33.885370+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1158,
+      "candidates_found": 33,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 91.27,
+      "errors": []
+    },
+    {
       "id": 1753,
       "ts": "2026-12-03T20:46:33.775785+00:00",
       "dry_run": 0,
@@ -6818,18 +6819,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.8,
-      "errors": []
-    },
-    {
-      "id": 1734,
-      "ts": "2026-12-03T15:46:49.235562+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1104,
-      "candidates_found": 33,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.43,
       "errors": []
     }
   ]
