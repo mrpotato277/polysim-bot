@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:31:42.887945+00:00",
+  "generated_at": "2026-12-03T08:46:47.437743+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10700.76,
-    "reconciled_equity_usd": 10700.76,
+    "equity_usd": 10702.71,
+    "reconciled_equity_usd": 10702.71,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 803.7,
-    "deployed_pct": 7.51,
-    "total_pnl_usd": 700.76,
-    "total_pnl_pct": 7.01,
-    "unrealized_pnl_usd": -412.63,
+    "positions_value_usd": 805.65,
+    "deployed_pct": 7.53,
+    "total_pnl_usd": 702.71,
+    "total_pnl_pct": 7.03,
+    "unrealized_pnl_usd": -410.68,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -19.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.1662,
     "brier_market_score": 0.1217,
     "brier_unique_markets": 48,
-    "total_forecasts": 1036,
+    "total_forecasts": 1038,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 715.19,
     "politics": 4.44,
-    "other": 84.07
+    "other": 86.02
   },
   "equity_curve": [
     {
@@ -684,13 +684,6 @@
       "equity": 10063.65,
       "cash": 10063.65,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T20:46:27.043935+00:00",
-      "equity": 11316.93,
-      "cash": 8573.41,
-      "deployed_pct": 13.3,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T20:51:41.873239+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-03T08:46:46.878021+00:00",
+      "equity": 10702.71,
+      "cash": 9897.06,
+      "deployed_pct": 7.53,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.215,
-      "current_value": 84.07,
-      "unrealized_pnl": 5.87,
+      "current_price": 0.22,
+      "current_value": 86.02,
+      "unrealized_pnl": 7.82,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,77 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1038,
+      "ts": "2026-12-03T08:46:46.862970+00:00",
+      "market_id": "0x1297fd298649f76fb7e27f32e9f9f571b6252bec4a09064d817529d5cbe7d268",
+      "question": "Will the price of Bitcoin be above $54,000 on December 7?",
+      "category": "crypto",
+      "end_date": "2026-12-07T17:00:00+00:00",
+      "market_price": "0.7300",
+      "p_blind": "0.7500",
+      "p_blended": "0.7394",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0164",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the Binance BTC/USDT 1-minute candle at 12:00 ET on Dec 7, 2026.",
+        "base_rate": 0.78,
+        "bull_case": "Bitcoin is currently trading around $56,000, maintaining a cushion of roughly 3.6% above the $54,000 strike with only 4 days left to expiration.",
+        "bear_case": "Elevated market volatility, liquidations, and ongoing ETF outflows could trigger a sharp continuation down toward or below $54,000.",
+        "summary_de": "Bitcoin liegt derzeit mit rund 56.000 US-Dollar komfortabel über der Marke von 54.000 US-Dollar, bleibt jedoch angesichts anhaltender Volatilität und ETF-Abflüsse anfällig für kurzfristige Rücksetzer.",
+        "news_used": [
+          "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+          "Here’s what happened in crypto today",
+          "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+          "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+          "Bitcoin defends $54,000 after the ETF sector's worst month - Observatorio Blockchain"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $56,030.50 (24h range: $55,777.70 - $60,180.30, 30d realized annualized vol: ~47%).\nDistance from live spot to $54,000.00: -3.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-5.2%, distance = 0.71 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 1037,
+      "ts": "2026-12-03T08:46:45.259335+00:00",
+      "market_id": "0x68c16ad62eaaf339ee629a0fda84ed2896a0454782faaec17c826baec85b439f",
+      "question": "Will the price of Bitcoin be above $56,000 on December 5?",
+      "category": "crypto",
+      "end_date": "2026-12-05T17:00:00+00:00",
+      "market_price": "0.5250",
+      "p_blind": "0.4800",
+      "p_blended": "0.5051",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0149",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance 1-minute candle Close for BTC/USDT at 12:00 ET on Dec 5, 2026.",
+        "base_rate": 0.5,
+        "bull_case": "Bitcoin has repeatedly bounced near the $56,000 support level, and short-term mean reversion could lift prices back above the strike over the next two days.",
+        "bear_case": "Persistent ETF outflows, whale selling, and macro pressure have driven BTC down towards and below $56,000, creating strong downward momentum.",
+        "summary_de": "Da Bitcoin nahe der Marke von 56.000 US-Dollar gehandelt wird und starkem Verkaufsdruck ausgesetzt ist, liegt die Wahrscheinlichkeit für einen Schlussstand über diesem Niveau knapp unter 50 Prozent.",
+        "news_used": [
+          "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+          "Bitcoin Slides to $56,000 as Whale Selling and ETF Outflows Overwhelm Long-Term Buyers - BigGo Finance",
+          "Bitcoin Falls 4.85% to $56,928 as Price Tests Key Support Zone - www.tokenpost.com",
+          "Here’s what happened in crypto today",
+          "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+          "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $56,030.50 (24h range: $55,777.70 - $60,180.30, 30d realized annualized vol: ~47%).\nDistance from live spot to $56,000.00: -0.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-3.8%, distance = 0.01 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1036,
       "ts": "2026-12-03T08:16:53.745333+00:00",
@@ -4611,7 +4682,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T08:45:46.511115+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly depends on Binance 1-minute ETH/USDT candles between Nov 30 and Dec 6.",
@@ -4748,7 +4819,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T08:45:44.295445+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general, non-weather-related suspension of commercial flights across the Tehran FIR by December 15, 2026, 11:59 PM ET.",
@@ -4980,7 +5051,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:30:54.409306+00:00",
+      "last_checked_ts": "2026-12-03T08:45:46.685287+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Kontrakt schliesst am 5. Dezember 2026 und wertet den Binance 1-Minuten-Kerzenschluss um 12:00 Uhr ET aus.",
@@ -5361,76 +5432,6 @@
         "summary_de": "Da bis zum Fristende nur noch wenige Tage verbleiben und direkte US-Luft- oder Raketenangriffe auf den Iran historisch selten sind, ist ein Fortbestehen des Waffenstillstands das wahrscheinlichste Szenario.",
         "news_used": [
           "Prediction Market Trades - Quiver Quantitative"
-        ]
-      }
-    },
-    {
-      "id": 1013,
-      "ts": "2026-12-03T05:31:45.910819+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.8500",
-      "p_blind": "0.2800",
-      "p_blended": "0.6737",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.1763",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:30:53.987716+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office (Dec 18-20) as reported by The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Unprecedented global pre-sales and tracking indicate massive hype, with domestic projections pointing towards a potential record-breaking opening weekend that could surpass $400 million.",
-        "bear_case": "A $400 million domestic opening weekend would shatter the all-time record currently held by Avengers: Endgame ($357 million) by a wide margin, an extremely difficult milestone even for the biggest blockbuster.",
-        "summary_de": "Trotz starker Vorverkäufe und historischer Erwartungen wäre ein heimisches Startwochenende von über 400 Millionen US-Dollar ein absoluter Rekord, der den bisherigen Bestwert von Avengers: Endgame deutlich übertreffen müsste.",
-        "news_used": [
-          "'Avengers: Doomsday' Box Office Tracking Points to a Possible Record-Breaking Opening for Marvel - Comic Basics",
-          "Avengers: Doomsday Box Office: Worldwide Pre-Sales Alone May Have Surpassed MCU’s Lowest-Grossing Film Ever - IMDb",
-          "Could \"Avengers: Doomsday\" surpass the box office record of \"Spider-Man: No Way Home\"? - Vietnam.vn",
-          "Avengers: Doomsday India Box Office Day 1 Advance Booking (15 Days To Go): Eyes Marvel's 5th Biggest Opening Through Pre-Sales Alone! - Koim",
-          "'Avengers: Doomsday' Pre-Sales Are Exploding, and Marvel's Box Office Records Look Shaky - Comic Basics",
-          "Avengers: Doomsday Crosses One Million Advance Ticket Sales Across BookMyShow And District With Over Two Weeks To Go - Sacnilk"
-        ]
-      }
-    },
-    {
-      "id": 1012,
-      "ts": "2026-12-03T05:31:44.477536+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.0765",
-      "p_blind": "0.1800",
-      "p_blended": "0.1053",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:45:43.880118+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresultat hängt vom offiziellen Turniersieger laut HLTV ab, wobei alphabetische Tie-Breakers für gemeinsame Gewinner spezifiziert sind.",
-        "base_rate": 0.15,
-        "bull_case": "FUT ist gut in die Stage 3 des PGL Major Singapore 2026 gestartet und hat MOUZ im Auftaktspiel gesweept, was ihre Turnierambitionen unterstreicht.",
-        "bear_case": "FUT gehört trotz des starken Starts nicht zu den traditionellen Top-Favoriten des Turniers, und die Konkurrenz in Stage 3 und den Playoffs mit Teams wie Vitality und G2 ist extrem stark.",
-        "summary_de": "FUT zeigt beim PGL Major Singapore 2026 einen starken Turnierverlauf und einen Auftaktsieg, bleibt aber gegenüber den etablierten Top-Teams der Außenseiter.",
-        "news_used": [
-          "PGL Singapore Major 2026 Stage 3 Results: G2 Stun Vitality on Day 1, Standings and Day 2 Schedule - TalkEsport",
-          "PGL Major Singapore 2026: Team Vitality vs. Astralis Preview & Betting Odds - news.bet365.com",
-          "PGL Major Singapore 2026: FUT vs. G2 Esports Preview & Betting Odds - news.bet365.com",
-          "G2 Beat Vitality and FUT Sweep MOUZ in PGL Major Singapore Stage 3 - RG.org",
-          "G2 Edges Vitality 2-1 at PGL Singapore Major - Wisevoter",
-          "PGL Major Singapore 2026 Stage 3 Day 1 Recap: G2 Stun Vitality, FUT Beat MOUZ - EGamersWorld"
         ]
       }
     }
@@ -6589,6 +6590,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1707,
+      "ts": "2026-12-03T08:46:46.878770+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1101,
+      "candidates_found": 24,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.72,
+      "errors": []
+    },
+    {
       "id": 1706,
       "ts": "2026-12-03T08:31:42.515895+00:00",
       "dry_run": 0,
@@ -6814,18 +6827,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 104.73,
-      "errors": []
-    },
-    {
-      "id": 1687,
-      "ts": "2026-12-03T03:31:30.656674+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1108,
-      "candidates_found": 25,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 42.46,
       "errors": []
     }
   ]
