@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:16:58.593087+00:00",
+  "generated_at": "2026-12-03T12:31:56.904884+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1764,
     "brier_market_score": 0.1318,
     "brier_unique_markets": 50,
-    "total_forecasts": 1091,
+    "total_forecasts": 1093,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -672,13 +672,6 @@
       "equity": 11247.26,
       "cash": 11247.26,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T22:06:11.409691+00:00",
-      "equity": 11308.47,
-      "cash": 8815.58,
-      "deployed_pct": 22.04,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T22:11:52.262352+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.02,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-03T12:31:56.577970+00:00",
+      "equity": 10644.26,
+      "cash": 9897.06,
+      "deployed_pct": 7.02,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,71 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1093,
+      "ts": "2026-12-03T12:31:56.570134+00:00",
+      "market_id": "0xcd426e350bd6147f5717764d568ae9663839e589737e926178f05b9058c4621a",
+      "question": "Will Ethereum reach $1,800 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0700",
+      "p_blind": "0.0300",
+      "p_blended": "0.0544",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Based strictly on Binance 1-minute high candles for ETH/USDT between Nov 30 and Dec 6, 2026.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~69% annualized), meaning a sudden flash pump or squeeze to $1,800 remains mathematically non-zero over a multi-day window.",
+        "bear_case": "Ethereum is currently trading around $1,511, requiring a ~19.1% surge within the remaining timeframe, and the highest recorded 24-hour peak recently was only $1,684.",
+        "summary_de": "Ethereum müsste in der verbleibenden Zeit um fast 20 Prozent steigen, was angesichts der aktuellen Spot-Preise und Volatilität unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,511.22 (24h range: $1,475.48 - $1,684.74, 30d realized annualized vol: ~69%).\nDistance from live spot to $1,800.00: +19.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.7d (1-sigma move = +/-7.0%, distance = 2.51 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 1092,
+      "ts": "2026-12-03T12:31:52.462466+00:00",
+      "market_id": "0xea5d0180be9494ba21cad0dbf434225e60abad2a85979d8d71cb25b1dcce7b1a",
+      "question": "Will the price of Bitcoin be above $52,000 on December 5?",
+      "category": "crypto",
+      "end_date": "2026-12-05T17:00:00+00:00",
+      "market_price": "0.5060",
+      "p_blind": "0.5000",
+      "p_blended": "0.5035",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0255",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag löst basierend auf der Binance 1-Minuten-Kerze für BTC/USDT um 12:00 Uhr ET am 5. Dezember 2026 aus.",
+        "base_rate": 0.5,
+        "bull_case": "Bitcoin hat kürzlich die psychologisch wichtige Unterstützungszone bei 52.000 USD getestet und zeigt Erholungstendenzen, was eine Chance auf ein Halten über dieser Marke bis zum Ablauf bietet.",
+        "bear_case": "Starker Verkaufsdruck und negative Makro-Schlagzeilen (wie Quanten-Sicherheitsbedenken und Liquidationen) haben BTC kürzlich auf exakt 52.000 USD gedrückt, wodurch die Wahrscheinlichkeit eines Durchbrechens nach unten erhöht ist.",
+        "summary_de": "Da der Bitcoin-Kurs aktuell nahe der Marke von 52.000 USD gehandelt wird und stark volatil ist, ist das Ergebnis zum Stichtag fast eine 50-50-Wette.",
+        "news_used": [
+          "Sharp Drop in Bitcoin and Altcoins! BTC Falls to $52,000, MVRV Approaching 1: Is the Bottom Near? - Cryptonews.net",
+          "Bitcoin crash: these are the reasons behind the fall to $52,000 - CryptoTicker.io",
+          "Satoshi-Era Bitcoin Wallets With Millions in BTC Come Alive as Price Retests $52,000 - U.Today",
+          "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+          "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+          "Here’s what happened in crypto today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $51,998.40 (24h range: $50,876.30 - $60,112.00, 30d realized annualized vol: ~61%).\nDistance from live spot to $52,000.00: +0.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-4.7%, distance = 0.00 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1091,
       "ts": "2026-12-03T12:16:58.103418+00:00",
@@ -4646,7 +4711,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T12:30:54.871907+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt entscheidet sich basierend auf dem Binance 1-Minuten-Kerzenschlusskurs von BTC/USDT am 8. Dezember 2026 um 12:00 Uhr ET.",
@@ -5177,7 +5242,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T12:30:54.871907+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle close for BTC/USDT at 12:00 ET on December 8, 2026.",
@@ -5356,7 +5421,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-03T11:15:50.427098+00:00",
+      "last_checked_ts": "2026-12-03T12:30:54.871907+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on Binance 1-minute candle Close for BTC/USDT at 12:00 ET on Dec 8, 2026.",
@@ -5408,78 +5473,6 @@
           "Bennett Secretly Tried to Convince MKs in Eisenkot's Bloc to Oppose an Arab-Backed Government - Haaretz",
           "Israel's Eisenkot may form a new government without Netanyahu imminently - CBS News"
         ]
-      }
-    },
-    {
-      "id": 1068,
-      "ts": "2026-12-03T11:02:01.449713+00:00",
-      "market_id": "0x9571fce8322420dc52c77ddde775b787214c6f4bd4d93eacf96e028ed2b97f72",
-      "question": "Will the price of Bitcoin be above $54,000 on December 5?",
-      "category": "crypto",
-      "end_date": "2026-12-05T17:00:00+00:00",
-      "market_price": "0.4035",
-      "p_blind": "0.4200",
-      "p_blended": "0.4097",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0067",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T11:45:46.973487+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance BTC/USDT 1m candle close at 12:00 ET on Dec 5, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Bitcoin recently defended the $54,000 support level and high volatility leaves ample room for a rebound above the strike price before the deadline in two days.",
-        "bear_case": "Current live spot is trading below $53,000 amid heavy ETF outflows and persistent downward pressure, requiring a nearly 2% rally to clear the $54,000 threshold.",
-        "summary_de": "Bitcoin handelt aktuell knapp unter der Marke von 54.000 US-Dollar, wobei anhaltende ETF-Abflüsse das Aufwärtspotenzial bis zum Stichtag begrenzen.",
-        "news_used": [
-          "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-          "Here’s what happened in crypto today",
-          "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-          "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-          "Glassnode Identified Bitcoin’s Key Support Level and Assessed the Risk of a New Bearish Trend - Incrypted",
-          "Bitcoin defends $54,000 after the ETF sector's worst month - Observatorio Blockchain"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $52,993.20 (24h range: $52,500.00 - $60,112.00, 30d realized annualized vol: ~56%).\nDistance from live spot to $54,000.00: +1.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-4.4%, distance = 0.43 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1067,
-      "ts": "2026-12-03T11:01:56.628844+00:00",
-      "market_id": "0x68c16ad62eaaf339ee629a0fda84ed2896a0454782faaec17c826baec85b439f",
-      "question": "Will the price of Bitcoin be above $56,000 on December 5?",
-      "category": "crypto",
-      "end_date": "2026-12-05T17:00:00+00:00",
-      "market_price": "0.2350",
-      "p_blind": "0.1800",
-      "p_blended": "0.2068",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0332",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T12:01:10.178332+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 5, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin historically exhibits strong mean-reversion and high volatility, allowing for a potential recovery of over 5.7% within 48 hours following a panic-driven crypto market crash.",
-        "bear_case": "Bitcoin recently plunged below $56,000 due to systemic quantum security fears and market crashes, currently trading around $53,000 with less than two days left to recover significantly.",
-        "summary_de": "Bitcoin ist stark unter 56.000 US-Dollar gefallen, und angesichts der kurzen Restlaufzeit bis zum 5. Dezember ist eine vollständige Erholung unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin Drops 11% as Quantum Security Fears Rattle Markets - Demokratis.co.id",
-          "Cryptocurrency crash: Bitcoin sinks 7%, drops below $56,000 after US tech companies sound quantum security - The Economic Times",
-          "Crypto market crashes below $2 trillion as Anthropic research fuels quantum fears - TradingView",
-          "Bitcoin Falls Below $56,000; Kimchi Premium at 2.94% - bloomingbit",
-          "AI Cryptography Warning Sends Bitcoin Down to $56,000 - www.trendingtopics.eu",
-          "Bitcoin ETFs Snap 10-Day Outflow Streak With $190M Inflows - The Market Periodical"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $52,993.20 (24h range: $52,500.00 - $60,112.00, 30d realized annualized vol: ~56%).\nDistance from live spot to $56,000.00: +5.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-4.4%, distance = 1.25 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6637,6 +6630,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1722,
+      "ts": "2026-12-03T12:31:56.578756+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1227,
+      "candidates_found": 28,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 65.1,
+      "errors": []
+    },
+    {
       "id": 1721,
       "ts": "2026-12-03T12:16:58.178555+00:00",
       "dry_run": 0,
@@ -6864,18 +6869,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 68.66,
-      "errors": []
-    },
-    {
-      "id": 1702,
-      "ts": "2026-12-03T07:31:37.642739+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1127,
-      "candidates_found": 27,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 46.6,
       "errors": []
     }
   ]
