@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:47:17.268277+00:00",
+  "generated_at": "2026-12-03T22:02:50.374886+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2005,
     "brier_market_score": 0.1572,
     "brier_unique_markets": 52,
-    "total_forecasts": 1200,
+    "total_forecasts": 1206,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "other": 84.07
   },
   "equity_curve": [
-    {
-      "ts": "2026-11-26T22:00:00+00:00",
-      "equity": 9249.62,
-      "cash": 9249.62,
-      "source": "polysim"
-    },
     {
       "ts": "2026-11-26T23:00:00+00:00",
       "equity": 8888.57,
@@ -636,13 +630,6 @@
       "equity": 10952.38,
       "cash": 10952.38,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T01:21:38.718970+00:00",
-      "equity": 10855.05,
-      "cash": 9175.23,
-      "deployed_pct": 15.48,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T01:26:18.221814+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 7.0,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-03T22:00:00+00:00",
+      "equity": 10642.13,
+      "cash": 10642.13,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-03T22:02:49.881548+00:00",
+      "equity": 10642.13,
+      "cash": 9897.06,
+      "deployed_pct": 7.0,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,209 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1206,
+      "ts": "2026-12-03T22:02:49.878037+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.2000",
+      "p_blended": "0.1889",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0089",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by the deadline.",
+        "base_rate": 0.25,
+        "bull_case": "Congressional gridlock over appropriations bills often leads to brinkmanship and temporary funding lapses or accidental shutdowns.",
+        "bear_case": "Lawmakers typically pass stopgap spending measures (continuing resolutions) at the last minute to avoid politically costly shutdowns.",
+        "summary_de": "Historisch gesehen werden US-Regierungsschließungen durch kurzfristige Haushaltsverlängerungen meist im letzten Moment vermieden, das Risiko bleibt jedoch bei anhaltendem politischen Streit bestehen.",
+        "news_used": [
+          "Race to form new Israeli governing coalition hit by ultimatum",
+          "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+          "Afghans face deportation from US despite fears for their safety"
+        ]
+      }
+    },
+    {
+      "id": 1205,
+      "ts": "2026-12-03T22:02:40.742812+00:00",
+      "market_id": "0x0401e537128d1aefbbdd974d9cc315aca875c629810205e462edebc379981066",
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.1095",
+      "p_blind": "0.0100",
+      "p_blended": "0.0534",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0616",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary contract relies on explicit Binance 1-minute candle Low price for BTC/USDT during the defined date range.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility, meaning a sudden flash crash of ~14.5% is theoretically possible within the remaining timeframe.",
+        "bear_case": "Bitcoin is currently trading near $53,772, requiring a substantial drop of 14.5% in a short window while the time range is nearly elapsed.",
+        "summary_de": "Der aktuelle Bitcoin-Kurs liegt zu weit von der 46.000-Dollar-Marke entfernt und die verbleibende Zeit im Zeitfenster ist fast abgelaufen, weshalb ein Erreichen extrem unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $53,772.20 (24h range: $50,731.90 - $59,557.20, 30d realized annualized vol: ~53%).\nDistance from live spot to $46,000.00: -14.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-5.1%, distance = 3.08 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1204,
+      "ts": "2026-12-03T22:02:34.473501+00:00",
+      "market_id": "0x01b6572be1ef8d9180bb28f25c783ad14b000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $50,000 on December 9?",
+      "category": "crypto",
+      "end_date": "2026-12-09T17:00:00+00:00",
+      "market_price": "0.7540",
+      "p_blind": "0.7800",
+      "p_blended": "0.7645",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0265",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 9, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is currently trading around $53,770, maintaining a buffer above the $50,000 threshold with strong historical support levels nearby.",
+        "bear_case": "Recent downside momentum, macroeconomic pressures, and fears of further crashes toward the $50,000 level could trigger a break of support before December 9.",
+        "summary_de": "Bitcoin handelt derzeit über 53.700 US-Dollar und wahrt damit einen Pfund an Abstand zur kritischen 50.000-Dollar-Marke, trotz kurzfristigem Abwärtsdruck und hoher Volatilität.",
+        "news_used": [
+          "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000? - CryptoRank",
+          "Crypto Influencer BitPaine Dumps Half His Bitcoin Over AI Vulnerability Fears as Price Crashes Toward $50,000 - SilverTrade",
+          "Here’s what happened in crypto today",
+          "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next - Coinpedia",
+          "Bitcoin hits 2026 low of $52,033 on Coinbase, rebounds to $53,816 - Crypto Briefing",
+          "Bitcoin Plunges 8% Intraday Amid Pre-Nonfarm Selloff, Stoking Fears of $50,000 Test - TradingKey"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $53,772.20 (24h range: $50,731.90 - $59,557.20, 30d realized annualized vol: ~53%).\nDistance from live spot to $50,000.00: -7.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.8d (1-sigma move = +/-6.7%, distance = 1.08 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 1203,
+      "ts": "2026-12-03T22:02:29.708361+00:00",
+      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
+      "question": "Will Spirit Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3500",
+      "p_blended": "0.2496",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0696",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "HLTV results-based resolution; standard tournament rules apply.",
+        "base_rate": 0.25,
+        "bull_case": "Team Spirit has started strong at 2-0 in Stage 3 of the PGL Major Singapore 2026, putting them just one win away from the playoffs as one of the tournament favorites.",
+        "bear_case": "The tournament features a competitive field with multiple top-tier teams like FURIA, FUT, and others also performing well, and a long way remains until the grand final.",
+        "summary_de": "Team Spirit zeigt mit einer 2:0-Bilanz in Stage 3 eine starke Frühform beim PGL Major Singapore 2026, bleibt jedoch im hart umkämpften Teilnehmerfeld stark gefordert.",
+        "news_used": [
+          "PGL Major Singapore Futures Odds Update + Best Day 3 Underdog - Legal Sports Betting",
+          "FUT, Spirit, The One, FURIA Go 2-0 at PGL Major - Wisevoter",
+          "Singapore Major Stage 3 Day 2: FUT Beat G2, FURIA Edge NAVI, Day 3 Schedule - EGamersWorld",
+          "Stage 3 action continues at $1.25M PGL Major Singapore - Big News Network.com",
+          "Team Spirit, FURIA, FUT Esports, and The One improve to 2-0 records at CS2 Singapore Major Stage 3 - GosuGamers",
+          "FURIA, Spirit, FUT, and 1win are One Win Away From PGL Singapore Major Playoffs - Insider Gaming"
+        ]
+      }
+    },
+    {
+      "id": 1202,
+      "ts": "2026-12-03T22:02:24.511394+00:00",
+      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
+      "question": "Will FUT Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1290",
+      "p_blind": "0.1800",
+      "p_blended": "0.1499",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0239",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official tournament winner as reported by HLTV or credible consensus.",
+        "base_rate": 0.12,
+        "bull_case": "FUT has started strong, going 2-0 in Stage 3 after beating G2, putting them in contention for a playoff spot.",
+        "bear_case": "FUT faces heavyweights like Spirit in the next round, and winning a major field requires consistency against tier-1 elite teams.",
+        "summary_de": "FUT ist mit einer 2:0-Bilanz stark in die Stage 3 des PGL Major Singapore gestartet, muss sich aber gegen Topfavoriten wie Spirit und das restliche starke Teilnehmerfeld behaupten.",
+        "news_used": [
+          "PGL Major Singapore Futures Odds Update + Best Day 3 Underdog - Legal Sports Betting",
+          "xertioN About MOUZ Win Over 100T at PGL Major Singapore 2026 - Skin.Club Community",
+          "FUT, Spirit, The One, FURIA Go 2-0 at PGL Major - Wisevoter",
+          "Singapore Major Stage 3 Day 2: FUT Beat G2, FURIA Edge NAVI, Day 3 Schedule - EGamersWorld",
+          "Stage 3 action continues at $1.25M PGL Major Singapore - Big News Network.com",
+          "Singapore Major Stage 3 round three: FURIA vs THE ONE and FUT vs Spirit for the playoffs - Pley.gg"
+        ]
+      }
+    },
+    {
+      "id": 1201,
+      "ts": "2026-12-03T22:02:14.304619+00:00",
+      "market_id": "0xdd245aa5fdf37ca5de103efa5b957a4b4219114f1c6f96f8365d1791c3521dd5",
+      "question": "Will the price of Ethereum be above $1,500 on December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-06T17:00:00+00:00",
+      "market_price": "0.9105",
+      "p_blind": "0.8200",
+      "p_blended": "0.8730",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves precisely on the Binance 1-minute candle Close price for ETH/USDT at 12:00 ET on December 6, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "ETH trades around $1,640, safely above the $1,500 threshold with a buffer of over 8% over the next 3 days.",
+        "bear_case": "High crypto volatility and recent downside pressure could cause a sharp correction below $1,500 before expiry.",
+        "summary_de": "Ethereum handelt derzeit mit rund 1.640 USD komfortabel über der Marke von 1.500 USD, jedoch birgt die hohe Krypto-Volatilität bis zum Ablaufdatum am 6. Dezember ein gewisses Restrisiko.",
+        "news_used": [
+          "1 Ethereum or 1,000 XRP: Which Could Be Worth More by 2035? - 24/7 Wall St.",
+          "Ethereum Rises 1.76% in One Minute on Binance, Trades at $1,606.19 - bloomingbit",
+          "Ethereum Foundation-Linked Wallet Converts 2,800 ETH to Stablecoin as Ether Slips Toward $1,500 - BigGo Finance",
+          "What Could $1,000 Each in XRP, Ethereum and Solana Be Worth by 2031? - 24/7 Wall St.",
+          "ETH price range on Dec 3, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+          "Crypto News Today: Bitcoin, Ethereum and XRP Sink as Quantum Fears Shake the $2T Crypto Market - Brave New Coin"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,640.56 (24h range: $1,475.48 - $1,668.91, 30d realized annualized vol: ~64%).\nDistance from live spot to $1,500.00: -8.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-5.6%, distance = 1.59 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 1200,
       "ts": "2026-12-03T21:47:16.782712+00:00",
@@ -4744,7 +4947,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T22:01:05.665534+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle closing at 12:00 ET on December 6, 2026 for BTC/USDT.",
@@ -4886,7 +5089,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T22:01:04.835184+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify exact Binance 1m candle low during Nov 30 - Dec 6; straightforward price check.",
@@ -4957,7 +5160,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T22:01:06.153599+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT High candles during the specified date range.",
@@ -5113,7 +5316,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T22:01:04.282231+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Definitions are explicit regarding qualifying US military actions (air strikes, surface-to-surface missile strikes impacting Iran) vs excluded actions.",
@@ -5202,7 +5405,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T22:01:04.835184+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1m BTC/USDT low price reaching or falling below $50,000 between Nov 30 and Dec 6.",
@@ -5219,205 +5422,6 @@
           "On the Chain: Bitcoin slips below US$60,000 as institutional selling extends into December - Proactive financial news"
         ],
         "market_data": "BTC/USD live spot (Kraken): $52,356.60 (24h range: $50,731.90 - $59,725.60, 30d realized annualized vol: ~59%).\nDistance from live spot to $50,000.00: -4.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-5.6%, distance = 0.82 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1181,
-      "ts": "2026-12-03T20:17:01.234642+00:00",
-      "market_id": "0x4c9768a3b6d895257862abf73f2afda865f97015ae7393ea1ed26698cc9a7170",
-      "question": "Will MOUZ Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1400",
-      "p_blended": "0.1432",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0068",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T20:31:01.913366+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt entscheidet sich eindeutig anhand des offiziellen Siegers des PGL Major Singapore 2026 laut HLTV.",
-        "base_rate": 0.12,
-        "bull_case": "MOUZ gehört zu den Top-Teams der Welt und hat das Turnier mit starken Matches begonnen, wodurch sie realistische Chancen auf den Titel haben.",
-        "bear_case": "In einem stark besetzten Major mit vielen Weltklasse-Teams ist die Konkurrenz extrem hoch, und ein Turniersieg erfordert konstante Bestleistungen über mehrere Wochen.",
-        "summary_de": "MOUZ ist stark in das PGL Major Singapore 2026 gestartet, aber die harte Konkurrenz im verbleibenden Teilnehmerfeld hält die Siegchancen auf einem realistischen Niveau.",
-        "news_used": [
-          "MOUZ vs. Nemiga at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "latto on Legacy’s Win Over BETBOOM at PGL Major Singapore - Skin.Club Community",
-          "xertioN About MOUZ Win Over 100T at PGL Major Singapore 2026 - Skin.Club Community",
-          "MOUZ Beat 100 Thieves 2-1, Leave Them 0-2 in Singapore - RG.org",
-          "G2 recover from map down to beat Vitality as MOUZ also start Singapore Major Stage 3 at 0-1 - Esports Insider",
-          "Stage 3 promises: MOUZ, Vitality, Aurora, Falcons, FURIA one round on - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 1180,
-      "ts": "2026-12-03T20:16:54.055721+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.2500",
-      "p_blended": "0.2041",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0341",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf Basis von HLTV-Ergebnissen eindeutig entschieden.",
-        "base_rate": 0.2,
-        "bull_case": "FURIA ist stark in die Stage 3 des PGL Major Singapore gestartet und steht mit einem 2-0-Record kurz vor den Playoffs.",
-        "bear_case": "Konkurrenten wie Spirit und FUT sind ebenfalls stark unterwegs, und FURIA muss sich in der K.o.-Phase gegen die absolute Weltspitze behaupten.",
-        "summary_de": "FURIA hat beim PGL Major Singapore einen exzellenten Start hingelegt und steht mit 2-0 Siegen dicht vor den Playoffs, bleibt aber im Titelrennen gegen starke Konkurrenz ein Außenseiter.",
-        "news_used": [
-          "FUT, Spirit, The One, FURIA Go 2-0 at PGL Major - Wisevoter",
-          "Singapore Major Stage 3 Day 2: FUT Beat G2, FURIA Edge NAVI, Day 3 Schedule - EGamersWorld",
-          "Stage 3 action continues at $1.25M PGL Major Singapore - Big News Network.com",
-          "Singapore Major Stage 3 round three: FURIA vs THE ONE and FUT vs Spirit for the playoffs - Pley.gg",
-          "Team Spirit, FURIA, FUT Esports, and The One improve to 2-0 records at CS2 Singapore Major Stage 3 - GosuGamers",
-          "FURIA, Spirit, FUT, and 1win are One Win Away From PGL Singapore Major Playoffs - Insider Gaming"
-        ]
-      }
-    },
-    {
-      "id": 1179,
-      "ts": "2026-12-03T20:02:31.498413+00:00",
-      "market_id": "0x76cb48ee98dd0e59228940da2a3bdb3d11e9150fb0cc8658348182ced98024da",
-      "question": "Will Ethereum dip to $1,400 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.1765",
-      "p_blind": "0.0900",
-      "p_blended": "0.1467",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0203",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T20:45:43.918562+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle Low price for ETH/USDT from Nov 30 to Dec 6. Current time is Dec 3, meaning part of the window has already passed, but we must account for whether it already dipped below $1,400 or might still do so.",
-        "base_rate": 0.12,
-        "bull_case": "Crypto markets exhibit heavy fat tails and sudden flash crashes; with high volatility (~65%), a drop of roughly 11% from current spot levels over the remaining window is entirely plausible.",
-        "bear_case": "Ethereum is currently trading around $1,571 with the 24-hour low above $1,475, and historical volatility indicates that a move beyond 1.83 standard deviations without a fresh macro catalyst is statistically less likely.",
-        "summary_de": "Da Ethereum aktuell um 1,571 USD gehandelt wird, liegt die Marke von 1,400 USD rund 11 Prozent entfernt; angesichts der verbleibenden Zeit und hoher Krypto-Volatilität ist ein Rücksetzer zwar möglich, aber statistisch eher unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,571.28 (24h range: $1,475.48 - $1,678.57, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,400.00: -10.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-6.3%, distance = 1.83 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 1178,
-      "ts": "2026-12-03T20:02:26.652443+00:00",
-      "market_id": "0xc0f1f7e653a6a71d5ecaa1afc78ac2ca90c3624f0f5f0f5252459b8481b40c3e",
-      "question": "Will Ethereum dip to $1,300 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.0730",
-      "p_blind": "0.0400",
-      "p_blended": "0.0613",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T20:45:43.733976+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute candle Low between Nov 30 and Dec 6.",
-        "base_rate": 0.05,
-        "bull_case": "Crypto markets are highly volatile and prone to sudden flash crashes or liquidations that could span a -17.3% move over the remaining days.",
-        "bear_case": "ETH is currently trading safely above $1,570, requiring a massive ~17.3% drop within less than 4 days, making a touch of $1,300 unlikely barring an extreme black swan event.",
-        "summary_de": "Ethereum müsste in der verbleibenden Zeit um rund 17,3 % fallen, um die Marke von 1.300 US-Dollar auf Binance zu berühren; angesichts des aktuellen Kurses von über 1.570 US-Dollar ist dies unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,571.28 (24h range: $1,475.48 - $1,678.57, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,300.00: -17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-6.3%, distance = 3.01 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 1177,
-      "ts": "2026-12-03T20:02:24.714338+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.7850",
-      "p_blind": "0.3500",
-      "p_blended": "0.6102",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1580",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T21:01:06.876906+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves clearly based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Massive pre-sales, strong tracking indicating potential record-breaking domestic opening weekend above $400M.",
-        "bear_case": "$400 million is an unprecedented domestic opening weekend threshold (current record is $357M by Avengers: Endgame); even with strong tracking, actuals might fall short.",
-        "summary_de": "Obwohl starke Vorverkaufstrends und Rekordprognosen auf ein historisches Einspielergebnis hindeuten, liegt die Marke von 400 Millionen US-Dollar für ein einzelnes Startwochenende weit über dem bisherigen US-Rekord von Endgame, was das Risiko einer Enttäuschung hoch hält.",
-        "news_used": [
-          "Dune: Part Three and Avengers: Doomsday share a Dec. 18 release date - qz.com",
-          "Avengers: Doomsday Box Office Debut Projections Climb $30 Million In A Week - ScreenRant",
-          "Avengers: Doomsday Is Tracking for a Record Opening. Can It Beat Spider-Man: Brand New Day? - The Main Street Mouse",
-          "'Avengers: Doomsday' Leaves 'Spider-Man: Brand New Day' Behind in Overseas Presales as an Opening Record Wobbles - Comic Basics",
-          "Marvel's Avengers: Doomsday Might Have The Biggest Box Office Opening Weekend Ever - IMDb",
-          "'Avengers: Doomsday' Box Office Tracking Points to a Possible Record-Breaking Opening for Marvel - Comic Basics"
-        ]
-      }
-    },
-    {
-      "id": 1176,
-      "ts": "2026-12-03T20:02:20.660156+00:00",
-      "market_id": "0xb696dfafe5e78248a4c75d078a45003a6604f9e967dca68277ad18ab2d4c3c03",
-      "question": "Will the price of Bitcoin be above $52,000 on December 7?",
-      "category": "crypto",
-      "end_date": "2026-12-07T17:00:00+00:00",
-      "market_price": "0.4660",
-      "p_blind": "0.4500",
-      "p_blended": "0.4589",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0121",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T21:30:54.252194+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves using the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on Dec 7, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Bitcoin is currently hovering near $51,360, only about 1.2% away from the $52,000 threshold, leaving ample room for a standard crypto rebound over the next 4 days given high daily volatility.",
-        "bear_case": "Recent panic surrounding quantum computing and AI encryption threats has triggered a sharp market rout, dragging BTC down toward $52,000 with strong downward momentum and macro resistance.",
-        "summary_de": "Bitcoin wird derzeit knapp unter der Marke von 52.000 US-Dollar gehandelt, nachdem jüngste Ängste vor KI und Quantencomputing einen starken Marktabschwung ausgelöst haben.",
-        "news_used": [
-          "December 3, 2026: BTC price at 2 PM CST on Dec 3, 2026 Crypto Prediction Market - Robinhood",
-          "Bitcoin crashes below $52,000 as US stocks slide over quantum computing threat to encryption - Firstpost",
-          "Bitcoin Breaks Below $52,000, Touching On-Chain Cost Basis for First Time Since 2023 - BigGo Finance",
-          "Bitcoin Price Plunges to $52K as AI Encryption Fears Trigger $1.77B Crypto Rout - Bitcoin News",
-          "$35.72M Buy Wall Faces Risk as Bitcoin Price Approaches $52,881 Support – Is $48,785 Next? - TradingView",
-          "Can AI Hack Bitcoin? BTC Crashes to $52,000 on AI Fears - CryptoTicker.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $51,360.30 (24h range: $50,731.90 - $59,773.90, 30d realized annualized vol: ~63%).\nDistance from live spot to $52,000.00: +1.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.9d (1-sigma move = +/-6.5%, distance = 0.19 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6575,6 +6579,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1758,
+      "ts": "2026-12-03T22:02:49.882303+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1113,
+      "candidates_found": 26,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 107.4,
+      "errors": []
+    },
+    {
       "id": 1757,
       "ts": "2026-12-03T21:47:16.799703+00:00",
       "dry_run": 0,
@@ -6805,21 +6821,6 @@
       "trades_executed": 0,
       "duration_sec": 198.22,
       "errors": []
-    },
-    {
-      "id": 1738,
-      "ts": "2026-12-03T17:03:13.860548+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1149,
-      "candidates_found": 26,
-      "llm_calls": 8,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 127.66,
-      "errors": [
-        "Forecaster error for 0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x1297fd298649f76fb7e27f32e9f9f571b6252bec4a09064d817529d5cbe7d268: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
