@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:02:06.475631+00:00",
+  "generated_at": "2026-12-03T08:16:54.195280+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.1599,
     "brier_market_score": 0.116,
     "brier_unique_markets": 47,
-    "total_forecasts": 1033,
+    "total_forecasts": 1036,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -684,13 +684,6 @@
       "equity": 10063.65,
       "cash": 10063.65,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-11-30T20:36:38.057096+00:00",
-      "equity": 11311.61,
-      "cash": 8573.41,
-      "deployed_pct": 12.88,
-      "source": "bot"
     },
     {
       "ts": "2026-11-30T20:41:44.696224+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-03T08:16:53.752101+00:00",
+      "equity": 10700.76,
+      "cash": 9897.06,
+      "deployed_pct": 7.51,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,108 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1036,
+      "ts": "2026-12-03T08:16:53.745333+00:00",
+      "market_id": "0xb804090583249033f2e454bffda577fe84abb81dd3c8a02acc5c33da83440e6f",
+      "question": "Will Ethereum dip to $1,500 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.4550",
+      "p_blind": "0.5200",
+      "p_blended": "0.4729",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0229",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Binance 1-minute ETH/USDT candles between Nov 30 and Dec 6.",
+        "base_rate": 0.45,
+        "bull_case": "Mit einer Distanz von nur rund 4.8% zum Zielpreis von $1,500 und hoher Krypto-Volatilität kann ein plötzlicher Intraday-Abverkauf die Marke in den verbleibenden Tagen leicht erreichen.",
+        "bear_case": "Der aktuelle Spotpreis hält sich stabil über $1,570, und es fehlen akute makroökonomische Schocks, die einen schnellen Rücksetzer um fast 5% auslösen könnten.",
+        "summary_de": "Ethereum handelt nahe der Marke von $1,575 und da die verbleibende Zeit bis zum 6. Dezember kurz ist, besteht eine moderate Wahrscheinlichkeit für einen Intraday-Dip auf $1,500.",
+        "news_used": [
+          "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers - RG.org"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,575.65 (24h range: $1,565.57 - $1,689.94, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,500.00: -4.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.9d (1-sigma move = +/-6.7%, distance = 0.73 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 1035,
+      "ts": "2026-12-03T08:16:51.868627+00:00",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.5500",
+      "p_blind": "0.7500",
+      "p_blended": "0.6383",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0883",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026; caretaker governments do not count.",
+        "base_rate": 0.4,
+        "bull_case": "Recent news indicates Gadi Eisenkot has reached coalition agreements and is on the verge of forming a new government without Netanyahu imminently.",
+        "bear_case": "Coalition negotiations in Israel are notoriously fragile and can collapse at the last minute before the official Knesset swearing-in ceremony occurs.",
+        "summary_de": "Aktuelle Berichte deuten darauf hin, dass Gadi Eisenkot kurz vor der Bildung und Vereidigung einer neuen Regierung ohne Netanyahu steht, was die Wahrscheinlichkeit eines Ja-Ergebnisses erhöht.",
+        "news_used": [
+          "Polymarket Odds Today: Israel Government, Oscars, Celtics - RG.org",
+          "Israel's Eisenkot may form a new government without Netanyahu imminently - CBS News",
+          "Israeli opposition leader on the verge of forming new government without Netanyahu - WANE 15",
+          "Israel's Eiskenkot reaches agreement to form coalition government - Africanews",
+          "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel - WKMG",
+          "Eisenkot may announce formation of new government in Israel - Apa.az"
+        ]
+      }
+    },
+    {
+      "id": 1034,
+      "ts": "2026-12-03T08:16:50.886181+00:00",
+      "market_id": "0x68c16ad62eaaf339ee629a0fda84ed2896a0454782faaec17c826baec85b439f",
+      "question": "Will the price of Bitcoin be above $56,000 on December 5?",
+      "category": "crypto",
+      "end_date": "2026-12-05T17:00:00+00:00",
+      "market_price": "0.5350",
+      "p_blind": "0.4500",
+      "p_blended": "0.4973",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0327",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves precisely based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 5, 2026.",
+        "base_rate": 0.5,
+        "bull_case": "Bitcoin is currently testing key psychological and technical support near $56,000, leaving room for a technical bounce or mean reversion over the next two days before the deadline.",
+        "bear_case": "Heavy selling pressure, continuous ETF outflows over a 10-day streak, and whale liquidations are driving prices down toward and potentially below the $56,000 threshold.",
+        "summary_de": "Da der Bitcoin-Kurs stark unter Druck steht und sich knapp um die Marke von 56.000 US-Dollar bewegt, ist die Wahrscheinlichkeit eines Absturzes unter diese Schwelle bis zum Fristende leicht erhöht.",
+        "news_used": [
+          "Bitcoin Slides to $56,000 as Whale Selling and ETF Outflows Overwhelm Long-Term Buyers - BigGo Finance",
+          "Bitcoin falls toward US$56,000 as crypto remains under pressure - The Star",
+          "Bitcoin Falls 4.85% to $56,928 as Price Tests Key Support Zone - www.tokenpost.com",
+          "Here’s what happened in crypto today",
+          "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+          "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $56,031.10 (24h range: $55,777.70 - $60,457.90, 30d realized annualized vol: ~47%).\nDistance from live spot to $56,000.00: -0.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-3.8%, distance = 0.01 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
       "id": 1033,
       "ts": "2026-12-03T08:02:06.029563+00:00",
       "market_id": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
@@ -4611,7 +4713,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T08:15:48.627712+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify exact definitions for qualifying military actions (air strikes, missile strikes directly impacting Iran) and exclude cyber, ground incursions, or intercepted munitions.",
@@ -4742,7 +4844,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T08:15:48.362318+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolved strictly via Binance 1m candle close for BTC/USDT at 12:00 ET on Dec 7, 2026.",
@@ -5049,7 +5151,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:01:04.376564+00:00",
+      "last_checked_ts": "2026-12-03T08:15:48.362318+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle Close price at 12:00 ET on December 7, 2026.",
@@ -5085,7 +5187,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:01:06.009130+00:00",
+      "last_checked_ts": "2026-12-03T08:15:50.491038+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle high BTC/USDT during Nov 30 to Dec 6. Current time is Dec 3, so part of the window has passed and part remains until Dec 7 05:00 UTC (Dec 6 11:59 PM ET).",
@@ -5189,7 +5291,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:01:04.492101+00:00",
+      "last_checked_ts": "2026-12-03T08:15:48.627712+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defines specific qualifying military actions by the US directly impacting Iran; excludes intercepts, cyber, naval gunfire, etc.",
@@ -5329,112 +5431,6 @@
           "G2 Beat Vitality and FUT Sweep MOUZ in PGL Major Singapore Stage 3 - RG.org",
           "G2 Edges Vitality 2-1 at PGL Singapore Major - Wisevoter",
           "PGL Major Singapore 2026 Stage 3 Day 1 Recap: G2 Stun Vitality, FUT Beat MOUZ - EGamersWorld"
-        ]
-      }
-    },
-    {
-      "id": 1011,
-      "ts": "2026-12-03T05:31:43.135847+00:00",
-      "market_id": "0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1",
-      "question": "Will Bitcoin dip to $50,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.0760",
-      "p_blind": "0.0500",
-      "p_blended": "0.0641",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:01:04.905889+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly depends on Binance 1-minute candle 'Low' price for BTC/USDT between Nov 30 and Dec 6, 2026.",
-        "base_rate": 0.03,
-        "bull_case": "CryptoQuant warnings highlight shrinking demand and potential catalysts that could trigger a sharp liquidation cascade toward $50,000.",
-        "bear_case": "Bitcoin currently trades near $57,735, requiring a 13.4% drop in a short timeframe, which exceeds normal short-term volatility expectations without an exogenous shock.",
-        "summary_de": "Bitcoin liegt derzeit deutlich über der Marke von 50.000 US-Dollar, sodass ein Rücksetzer in diesem engen Zeitfenster trotz Berichten über schwache Nachfrage unwahrscheinlich ist.",
-        "news_used": [
-          "Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance",
-          "Prediction Market Trades - Quiver Quantitative",
-          "Bitcoin could fall toward $50,000 if demand sta... - Pluang",
-          "CryptoQuant Warns Weak Bitcoin Demand Could Push BTC Toward $50,000 - www.tokenpost.com",
-          "CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - TradingView",
-          "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak - The Block"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $57,735.60 (24h range: $57,325.10 - $60,682.30, 30d realized annualized vol: ~45%).\nDistance from live spot to $50,000.00: -13.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-4.7%, distance = 3.03 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 1010,
-      "ts": "2026-12-03T05:16:22.944312+00:00",
-      "market_id": "0x22fa2afb1cbaf3a8dbb1c58c3959fc8d1bb9ff199c33c34a2021492e4f4c5990",
-      "question": "Israel x Iran ceasefire continues through December 11?",
-      "category": "geopolitics",
-      "end_date": "2026-12-12T04:59:00+00:00",
-      "market_price": "0.9150",
-      "p_blind": "0.7500",
-      "p_blended": "0.8844",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:15:42.455149+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by air strikes or surface-to-surface missile strikes directly impacting either country through Dec 11, 11:59 PM IRST.",
-        "base_rate": 0.7,
-        "bull_case": "The existing ceasefire framework has held and both sides have incentives to maintain calm in the near term, reducing the probability of a major escalation before December 11.",
-        "bear_case": "Geopolitical volatility in the region remains high, and any unexpected provocation, miscalculation, or proxy escalation could quickly trigger qualifying air or missile strikes.",
-        "summary_de": "Der Waffenstillstand hält bisher stabil und es gibt keine aktuellen Anzeichen für einen unmittelbaren bevorstehenden Bruch vor dem Fristdatum.",
-        "news_used": [
-          "Prediction Market Trades - Quiver Quantitative",
-          "Polymarket Odds Today: Israel Government, Oscars, Celtics - RG.org",
-          "How Indonesia Plans to Join Gaza Stabilization Force - Tempo.co English",
-          "Middle East latest: IRGC says two oil tankers caught fire after hitting mines in Strait of Hormuz - The National",
-          "Iran vs. the U.S.: Who Is Winning the Battle for Global Sea Trade? - TV7 Israel News",
-          "Polymarket Odds Today: Netanyahu, Ethereum, Grizzlies-76ers - RG.org"
-        ]
-      }
-    },
-    {
-      "id": 1009,
-      "ts": "2026-12-03T05:16:21.700547+00:00",
-      "market_id": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-      "question": "Next Israeli government formed by December 6, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-07T04:59:00+00:00",
-      "market_price": "0.0750",
-      "p_blind": "0.4500",
-      "p_blended": "0.1840",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T07:01:06.462995+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 6, 2026, 11:59 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Gadi Eisenkot and Benjamin Netanyahu are actively racing to form a government amidst intense negotiations, with Eisenkot claiming closeness to a deal.",
-        "bear_case": "Significant political obstacles remain, including Bennet's rejection of certain coalitions and shifting demands from potential allies, making a swearing-in by the tight December 6 deadline challenging.",
-        "summary_de": "Die Regierungsbildung in Israel nach den Wahlen 2026 befindet sich in einer kritischen Endphase, wobei Gadi Eisenkot und Benjamin Netanyahu um Mehrheiten ringen, der enge Zeitplan bis zum 6. Dezember jedoch ein rasches, erfolgreiches Zustandekommen erschwert.",
-        "news_used": [
-          "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties - Al Jazeera",
-          "Eisenkot says he's close to forming an Israeli government. There are still obstacles - couriernews.com",
-          "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
-          "Eisenkot, Netanyahu trade accusations as clock ticks on forming a new government in Israel - The Tribune-Democrat",
-          "\"Patience\": Gadi Eisenkot Vows To Form Israel Government Despite Ally Threat - NDTV",
-          "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand - Reuters"
         ]
       }
     }
@@ -6593,6 +6589,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1705,
+      "ts": "2026-12-03T08:16:53.752732+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1163,
+      "candidates_found": 26,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 68.12,
+      "errors": []
+    },
+    {
       "id": 1704,
       "ts": "2026-12-03T08:02:06.047037+00:00",
       "dry_run": 0,
@@ -6818,18 +6826,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 46.35,
-      "errors": []
-    },
-    {
-      "id": 1685,
-      "ts": "2026-12-03T02:46:26.091467+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1123,
-      "candidates_found": 24,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 45.05,
       "errors": []
     }
   ]
