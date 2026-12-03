@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:31:49.205927+00:00",
+  "generated_at": "2026-12-03T20:46:34.109282+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10646.04,
-    "reconciled_equity_usd": 10646.04,
+    "equity_usd": 10644.08,
+    "reconciled_equity_usd": 10644.08,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 748.98,
-    "deployed_pct": 7.04,
-    "total_pnl_usd": 646.04,
-    "total_pnl_pct": 6.46,
-    "unrealized_pnl_usd": -467.35,
+    "positions_value_usd": 747.02,
+    "deployed_pct": 7.02,
+    "total_pnl_usd": 644.08,
+    "total_pnl_pct": 6.44,
+    "unrealized_pnl_usd": -469.31,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -19.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2005,
     "brier_market_score": 0.1572,
     "brier_unique_markets": 52,
-    "total_forecasts": 1185,
+    "total_forecasts": 1187,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 653.0,
     "politics": 8.0,
-    "other": 87.98
+    "other": 86.02
   },
   "equity_curve": [
     {
@@ -636,13 +636,6 @@
       "equity": 10942.67,
       "cash": 10942.67,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T00:56:32.199821+00:00",
-      "equity": 10937.37,
-      "cash": 9175.23,
-      "deployed_pct": 16.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T01:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-03T20:46:33.775005+00:00",
+      "equity": 10644.08,
+      "cash": 9897.06,
+      "deployed_pct": 7.02,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.225,
-      "current_value": 87.98,
-      "unrealized_pnl": 9.78,
+      "current_price": 0.22,
+      "current_value": 86.02,
+      "unrealized_pnl": 7.82,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1187,
+      "ts": "2026-12-03T20:46:33.766837+00:00",
+      "market_id": "0x44be8e07ea7471ea86704c083baf918cc522f9d497d37e0c026853242fa93598",
+      "question": "Will Ethereum reach $1,900 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0410",
+      "p_blind": "0.0100",
+      "p_blended": "0.0265",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0215",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Based on Binance ETH/USDT 1-minute high prices between Nov 30 and Dec 6. Current time is Dec 3, meaning we are mid-way through the window with the market already partially elapsed.",
+        "base_rate": 0.05,
+        "bull_case": "High crypto volatility allows for sudden squeeze spikes toward $1,900 if macroeconomic or crypto-specific catalysts emerge.",
+        "bear_case": "ETH is currently trading around $1,604, requiring an +18.4% move in the remaining days of the window, and much of the time window has already passed without reaching $1,900.",
+        "summary_de": "Ethereum notiert derzeit deutlich unter dem Zielpreis von 1.900 USD, und ein Großteil des Beobachtungsfensters ist bereits verstrichen, wodurch eine Realisierung sehr unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,604.20 (24h range: $1,475.48 - $1,676.08, 30d realized annualized vol: ~65%).\nDistance from live spot to $1,900.00: +18.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-6.2%, distance = 2.74 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 1186,
+      "ts": "2026-12-03T20:46:32.042253+00:00",
+      "market_id": "0x2b578840a32bc4322d4ab51e33ca94b704a04023cadd03d3bfd8fcf0498ad464",
+      "question": "Will Arsenal FC win on 2026-12-06?",
+      "category": "sports",
+      "end_date": "2026-12-06T16:30:00+00:00",
+      "market_price": "0.4950",
+      "p_blind": "0.3800",
+      "p_blended": "0.4637",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0363",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Premier League match resolution rules apply; game scheduled for Dec 6, 2026.",
+        "base_rate": 0.38,
+        "bull_case": "Arsenal is currently one of the top clubs in the Premier League with strong squad depth and tactical stability, giving them a solid chance of winning away against Tottenham.",
+        "bear_case": "Playing away at Tottenham Hotspur Stadium (North London Derby) is notoriously difficult, and historical head-to-head records show tight margins regardless of league standings.",
+        "summary_de": "Das North London Derby zwischen Tottenham und Arsenal ist historisch ausgeglichen, wobei Arsenal aufgrund der aktuellen Stärke leicht favorisiert ist, aber Auswärtsspiele extrem hart bleiben.",
+        "news_used": [
+          "Tottenham Hotspur - Arsenal FC prediction & tips 06.12.2026 - Transfermarkt",
+          "Everton FC - Fulham FC prediction & tips 06.12.2026 - Transfermarkt",
+          "Newcastle United - Sunderland AFC prediction & tips 06.12.2026 - Transfermarkt",
+          "Tottenham Hotspur - Arsenal FC betting tip & best odds | 06.12.2026 - Futbol24",
+          "Newcastle v Sunderland LIVE 06/12/2026 | Soccer - Flashscore.co.za",
+          "Tottenham Hotspur - Arsenal - Flashscore.com"
+        ]
+      }
+    },
     {
       "id": 1185,
       "ts": "2026-12-03T20:31:48.916972+00:00",
@@ -4642,7 +4706,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T20:45:42.954621+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute BTC/USDT low prices from market creation through December 6, 2025/2026. Clear and objective.",
@@ -4671,7 +4735,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T20:45:42.831440+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules rely strictly on Binance 1-minute candle Low prices for BTC/USDT through 11:59 PM ET on December 6, 2026.",
@@ -4806,7 +4870,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T20:45:43.918562+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle Low price for ETH/USDT from Nov 30 to Dec 6. Current time is Dec 3, meaning part of the window has already passed, but we must account for whether it already dipped below $1,400 or might still do so.",
@@ -4835,7 +4899,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-03T20:45:43.733976+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute candle Low between Nov 30 and Dec 6.",
@@ -5366,73 +5430,6 @@
           "FURIA, Spirit, FUT, and 1win are One Win Away From PGL Singapore Major Playoffs - Insider Gaming",
           "PGL Major Singapore 2026 live: Stage 3 day two, round 2 - Pley.gg",
           "Spirit pull away late on Cache and Nuke to beat Nemiga 2-0 - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 1162,
-      "ts": "2026-12-03T18:16:37.244852+00:00",
-      "market_id": "0x1490febefdc84d2dd9351727d8dfe9569c584735d0275ffd565eeae350ccafba",
-      "question": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the December meeting?",
-      "category": "economics",
-      "end_date": "2026-12-10T00:00:00+00:00",
-      "market_price": "0.1005",
-      "p_blind": "0.0200",
-      "p_blended": "0.0514",
-      "confidence": "0.8500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0556",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T20:01:18.249257+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official SNB policy rate change at the December 10, 2026 meeting relative to the prior level.",
-        "base_rate": 0.05,
-        "bull_case": "An unexpected surge in Swiss inflation could force the SNB to hike rates earlier than anticipated.",
-        "bear_case": "Current market expectations and analyst forecasts, including Goldman Sachs and agefi reports, project that the SNB will hold rates steady as inflation remains subdued.",
-        "summary_de": "Die Schweizerische Nationalbank wird ihren Leitzins im Dezember 2026 voraussichtlich unverändert lassen, da die Inflation moderat bleibt und keine Zinserhöhung vor 2027 erwartet wird.",
-        "news_used": [
-          "The SNB is not expected to raise its policy rate before 2027 - agefi.com",
-          "Goldman Sachs expects Swiss National Bank to hold interest rates at zero as inflation remains manageable - Business Upturn",
-          "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates"
-        ]
-      }
-    },
-    {
-      "id": 1161,
-      "ts": "2026-12-03T18:02:22.047056+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1255",
-      "p_blind": "0.1800",
-      "p_blended": "0.1488",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0238",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-03T19:45:49.986755+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves clearly based on the official tournament winner on HLTV.",
-        "base_rate": 0.15,
-        "bull_case": "FUT Esports started Stage 3 with a strong 2-0 record and is currently playing for a playoff spot, showing high form.",
-        "bear_case": "FUT faces elite teams like Team Spirit in Stage 3, and winning the entire major requires surviving the playoffs against powerhouse rosters.",
-        "summary_de": "FUT Esports hat stark begonnen und steht in Stage 3 des PGL Major Singapore mit einer 2-0-Bilanz kurz vor den Playoffs, muss sich jedoch gegen Top-Favoriten wie Spirit durchsetzen.",
-        "news_used": [
-          "Stage 3 action continues at $1.25M PGL Major Singapore - Big News Network.com",
-          "Singapore Major Stage 3 round three: FURIA vs THE ONE and FUT vs Spirit for the playoffs - Pley.gg",
-          "Team Spirit, FURIA, FUT Esports, and The One improve to 2-0 records at CS2 Singapore Major Stage 3 - GosuGamers",
-          "FURIA, Spirit, FUT, and 1win are One Win Away From PGL Singapore Major Playoffs - Insider Gaming",
-          "PGL Major Singapore 2026 Stage 2 Results: G2 and FUT Lead Eight Teams Into Stage 3 - KeenGamer",
-          "FUT sweep G2 to move one win from the PGL Major Singapore playoffs - Skin.Club Community"
         ]
       }
     }
@@ -6591,6 +6588,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1753,
+      "ts": "2026-12-03T20:46:33.775785+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1126,
+      "candidates_found": 30,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 52.24,
+      "errors": []
+    },
+    {
       "id": 1752,
       "ts": "2026-12-03T20:31:48.923519+00:00",
       "dry_run": 0,
@@ -6821,18 +6830,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 69.43,
-      "errors": []
-    },
-    {
-      "id": 1733,
-      "ts": "2026-12-03T15:32:09.407035+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1149,
-      "candidates_found": 36,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 68.55,
       "errors": []
     }
   ]
