@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:47:12.173415+00:00",
+  "generated_at": "2026-12-04T17:02:22.514656+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2161,
     "brier_market_score": 0.1777,
     "brier_unique_markets": 56,
-    "total_forecasts": 1360,
+    "total_forecasts": 1361,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "other": 87.98
   },
   "equity_curve": [
-    {
-      "ts": "2026-11-27T17:00:00+00:00",
-      "equity": 10667.72,
-      "cash": 10667.72,
-      "source": "polysim"
-    },
     {
       "ts": "2026-11-27T18:00:00+00:00",
       "equity": 10652.46,
@@ -564,13 +558,6 @@
       "equity": 10851.58,
       "cash": 10851.58,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T08:36:17.030655+00:00",
-      "equity": 10863.11,
-      "cash": 9812.5,
-      "deployed_pct": 9.67,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T08:41:27.305383+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 6.49,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-04T17:00:00+00:00",
+      "equity": 10583.85,
+      "cash": 10583.85,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-04T17:02:22.181225+00:00",
+      "equity": 10583.85,
+      "cash": 9897.06,
+      "deployed_pct": 6.49,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1361,
+      "ts": "2026-12-04T17:02:22.175378+00:00",
+      "market_id": "0x0401e537128d1aefbbdd974d9cc315aca875c629810205e462edebc379981066",
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.2055",
+      "p_blind": "0.0400",
+      "p_blended": "0.1314",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0826",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle Low prices from Nov 30 to Dec 6.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit fat tails and high intraday volatility, meaning a sudden liquidation cascade or flash crash could bridge a 9.2% gap within the remaining time window.",
+        "bear_case": "Bitcoin is currently trading above $50,650 and only roughly 48 hours remain until the deadline, making a drop of over 9% statistically unlikely given current volatility levels.",
+        "summary_de": "Mit einem aktuellen Spotpreis von rund 50.650 USD ist ein Rücksetzer um mehr als 9% auf 46.000 USD innerhalb der verbleibenden rund 48 Stunden statistisch unwahrscheinlich, auch wenn fat tails im Krypto-Markt möglich sind.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $50,650.40 (24h range: $50,019.20 - $54,741.60, 30d realized annualized vol: ~55%).\nDistance from live spot to $46,000.00: -9.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.5d (1-sigma move = +/-4.5%, distance = 2.12 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1360,
       "ts": "2026-12-04T16:31:43.146451+00:00",
@@ -5273,7 +5302,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T15:30:56.381782+00:00",
+      "last_checked_ts": "2026-12-04T17:01:06.763006+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during November 30 to December 6.",
@@ -5302,7 +5331,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T15:30:56.021880+00:00",
+      "last_checked_ts": "2026-12-04T17:01:06.238204+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln beziehen sich präzise auf Binance 1-Minuten-Kerzen für BTC/USDT bis zum Fristende.",
@@ -5386,42 +5415,6 @@
           "Government Shutdown December 2026: What It Means for Immigration - immigration-analytics.com",
           "Government Shutdown 2026: Kalshi Government Shutdown Odds Show a Dec. 12 Lapse at 21¢ - Action Network"
         ]
-      }
-    },
-    {
-      "id": 1336,
-      "ts": "2026-12-04T13:16:50.089402+00:00",
-      "market_id": "0x0694928e9fcce564153080b9a952f5baa593f119a9efa8b908e51deb784253ee",
-      "question": "Will the price of Bitcoin be above $50,000 on December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-06T17:00:00+00:00",
-      "market_price": "0.7500",
-      "p_blind": "0.4200",
-      "p_blended": "0.6077",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1304",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T15:45:43.118188+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Refers strictly to the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 6, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin is currently hovering just above the $50,000 psychological and technical support zone, leaving room for a sharp relief bounce or volatility-driven recovery over the next 48 hours.",
-        "bear_case": "Severe capitulation driven by tech/AI fears, heavy liquidations, and strong downward momentum have brought BTC right to the $50k threshold, increasing the risk of a definitive breakdown before the deadline.",
-        "summary_de": "Bitcoin testet aktuell die kritische Unterstützung bei 50.000 US-Dollar nach starken Abverkäufen, wodurch das Ergebnis kurz vor Ablauf der Frist extrem offen bleibt.",
-        "news_used": [
-          "Bitcoin tests $50,000 after record $4B realized-loss capitulation and $2.7B in crypto liquidations - MLQ.ai",
-          "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-          "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
-          "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-          "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
-          "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level — What investors need to know - Livemint"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $51,956.00 (24h range: $50,019.20 - $55,000.00, 30d realized annualized vol: ~54%).\nDistance from live spot to $50,000.00: -3.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-4.2%, distance = 0.92 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6579,6 +6572,21 @@
   ],
   "recent_runs": [
     {
+      "id": 1824,
+      "ts": "2026-12-04T17:02:22.182221+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1157,
+      "candidates_found": 14,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 79.71,
+      "errors": [
+        "Forecaster error for 0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "Forecaster error for 0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 1823,
       "ts": "2026-12-04T16:47:11.482838+00:00",
       "dry_run": 0,
@@ -6814,18 +6822,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.85,
-      "errors": []
-    },
-    {
-      "id": 1804,
-      "ts": "2026-12-04T11:47:06.173888+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1113,
-      "candidates_found": 22,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 84.53,
       "errors": []
     }
   ]
