@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:32:01.565918+00:00",
+  "generated_at": "2026-12-04T20:46:26.034370+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -20.6,
-    "brier_score": 0.1855,
-    "brier_resolved_count": 345,
-    "brier_blind_score": 0.2282,
-    "brier_market_score": 0.1896,
-    "brier_unique_markets": 57,
-    "total_forecasts": 1376,
+    "brier_score": 0.198,
+    "brier_resolved_count": 353,
+    "brier_blind_score": 0.2401,
+    "brier_market_score": 0.2019,
+    "brier_unique_markets": 58,
+    "total_forecasts": 1377,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -546,13 +546,6 @@
       "equity": 10859.2,
       "cash": 10859.2,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T09:56:14.979191+00:00",
-      "equity": 10809.43,
-      "cash": 9812.5,
-      "deployed_pct": 9.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T10:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 5.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-04T20:46:25.508104+00:00",
+      "equity": 10523.44,
+      "cash": 9897.06,
+      "deployed_pct": 5.95,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1377,
+      "ts": "2026-12-04T20:46:25.503048+00:00",
+      "market_id": "0x76cb48ee98dd0e59228940da2a3bdb3d11e9150fb0cc8658348182ced98024da",
+      "question": "Will Ethereum dip to $1,400 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.2940",
+      "p_blind": "0.0800",
+      "p_blended": "0.2081",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0899",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance 1-minute candle Low price for ETH/USDT between Nov 30 and Dec 6. Standard quantitative resolution based on exact exchange candles.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto markets are highly volatile with fat tails, and an 8.2% drop within the remaining timeframe is entirely plausible under sudden liquidation cascades.",
+        "bear_case": "ETH is currently trading near $1,525 and has only a short window left until Dec 6 23:59 ET, requiring a sharp and immediate drop of over 8% that has not yet materialized.",
+        "summary_de": "Ethereum müsste bis zum Fristende um über acht Prozent fallen, was angesichts der verbleibenden Zeit und der aktuellen Marktvolatilität zwar möglich, aber unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,524.86 (24h range: $1,508.53 - $1,661.50, 30d realized annualized vol: ~60%).\nDistance from live spot to $1,400.00: -8.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-4.8%, distance = 1.78 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 1376,
       "ts": "2026-12-04T20:32:01.058514+00:00",
@@ -4710,8 +4739,8 @@
       "edge_net": "-0.0187",
       "strategy_type": "news_lag",
       "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
+      "resolved_outcome": "Yes",
+      "brier_score": "0.092234",
       "last_checked_ts": "",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
@@ -5396,35 +5425,6 @@
         "bear_case": "The conflict remains volatile with sudden escalations, and a single miscalculated drone or missile strike could trigger resolution to No before the deadline.",
         "summary_de": "Der Waffenstillstand zwischen Israel und Iran ist fragil, aber angesichts des kurzen Prognosezeitraums bis zum 11. Dezember ist ein Fortbestehen der Waffenruhe das wahrscheinlichere Szenario.",
         "news_used": []
-      }
-    },
-    {
-      "id": 1352,
-      "ts": "2026-12-04T15:03:34.065204+00:00",
-      "market_id": "0x24c5a4ad3e9c7097ecaeb0e445d2efb0f978a8c89bfb0ac5e60abb35766c1a80",
-      "question": "Will Bitcoin reach $56,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.1200",
-      "p_blended": "0.1778",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0422",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T19:45:41.367780+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary condition based on Binance 1-minute BTC/USDT high price reaching or exceeding $56,000 before December 6, 2026 at 11:59 PM ET.",
-        "base_rate": 0.08,
-        "bull_case": "High volatility in crypto markets allows for sudden upward spikes that can close an 8.6% gap within the remaining timeframe.",
-        "bear_case": "Current spot is significantly below $56,000, and remaining time is short with no immediate bullish catalyst or momentum pushing towards the target.",
-        "summary_de": "Der Bitcoin-Preis liegt derzeit deutlich unter der Marke von 56.000 US-Dollar, und die verbleibende Zeit bis zum Fristende macht das Erreichen dieses Höchststands unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $51,583.90 (24h range: $50,019.20 - $55,000.00, 30d realized annualized vol: ~54%).\nDistance from live spot to $56,000.00: +8.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.6d (1-sigma move = +/-4.5%, distance = 1.81 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6582,6 +6582,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1837,
+      "ts": "2026-12-04T20:46:25.508540+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1107,
+      "candidates_found": 14,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 43.34,
+      "errors": []
+    },
+    {
       "id": 1836,
       "ts": "2026-12-04T20:32:01.099166+00:00",
       "dry_run": 0,
@@ -6814,20 +6826,6 @@
       "duration_sec": 47.33,
       "errors": [
         "Forecaster error for 0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 1817,
-      "ts": "2026-12-04T15:16:49.771579+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1107,
-      "candidates_found": 14,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 68.53,
-      "errors": [
-        "Forecaster error for 0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
