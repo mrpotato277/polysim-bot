@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:01:50.586234+00:00",
+  "generated_at": "2026-12-04T07:31:33.935849+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2095,
     "brier_market_score": 0.1686,
     "brier_unique_markets": 54,
-    "total_forecasts": 1272,
+    "total_forecasts": 1274,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -594,13 +594,6 @@
       "equity": 10726.14,
       "cash": 10726.14,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T04:56:29.090363+00:00",
-      "equity": 10732.64,
-      "cash": 9175.23,
-      "deployed_pct": 14.51,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T05:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.02,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-04T07:31:33.688517+00:00",
+      "equity": 10644.08,
+      "cash": 9897.06,
+      "deployed_pct": 7.02,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,71 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1274,
+      "ts": "2026-12-04T07:31:33.673383+00:00",
+      "market_id": "0x75d325a36d03eb3f4480329b25c440bd183c07cd3b7f294ce113fbbc78db26f9",
+      "question": "Will Bitcoin dip to $48,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.5070",
+      "p_blind": "0.1400",
+      "p_blended": "0.3821",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1259",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.18,
+        "bull_case": "Mit ~6.8% Abstand zum aktuellen Spot und hoher Krypto-Volatilität kann ein plötzlicher Liquidations-Abverkauf das 48.000-USD-Level noch erreichen.",
+        "bear_case": "Der Kurs hält sich stabil über 50.700 USD und es verbleibt nur noch wenig Zeit bis zum Fristende am 7. Dezember.",
+        "summary_de": "Der Bitcoin-Kurs notiert aktuell über 51.400 USD und der zeitliche Spielraum bis zum Fristende ist gering, wodurch ein Rücksetzer auf 48.000 USD weniger wahrscheinlich wird.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $51,477.20 (24h range: $50,731.90 - $56,406.30, 30d realized annualized vol: ~54%).\nDistance from live spot to $48,000.00: -6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.9d (1-sigma move = +/-4.8%, distance = 1.45 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 1273,
+      "ts": "2026-12-04T07:31:30.629900+00:00",
+      "market_id": "0xbfb20c079d3a31863fc1bb2c57fbcca347291e03c5b60263846aa2aa3eb7f2e2",
+      "question": "Will the price of Bitcoin be above $52,000 on December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-06T17:00:00+00:00",
+      "market_price": "0.4810",
+      "p_blind": "0.4800",
+      "p_blended": "0.4806",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0056",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle Close at 12:00 ET on Dec 6, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin recently rebounded near $52,400 on Binance spot markets, indicating buying interest around the $52k threshold with two days remaining until expiration.",
+        "bear_case": "Current live spot is hovering around $51,477, sitting below the $52,000 strike with high historical crypto volatility and recent downside pressure.",
+        "summary_de": "Da Bitcoin aktuell knapp unter der Marke von 52.000 USD notiert, ist das Ergebnis bis zum Verfallszeitpunkt in zwei Tagen völlig offen und stark volatil.",
+        "news_used": [
+          "Bitcoin rose above $52,000, reaching $52,461 on Binance spot markets at 1:46 a.m. ET on Dec. 4. - Pluang",
+          "Bitcoin Breaks Above $52,000 as Binance Spot Price Hits $52,461 - www.tokenpost.com",
+          "Here’s what happened in crypto today",
+          "Bitcoin Drops 12 Percent as Nvidia Faces Senate Scrutiny - cwibc.co.id",
+          "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled - Malay Mail",
+          "Bitcoin plunges over 12% to near $52,000 after US warning over encryption security - Profit by Pakistan Today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $51,477.20 (24h range: $50,731.90 - $56,406.30, 30d realized annualized vol: ~54%).\nDistance from live spot to $52,000.00: +1.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-4.4%, distance = 0.23 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1272,
       "ts": "2026-12-04T07:01:50.258489+00:00",
@@ -4959,7 +5024,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-04T07:30:51.041078+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely on the Binance BTC/USDT 1-minute candle at 12:00 ET on Dec 7, 2026.",
@@ -5064,7 +5129,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-04T07:30:50.890357+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on the Binance BTC/USDT 1-minute candle at 12:00 PM EST on December 7, 2026.",
@@ -5205,7 +5270,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-04T07:30:50.031084+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance BTC/USDT 1-minute close candle at 12:00 ET on Dec 6, 2026.",
@@ -5392,77 +5457,6 @@
           "FUT, Spirit, The One, FURIA Go 2-0 at PGL Major - Wisevoter",
           "Singapore Major Stage 3 Day 2: FUT Beat G2, FURIA Edge NAVI, Day 3 Schedule - EGamersWorld",
           "Stage 3 action continues at $1.25M PGL Major Singapore - Field Level Media"
-        ]
-      }
-    },
-    {
-      "id": 1249,
-      "ts": "2026-12-04T04:16:31.101068+00:00",
-      "market_id": "0xb696dfafe5e78248a4c75d078a45003a6604f9e967dca68277ad18ab2d4c3c03",
-      "question": "Will the price of Bitcoin be above $52,000 on December 7?",
-      "category": "crypto",
-      "end_date": "2026-12-07T17:00:00+00:00",
-      "market_price": "0.5075",
-      "p_blind": "0.4800",
-      "p_blended": "0.4947",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0033",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T05:45:44.450550+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 PM ET on December 7, 2026.",
-        "base_rate": 0.5,
-        "bull_case": "Bitcoin is currently trading near $51,740, only about 0.5% below the $52,000 threshold, leaving ample room for a routine market bounce over the next 3.5 days.",
-        "bear_case": "Recent panic surrounding quantum computing fears and encryption security alerts caused a sharp plunge below $52,000, and ongoing macro headwinds could keep pressure on prices.",
-        "summary_de": "Bitcoin handelt derzeit knapp unter der Marke von 52.000 Dollar nach jüngsten Einbrüchen durch Sicherheitsängste, weshalb ein Wiederanstieg bis zum Ablaufdatum zwar möglich, aber stark umkämpft bleibt.",
-        "news_used": [
-          "December 4, 2026: BTC price at 11 PM CST on Dec 3, 2026 Prediction Market - Robinhood",
-          "Bitcoin plunges over 12% to near $52,000 after US warning over encryption security - Profit by Pakistan Today",
-          "Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned. - The Motley Fool",
-          "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled - NST Online",
-          "Here’s what happened in crypto today",
-          "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks - Bitcoin Magazine"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $51,740.30 (24h range: $50,731.90 - $59,223.90, 30d realized annualized vol: ~54%).\nDistance from live spot to $52,000.00: +0.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.5d (1-sigma move = +/-5.3%, distance = 0.09 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1248,
-      "ts": "2026-12-04T04:01:59.229570+00:00",
-      "market_id": "0x4c9768a3b6d895257862abf73f2afda865f97015ae7393ea1ed26698cc9a7170",
-      "question": "Will MOUZ Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.1800",
-      "p_blended": "0.1657",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0157",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T06:15:37.818074+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt schließt am 15. Dezember 2026 und orientiert sich klar an HLTV-Ergebnissen für das PGL Major Singapore 2026.",
-        "base_rate": 0.15,
-        "bull_case": "MOUZ zeigt sich in der Turnierphase stark und hat das Potenzial, sich gegen die verbleibende Konkurrenz im Major durchzusetzen.",
-        "bear_case": "Das Turnierfeld beim PGL Major ist extrem kompetitiv mit Top-Teams wie Vitality und anderen Contendern, was MOUZ zum Außenseiter für den Gesamtsieg macht.",
-        "summary_de": "MOUZ ist zwar aktiv im Turnier vertreten, hat jedoch gegen ein starkes Teilnehmerfeld beim PGL Major Singapore 2026 eine moderate statistische Siegchance.",
-        "news_used": [
-          "MOUZ Vs Nemiga Gaming Counter-Strike 2 Match At PGL Major Singapore 2026 - 1139237 - Hotspawn",
-          "Turma do Pagode vs Low Cortisol — ESL Challenger League South America Cup #4 season 52 2026 - Esports News UK",
-          "MOUZ vs. Nemiga at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "latto on Legacy’s Win Over BETBOOM at PGL Major Singapore - Skin.Club Community",
-          "xertioN About MOUZ Win Over 100T at PGL Major Singapore 2026 - Skin.Club Community",
-          "Vitality vs Astralis: ZywOo Leads 2-0 Win at PGL Major Singapore 2026 - EGamersWorld"
         ]
       }
     }
@@ -6621,6 +6615,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1788,
+      "ts": "2026-12-04T07:31:33.689324+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1178,
+      "candidates_found": 26,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 45.08,
+      "errors": []
+    },
+    {
       "id": 1787,
       "ts": "2026-12-04T07:01:50.273670+00:00",
       "dry_run": 0,
@@ -6846,18 +6852,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.3,
-      "errors": []
-    },
-    {
-      "id": 1768,
-      "ts": "2026-12-04T01:16:59.273311+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1160,
-      "candidates_found": 27,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.93,
       "errors": []
     }
   ]
