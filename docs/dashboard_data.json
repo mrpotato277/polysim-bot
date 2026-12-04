@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:16:41.050009+00:00",
+  "generated_at": "2026-12-04T22:31:53.307110+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2401,
     "brier_market_score": 0.2019,
     "brier_unique_markets": 58,
-    "total_forecasts": 1380,
+    "total_forecasts": 1383,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -540,13 +540,6 @@
       "equity": 10809.43,
       "cash": 10809.43,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T10:51:26.924987+00:00",
-      "equity": 10874.61,
-      "cash": 9812.5,
-      "deployed_pct": 9.77,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T10:56:13.691858+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 6.5,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-04T22:31:52.970255+00:00",
+      "equity": 10585.63,
+      "cash": 9897.06,
+      "deployed_pct": 6.5,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,95 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1383,
+      "ts": "2026-12-04T22:31:52.965861+00:00",
+      "market_id": "0xdc738460652d488aadba749f8ec540afcbf1011bb004aea01d065a289e494630",
+      "question": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+      "category": "technology",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.0700",
+      "p_blind": "0.0800",
+      "p_blended": "0.0726",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official announcement of resignation or removal of any NVIDIA board member other than Jensen Huang between market creation and Dec 15, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Board members of high-profile tech giants occasionally step down due to retirement, health, or other commitments over any given two-year window.",
+        "bear_case": "NVIDIA's board is stable, highly compensated, and prestigious, making unexpected sudden resignations or removals within a short multi-month window statistically rare.",
+        "summary_de": "Historisch gesehen ist die Wahrscheinlichkeit eines unerwarteten Rücktritts oder Ausscheidens eines NVIDIA-Vorstandsmitglieds innerhalb des kurzen verbleibenden Zeitfensters eher gering, wenngleich nicht auszuschließen.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1382,
+      "ts": "2026-12-04T22:31:51.630081+00:00",
+      "market_id": "0x9ead2b714f8e4282ed2745f2f2ed67183254a234665ddb3131c1283041dac02b",
+      "question": "Will Ethereum dip to $1,200 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0785",
+      "p_blind": "0.0300",
+      "p_blended": "0.0595",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance ETH/USDT 1m candle low during Nov 30 to Dec 6 EST.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit extreme volatility and flash crashes, meaning a 20% drop from current spot levels ($1,498) within the remaining window is within historical fat-tail distributions.",
+        "bear_case": "Ethereum is currently trading around $1,498, requiring a sharp ~20% drop in less than two days to breach $1,200, making it statistically unlikely given current realized volatility.",
+        "summary_de": "Ethereum müsste in der verbleibenden Zeit bis zum 6. Dezember um rund 20 Prozent auf unter 1.200 USD fallen, was trotz historischer Krypto-Volatilität unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,498.23 (24h range: $1,491.81 - $1,645.32, 30d realized annualized vol: ~62%).\nDistance from live spot to $1,200.00: -19.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-4.9%, distance = 4.56 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 1381,
+      "ts": "2026-12-04T22:31:46.746082+00:00",
+      "market_id": "0xb696dfafe5e78248a4c75d078a45003a6604f9e967dca68277ad18ab2d4c3c03",
+      "question": "Will the price of Bitcoin be above $52,000 on December 7?",
+      "category": "crypto",
+      "end_date": "2026-12-07T17:00:00+00:00",
+      "market_price": "0.1915",
+      "p_blind": "0.2200",
+      "p_blended": "0.2019",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0119",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution via Binance BTC/USDT 1-minute candle close at 12:00 ET on December 7, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin experiences high volatility and could rally over 8% within 2.5 days to surpass $52,000.",
+        "bear_case": "Bitcoin recently traded near $50,000 with strong downward momentum, requiring a significant rebound in a short timeframe to reach $52,000.",
+        "summary_de": "Bitcoin handelt derzeit unter 50.000 USD, weshalb ein Anstieg auf über 52.000 USD innerhalb von drei Tagen angesichts der aktuellen Marktdynamik eher unwahrscheinlich ist.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,088.90 (24h range: $47,419.00 - $54,153.30, 30d realized annualized vol: ~61%).\nDistance from live spot to $52,000.00: +8.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-5.3%, distance = 1.48 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1380,
       "ts": "2026-12-04T22:16:40.563784+00:00",
@@ -5325,107 +5414,6 @@
           "FUT book their first Major playoff place at Spirit’s expense - Pley.gg",
           "G2 survive three match points against Legacy to reach 2-1 - Pley.gg"
         ]
-      }
-    },
-    {
-      "id": 1358,
-      "ts": "2026-12-04T16:16:34.906542+00:00",
-      "market_id": "0x2b578840a32bc4322d4ab51e33ca94b704a04023cadd03d3bfd8fcf0498ad464",
-      "question": "Will Arsenal FC win on 2026-12-06?",
-      "category": "sports",
-      "end_date": "2026-12-06T16:30:00+00:00",
-      "market_price": "0.4950",
-      "p_blind": "0.4000",
-      "p_blended": "0.4693",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0307",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T22:15:42.017576+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard Premier League football match market. Resolves to Yes if Arsenal wins, No otherwise or if canceled/abandoned before Tuesday, Dec 8, 2026.",
-        "base_rate": 0.42,
-        "bull_case": "Arsenal possesses a strong overall squad quality and tactical discipline under Mikel Arteta, making them competitive in any North London Derby away fixture.",
-        "bear_case": "Playing away against Tottenham Hotspur at their stadium is notoriously difficult, and Spurs enter the fixture in strong form.",
-        "summary_de": "Arsenal tritt auswärts im Nordderby gegen Tottenham an, wobei die historischen Siegchancen in diesem Duell relativ ausgeglichen bis leicht zugunsten der Heimvorteile verteilt sind.",
-        "news_used": [
-          "Football transfers, rumours, market values and news - Transfermarkt",
-          "Where to Watch Arsenal – TV Channels & Fixtures - 懂球帝",
-          "Premier League Weekend Preview: 5–6 December 2026 - World in Sport",
-          "Tottenham vs Arsenal: How to Watch, Kick-Off Time, TV Channel & Team News - To The Lane And Back",
-          "Arsenal could part ways with Martin Zubimendi and Myles Lewis-Skelly next summer - fc-arsenal.com",
-          "Tottenham vs Arsenal Premier League preview: Spurs in a great position to become noisy neighbours again - Goal.com"
-        ]
-      }
-    },
-    {
-      "id": 1357,
-      "ts": "2026-12-04T15:46:50.638061+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6900",
-      "p_blind": "0.3500",
-      "p_blended": "0.5716",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.1184",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T21:15:44.668916+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Political negotiations are active and coalition pressures could accelerate a compromise before the deadline.",
-        "bear_case": "Severe coalition friction regarding ultra-Orthodox conscription and reliance on Arab parties makes forming a stable government by mid-December difficult.",
-        "summary_de": "Aufgrund erheblicher Koalitionsschwierigkeiten und harter Bedingungen bei den Verhandlungen ist eine Regierungsbildung bis Mitte Dezember eher unwahrscheinlich.",
-        "news_used": [
-          "Race to form new Israeli governing coalition hit by ultimatum"
-        ]
-      }
-    },
-    {
-      "id": 1356,
-      "ts": "2026-12-04T15:46:32.650474+00:00",
-      "market_id": "0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1",
-      "question": "Will Bitcoin dip to $50,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.7520",
-      "p_blind": "0.8800",
-      "p_blended": "0.8263",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0833",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": "Yes",
-      "brier_score": "0.030172",
-      "last_checked_ts": "2026-12-04T17:45:45.473410+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1m candle Low price during November 30 to December 6. Clear and unambiguous.",
-        "base_rate": 0.65,
-        "bull_case": "Recent news headlines and live spot data at $51,007 show Bitcoin actively testing the $50,000 level amid significant market capitulation, ETF outflows, and quantum computing fears, making a breach highly probable given the remaining time until December 6.",
-        "bear_case": "Bitcoin is currently trading just above $50,000 ($51,007), and strong support or a sudden short squeeze could prevent it from touching or dipping below the exact $50,000 threshold on Binance before the deadline.",
-        "summary_de": "Bitcoin testet derzeit aktiv die Marke von 50.000 USD bei hohem Verkaufsdruck und notiert nur knapp darüber, wodurch ein Dip in diesem engen Zeitfenster sehr wahrscheinlich ist.",
-        "news_used": [
-          "Bitcoin Price Prediction: Can BTC Hold $50,000 After the NSA Warning Sent It to a Two-Year Low? - Cryptonews.net",
-          "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
-          "Bitcoin Tests $50,000 as ETF Outflows Hit $716 Million and Quantum Fears Deepen - FinanceFeeds",
-          "Polymarket Odds Today: Netanyahu Out, Bitcoin, Tesla-SpaceX - RG.org",
-          "Bitcoin hovered near $50,000 after a record $4 ... - Pluang",
-          "Bitcoin flirts with $50,000 after largest capitulation day ever - TradingView"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $51,007.70 (24h range: $50,019.20 - $55,000.00, 30d realized annualized vol: ~54%).\nDistance from live spot to $50,000.00: -2.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.6d (1-sigma move = +/-4.6%, distance = 0.44 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6583,6 +6571,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1843,
+      "ts": "2026-12-04T22:31:52.971031+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1267,
+      "candidates_found": 17,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.13,
+      "errors": []
+    },
+    {
       "id": 1842,
       "ts": "2026-12-04T22:16:40.575282+00:00",
       "dry_run": 0,
@@ -6811,20 +6811,6 @@
       "errors": [
         "Forecaster error for 0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
         "Forecaster error for 0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 1823,
-      "ts": "2026-12-04T16:47:11.482838+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1109,
-      "candidates_found": 13,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 86.96,
-      "errors": [
-        "Forecaster error for 0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1: All Gemini models failed for forecast: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
       ]
     }
   ]
