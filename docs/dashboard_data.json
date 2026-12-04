@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:32:03.879449+00:00",
+  "generated_at": "2026-12-04T10:46:45.551326+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -19.85,
-    "brier_score": 0.1643,
-    "brier_resolved_count": 317,
-    "brier_blind_score": 0.2095,
-    "brier_market_score": 0.1686,
-    "brier_unique_markets": 54,
-    "total_forecasts": 1303,
+    "brier_score": 0.1621,
+    "brier_resolved_count": 319,
+    "brier_blind_score": 0.206,
+    "brier_market_score": 0.1666,
+    "brier_unique_markets": 55,
+    "total_forecasts": 1306,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -582,13 +582,6 @@
       "equity": 10732.64,
       "cash": 10732.64,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T05:56:30.685565+00:00",
-      "equity": 10819.71,
-      "cash": 9547.63,
-      "deployed_pct": 9.33,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T06:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-04T10:46:45.133568+00:00",
+      "equity": 10646.04,
+      "cash": 9897.06,
+      "deployed_pct": 7.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4557,10 +4557,10 @@
       "current_price": 0.105,
       "current_value": 653.0,
       "unrealized_pnl": -264.69,
-      "p_yes": 0.734,
-      "p_blended": 0.266,
+      "p_yes": 0.7976,
+      "p_blended": 0.2024,
       "edge_net": 0.0,
-      "rationale": "Trotz bestehender Waffenstillstandsbemühungen bleibt das Risiko von direkten Vergeltungsschlägen und Zwischenfällen in der Region hoch."
+      "rationale": "Angesichts der anhaltenden regionalen Spannungen zwischen Israel und Iran ist das Risiko eines erneuten militärischen Vorfalls vor dem Fristablauf im Dezember beträchtlich."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4595,6 +4595,98 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1306,
+      "ts": "2026-12-04T10:46:45.124560+00:00",
+      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.8950",
+      "p_blind": "0.3000",
+      "p_blended": "0.7976",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if no qualifying air or surface-to-surface missile strikes occur between Israel and Iran through Dec 15, 2026, 11:59 PM IRST.",
+        "base_rate": 0.35,
+        "bull_case": "A stable ceasefire or de-escalation framework holds during the short window until mid-December.",
+        "bear_case": "High regional volatility and recurring proxy or direct escalations make a lasting period without air or missile strikes unlikely.",
+        "summary_de": "Angesichts der anhaltenden regionalen Spannungen zwischen Israel und Iran ist das Risiko eines erneuten militärischen Vorfalls vor dem Fristablauf im Dezember beträchtlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1305,
+      "ts": "2026-12-04T10:46:43.509583+00:00",
+      "market_id": "0x0401e537128d1aefbbdd974d9cc315aca875c629810205e462edebc379981066",
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.2615",
+      "p_blind": "0.0300",
+      "p_blended": "0.1447",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.1143",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance 1-minute BTC/USDT low price during the specified date range.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility, meaning a sudden 10.5% flash crash or cascading liquidation event over the remaining timeline is within historical parameters.",
+        "bear_case": "Bitcoin is currently trading around $51,374, requiring a drop of over 10.5% in a short window where daily volatility and current range lows ($50,019) suggest insufficient downward momentum.",
+        "summary_de": "Da der aktuelle Bitcoin-Preis weit über der Marke von 46.000 Dollar liegt und nur noch wenig Zeit verbleibt, ist ein so starker Kurseinbruch statistisch unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $51,374.00 (24h range: $50,019.20 - $55,000.00, 30d realized annualized vol: ~54%).\nDistance from live spot to $46,000.00: -10.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-4.7%, distance = 2.35 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1304,
+      "ts": "2026-12-04T10:46:41.725899+00:00",
+      "market_id": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-09T23:59:00+00:00",
+      "market_price": "0.0455",
+      "p_blind": "0.0100",
+      "p_blended": "0.0285",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0175",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag vergleicht den Leitzins vor und nach dem Dezember-2026-Meeting basierend auf dem offiziellen FOMC-Statement am 8.-9. Dezember 2026.",
+        "base_rate": 0.02,
+        "bull_case": "Eine unerwartet starke Inflation oder ein massiver wirtschaftlicher Schock könnte die Fed zu einer agressiven Zinserhöhung von 50 bps oder mehr zwingen.",
+        "bear_case": "Die Fed passt die Zinsen in der Regel in Schritten von 25 bps an und Zinserhöhungen von 50 bps sind in normalen Zyklen extrem selten, besonders wenn die Märkte nicht darauf eingepreist sind.",
+        "summary_de": "Eine Zinserhöhung der Fed um 50 Basispunkte oder mehr beim Dezember-Meeting 2026 ist äußerst unwahrscheinlich, da die Fed geldpolitische Schritte normalerweise vorsichtig in Schritten von 25 bps steuert.",
+        "news_used": [
+          "Indian Rupee trades choppy even as RBI delivers outsize rate hike - FXStreet",
+          "India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters",
+          "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns? - Livemint",
+          "India central bank surprises with outsized 50 bps hike, stays hawkish as inflation risks grow - The Business Times",
+          "RBI's 50 bps shock: Why bank stocks rallied despite a rate hike - Moneycontrol.com",
+          "Gold, silver rate today, December 4, 2026: 24K Gold falls to ₹12,873 per gram after RBI rate hike, down 10% in a month, silver holds steady "
+        ]
+      }
+    },
+    {
       "id": 1303,
       "ts": "2026-12-04T10:32:03.546049+00:00",
       "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
@@ -4611,7 +4703,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-04T10:45:41.504292+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on official HLTV winner of PGL Major Singapore 2026, standard tournament rules apply.",
@@ -4993,7 +5085,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-04T10:45:43.307709+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 6, 2026.",
@@ -5350,113 +5442,6 @@
           "Turma do Pagode vs Low Cortisol — ESL Challenger League South America Cup #4 season 52 2026 - Esports News UK",
           "MOUZ vs. Nemiga at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
           "latto on Legacy’s Win Over BETBOOM at PGL Major Singapore - Skin.Club Community"
-        ]
-      }
-    },
-    {
-      "id": 1281,
-      "ts": "2026-12-04T08:17:04.028585+00:00",
-      "market_id": "0xa6e1b78490a944f4655126e2b962986ef6d52e7822265cfbab86e6f921f5fd01",
-      "question": "Will the price of Bitcoin be above $50,000 on December 7?",
-      "category": "crypto",
-      "end_date": "2026-12-07T17:00:00+00:00",
-      "market_price": "0.5685",
-      "p_blind": "0.4800",
-      "p_blended": "0.5295",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0325",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T10:30:56.519341+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 7, 2026.",
-        "base_rate": 0.44,
-        "bull_case": "Bitcoin is currently trading just above $50,400, holding the critical $50k psychological and technical support line despite recent negative macro headlines.",
-        "bear_case": "Heavy downward momentum following security/cryptography warnings has pushed BTC near multi-year lows, and high volatility could easily breach the $50k threshold before expiry.",
-        "summary_de": "Bitcoin handelt nahe der wichtigen Marke von 50.000 USD, weshalb der Ausgang angesichts hoher Volatilität und starkem Abwärtsdruck völlig offen ist.",
-        "news_used": [
-          "Bitcoin Price Prediction: Can BTC Hold $50,000 After the NSA Warning Sent It to a Two-Year Low? - Coin Edition",
-          "Bitcoin Plunges Over 10% in a Day on US Government Cryptography Warning, Non-Farm Payrolls Key to $50,000 Defense - TradingKey",
-          "Here’s what happened in crypto today",
-          "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000? - CryptoRank",
-          "Crypto Influencer BitPaine Dumps Half His Bitcoin Over AI Vulnerability Fears as Price Crashes Toward $50,000 - SilverTrade",
-          "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next - Coinpedia"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $50,416.70 (24h range: $50,101.00 - $56,359.00, 30d realized annualized vol: ~55%).\nDistance from live spot to $50,000.00: -0.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-5.3%, distance = 0.16 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1280,
-      "ts": "2026-12-04T08:16:56.239362+00:00",
-      "market_id": "0x0694928e9fcce564153080b9a952f5baa593f119a9efa8b908e51deb784253ee",
-      "question": "Will the price of Bitcoin be above $50,000 on December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-06T17:00:00+00:00",
-      "market_price": "0.5710",
-      "p_blind": "0.4800",
-      "p_blended": "0.5289",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0551",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T09:15:48.109872+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely on Binance BTC/USDT 1-minute candle at 12:00 ET on December 6, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Bitcoin currently sits just above $50,400 with strong psychological support around the $50,000 level holding despite recent panic.",
-        "bear_case": "Severe downward pressure from recent crypto security fears and macroeconomic warnings has pushed BTC down sharply toward the $50k threshold.",
-        "summary_de": "Bitcoin testet kritische Unterstützungen nahe 50.000 US-Dollar nach jüngsten Marktturbulenzen, wodurch das Ergebnis stark von der kurzfristigen Volatilität abhängt.",
-        "news_used": [
-          "Bitcoin Price Prediction: Can BTC Hold $50,000 After the NSA Warning Sent It to a Two-Year Low? - Coin Edition",
-          "Bitcoin Plunges Over 10% in a Day on US Government Cryptography Warning, Non-Farm Payrolls Key to $50,000 Defense - TradingKey",
-          "Here’s what happened in crypto today",
-          "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000? - CryptoRank",
-          "Crypto Influencer BitPaine Dumps Half His Bitcoin Over AI Vulnerability Fears as Price Crashes Toward $50,000 - SilverTrade",
-          "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next - Coinpedia"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $50,416.70 (24h range: $50,101.00 - $56,359.00, 30d realized annualized vol: ~55%).\nDistance from live spot to $50,000.00: -0.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-4.4%, distance = 0.19 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1279,
-      "ts": "2026-12-04T08:01:48.235187+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6550",
-      "p_blind": "0.8200",
-      "p_blended": "0.7281",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0781",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T09:30:57.475879+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.7,
-        "bull_case": "Recent reports indicate Gadi Eisenkot is actively overcoming coalition obstacles and pushing to form a new government without Netanyahu this weekend.",
-        "bear_case": "Political drama, ultimatums, and last-minute coalition disputes could cause delays past the December 15 deadline.",
-        "summary_de": "Aktuelle Berichte deuten darauf hin, dass eine neue Regierung unter Eisenkot kurz vor dem Abschluss steht und eine Vereidigung bis zum Fristdatum wahrscheinlich ist.",
-        "news_used": [
-          "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government - The Washington Post",
-          "Israel inches toward new government after night of political drama - Axios",
-          "Israel’s Eisenkot hopes to form government without Netanyahu this weekend - The Irish Times",
-          "Israel’s Leadership Race Hits Polymarket: What Crypto Bettors Are Pricing In - Cryptonews.net",
-          "Race to form new Israeli governing coalition hit by ultimatum - BBC",
-          "Polymarket Odds Today: Israel Government, Oscars, Celtics - RG.org"
         ]
       }
     }
@@ -6615,6 +6600,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1800,
+      "ts": "2026-12-04T10:46:45.134342+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1263,
+      "candidates_found": 20,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 65.6,
+      "errors": []
+    },
+    {
       "id": 1799,
       "ts": "2026-12-04T10:32:03.548076+00:00",
       "dry_run": 0,
@@ -6846,18 +6843,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 50.39,
-      "errors": []
-    },
-    {
-      "id": 1780,
-      "ts": "2026-12-04T04:46:32.195939+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1151,
-      "candidates_found": 23,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.5,
       "errors": []
     }
   ]
