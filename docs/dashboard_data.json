@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:16:36.125788+00:00",
+  "generated_at": "2026-12-05T02:31:48.715084+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2933,
     "brier_market_score": 0.2485,
     "brier_unique_markets": 63,
-    "total_forecasts": 1400,
+    "total_forecasts": 1401,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -528,13 +528,6 @@
       "equity": 10845.4,
       "cash": 10845.4,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T12:41:23.526751+00:00",
-      "equity": 10817.14,
-      "cash": 9897.06,
-      "deployed_pct": 8.51,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T12:51:40.240853+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-05T02:31:48.377421+00:00",
+      "equity": 10709.12,
+      "cash": 9897.06,
+      "deployed_pct": 7.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1401,
+      "ts": "2026-12-05T02:31:48.371902+00:00",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.6850",
+      "p_blind": "0.7200",
+      "p_blended": "0.6979",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0179",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026; caretaker governments do not count.",
+        "base_rate": 0.65,
+        "bull_case": "Active coalition negotiations involving figures like Eisenkot indicate intense final-stage efforts to form and swear in a government before the mid-December deadline.",
+        "bear_case": "Deep political fractures over ultra-Orthodox conscription and reliance on Arab parties could stall coalition talks past the tight deadline.",
+        "summary_de": "Trotz anhaltender Koalitionsschwierigkeiten und Fristdruck laufen intensive Regierungsbildungsverhandlungen, was eine Vereidigung bis zum Stichtag wahrscheinlicher macht.",
+        "news_used": [
+          "Race to form new Israeli governing coalition hit by ultimatum",
+          "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government - The Washington Post"
+        ]
+      }
+    },
     {
       "id": 1400,
       "ts": "2026-12-05T02:16:35.745551+00:00",
@@ -4674,7 +4705,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T02:30:53.799722+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly depends on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 7, 2026.",
@@ -5007,7 +5038,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T00:31:03.695737+00:00",
+      "last_checked_ts": "2026-12-05T02:30:52.593862+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office (Dec 18-20) via The Numbers or Box Office Mojo.",
@@ -5066,7 +5097,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T00:45:49.012687+00:00",
+      "last_checked_ts": "2026-12-05T02:30:53.799722+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the Binance 1-minute candle close for BTC/USDT at 12:00 PM ET on December 7, 2026.",
@@ -5193,7 +5224,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T00:45:48.645163+00:00",
+      "last_checked_ts": "2026-12-05T02:30:53.439256+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance ETH/USDT 1m candle low during Nov 30 to Dec 6 EST.",
@@ -5363,37 +5394,6 @@
         "summary_de": "Ethereum müsste bis zum Fristende um über acht Prozent fallen, was angesichts der verbleibenden Zeit und der aktuellen Marktvolatilität zwar möglich, aber unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "ETH/USD live spot (Kraken): $1,524.86 (24h range: $1,508.53 - $1,661.50, 30d realized annualized vol: ~60%).\nDistance from live spot to $1,400.00: -8.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-4.8%, distance = 1.78 sigma): Gaussian one-touch ('dip/reach/hit') b"
-      }
-    },
-    {
-      "id": 1376,
-      "ts": "2026-12-04T20:32:01.058514+00:00",
-      "market_id": "0x24c5a4ad3e9c7097ecaeb0e445d2efb0f978a8c89bfb0ac5e60abb35766c1a80",
-      "question": "Will Bitcoin reach $56,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.0400",
-      "p_blind": "0.0100",
-      "p_blended": "0.0218",
-      "confidence": "0.9000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0282",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T01:15:42.633235+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag wertet über die 1-Minuten-Kerzen von Binance BTC/USDT aus; der kritische Zeitraum deckt den 30. November bis 6. Dezember ab.",
-        "base_rate": 0.05,
-        "bull_case": "Krypto-Märkte neigen zu plötzlichen, heftigen Short-Squeezes und Volatilitätsspitzen, die eine Erholung in Richtung der 56.000-USD-Marke innerhalb der restlichen Frist ermöglichen könnten.",
-        "bear_case": "Bitcoin handelt aktuell deutlich unter 48.000 USD, und das Erreichen von 56.000 USD erfordert einen rapiden Anstieg von fast 18%, während die Frist bereits am 7. Dezember um 05:00 Uhr UTC endet.",
-        "summary_de": "Angesichts des aktuellen Kurses von rund 47.500 USD und der extrem kurzen verbleibenden Zeit bis zum Fristende am 7. Dezember ist ein Anstieg auf 56.000 USD äußerst unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin exchange inflows reach highest level since FTX collapse"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,523.00 (24h range: $47,419.00 - $54,741.60, 30d realized annualized vol: ~63%).\nDistance from live spot to $56,000.00: +17.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-5.0%, distance = 3.27 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6551,6 +6551,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1856,
+      "ts": "2026-12-05T02:31:48.378248+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1201,
+      "candidates_found": 16,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 57.27,
+      "errors": []
+    },
+    {
       "id": 1855,
       "ts": "2026-12-05T02:16:35.761268+00:00",
       "dry_run": 0,
@@ -6776,18 +6788,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 43.34,
-      "errors": []
-    },
-    {
-      "id": 1836,
-      "ts": "2026-12-04T20:32:01.099166+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1241,
-      "candidates_found": 13,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 65.26,
       "errors": []
     }
   ]
