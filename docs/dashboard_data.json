@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:02:32.154447+00:00",
+  "generated_at": "2026-12-05T03:17:01.780534+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10710.9,
-    "reconciled_equity_usd": 10710.9,
+    "equity_usd": 10742.0,
+    "reconciled_equity_usd": 10742.0,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 813.84,
-    "deployed_pct": 7.6,
-    "total_pnl_usd": 710.9,
-    "total_pnl_pct": 7.11,
-    "unrealized_pnl_usd": -402.49,
+    "positions_value_usd": 844.94,
+    "deployed_pct": 7.87,
+    "total_pnl_usd": 742.0,
+    "total_pnl_pct": 7.42,
+    "unrealized_pnl_usd": -371.39,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -20.6,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2933,
     "brier_market_score": 0.2485,
     "brier_unique_markets": 63,
-    "total_forecasts": 1405,
+    "total_forecasts": 1407,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 715.19,
+    "geopolitics": 746.29,
     "politics": 10.67,
     "other": 87.98
   },
@@ -528,13 +528,6 @@
       "equity": 10813.41,
       "cash": 10813.41,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T13:02:07.392680+00:00",
-      "equity": 10813.41,
-      "cash": 9897.06,
-      "deployed_pct": 8.47,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T13:06:30.971076+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-05T03:17:01.345507+00:00",
+      "equity": 10742.0,
+      "cash": 9897.06,
+      "deployed_pct": 7.87,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.115,
-      "current_value": 715.19,
-      "unrealized_pnl": -202.5,
+      "current_price": 0.12,
+      "current_value": 746.29,
+      "unrealized_pnl": -171.4,
       "p_yes": 0.8579,
       "p_blended": 0.1421,
       "edge_net": 0.0,
@@ -4595,6 +4595,65 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1407,
+      "ts": "2026-12-05T03:17:01.325535+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2200",
+      "p_blind": "0.1200",
+      "p_blended": "0.1875",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0325",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual suspension of non-excepted operations due to a funding lapse by December 12, 11:59 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "Congressional gridlock on appropriations bills frequently pushes federal funding to the brink, creating constant shutdown risks.",
+        "bear_case": "Congress typically passes continuing resolutions or omnibus packages to avert actual shutdowns at the final hour.",
+        "summary_de": "Historisch gesehen werden drohende Regierungsstillstände in den USA meist durch kurzfristige Verlängerungen in letzter Minute abgewendet, weshalb ein tatsächlicher Shutdown unwahrscheinlich bleibt.",
+        "news_used": [
+          "Race to form new Israeli governing coalition hit by ultimatum",
+          "Afghans face deportation from US despite fears for their safety"
+        ]
+      }
+    },
+    {
+      "id": 1406,
+      "ts": "2026-12-05T03:16:54.838918+00:00",
+      "market_id": "0x22fa2afb1cbaf3a8dbb1c58c3959fc8d1bb9ff199c33c34a2021492e4f4c5990",
+      "question": "Israel x Iran ceasefire continues through December 11?",
+      "category": "geopolitics",
+      "end_date": "2026-12-12T04:59:00+00:00",
+      "market_price": "0.9300",
+      "p_blind": "0.7200",
+      "p_blended": "0.8955",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0345",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defines ceasefire continuation strictly via absence of air or surface-to-surface missile strikes directly impacting either country through 11:59 PM IRST on Dec 11.",
+        "base_rate": 0.7,
+        "bull_case": "An existing ceasefire arrangement tends to hold in the short term unless active escalatory triggers occur, and no major hostilities are currently reported.",
+        "bear_case": "Geopolitical volatility between Israel and Iran is high, and unexpected retaliatory strikes or proxy escalations crossing direct strike thresholds can occur rapidly.",
+        "summary_de": "Da derzeit keine akuten Berichte über neue Luft- oder Raketenangriffe vorliegen und Waffenruhen kurzfristig oft halten, ist ein Fortbestehen bis zum Fristdatum am wahrscheinlichen.",
+        "news_used": []
+      }
+    },
+    {
       "id": 1405,
       "ts": "2026-12-05T03:02:31.655188+00:00",
       "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
@@ -4611,7 +4670,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T03:15:41.716133+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresultat hängt eindeutig vom Turniersieger gemäß HLTV ab.",
@@ -4717,7 +4776,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T03:15:41.716133+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier wird auf HLTV geregelt; Standard-Regeln für CS2-Turniergewinner gelten ohne erkennbare Fallstricke.",
@@ -4914,7 +4973,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T01:30:51.461739+00:00",
+      "last_checked_ts": "2026-12-05T03:15:40.015289+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance ETH/USDT 1-minute candle closing at 12:00 PM ET on December 7, 2026.",
@@ -5149,7 +5208,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T01:30:51.818456+00:00",
+      "last_checked_ts": "2026-12-05T03:15:40.486988+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official Bank of Canada interest rate announcement on December 9, 2026.",
@@ -5346,67 +5405,6 @@
         "bear_case": "NVIDIA's board is stable, highly compensated, and prestigious, making unexpected sudden resignations or removals within a short multi-month window statistically rare.",
         "summary_de": "Historisch gesehen ist die Wahrscheinlichkeit eines unerwarteten Rücktritts oder Ausscheidens eines NVIDIA-Vorstandsmitglieds innerhalb des kurzen verbleibenden Zeitfensters eher gering, wenngleich nicht auszuschließen.",
         "news_used": []
-      }
-    },
-    {
-      "id": 1382,
-      "ts": "2026-12-04T22:31:51.630081+00:00",
-      "market_id": "0x9ead2b714f8e4282ed2745f2f2ed67183254a234665ddb3131c1283041dac02b",
-      "question": "Will Ethereum dip to $1,200 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.0785",
-      "p_blind": "0.0300",
-      "p_blended": "0.0595",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T02:30:53.439256+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance ETH/USDT 1m candle low during Nov 30 to Dec 6 EST.",
-        "base_rate": 0.05,
-        "bull_case": "Crypto markets exhibit extreme volatility and flash crashes, meaning a 20% drop from current spot levels ($1,498) within the remaining window is within historical fat-tail distributions.",
-        "bear_case": "Ethereum is currently trading around $1,498, requiring a sharp ~20% drop in less than two days to breach $1,200, making it statistically unlikely given current realized volatility.",
-        "summary_de": "Ethereum müsste in der verbleibenden Zeit bis zum 6. Dezember um rund 20 Prozent auf unter 1.200 USD fallen, was trotz historischer Krypto-Volatilität unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,498.23 (24h range: $1,491.81 - $1,645.32, 30d realized annualized vol: ~62%).\nDistance from live spot to $1,200.00: -19.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-4.9%, distance = 4.56 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 1381,
-      "ts": "2026-12-04T22:31:46.746082+00:00",
-      "market_id": "0xb696dfafe5e78248a4c75d078a45003a6604f9e967dca68277ad18ab2d4c3c03",
-      "question": "Will the price of Bitcoin be above $52,000 on December 7?",
-      "category": "crypto",
-      "end_date": "2026-12-07T17:00:00+00:00",
-      "market_price": "0.1915",
-      "p_blind": "0.2200",
-      "p_blended": "0.2019",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0119",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T03:01:14.225642+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution via Binance BTC/USDT 1-minute candle close at 12:00 ET on December 7, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Bitcoin experiences high volatility and could rally over 8% within 2.5 days to surpass $52,000.",
-        "bear_case": "Bitcoin recently traded near $50,000 with strong downward momentum, requiring a significant rebound in a short timeframe to reach $52,000.",
-        "summary_de": "Bitcoin handelt derzeit unter 50.000 USD, weshalb ein Anstieg auf über 52.000 USD innerhalb von drei Tagen angesichts der aktuellen Marktdynamik eher unwahrscheinlich ist.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $48,088.90 (24h range: $47,419.00 - $54,153.30, 30d realized annualized vol: ~61%).\nDistance from live spot to $52,000.00: +8.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-5.3%, distance = 1.48 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6564,6 +6562,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1859,
+      "ts": "2026-12-05T03:17:01.346609+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1225,
+      "candidates_found": 18,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 83.94,
+      "errors": []
+    },
+    {
       "id": 1858,
       "ts": "2026-12-05T03:02:31.661535+00:00",
       "dry_run": 0,
@@ -6789,18 +6799,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 59.06,
-      "errors": []
-    },
-    {
-      "id": 1839,
-      "ts": "2026-12-04T21:16:25.303419+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1197,
-      "candidates_found": 15,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 43.21,
       "errors": []
     }
   ]
