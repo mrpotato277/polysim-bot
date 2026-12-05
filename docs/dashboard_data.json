@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:02:18.926364+00:00",
+  "generated_at": "2026-12-05T01:16:45.756553+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2933,
     "brier_market_score": 0.2485,
     "brier_unique_markets": 63,
-    "total_forecasts": 1394,
+    "total_forecasts": 1397,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -534,13 +534,6 @@
       "equity": 10845.4,
       "cash": 10845.4,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T12:01:48.703919+00:00",
-      "equity": 10845.4,
-      "cash": 9897.06,
-      "deployed_pct": 8.74,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T12:11:56.491065+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-05T01:16:45.411400+00:00",
+      "equity": 10708.23,
+      "cash": 9897.06,
+      "deployed_pct": 7.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,105 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1397,
+      "ts": "2026-12-05T01:16:45.400063+00:00",
+      "market_id": "0x450d14a253442ebd44ddd36d65575befacca38060ccd44689226bdee9bf0215a",
+      "question": "Will Bitcoin dip to $40,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.3870",
+      "p_blind": "0.0700",
+      "p_blended": "0.2091",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1849",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price, clear timestamp cutoff.",
+        "base_rate": 0.08,
+        "bull_case": "High macro volatility and recent sharp drawdowns show fear of breaking lower support, with analysts warning of sub-$40k moves.",
+        "bear_case": "Current spot is around $44.5k with only about 2 days remaining until the December 7 deadline, requiring a swift ~10% crash which is statistically unlikely.",
+        "summary_de": "Da Bitcoin aktuell bei rund 44.500 US-Dollar handelt und nur noch wenige Tage bis zum Fristende verbleiben, ist ein plötzlicher Absturz auf 40.000 US-Dollar statistisch eher unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+          "Bitcoin Could Fall Below $40,000, Analyst Benjamin Cowen Warns - logos-pres.md"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,509.90 (24h range: $42,500.00 - $53,130.90, 30d realized annualized vol: ~70%).\nDistance from live spot to $40,000.00: -10.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-5.4%, distance = 1.98 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1396,
+      "ts": "2026-12-05T01:16:42.180008+00:00",
+      "market_id": "0x9079dda954660df93b0eb7db18716d46144337537c104a009ee3049c7220e171",
+      "question": "Will the price of Ethereum be above $1,300 on December 7?",
+      "category": "crypto",
+      "end_date": "2026-12-07T17:00:00+00:00",
+      "market_price": "0.7580",
+      "p_blind": "0.8200",
+      "p_blended": "0.7770",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0260",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance ETH/USDT 1-minute candle closing at 12:00 PM ET on December 7, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "ETH spot is currently around $1,387, providing a comfortable buffer above the $1,300 strike with less than 48 hours remaining until resolution.",
+        "bear_case": "Cryptocurrency markets exhibit extreme volatility and fat tails; a sharp downward shock over the weekend could easily breach the 6.3% cushion.",
+        "summary_de": "Ethereum handelt derzeit mit einem Puffer von über sechs Prozent über dem Schwellenwert von 1.300 US-Dollar, jedoch birgt die verbleibende Wochenendvolatilität ein gewisses Restrisiko.",
+        "news_used": [
+          "Zcash Price Prediction: ZEC Eyes $1,300 as Developers Prepare to Ship Post-Quantum Upgrade - FXEmpire"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,387.72 (24h range: $1,317.29 - $1,612.71, 30d realized annualized vol: ~68%).\nDistance from live spot to $1,300.00: -6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-5.8%, distance = 1.13 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 1395,
+      "ts": "2026-12-05T01:16:33.336078+00:00",
+      "market_id": "0x5092b7f65f0dcfce9ed293bf1ccb2f69ec48ea1e1fc9ea44de6e26682bdd8455",
+      "question": "Will Bitcoin reach $54,000 November 30-December 6?",
+      "category": "crypto",
+      "end_date": "2026-12-07T05:00:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.0100",
+      "p_blended": "0.0325",
+      "confidence": "0.9500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0475",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if any 1-minute Binance BTC/USDT high candle reaches or exceeds $54,000 between Nov 30 and Dec 6.",
+        "base_rate": 0.01,
+        "bull_case": "Extreme crypto market volatility could theoretically produce a sudden flash spike or data anomaly.",
+        "bear_case": "Bitcoin is currently trading near $44,500 and crashed below $54,000 days ago, making a retest of $54,000 before the December 6 deadline mathematically and practically impossible given the current distance and remaining time.",
+        "summary_de": "Bitcoin handelt aktuell deutlich unter 45.000 USD und hat die Marke von 54.000 USD im genannten Zeitraum bereits unterschritten, weshalb eine erneute Erreichung vor Fristablauf ausgeschlossen ist.",
+        "news_used": [
+          "Bitcoin exchange inflows reach highest level since FTX collapse",
+          "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold? - BeInCrypto",
+          "Crypto Rout: Bitcoin Plunges Below $54,000 as Broad Sell-Off Grips Digital Assets - Business Upturn",
+          "Bitcoin at risk of testing $53,000 after 11.9% plunge below $54,000 support - JournalArta",
+          "Bitcoin Falls Below $54,000 After Standard Chartered’s Bottom Call - Yahoo Finance",
+          "Bitcoin Drops Below 54000 USD as Quantum Fears Hit Market - Demokratis.co.id"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,509.90 (24h range: $42,500.00 - $53,130.90, 30d realized annualized vol: ~70%).\nDistance from live spot to $54,000.00: +21.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-5.4%, distance = 3.58 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
       "id": 1394,
       "ts": "2026-12-05T01:02:18.508748+00:00",
       "market_id": "0x1b81b1b35977fe4fe58ffada65bdb40ef9f4fb840fefd93d07279340a42ae2ab",
@@ -4611,7 +4710,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T01:15:41.048635+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary market based strictly on Binance ETH/USDT 1-minute candle lows between November 30 and December 6.",
@@ -4640,7 +4739,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T01:15:40.931093+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance BTC/USDT 1m high price through Dec 6, 11:59 PM ET. The current time is Dec 5, meaning the date range is either entirely past or almost complete.",
@@ -4712,7 +4811,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T01:15:40.805196+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle high price for BTC/USDT through Dec 6, 2026.",
@@ -4939,7 +5038,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:51.790189+00:00",
+      "last_checked_ts": "2026-12-05T01:15:41.835104+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires explicit military action (airstrike or missile strike directly impacting the other country) to invalidate the ceasefire before December 15, 2026, 11:59 PM IRST.",
@@ -5092,7 +5191,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:52.336218+00:00",
+      "last_checked_ts": "2026-12-05T01:15:42.357910+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a funding lapse results in suspended non-excepted federal operations by December 12, 11:59 PM ET.",
@@ -5127,7 +5226,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:15:45.722938+00:00",
+      "last_checked_ts": "2026-12-05T01:15:41.603958+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by air strikes, surface-to-surface missiles, or drones directly impacting either country through Dec 6, 11:59 PM IRST.",
@@ -5184,7 +5283,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:52.657149+00:00",
+      "last_checked_ts": "2026-12-05T01:15:42.633235+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag wertet über die 1-Minuten-Kerzen von Binance BTC/USDT aus; der kritische Zeitraum deckt den 30. November bis 6. Dezember ab.",
@@ -5215,7 +5314,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:51.913686+00:00",
+      "last_checked_ts": "2026-12-05T01:15:41.950071+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026; caretaker governments do not count.",
@@ -5250,7 +5349,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:52.336218+00:00",
+      "last_checked_ts": "2026-12-05T01:15:42.357910+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag löst bei einem tatsächlichen Shutdown durch Appropriations-Lücke bis zum 12. Dezember 2026, 23:59 Uhr ET aus.",
@@ -5295,102 +5394,6 @@
         "summary_de": "Mit dem aktuellen Kurs knapp über 49.000 USD ist ein Rücksetzer auf 48.000 USD innerhalb der verbleibenden Frist gut möglich, bleibt jedoch von der kurzfristigen Volatilität abhängig.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $49,130.80 (24h range: $48,813.10 - $54,741.60, 30d realized annualized vol: ~58%).\nDistance from live spot to $48,000.00: -2.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-4.6%, distance = 0.50 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1372,
-      "ts": "2026-12-04T19:46:19.075524+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6650",
-      "p_blind": "0.6500",
-      "p_blended": "0.6599",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0101",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:51.913686+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Recent reports indicate Gadi Eisenkot is actively attempting to form a coalition government and overcome obstacles ahead of the deadline.",
-        "bear_case": "Negotiations face severe ultimatums regarding ultra-Orthodox parties and Arab party support, making coalition formation notoriously difficult and time-consuming in Israel.",
-        "summary_de": "Aktuelle Medienberichte deuten auf intensive Koalitionsverhandlungen unter Gadi Eisenkot hin, wodurch eine Regierungsbildung vor dem Fristablauf im Dezember 2026 zunehmend wahrscheinlich wird.",
-        "news_used": [
-          "Analysis • Eisenkot plays politics like a general at war. Now comes the decisive battle - Haaretz",
-          "Israel’s Eisenkot hopes to form government without Netanyahu this weekend - The Irish Times",
-          "Race to form new Israeli governing coalition hit by ultimatum",
-          "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government - The Washington Post"
-        ]
-      }
-    },
-    {
-      "id": 1371,
-      "ts": "2026-12-04T19:32:11.652496+00:00",
-      "market_id": "0x8d8cf910a16dea5e7e5fa769459c5647901daee6f354a3237ee3490288a207e2",
-      "question": "Will Elon Musk post 260-279 tweets from December 1 to December 8, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-08T17:00:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.1800",
-      "p_blended": "0.1837",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0063",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:15:45.418110+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based on the specific tracker at xtracker.polymarket.com between Dec 1 12:00 PM ET and Dec 8 12:00 PM ET, excluding standard replies.",
-        "base_rate": 0.2,
-        "bull_case": "Elon Musk maintains a high baseline posting frequency that could land in the 260-279 range over a 7-day period if he is particularly active.",
-        "bear_case": "Musk's activity often fluctuates wildly, and 260-279 posts/reposts (excluding replies) over 7 days requires a very specific high-volume rate (~37-40 posts per day) that deviates from his typical median.",
-        "summary_de": "Die Wahrscheinlichkeit basiert auf Elons üblicher Posting-Frequenz, wobei ein Bereich von 260 bis 279 Beiträgen ohne Antworten für diesen Zeitraum historisch gesehen eher unwahrscheinlich ist.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1370,
-      "ts": "2026-12-04T19:32:09.886270+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2350",
-      "p_blind": "0.2200",
-      "p_blended": "0.2283",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0117",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-04T23:30:53.847967+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt entscheidet sich klar nach dem offiziellen Turniersieger laut HLTV für das PGL Major Singapore 2026.",
-        "base_rate": 0.12,
-        "bull_case": "FURIA hat sich mit einer starken 3-0 Bilanz souverän und als eines der ersten Teams direkt für die Playoffs qualifiziert.",
-        "bear_case": "In den Playoffs warten noch diverse Weltklasse-Teams, und die historische Konkurrenzstärke im modernen CS2-E-Sport ist extrem hoch.",
-        "summary_de": "FURIA hat sich stark in die Playoffs des PGL Major Singapore 2026 gespielt, muss sich aber im weiteren Turnierverlauf noch gegen die restliche Weltspitze durchsetzen.",
-        "news_used": [
-          "PGL Major Singapore 2026 Stage 3 Day 3 Results: FURIA And FUT Through To Playoffs - Hotspawn",
-          "FUT, FURIA Go 3-0 at PGL Major; 100 Thieves Eliminated - RG.org",
-          "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media",
-          "FUT Esports, FURIA become first teams qualified for CS2 Singapore Major Playoffs - GosuGamers",
-          "FURIA Swept 1win and Reach Playoffs at PGL Major Singapore - Skin.Club Community",
-          "FalleN has the last word as FURIA cruise past THE ONE - Pley.gg"
-        ]
       }
     }
   ],
@@ -6548,6 +6551,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1852,
+      "ts": "2026-12-05T01:16:45.412169+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1185,
+      "candidates_found": 18,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.12,
+      "errors": []
+    },
+    {
       "id": 1851,
       "ts": "2026-12-05T01:02:18.514718+00:00",
       "dry_run": 0,
@@ -6773,18 +6788,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 42.95,
-      "errors": []
-    },
-    {
-      "id": 1832,
-      "ts": "2026-12-04T19:32:11.654528+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1177,
-      "candidates_found": 13,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.71,
       "errors": []
     }
   ]
