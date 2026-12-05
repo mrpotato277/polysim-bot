@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:01:46.998892+00:00",
+  "generated_at": "2026-12-05T09:16:55.341014+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10711.79,
-    "reconciled_equity_usd": 10711.79,
+    "equity_usd": 10710.01,
+    "reconciled_equity_usd": 10710.01,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 814.73,
-    "deployed_pct": 7.61,
-    "total_pnl_usd": 711.79,
-    "total_pnl_pct": 7.12,
-    "unrealized_pnl_usd": -401.6,
+    "positions_value_usd": 812.95,
+    "deployed_pct": 7.59,
+    "total_pnl_usd": 710.01,
+    "total_pnl_pct": 7.1,
+    "unrealized_pnl_usd": -403.38,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -20.6,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2888,
     "brier_market_score": 0.2447,
     "brier_unique_markets": 64,
-    "total_forecasts": 1424,
+    "total_forecasts": 1427,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 715.19,
-    "politics": 11.56,
+    "politics": 9.78,
     "other": 87.98
   },
   "equity_curve": [
@@ -498,13 +498,6 @@
       "equity": 10817.32,
       "cash": 10817.32,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T14:46:19.650631+00:00",
-      "equity": 10848.42,
-      "cash": 9897.06,
-      "deployed_pct": 8.77,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T14:56:17.405687+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.61,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-05T09:16:54.926060+00:00",
+      "equity": 10710.01,
+      "cash": 9897.06,
+      "deployed_pct": 7.59,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0065,
-      "current_value": 11.56,
-      "unrealized_pnl": -208.88,
+      "current_price": 0.0055,
+      "current_value": 9.78,
+      "unrealized_pnl": -210.66,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4594,6 +4594,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1427,
+      "ts": "2026-12-05T09:16:54.924132+00:00",
+      "market_id": "0x3a74f4dae285e6811017d5599ed8cce7c6f736bbae9b393fafc20dac03cf5144",
+      "question": "Will Elon Musk post 280-299 tweets from December 1 to December 8, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-08T17:00:00+00:00",
+      "market_price": "0.2350",
+      "p_blind": "0.1200",
+      "p_blended": "0.1994",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0406",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends on specific tracker data from xtracker.polymarket.com counting main feed posts, quote posts, reposts, and eligible replies within the exact timeframe.",
+        "base_rate": 0.15,
+        "bull_case": "Elon Musk's historical posting volume often fluctuates within wide ranges, and a total between 280 and 299 over an 8-day period (averaging ~35-38 posts/day) falls squarely within his typical highly active posting range.",
+        "bear_case": "Precise tweet count bins over narrow ranges are inherently noisy and difficult to target, meaning even slight variations in his daily activity can easily push the total above or below the 280-299 bracket.",
+        "summary_de": "Genaue Tweet-Zählbereiche über kurze Zeiträume sind statistisch schwer vorherzusagen, weshalb die Wahrscheinlichkeit für exakt diesen engen Bereich moderat niedrig bleibt.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1426,
+      "ts": "2026-12-05T09:16:52.303778+00:00",
+      "market_id": "0x2202ce976781476f182b9f4255803ca5d2e36da01b2f201f23368492ca5fdbbe",
+      "question": "Will the price of Bitcoin be above $48,000 on December 7?",
+      "category": "crypto",
+      "end_date": "2026-12-07T17:00:00+00:00",
+      "market_price": "0.2080",
+      "p_blind": "0.1200",
+      "p_blended": "0.1673",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0397",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 7, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto markets exhibit extreme volatility and high-beta mean reversion, meaning a rapid recovery of over 7% in roughly 48 hours is entirely feasible.",
+        "bear_case": "Bitcoin is currently trading around $44,730, significantly below the $48,000 threshold following a recent market crash, and requiring a sustained multi-percent rally in less than two days against strong downward momentum.",
+        "summary_de": "Da Bitcoin aktuell deutlich unter der Marke von 48.000 US-Dollar bei rund 44.730 US-Dollar notiert und nur noch knapp zwei Tage bis zum Stichtag verbleiben, ist eine vollständige Erholung statistisch unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin fell below $48,000 to hit a more than two-year low, placing investors under collective pressure. Trump Media (DJT.US) may have breac",
+          "Bitcoin Falls Below $48,000 to Lowest Since February 2024 - The Defiant",
+          "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000 - The Block",
+          "Bitcoin slides to $48,000 as Elon Musk declares the AI singularity has arrived - Crypto Briefing",
+          "Here’s what happened in crypto today",
+          "December 4, 2026: BTC price at 5 PM CST on Dec 4, 2026 Crypto Prediction Market - Robinhood"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,730.90 (24h range: $42,500.00 - $52,618.40, 30d realized annualized vol: ~70%).\nDistance from live spot to $48,000.00: +7.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-5.6%, distance = 1.26 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 1425,
+      "ts": "2026-12-05T09:16:49.553071+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.2350",
+      "p_blind": "0.2200",
+      "p_blended": "0.2279",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0121",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier wird klar durch HLTV und offizielle Ergebnisse definiert; keine Schlupflöcher erkennbar.",
+        "base_rate": 0.15,
+        "bull_case": "FURIA hat die Gruppenphase (Stage 3) souverän mit 3-0 beendet und sich als eines der ersten Teams für die Playoffs qualifiziert, was eine starke aktuelle Form unter Beweis stellt.",
+        "bear_case": "In der KO-Phase der Playoffs treffen sie auf die härtesten verbleibenden Titelanwärter (wie Vitality, Spirit oder FUT), und Counter-Strike-Majors sind traditionell extrem umkämpft und volatil.",
+        "summary_de": "FURIA hat sich nach einem starken 3-0-Durchmarsch souverän für die Playoffs des PGL Major Singapore 2026 qualifiziert, gehört aber in der finalen K.-o.-Runde gegen die Weltelite weiterhin zu den Herausforderern.",
+        "news_used": [
+          "Vitality Beat NiP 2:0, Advance to PGL Major Singapore 2026 Playoffs - EGamersWorld",
+          "FUT beat Spirit to join FURIA as first teams into PGL Major Singapore playoffs - Esports Insider",
+          "FURIA and FUT Reach PGL Major Singapore Playoffs - Wisevoter",
+          "PGL Major Singapore 2026 Playoffs – Schedule and a Shifting Title Race - Tribuna.com",
+          "FURIA cruise to PGL Major Singapore Playoffs with fourth consecutive 3-0 Stage 3 Major performance - Dust2.us",
+          "FUT, FURIA Go 3-0 at PGL Major; 100 Thieves Eliminated - RG.org"
+        ]
+      }
+    },
     {
       "id": 1424,
       "ts": "2026-12-05T09:01:46.721532+00:00",
@@ -4807,7 +4906,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T07:31:00.595501+00:00",
+      "last_checked_ts": "2026-12-05T09:15:48.410770+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 7, 2026.",
@@ -4981,7 +5080,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T07:15:41.105347+00:00",
+      "last_checked_ts": "2026-12-05T09:15:46.338916+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules referencing standard domestic 3-day opening weekend data from The Numbers or Box Office Mojo.",
@@ -5098,7 +5197,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T07:31:00.595501+00:00",
+      "last_checked_ts": "2026-12-05T09:15:48.410770+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle close at 12:00 ET on Dec 7, 2026. Clear and objective source.",
@@ -5315,107 +5414,6 @@
           "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media",
           "Singapore Major Stage 3 round four: G2 vs Spirit and NIP vs Vitality for the playoffs - Pley.gg",
           "FUT Esports, FURIA become first teams qualified for CS2 Singapore Major Playoffs - GosuGamers"
-        ]
-      }
-    },
-    {
-      "id": 1402,
-      "ts": "2026-12-05T02:46:28.698443+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2450",
-      "p_blind": "0.2800",
-      "p_blended": "0.2601",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0201",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:31:02.456704+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV geregelt; Standard-Regeln für CS2-Turniergewinner gelten ohne erkennbare Fallstricke.",
-        "base_rate": 0.25,
-        "bull_case": "FURIA hat die Playoffs mit einer dominanten 3-0 Bilanz in Stage 3 souverän erreicht und gehört zu den formstärksten Teams des Turniers.",
-        "bear_case": "In den bevorstehenden Playoffs warten extrem starke Kontrahenten, und die historische Leistung von FURIA bei Majors reichte selten bis zum Titelgewinn.",
-        "summary_de": "FURIA hat sich stark und ohne Niederlage für die Playoffs des PGL Major Singapore qualifiziert, steht jedoch vor harten K.o.-Spielen gegen die Weltelite.",
-        "news_used": [
-          "FURIA cruise to PGL Major Singapore Playoffs with fourth consecutive 3-0 Stage 3 Major performance - Dust2.us",
-          "FUT, FURIA Go 3-0 at PGL Major; 100 Thieves Eliminated - RG.org",
-          "PGL Major Singapore 2026 Stage 3 Day 3 Results: FURIA And FUT Through To Playoffs - Hotspawn",
-          "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media",
-          "FURIA Swept 1win and Reach Playoffs at PGL Major Singapore - Skin.Club Community",
-          "FUT Esports, FURIA become first teams qualified for CS2 Singapore Major Playoffs - GosuGamers"
-        ]
-      }
-    },
-    {
-      "id": 1401,
-      "ts": "2026-12-05T02:31:48.371902+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.6850",
-      "p_blind": "0.7200",
-      "p_blended": "0.6979",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0179",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:00:57.304448+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026; caretaker governments do not count.",
-        "base_rate": 0.65,
-        "bull_case": "Active coalition negotiations involving figures like Eisenkot indicate intense final-stage efforts to form and swear in a government before the mid-December deadline.",
-        "bear_case": "Deep political fractures over ultra-Orthodox conscription and reliance on Arab parties could stall coalition talks past the tight deadline.",
-        "summary_de": "Trotz anhaltender Koalitionsschwierigkeiten und Fristdruck laufen intensive Regierungsbildungsverhandlungen, was eine Vereidigung bis zum Stichtag wahrscheinlicher macht.",
-        "news_used": [
-          "Race to form new Israeli governing coalition hit by ultimatum",
-          "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government - The Washington Post"
-        ]
-      }
-    },
-    {
-      "id": 1400,
-      "ts": "2026-12-05T02:16:35.745551+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.0445",
-      "p_blind": "0.1800",
-      "p_blended": "0.0753",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:45:42.063009+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves on the official winner of PGL Major Singapore 2026 according to HLTV.",
-        "base_rate": 0.15,
-        "bull_case": "NAVI remains one of the top tier-1 CS2 contenders and has advanced deep into the tournament stages.",
-        "bear_case": "Recent losses to Vitality and FURIA at the Major indicate vulnerability against top-tier competition.",
-        "summary_de": "Trotz starker Gesamtverfassung zeigen jüngste Niederlagen gegen Konkurrenten wie Vitality und FURIA, dass Natus Vincere bei diesem Major unter starkem Druck steht.",
-        "news_used": [
-          "Prediction for NAVI vs BetBoom at PGL Major Singapore 2026 Stage 3 - Skin.Club Community",
-          "FUT Esports, FURIA make PGL Major Singapore playoffs - Big News Network.com",
-          "Vitality Beat NAVI 2-1 After Overtime on Cache at PGL Major Singapore 2026 - EGamersWorld",
-          "The CS2 Competition is Heating Up $ANT $ALGO $ZEC #CS2 #EurekaTraders - Binance",
-          "Natus Vincere vs. Vitality at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "FURIA Beat NAVI 2-1 to Reach 2-0 at PGL Major Singapore 2026 - Happy Gamer"
         ]
       }
     }
@@ -6574,6 +6572,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1875,
+      "ts": "2026-12-05T09:16:54.926880+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1105,
+      "candidates_found": 13,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 71.41,
+      "errors": []
+    },
+    {
       "id": 1874,
       "ts": "2026-12-05T09:01:46.727552+00:00",
       "dry_run": 0,
@@ -6799,18 +6809,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 57.27,
-      "errors": []
-    },
-    {
-      "id": 1855,
-      "ts": "2026-12-05T02:16:35.761268+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1247,
-      "candidates_found": 18,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.79,
       "errors": []
     }
   ]
