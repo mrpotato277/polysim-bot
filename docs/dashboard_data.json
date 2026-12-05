@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:31:34.295995+00:00",
+  "generated_at": "2026-12-05T01:46:51.456345+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10739.33,
-    "reconciled_equity_usd": 10739.33,
+    "equity_usd": 10646.04,
+    "reconciled_equity_usd": 10646.04,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 842.27,
-    "deployed_pct": 7.84,
-    "total_pnl_usd": 739.33,
-    "total_pnl_pct": 7.39,
-    "unrealized_pnl_usd": -374.06,
+    "positions_value_usd": 748.98,
+    "deployed_pct": 7.04,
+    "total_pnl_usd": 646.04,
+    "total_pnl_pct": 6.46,
+    "unrealized_pnl_usd": -467.35,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -20.6,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2933,
     "brier_market_score": 0.2485,
     "brier_unique_markets": 63,
-    "total_forecasts": 1397,
+    "total_forecasts": 1399,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 746.29,
+    "geopolitics": 653.0,
     "politics": 8.0,
     "other": 87.98
   },
@@ -534,13 +534,6 @@
       "equity": 10845.4,
       "cash": 10845.4,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T12:26:18.159598+00:00",
-      "equity": 10879.33,
-      "cash": 9897.06,
-      "deployed_pct": 9.03,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T12:31:47.917536+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.84,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-05T01:46:51.045237+00:00",
+      "equity": 10646.04,
+      "cash": 9897.06,
+      "deployed_pct": 7.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.12,
-      "current_value": 746.29,
-      "unrealized_pnl": -171.4,
+      "current_price": 0.105,
+      "current_value": 653.0,
+      "unrealized_pnl": -264.69,
       "p_yes": 0.8579,
       "p_blended": 0.1421,
       "edge_net": 0.0,
@@ -4594,6 +4594,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1399,
+      "ts": "2026-12-05T01:46:51.043185+00:00",
+      "market_id": "0x8d8cf910a16dea5e7e5fa769459c5647901daee6f354a3237ee3490288a207e2",
+      "question": "Will Elon Musk post 260-279 tweets from December 1 to December 8, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-08T17:00:00+00:00",
+      "market_price": "0.2050",
+      "p_blind": "0.1200",
+      "p_blended": "0.1787",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0313",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The resolution tracks posts between Dec 1 12:00 PM ET and Dec 8 12:00 PM ET via the designated Polymarket tracker source.",
+        "base_rate": 0.2,
+        "bull_case": "Elon Musk's average weekly tweet volume often fluctuates around high numbers, and if activity is steady throughout the week, it could land in the 260-279 range.",
+        "bear_case": "Predicting an exact narrow band of 20 tweets out of hundreds is inherently high-variance, and his posting volume frequently deviates significantly above or below this specific window.",
+        "summary_de": "Die Wahrscheinlichkeit für exakt 260-279 Tweets in diesem Zeitraum ist aufgrund der hohen Volatilität von Elon Musks Postaktivität gering und stellt einen engen Zielbereich dar.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1398,
+      "ts": "2026-12-05T01:46:46.920540+00:00",
+      "market_id": "0xa6e1b78490a944f4655126e2b962986ef6d52e7822265cfbab86e6f921f5fd01",
+      "question": "Will the price of Bitcoin be above $50,000 on December 7?",
+      "category": "crypto",
+      "end_date": "2026-12-07T17:00:00+00:00",
+      "market_price": "0.1230",
+      "p_blind": "0.0500",
+      "p_blended": "0.0768",
+      "confidence": "0.8500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0462",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 7, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Bitcoin historically exhibits extreme volatility and could experience a rapid short squeeze or macro headline-driven rebound back above $50,000 within 48 hours.",
+        "bear_case": "Bitcoin recently crashed below $50,000 to around $43,635 amid heavy exchange inflows, capitulation, and quantum computing fears, requiring a massive +14.6% recovery in just two days.",
+        "summary_de": "Da Bitcoin kürzlich stark unter 50.000 US-Dollar gefallen ist und nun bei rund 43.600 US-Dollar notiert, ist eine Erholung um über 14 Prozent in nur zwei Tagen sehr unwahrscheinlich.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Bitcoin breaks key $50,000 level and dips lower as quantum computing fears mount - Yahoo Finance",
+          "Bitcoin exchange inflows reach highest level since FTX collapse",
+          "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation - CryptoSlate",
+          "Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - CryptoRank",
+          "Will Bitcoin fall below $50,000 in 2026? There’s an 80% chance it will, traders bet - Clarin.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $43,635.20 (24h range: $42,500.00 - $52,734.20, 30d realized annualized vol: ~71%).\nDistance from live spot to $50,000.00: +14.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.6d (1-sigma move = +/-6.0%, distance = 2.26 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 1397,
       "ts": "2026-12-05T01:16:45.400063+00:00",
@@ -5330,70 +5394,6 @@
           "Race to form new Israeli governing coalition hit by ultimatum",
           "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government - The Washington Post"
         ]
-      }
-    },
-    {
-      "id": 1374,
-      "ts": "2026-12-04T20:02:07.590746+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.2000",
-      "p_blended": "0.1969",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0069",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T01:15:42.357910+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag löst bei einem tatsächlichen Shutdown durch Appropriations-Lücke bis zum 12. Dezember 2026, 23:59 Uhr ET aus.",
-        "base_rate": 0.25,
-        "bull_case": "Haushaltsverhandlungen stocken, und Gesetzgeber erwägen schwere Kompromisse, während die Frist am 11. Dezember näher rückt.",
-        "bear_case": "US-Senatoren sehen bereits Wege zu einem Deal, um einen Shutdown zu vermeiden, was Kongressüblich eine kurzfristige Verlängerung (CR) wahrscheinlicher macht.",
-        "summary_de": "Obwohl die Frist im Dezember näherrückt, deuten Berichte über Verhandlungsfortschritte im Senat darauf hin, dass ein US-Regierungsschluss wahrscheinlich durch eine kurzfristige Verlängerung abgewendet wird.",
-        "news_used": [
-          "Shutdown Watch: What to Know Before Next Week's Deadline - No Labels",
-          "Government shutdown 2026 update today: Will Congress reach a deal before Dec. 11? - Delawareonline.com",
-          "Will there be a government shutdown in December 2026? Latest odds - Delawareonline.com",
-          "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
-          "How a government shutdown could affect holiday travel - Yahoo",
-          "Lawmakers weigh broad vs. narrow funding options ahead of Dec. 11 - The Hill"
-        ]
-      }
-    },
-    {
-      "id": 1373,
-      "ts": "2026-12-04T19:46:21.577595+00:00",
-      "market_id": "0x75d325a36d03eb3f4480329b25c440bd183c07cd3b7f294ce113fbbc78db26f9",
-      "question": "Will Bitcoin dip to $48,000 November 30-December 6?",
-      "category": "crypto",
-      "end_date": "2026-12-07T05:00:00+00:00",
-      "market_price": "0.7230",
-      "p_blind": "0.6200",
-      "p_blended": "0.6963",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0187",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": "Yes",
-      "brier_score": "0.092234",
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln sind präzise auf die 1-Minuten-Kerzen des Binance BTC/USDT Paares festgelegt.",
-        "base_rate": 0.6,
-        "bull_case": "Der aktuelle BTC-Preis liegt bei rund 49.130 USD und ist nur etwa 2,3% von der Marke von 48.000 USD entfernt, was bei hoher Krypto-Volatilität schnell erreicht werden kann.",
-        "bear_case": "Der Tiefststand der letzten 24 Stunden lag bei 48.813 USD und der Kurs zeigt sich nach heftigen Abverkäufen stabilisierend, sodass der nötige Dip in den verbleibenden Tagen möglicherweise ausbleibt.",
-        "summary_de": "Mit dem aktuellen Kurs knapp über 49.000 USD ist ein Rücksetzer auf 48.000 USD innerhalb der verbleibenden Frist gut möglich, bleibt jedoch von der kurzfristigen Volatilität abhängig.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $49,130.80 (24h range: $48,813.10 - $54,741.60, 30d realized annualized vol: ~58%).\nDistance from live spot to $48,000.00: -2.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-4.6%, distance = 0.50 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6551,6 +6551,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1854,
+      "ts": "2026-12-05T01:46:51.045675+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1104,
+      "candidates_found": 14,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 63.03,
+      "errors": []
+    },
+    {
       "id": 1853,
       "ts": "2026-12-05T01:31:33.795618+00:00",
       "dry_run": 0,
@@ -6776,18 +6788,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.26,
-      "errors": []
-    },
-    {
-      "id": 1834,
-      "ts": "2026-12-04T20:02:07.598740+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1140,
-      "candidates_found": 11,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.07,
       "errors": []
     }
   ]
