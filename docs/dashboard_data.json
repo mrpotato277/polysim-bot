@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:31:36.104354+00:00",
+  "generated_at": "2026-12-05T09:46:32.057337+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2888,
     "brier_market_score": 0.2447,
     "brier_unique_markets": 64,
-    "total_forecasts": 1429,
+    "total_forecasts": 1431,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -504,13 +504,6 @@
       "equity": 10850.37,
       "cash": 10850.37,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T15:02:05.521875+00:00",
-      "equity": 10850.37,
-      "cash": 9897.06,
-      "deployed_pct": 8.79,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T15:06:30.908045+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 7.59,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-05T09:46:31.810844+00:00",
+      "equity": 10710.01,
+      "cash": 9897.06,
+      "deployed_pct": 7.59,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,66 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1431,
+      "ts": "2026-12-05T09:46:31.809383+00:00",
+      "market_id": "0x0cdf83d43e279f9034dbe2fa351cb9ac5681efe0eda9584d7bff2054ec902e0e",
+      "question": "Will Elon Musk post 320-339 tweets from December 1 to December 8, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-08T17:00:00+00:00",
+      "market_price": "0.2050",
+      "p_blind": "0.1500",
+      "p_blended": "0.1895",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0105",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends entirely on the XTracker figure for Elon Musk's posts between Dec 1 and Dec 8, 2026.",
+        "base_rate": 0.2,
+        "bull_case": "Elon Musk maintains a consistent tweeting frequency that could fall into this specific range of 320-339 posts over a week.",
+        "bear_case": "Musk's posting volume is notoriously volatile, and hitting this precise narrow band of 20 tweets over 7 days is statistically unlikely compared to falling above or below it.",
+        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk exakt zwischen 320 und 339 Tweets in diesem Zeitraum absetzt, ist aufgrund der hohen Volatilität seiner Aktivität gering.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1430,
+      "ts": "2026-12-05T09:46:30.538623+00:00",
+      "market_id": "0x9079dda954660df93b0eb7db18716d46144337537c104a009ee3049c7220e171",
+      "question": "Will the price of Ethereum be above $1,300 on December 7?",
+      "category": "crypto",
+      "end_date": "2026-12-07T17:00:00+00:00",
+      "market_price": "0.8080",
+      "p_blind": "0.7800",
+      "p_blended": "0.7953",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0047",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Auswertung erfolgt präzise über den Binance ETH/USDT 1-Minuten-Kerzenschlusskurs am 7. Dezember 2026 um 12:00 Uhr ET.",
+        "base_rate": 0.85,
+        "bull_case": "Ethereum notiert aktuell bei rund 1.390 US-Dollar und hat damit einen Sicherheitspuffer von rund 6,5 Prozent gegenüber dem Zielwert von 1.300 US-Dollar bei einer verbleibenden Restlaufzeit von knapp zwei Tagen.",
+        "bear_case": "Der Kryptomarkt verzeichnet jüngst starke Einbrüche und hohe Volatilität (Bitcoin fiel in Richtung 44.000 USD), was kurzfristige, abrupte Kursstürze unter die Marke von 1.300 USD möglich macht.",
+        "summary_de": "Obwohl der Kryptomarkt aktuell stark volatil ist und ein markanter Crash stattfindet, liegt der Ethereum-Kurs mit rund 1.390 USD noch ausreichend über der kritischen Schwelle von 1.300 USD.",
+        "news_used": [
+          "Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - TradingView",
+          "Zcash Price Prediction: ZEC Eyes $1,300 as Developers Prepare to Ship Post-Quantum Upgrade - FXEmpire"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,390.10 (24h range: $1,317.29 - $1,595.27, 30d realized annualized vol: ~68%).\nDistance from live spot to $1,300.00: -6.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-5.4%, distance = 1.25 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 1429,
       "ts": "2026-12-05T09:31:35.741637+00:00",
@@ -4702,7 +4762,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T09:45:45.100712+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 7, 2026.",
@@ -4836,7 +4896,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-05T09:45:45.724381+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the tracked Post Counter on xtracker.polymarket.com for the specified window.",
@@ -4864,7 +4924,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:00:56.090920+00:00",
+      "last_checked_ts": "2026-12-05T09:45:45.866078+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official tournament winner of PGL Major Singapore 2026 according to HLTV or consensus.",
@@ -5037,7 +5097,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T07:45:44.179171+00:00",
+      "last_checked_ts": "2026-12-05T09:45:44.998820+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 7, 2026.",
@@ -5296,7 +5356,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:00:54.256494+00:00",
+      "last_checked_ts": "2026-12-05T09:45:45.364664+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle High price >= $52,000 between Nov 30 and Dec 6. News already reports BTC reaching $52,461 on Binance on Dec 4.",
@@ -5343,69 +5403,6 @@
         "news_used": [
           "Race to form new Israeli governing coalition hit by ultimatum",
           "Afghans face deportation from US despite fears for their safety"
-        ]
-      }
-    },
-    {
-      "id": 1406,
-      "ts": "2026-12-05T03:16:54.838918+00:00",
-      "market_id": "0x22fa2afb1cbaf3a8dbb1c58c3959fc8d1bb9ff199c33c34a2021492e4f4c5990",
-      "question": "Israel x Iran ceasefire continues through December 11?",
-      "category": "geopolitics",
-      "end_date": "2026-12-12T04:59:00+00:00",
-      "market_price": "0.9300",
-      "p_blind": "0.7200",
-      "p_blended": "0.8955",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0345",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:45:42.877374+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defines ceasefire continuation strictly via absence of air or surface-to-surface missile strikes directly impacting either country through 11:59 PM IRST on Dec 11.",
-        "base_rate": 0.7,
-        "bull_case": "An existing ceasefire arrangement tends to hold in the short term unless active escalatory triggers occur, and no major hostilities are currently reported.",
-        "bear_case": "Geopolitical volatility between Israel and Iran is high, and unexpected retaliatory strikes or proxy escalations crossing direct strike thresholds can occur rapidly.",
-        "summary_de": "Da derzeit keine akuten Berichte über neue Luft- oder Raketenangriffe vorliegen und Waffenruhen kurzfristig oft halten, ist ein Fortbestehen bis zum Fristdatum am wahrscheinlichen.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1405,
-      "ts": "2026-12-05T03:02:31.655188+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2350",
-      "p_blind": "0.2200",
-      "p_blended": "0.2293",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0107",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-05T08:31:02.456704+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresultat hängt eindeutig vom Turniersieger gemäß HLTV ab.",
-        "base_rate": 0.15,
-        "bull_case": "FURIA hat sich mit einer makellosen 3-0 Bilanz souverän und direkt für die Playoffs qualifiziert, was eine starke aktuelle Turnierform beweist.",
-        "bear_case": "In der Playoff-Phase treffen sie auf die härtesten Konkurrenten der Welt, und historisch neigt das Team dazu, in entscheidenden Major-Phasen gegen europäische Top-Gegner zu schwächeln.",
-        "summary_de": "FURIA hat sich zwar stark und ungeschlagen für die Playoffs des PGL Major Singapore qualifiziert, bleibt aber gegen die verbleibende Weltklasse im Turnier der Außenseiter.",
-        "news_used": [
-          "PGL Major Singapore 2026 Playoffs – Schedule and a Shifting Title Race - Tribuna.com",
-          "FURIA cruise to PGL Major Singapore Playoffs with fourth consecutive 3-0 Stage 3 Major performance - Dust2.us",
-          "PGL Major Singapore 2026 Stage 3 Day 3 Results: FURIA And FUT Through To Playoffs - Hotspawn",
-          "FUT, FURIA Go 3-0 at PGL Major; 100 Thieves Eliminated - RG.org",
-          "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media",
-          "FURIA Swept 1win and Reach Playoffs at PGL Major Singapore - Skin.Club Community"
         ]
       }
     }
@@ -6564,6 +6561,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1877,
+      "ts": "2026-12-05T09:46:31.811308+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1232,
+      "candidates_found": 15,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 48.34,
+      "errors": []
+    },
+    {
       "id": 1876,
       "ts": "2026-12-05T09:31:35.748947+00:00",
       "dry_run": 0,
@@ -6789,18 +6798,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 79.66,
-      "errors": []
-    },
-    {
-      "id": 1857,
-      "ts": "2026-12-05T02:46:28.714105+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1104,
-      "candidates_found": 17,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 50.39,
       "errors": []
     }
   ]
