@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:46:47.776642+00:00",
+  "generated_at": "2026-12-06T20:01:37.516266+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10316.6,
-    "reconciled_equity_usd": 10316.6,
+    "equity_usd": 10378.79,
+    "reconciled_equity_usd": 10378.79,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 419.54,
-    "deployed_pct": 4.07,
-    "total_pnl_usd": 316.6,
-    "total_pnl_pct": 3.17,
-    "unrealized_pnl_usd": -796.79,
+    "positions_value_usd": 481.73,
+    "deployed_pct": 4.64,
+    "total_pnl_usd": 378.79,
+    "total_pnl_pct": 3.79,
+    "unrealized_pnl_usd": -734.6,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.18,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2575,
     "brier_market_score": 0.2187,
     "brier_unique_markets": 73,
-    "total_forecasts": 1610,
-    "circuit_breaker_active": true
+    "total_forecasts": 1611,
+    "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 342.05,
+    "geopolitics": 404.24,
     "politics": 7.11,
     "other": 70.38
   },
   "equity_curve": [
-    {
-      "ts": "2026-11-29T20:00:00+00:00",
-      "equity": 11718.98,
-      "cash": 11718.98,
-      "source": "polysim"
-    },
     {
       "ts": "2026-11-29T21:00:00+00:00",
       "equity": 11651.74,
@@ -354,13 +348,6 @@
       "equity": 10890.71,
       "cash": 10890.71,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T00:41:20.685671+00:00",
-      "equity": 10890.71,
-      "cash": 9897.06,
-      "deployed_pct": 9.12,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T00:46:26.989778+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 4.07,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-06T20:00:00+00:00",
+      "equity": 10378.79,
+      "cash": 10378.79,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-06T20:01:36.626856+00:00",
+      "equity": 10378.79,
+      "cash": 9897.06,
+      "deployed_pct": 4.64,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.055,
-      "current_value": 342.05,
-      "unrealized_pnl": -575.64,
+      "current_price": 0.065,
+      "current_value": 404.24,
+      "unrealized_pnl": -513.45,
       "p_yes": 0.9004,
       "p_blended": 0.0996,
       "edge_net": 0.0,
@@ -4595,6 +4595,39 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1611,
+      "ts": "2026-12-06T20:01:36.611823+00:00",
+      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
+      "question": "Netanyahu out by December 13, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-14T04:59:00+00:00",
+      "market_price": "0.8550",
+      "p_blind": "0.6500",
+      "p_blended": "0.7751",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0849",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Netanyahu ceases to be Prime Minister or if an announcement is made before the deadline.",
+        "base_rate": 0.15,
+        "bull_case": "Gadi Eisenkot has reached an agreement to form a new government and is actively seeking Knesset approval to unseat Netanyahu right now.",
+        "bear_case": "Forming an alternative coalition in the Knesset remains extremely difficult and prone to collapse even if an agreement is announced.",
+        "summary_de": "Gadi Eisenkot hat eine Vereinbarung zur Bildung einer neuen Regierung erzielt und versucht nun, Netanyahu im Parlament abzulösen.",
+        "news_used": [
+          "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "Jerusalem Daily: Eisenkot poised to announce government",
+          "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+          "US military executes Fort Hood attacker by firing squad"
+        ]
+      }
+    },
+    {
       "id": 1610,
       "ts": "2026-12-06T19:46:47.307582+00:00",
       "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
@@ -4611,7 +4644,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T20:00:56.753034+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Benjamin Netanyahu ceases to be Prime Minister or announces resignation before Dec 13, 2026 (ET).",
@@ -4815,7 +4848,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T20:00:56.969333+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or consensus reporting.",
@@ -4990,7 +5023,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:31:01.617612+00:00",
+      "last_checked_ts": "2026-12-06T20:00:58.976514+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official result of Game 10 of the Gukesh vs Sindarov World Championship match.",
@@ -5025,7 +5058,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:45.962663+00:00",
+      "last_checked_ts": "2026-12-06T20:00:57.179334+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by whether the US initiates specific strike types (air strikes, surface-to-surface missile strikes, or air-launched drones impacting Iran) by the deadline.",
@@ -5053,7 +5086,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:45.361085+00:00",
+      "last_checked_ts": "2026-12-06T20:00:56.969333+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolving erfolgt direkt nach HLTV-Daten für den Turniersieger des PGL Major Singapore 2026.",
@@ -5123,7 +5156,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:45.361085+00:00",
+      "last_checked_ts": "2026-12-06T20:00:56.969333+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolutionskriterium basiert auf dem offiziellen HLTV-Ergebnis für den Turniersieger des PGL Major Singapore 2026.",
@@ -5256,7 +5289,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:46.373890+00:00",
+      "last_checked_ts": "2026-12-06T20:00:57.677148+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly define qualifying military actions (air strikes, missile/drone strikes) directly impacting the other country.",
@@ -5321,7 +5354,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:45.594110+00:00",
+      "last_checked_ts": "2026-12-06T20:00:57.078291+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by the absence of qualifying military actions (air strikes, missile/drone strikes) directly impacting the other country through Dec 11, 11:59 PM IRST.",
@@ -5351,7 +5384,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:45.361085+00:00",
+      "last_checked_ts": "2026-12-06T20:00:56.969333+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official tournament winner as listed on HLTV or via general consensus.",
@@ -5398,41 +5431,6 @@
           "CS2 Singapore Major 2026 Pick’em: playoff picks and predictions - Pley.gg",
           "PGL Major Singapore Playoffs Set as FURIA Face Spirit - Skin.Club Community",
           "NAVI Sweep Aurora, Book Playoff Spot at PGL Major Singapore 2026 - EGamersWorld",
-          "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results - Esports.gg",
-          "FUT and FURIA clinch PGL Major Singapore playoffs spots on December 4 - games.gg",
-          "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media"
-        ]
-      }
-    },
-    {
-      "id": 1586,
-      "ts": "2026-12-06T15:46:24.008969+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1595",
-      "p_blind": "0.1200",
-      "p_blended": "0.1435",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0205",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T19:00:59.823472+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt schließt klar nach dem offiziellen HLTV-Ergebnis des PGL Major Singapore 2026.",
-        "base_rate": 0.12,
-        "bull_case": "FUT hat sich stark in die Playoffs gespielt und zeigt konstante Leistungen in der aktuellen Turnierphase.",
-        "bear_case": "In den Playoffs treffen sie auf etablierte Tier-1-Giganten wie NAVI und andere Top-Favoriten, gegen die sie historisch im Nachteil sind.",
-        "summary_de": "FUT hat die Playoffs des PGL Major Singapore erreicht, gilt im Feld der verbleibenden Top-Teams jedoch als Außenseiter auf den Turniersieg.",
-        "news_used": [
-          "CS2 Singapore Major 2026 Pick’em: playoff picks and predictions - Pley.gg",
-          "NAVI Sweep Aurora, Book Playoff Spot at PGL Major Singapore 2026 - EGamersWorld",
-          "NiP Survive Triple Overtime vs Legacy, Advance to Singapore Major Playoffs - EGamersWorld",
           "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results - Esports.gg",
           "FUT and FURIA clinch PGL Major Singapore playoffs spots on December 4 - games.gg",
           "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media"
@@ -6594,6 +6592,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1986,
+      "ts": "2026-12-06T20:01:36.627542+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1234,
+      "candidates_found": 14,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 41.21,
+      "errors": []
+    },
+    {
       "id": 1985,
       "ts": "2026-12-06T19:46:47.317840+00:00",
       "dry_run": 0,
@@ -6819,18 +6829,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 50.9,
-      "errors": []
-    },
-    {
-      "id": 1966,
-      "ts": "2026-12-06T14:16:45.723099+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1179,
-      "candidates_found": 20,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.27,
       "errors": []
     }
   ]
