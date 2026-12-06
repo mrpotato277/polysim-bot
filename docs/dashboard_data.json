@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:46:23.054689+00:00",
+  "generated_at": "2026-12-06T11:02:12.087159+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10439.74,
-    "reconciled_equity_usd": 10439.74,
+    "equity_usd": 10441.7,
+    "reconciled_equity_usd": 10441.7,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 542.68,
-    "deployed_pct": 5.2,
-    "total_pnl_usd": 439.74,
-    "total_pnl_pct": 4.4,
-    "unrealized_pnl_usd": -673.65,
+    "positions_value_usd": 544.64,
+    "deployed_pct": 5.22,
+    "total_pnl_usd": 441.7,
+    "total_pnl_pct": 4.42,
+    "unrealized_pnl_usd": -671.69,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -21.24,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2643,
     "brier_market_score": 0.2244,
     "brier_unique_markets": 71,
-    "total_forecasts": 1540,
+    "total_forecasts": 1545,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 466.43,
     "politics": 9.78,
-    "other": 66.47
+    "other": 68.43
   },
   "equity_curve": [
-    {
-      "ts": "2026-11-29T11:00:00+00:00",
-      "equity": 11551.3,
-      "cash": 11551.3,
-      "source": "polysim"
-    },
     {
       "ts": "2026-11-29T12:00:00+00:00",
       "equity": 11540.74,
@@ -396,13 +390,6 @@
       "equity": 10886.98,
       "cash": 10886.98,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-01T22:06:28.607206+00:00",
-      "equity": 10886.98,
-      "cash": 9897.06,
-      "deployed_pct": 9.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-01T22:11:24.651138+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 5.2,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-06T11:00:00+00:00",
+      "equity": 10441.69,
+      "cash": 10441.69,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-06T11:02:11.621567+00:00",
+      "equity": 10441.7,
+      "cash": 9897.06,
+      "deployed_pct": 5.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4557,10 +4557,10 @@
       "current_price": 0.075,
       "current_value": 466.43,
       "unrealized_pnl": -451.26,
-      "p_yes": 0.5708,
-      "p_blended": 0.4292,
+      "p_yes": 0.9004,
+      "p_blended": 0.0996,
       "edge_net": 0.0,
-      "rationale": "Aufgrund der anhaltenden militärischen Spannungen und Vorfälle zwischen Israel und Iran ist ein Bruch des Waffenstillstands vor dem Fristende sehr wahrscheinlich."
+      "rationale": "Unter Berücksichtigung der kurzen Restlaufzeit bis zum 15. Dezember und ohne aktuelle Eskalationsmeldungen ist ein Fortbestehen des Waffenstillstands am wahrscheinlichsten."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.17,
-      "current_value": 66.47,
-      "unrealized_pnl": -11.73,
+      "current_price": 0.175,
+      "current_value": 68.43,
+      "unrealized_pnl": -9.77,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,174 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1545,
+      "ts": "2026-12-06T11:02:11.608853+00:00",
+      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.9250",
+      "p_blind": "0.8000",
+      "p_blended": "0.9004",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market specifies exact qualifying military actions (air strikes, surface-to-surface missiles, drones directly impacting the other country) through December 15, 11:59 PM IRST.",
+        "base_rate": 0.85,
+        "bull_case": "An existing ceasefire or de-escalation framework holds for the short remaining window until December 15, preventing major direct kinetic exchanges.",
+        "bear_case": "The fragile nature of Middle East conflicts could lead to a sudden escalation, proxy retaliation crossing the threshold, or a direct retaliatory air/missile strike before the deadline.",
+        "summary_de": "Unter Berücksichtigung der kurzen Restlaufzeit bis zum 15. Dezember und ohne aktuelle Eskalationsmeldungen ist ein Fortbestehen des Waffenstillstands am wahrscheinlichsten.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1544,
+      "ts": "2026-12-06T11:02:09.665425+00:00",
+      "market_id": "0x12a26acc9422dca2e69565ecd0d6ff01d73a636d53bdc08dcfefbba8bc5f7f04",
+      "question": "Will Kimi Antonelli win the 2026 F1 Abu Dhabi Grand Prix?",
+      "category": "sports",
+      "end_date": "2026-12-13T13:00:00+00:00",
+      "market_price": "0.2850",
+      "p_blind": "0.3500",
+      "p_blended": "0.3129",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0329",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official FIA Final Classification for the 2026 Abu Dhabi Grand Prix.",
+        "base_rate": 0.15,
+        "bull_case": "Kimi Antonelli is the 2026 F1 Champion, started near the front, and has race-winning pace to chase down the leader.",
+        "bear_case": "Isack Hadjar secured pole position and is currently leading or holding off Antonelli for the win in the season finale.",
+        "summary_de": "Kimi Antonelli geht als frisch gekürter F1-Weltmeister in das Saisonfinale, muss jedoch im Rennen den von der Pole gestarteten Isack Hadjar schlagen, um auch den Grand-Prix-Sieg zu holen.",
+        "news_used": [
+          "Lewis Hamilton shows touch of class with heartwarming reaction to Isack Hadjar's first F1 pole - GPFans",
+          "Abu Dhabi to host Formula 1 races through at least 2040 - Reuters",
+          "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season - Motorsport.com",
+          "Abu Dhabi F1 GP Auto Racing - The Messenger",
+          "Kimi Antonelli denied F1 title trophy presentation at Abu Dhabi Grand Prix - GPFans",
+          "Hadjar needs to hold off F1 champ Antonelli to claim his first win in Abu Dhabi finale - ABC News - Breaking News, Latest News and Videos"
+        ]
+      }
+    },
+    {
+      "id": 1543,
+      "ts": "2026-12-06T11:02:07.975635+00:00",
+      "market_id": "0x5d0a9590cca04b7ae7cb897ee80b6902119aa77957fc3edbf6951cf72bb60c2c",
+      "question": "Will Isack Hadjar win the 2026 F1 Abu Dhabi Grand Prix?",
+      "category": "sports",
+      "end_date": "2026-12-13T13:00:00+00:00",
+      "market_price": "0.2290",
+      "p_blind": "0.4000",
+      "p_blended": "0.2981",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0841",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official FIA Final Classification for the 2026 Abu Dhabi Grand Prix.",
+        "base_rate": 0.15,
+        "bull_case": "Isack Hadjar secured a brilliant maiden F1 pole position for the Abu Dhabi season finale and starts from the front of the grid.",
+        "bear_case": "Hadjar faces immense pressure holding off reigning F1 champion Kimi Antonelli and experienced rivals throughout a full race distance.",
+        "summary_de": "Isack Hadjar startet nach einer herausragenden Leistung von der Pole-Position beim Saisonfinale in Abu Dhabi, muss sich jedoch im Rennen gegen starke Konkurrenten wie Kimi Antonelli behaupten.",
+        "news_used": [
+          "Lewis Hamilton shows touch of class with heartwarming reaction to Isack Hadjar's first F1 pole - GPFans",
+          "Hadjar needs to hold off F1 champ Antonelli to claim his first win in Abu Dhabi finale - ABC News - Breaking News, Latest News and Videos",
+          "‘His Lap Today, Wow, It's Amazing': Isack Hadjar Praised By Childhood Hero Lewis Hamilton After Maiden F1 Pole - Yahoo Sports",
+          "What are the possible strategies for the 2026 Abu Dhabi Grand Prix? - www.autohebdof1.com",
+          "Here’s where to watch the F1 Abu Dhabi Grand Prix live for free: Start time, livestream - Yahoo Sports",
+          "Verstappen and Hamilton have a key advantage over their rivals in Abu Dhabi - Yahoo Sports"
+        ]
+      }
+    },
+    {
+      "id": 1542,
+      "ts": "2026-12-06T11:02:06.290874+00:00",
+      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
+      "question": "Will Spirit Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.3500",
+      "p_blended": "0.1738",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Marktresolvierung erfolgt klar über den offiziellen Turniersieger laut HLTV.",
+        "base_rate": 0.2,
+        "bull_case": "Team Spirit gehört zu den absolut stärksten Teams der CS2-Szene und kämpft sich aktuell durch die entscheidenden Runden des PGL Major Singapore 2026.",
+        "bear_case": "Die Konkurrenz im verbleibenden Teilnehmerfeld ist extrem hart, und selbst für ein Top-Team wie Spirit ist der Turniersieg gegen hochkarätige Rivalen kein Selbstläufer.",
+        "summary_de": "Team Spirit ist im Turnier weit fortgeschritten und gehört zu den Mitfavoriten, jedoch bleibt die Konkurrenz im verbleibenden Feld hoch.",
+        "news_used": [
+          "PGL Major Singapore 2026 live: Stage 3 round five, three Bo3s for the last playoff places - Pley.gg",
+          "Prediction for MOUZ vs Spirit — PGL Major Singapore 2026 - Skin.Club Community",
+          "Aurora Eliminates Falcons from PGL Major Singapore 2026 - Skin.Club Community",
+          "Prediction for NAVI vs Aurora — PGL Major Singapore 2026 - Skin.Club Community",
+          "Prediction for NiP vs Legacy — PGL Major Singapore 2026 - Skin.Club Community",
+          "FUT and FURIA clinch PGL Major Singapore playoffs spots on December 4 - games.gg"
+        ]
+      }
+    },
+    {
+      "id": 1541,
+      "ts": "2026-12-06T11:02:02.051578+00:00",
+      "market_id": "0x8005d9f4879713d2ec7fa376da1cc346caebe47e4614093d76ce885521244571",
+      "question": "Will Max Verstappen win the 2026 F1 Abu Dhabi Grand Prix?",
+      "category": "sports",
+      "end_date": "2026-12-13T13:00:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.3000",
+      "p_blended": "0.3029",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0029",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official FIA Final Classification for the 2026 Abu Dhabi Grand Prix.",
+        "base_rate": 0.35,
+        "bull_case": "Max Verstappen remains one of the elite drivers on the grid and is fiercely competitive at the season finale, giving him a strong chance if Red Bull provides a competitive car.",
+        "bear_case": "The 2026 regulation changes create high uncertainty in the competitive order, and rival teams like McLaren have shown exceptional pace, making a Verstappen win far from guaranteed.",
+        "summary_de": "Trotz Verstappens fahrerischer Klasse hängt sein Sieg beim Saisonfinale stark von der Leistungsfähigkeit des Red Bull unter den neuen Formel-1-Reglement von 2026 ab, während starke Konkurrenz von Teams wie McLaren droht.",
+        "news_used": [
+          "McLaren details Lambiase's future F1 role and agreement with Red Bull - Autosport",
+          "Max Verstappen reflects on family bereavement ahead of F1 season finale - Crash.net",
+          "McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games' - Yahoo Sports",
+          "Abu Dhabi Grand Prix secures long-term to remain on the F1 calendar - GPblog",
+          "F1 announces major Abu Dhabi Grand Prix contract extension until 2040 - Crash.net",
+          "Abu Dhabi GP lands 10-year contract extension with F1 until 2040 - Motorsport.com"
+        ]
+      }
+    },
     {
       "id": 1540,
       "ts": "2026-12-06T10:46:22.705872+00:00",
@@ -4901,7 +5069,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T11:00:59.854353+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard football match resolution rules apply, resolving to Yes if Barcelona wins, otherwise No.",
@@ -5259,174 +5427,6 @@
           "Verstappen and Hamilton have a key advantage over their rivals in Abu Dhabi - GPblog",
           "Will Max Verstappen help Isack Hadjar to his first F1 victory? - Motorsport.com",
           "How to watch the F1 Abu Dhabi Grand Prix for free today: Time, live stream for the season finale - OregonLive.com"
-        ]
-      }
-    },
-    {
-      "id": 1520,
-      "ts": "2026-12-06T09:02:03.659506+00:00",
-      "market_id": "0x5d0a9590cca04b7ae7cb897ee80b6902119aa77957fc3edbf6951cf72bb60c2c",
-      "question": "Will Isack Hadjar win the 2026 F1 Abu Dhabi Grand Prix?",
-      "category": "sports",
-      "end_date": "2026-12-13T13:00:00+00:00",
-      "market_price": "0.2170",
-      "p_blind": "0.4500",
-      "p_blended": "0.3091",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1051",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T09:30:50.718362+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official FIA Final Classification for the 2026 Abu Dhabi Grand Prix.",
-        "base_rate": 0.15,
-        "bull_case": "Isack Hadjar has secured pole position for the Abu Dhabi Grand Prix, giving him the prime starting spot to convert it into his maiden F1 victory.",
-        "bear_case": "Hadjar faces intense pressure from rival championship contenders like Kimi Antonelli, and teammate Max Verstappen has refused to provide tactical team support.",
-        "summary_de": "Isack Hadjar startet von der Pole-Position in den Großen Preis von Abu Dhabi, muss sich jedoch gegen starke Konkurrenten behaupten und hat keine garantierte Rückendeckung von Max Verstappen.",
-        "news_used": [
-          "Verstappen and Hamilton have a key advantage over their rivals in Abu Dhabi - Yahoo Sports",
-          "Isack Hadjar calls for Red Bull deep dive after being left 'surprised' - RacingNews365",
-          "How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry' - Motorsport.com",
-          "Hadjar needs to hold off F1 champ Antonelli to claim his first win in Abu Dhabi finale - The Lethbridge Herald",
-          "One Insane Stat Shows Isack Hadjar Beat Max Verstappen to Pole in a Way Formula 1 Has Never Seen - Yahoo Sports",
-          "Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi - PlanetF1"
-        ]
-      }
-    },
-    {
-      "id": 1519,
-      "ts": "2026-12-06T08:46:25.885269+00:00",
-      "market_id": "0x5d0a9590cca04b7ae7cb897ee80b6902119aa77957fc3edbf6951cf72bb60c2c",
-      "question": "Will Isack Hadjar win the 2026 F1 Abu Dhabi Grand Prix?",
-      "category": "sports",
-      "end_date": "2026-12-13T13:00:00+00:00",
-      "market_price": "0.2180",
-      "p_blind": "0.3500",
-      "p_blended": "0.2688",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0658",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T09:30:50.718362+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official FIA Final Classification for the 2026 Abu Dhabi Grand Prix.",
-        "base_rate": 0.2,
-        "bull_case": "Isack Hadjar is starting from a strong position in the season finale with Red Bull holding the upper hand on the starting grid, and he is fighting for his first career win.",
-        "bear_case": "Hadjar faces fierce competition from drivers like F1 champion Kimi Antonelli and Max Verstappen, and maintaining the lead under race conditions remains highly uncertain.",
-        "summary_de": "Isack Hadjar startet aus einer starken Ausgangsposition beim Saisonfinale in Abu Dhabi, muss sich jedoch gegen harte Konkurrenz wie Kimi Antonelli durchsetzen.",
-        "news_used": [
-          "How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry' - Motorsport.com",
-          "Hadjar needs to hold off F1 champ Antonelli to claim his first win in Abu Dhabi finale - WRAL",
-          "Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi - PlanetF1",
-          "How to watch the F1 Abu Dhabi Grand Prix for free today: Time, live stream for the season finale - OregonLive.com",
-          "F1 Starting Grid | Red Bull has the upper hand in final showdown of 2026 - GPblog",
-          "‘I'd Rather Not Have to Make the Trip': Lewis Hamilton Makes Surprising Admission Before Abu Dhabi Finale - Yahoo Sports"
-        ]
-      }
-    },
-    {
-      "id": 1518,
-      "ts": "2026-12-06T08:31:57.784612+00:00",
-      "market_id": "0x8d8cf910a16dea5e7e5fa769459c5647901daee6f354a3237ee3490288a207e2",
-      "question": "Will Elon Musk post 260-279 tweets from December 1 to December 8, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-08T17:00:00+00:00",
-      "market_price": "0.0705",
-      "p_blind": "0.1800",
-      "p_blended": "0.0907",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T09:15:41.619421+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Based on official xtracker.polymarket.com count for the specified timeframe.",
-        "base_rate": 0.25,
-        "bull_case": "Elon Musk's posting rate often falls within a range of 30-40 posts per day, which over an 8-day period (approx 200 hours) could accumulate to 260-279 tweets if posting is slightly elevated.",
-        "bear_case": "A total of 260 to 279 tweets in roughly one week requires an extremely high sustained average of ~35-38 tweets per day, which is above his typical baseline unless there is a major breaking news event or controversy.",
-        "summary_de": "Elon Musk twittert zwar häufig, aber der Bereich von 260 bis 279 Tweets in knapp einer Woche stellt eine sehr hohe Aktivität dar, weshalb die Wahrscheinlichkeit für diesen spezifischen Zielbereich unter dem Durchschnitt liegt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1517,
-      "ts": "2026-12-06T08:31:56.366579+00:00",
-      "market_id": "0x5d0a9590cca04b7ae7cb897ee80b6902119aa77957fc3edbf6951cf72bb60c2c",
-      "question": "Will Isack Hadjar win the 2026 F1 Abu Dhabi Grand Prix?",
-      "category": "sports",
-      "end_date": "2026-12-13T13:00:00+00:00",
-      "market_price": "0.2305",
-      "p_blind": "0.2200",
-      "p_blended": "0.2258",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0142",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T09:30:50.718362+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official FIA Final Classification for the 2026 Abu Dhabi Grand Prix.",
-        "base_rate": 0.15,
-        "bull_case": "Isack Hadjar is starting near the front with Red Bull having strong grid position and potential team support from Max Verstappen.",
-        "bear_case": "Winning an F1 race from a shock pole or high position against top contenders like Verstappen, Norris, or Leclerc is statistically difficult, and Verstappen has not fully committed to playing a rear-gunner role.",
-        "summary_de": "Isack Hadjar startet zwar aussichtsreich in das Saisonfinale in Abu Dhabi, jedoch bleibt der Sieg gegen erfahrene Titelkonkurrenten eine schwere Hürde.",
-        "news_used": [
-          "Will Max Verstappen help Isack Hadjar to his first F1 victory? - Motorsport.com",
-          "Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi - PlanetF1",
-          "How to watch the F1 Abu Dhabi Grand Prix for free today: Time, live stream for the season finale - OregonLive.com",
-          "F1 Starting Grid | Red Bull has the upper hand in final showdown of 2026 - GPblog",
-          "F1 2026 Abu Dhabi Grand Prix starting grid with shock pole sitter confirmed - GPFans",
-          "Max Verstappen Ready To Help Isack Hadjar Secure Maiden F1 Victory In Abu Dhabi - Sportscape Magazine"
-        ]
-      }
-    },
-    {
-      "id": 1516,
-      "ts": "2026-12-06T08:02:07.053819+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3250",
-      "p_blind": "0.3500",
-      "p_blended": "0.3365",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0165",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T09:45:42.664871+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV geregelt; Standard-Regeln für CS2-Turniergewinner.",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality hat sich stark durch die Gruppenphase gekämpft und steht im Playoff von PGL Major Singapore 2026, was ihre Ambitionen auf den Turniersieg unterstreicht.",
-        "bear_case": "In den Playoffs warten andere starke Teams wie G2 und The One, und die Konkurrenz im CS2-Spitzenfeld ist extrem dicht.",
-        "summary_de": "Vitality hat sich souverän für die Playoffs des PGL Major Singapore 2026 qualifiziert, gehört jedoch in einem hart umkämpften Teilnehmerfeld zu den Favoriten, deren Gesamtsieg keineswegs garantiert ist.",
-        "news_used": [
-          "Aurora end Falcons’ Major defence as mezii’s Vitality reach Singapore playoffs - Esports Insider",
-          "PGL Major Singapore 2026 Stage 3 Day 4 Results: Vitality March On To Playoffs - Hotspawn",
-          "Vitality, The One, G2 Reach PGL Major Playoffs - Wisevoter",
-          "Falcons Out of PGL Major Singapore After Stage 3 Loss - Wisevoter",
-          "Vitality Mock Falcons’ Singapore Major Exit With a ‘Captain apEX’ Video - TalkEsport",
-          "Vitality, The One, G2 reach PGL Major Singapore playoffs - The Lufkin Daily News"
         ]
       }
     }
@@ -6585,6 +6585,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1955,
+      "ts": "2026-12-06T11:02:11.622310+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1252,
+      "candidates_found": 21,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 76.77,
+      "errors": []
+    },
+    {
       "id": 1954,
       "ts": "2026-12-06T10:46:22.747106+00:00",
       "dry_run": 0,
@@ -6812,18 +6824,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.13,
-      "errors": []
-    },
-    {
-      "id": 1935,
-      "ts": "2026-12-06T04:46:40.214719+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1196,
-      "candidates_found": 21,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.44,
       "errors": []
     }
   ]
