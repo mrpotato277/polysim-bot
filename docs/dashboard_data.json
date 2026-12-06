@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:31:46.806774+00:00",
+  "generated_at": "2026-12-06T19:46:47.776642+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10314.65,
-    "reconciled_equity_usd": 10314.65,
+    "equity_usd": 10316.6,
+    "reconciled_equity_usd": 10316.6,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 417.59,
-    "deployed_pct": 4.05,
-    "total_pnl_usd": 314.65,
-    "total_pnl_pct": 3.15,
-    "unrealized_pnl_usd": -798.74,
+    "positions_value_usd": 419.54,
+    "deployed_pct": 4.07,
+    "total_pnl_usd": 316.6,
+    "total_pnl_pct": 3.17,
+    "unrealized_pnl_usd": -796.79,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.18,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2575,
     "brier_market_score": 0.2187,
     "brier_unique_markets": 73,
-    "total_forecasts": 1607,
+    "total_forecasts": 1610,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "geopolitics": 342.05,
     "politics": 7.11,
-    "other": 68.43
+    "other": 70.38
   },
   "equity_curve": [
     {
@@ -354,13 +354,6 @@
       "equity": 10890.71,
       "cash": 10890.71,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T00:36:22.593954+00:00",
-      "equity": 10890.71,
-      "cash": 9897.06,
-      "deployed_pct": 9.12,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T00:41:20.685671+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-06T19:46:47.317169+00:00",
+      "equity": 10316.6,
+      "cash": 9897.06,
+      "deployed_pct": 4.07,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.175,
-      "current_value": 68.43,
-      "unrealized_pnl": -9.77,
+      "current_price": 0.18,
+      "current_value": 70.38,
+      "unrealized_pnl": -7.82,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1610,
+      "ts": "2026-12-06T19:46:47.307582+00:00",
+      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
+      "question": "Netanyahu out by December 13, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-14T04:59:00+00:00",
+      "market_price": "0.8650",
+      "p_blind": "0.2200",
+      "p_blended": "0.6331",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2269",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Benjamin Netanyahu ceases to be Prime Minister or announces resignation before Dec 13, 2026 (ET).",
+        "base_rate": 0.15,
+        "bull_case": "Recent reports indicate Gadi Eisenkot is poised to challenge Netanyahu and seek Knesset support, increasing political pressure.",
+        "bear_case": "Netanyahu has repeatedly survived coalition challenges and political pressure, and Knesset math remains difficult to overturn quickly.",
+        "summary_de": "Jüngste Berichte über politische Herausforderungen erhöhen den Druck, aber ein tatsächlicher Rücktritt bis zum Fristende bleibt historisch unwahrscheinlich.",
+        "news_used": [
+          "Jerusalem Daily: Eisenkot poised to announce government",
+          "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+          "US military executes Fort Hood attacker by firing squad"
+        ]
+      }
+    },
+    {
+      "id": 1609,
+      "ts": "2026-12-06T19:46:45.378323+00:00",
+      "market_id": "0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e",
+      "question": "Will FC Barcelona win on 2026-12-08?",
+      "category": "sports",
+      "end_date": "2026-12-08T20:00:00+00:00",
+      "market_price": "0.4750",
+      "p_blind": "0.4500",
+      "p_blended": "0.4685",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0015",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard football match resolution rules apply, resolving to No if canceled, delayed past Dec 10, or if Man City wins/draws.",
+        "base_rate": 0.42,
+        "bull_case": "Barcelona is in strong form, playing at home in the Champions League, with key attackers like Raphinha performing exceptionally well.",
+        "bear_case": "Manchester City is an elite European powerhouse with comparable squad depth, making them a formidable opponent where a draw or City win is statistically quite probable.",
+        "summary_de": "Das Champions-League-Duell zwischen dem FC Barcelona und Manchester City ist völlig offen, wobei City als Gegner eine ausgeglichene Partie mit leichten Vorteilen für ein Remis oder einen Auswärtssieg erwarten lässt.",
+        "news_used": [
+          "Barcelona vs Manchester City Prediction and Betting Tips | December 8th 2026 - Sportskeeda",
+          "Raphinha Joins Lionel Messi, Neymar, Luis Suarez Among Other Stars In Barcelona's '100 Goal Club' - NDTV Sports",
+          "Villarreal - Sabah FC - Flashscore.com",
+          "Barcelona v City: Kick-off time and TV information - Manchester City FC",
+          "Manchester United - RB Leipzig prediction & tips 08.12.2026 - Transfermarkt",
+          "AEK Athen - Galatasaray prediction & tips 08.12.2026 - Transfermarkt"
+        ]
+      }
+    },
+    {
+      "id": 1608,
+      "ts": "2026-12-06T19:46:43.935464+00:00",
+      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.8850",
+      "p_blind": "0.8500",
+      "p_blended": "0.8681",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026, 11:59 PM ET.",
+        "base_rate": 0.7,
+        "bull_case": "Gadi Eisenkot has reportedly informed President Herzog that he successfully formed a government just ahead of the deadline, making a swearing-in highly probable within the timeframe.",
+        "bear_case": "Unforeseen political hurdles, last-minute coalition defections, or procedural delays in scheduling the Knesset swearing-in could prevent formal establishment before the deadline.",
+        "summary_de": "Da Gadi Eisenkot dem Präsidenten die erfolgreiche Regierungsbildung gemeldet hat, ist die offizielle Vereidigung vor der Knesset bis Mitte Dezember sehr wahrscheinlich.",
+        "news_used": [
+          "Eisenkot tells President Herzog he succeeded in forming a government - Haaretz",
+          "Israel government announcement deadline: Can Gadi Eisenkot form government before December 6? - WION",
+          "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu - WANE 15"
+        ]
+      }
+    },
     {
       "id": 1607,
       "ts": "2026-12-06T19:31:46.331180+00:00",
@@ -4646,7 +4745,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T19:45:41.572990+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV or credible consensus source determines the winner of PGL Major Singapore 2026.",
@@ -4681,7 +4780,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T19:45:43.874206+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner as reported by HLTV or credible consensus.",
@@ -4751,7 +4850,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T19:45:41.572990+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen beziehen sich klar auf den offiziellen HLTV-Gewinner des PGL Major Singapore 2026.",
@@ -4856,7 +4955,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-06T19:45:41.572990+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus.",
@@ -5059,7 +5158,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:00:56.716725+00:00",
+      "last_checked_ts": "2026-12-06T19:45:41.572990+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves according to the official winner of the PGL Major Singapore 2026 as per HLTV.",
@@ -5287,7 +5386,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:00:56.716725+00:00",
+      "last_checked_ts": "2026-12-06T19:45:41.572990+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV, with clear tie-breaker rules if needed.",
@@ -5337,107 +5436,6 @@
           "Stage 3 unleashes the “true” CS2 Major in Singapore: Stream, matchups, bracket results - Esports.gg",
           "FUT and FURIA clinch PGL Major Singapore playoffs spots on December 4 - games.gg",
           "FUT Esports, FURIA make PGL Major Singapore playoffs - Field Level Media"
-        ]
-      }
-    },
-    {
-      "id": 1585,
-      "ts": "2026-12-06T15:31:42.402029+00:00",
-      "market_id": "0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e",
-      "question": "Will Paris Saint-Germain FC win on 2026-12-08?",
-      "category": "sports",
-      "end_date": "2026-12-08T20:00:00+00:00",
-      "market_price": "0.5150",
-      "p_blind": "0.3800",
-      "p_blended": "0.4783",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0317",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:31:02.800335+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard UEFA Champions League match rules; resolves to Yes if PSG wins within the deadline, otherwise No.",
-        "base_rate": 0.35,
-        "bull_case": "PSG possesses superior overall squad depth and European pedigree, making them slight favorites even away at Villa Park.",
-        "bear_case": "Aston Villa is notoriously difficult to beat at home in European fixtures, and away matches in the Champions League are fiercely contested.",
-        "summary_de": "Paris Saint-Germain geht als leichter Favorit in das Champions-League-Auswärtsspiel gegen Aston Villa, jedoch bietet der Heimvorteil der Engländer eine erhebliche Hürde.",
-        "news_used": [
-          "Aston Villa vs. PSG prediction, preview & betting tips – 08/12/2026 - Football Whispers",
-          "The World Will Stop For The Cityzens At The Nou Camp: Accumulator Tip for December 08 - Telecom Asia Sport",
-          "Villarreal CF - Sabah FK prediction & tips 08.12.2026 - Transfermarkt",
-          "Aston Villa - Paris Saint-Germain FC prediction & tips 08.12.2026 - Transfermarkt",
-          "AS Roma - Sporting CP prediction & tips 08.12.2026 - Transfermarkt",
-          "Aston Villa - Paris Saint-Germain FC betting tip & best odds | 08.12.2026 - Futbol24"
-        ]
-      }
-    },
-    {
-      "id": 1584,
-      "ts": "2026-12-06T15:16:34.292844+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.7150",
-      "p_blind": "0.5500",
-      "p_blended": "0.6497",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0703",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T19:15:47.223277+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Active government formation efforts are currently underway with deadlines expiring imminently in December 2026, raising the probability of a breakthrough.",
-        "bear_case": "Political instability and coalition difficulties frequently cause coalition talks to fail or extend past deadlines, leading to caretaker continuations or new elections.",
-        "summary_de": "Aktuelle Koalitionsverhandlungen und Fristen erhöhen die Wahrscheinlichkeit einer neuen Regierungsbildung bis zum Stichtag, auch wenn politische Instabilität ein anhaltendes Risiko darstellt.",
-        "news_used": [
-          "Israel government announcement deadline: Can Gadi Eisenkot form government before December 6? - WION",
-          "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu - WANE 15"
-        ]
-      }
-    },
-    {
-      "id": 1583,
-      "ts": "2026-12-06T15:01:42.208189+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1315",
-      "p_blind": "0.3500",
-      "p_blended": "0.2145",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0835",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-06T18:15:44.709072+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on the official tournament winner as per HLTV or credible consensus, with standard rules covering cancellation/postponement.",
-        "base_rate": 0.25,
-        "bull_case": "NAVI has successfully swept Aurora to secure a spot in the playoffs at PGL Major Singapore 2026, demonstrating strong form in the current stage.",
-        "bear_case": "Even with a playoff spot secured, CS2 Majors feature deep competition among top-tier teams where early playoff qualification does not guarantee a tournament win.",
-        "summary_de": "NAVI hat sich erfolgreich für die Playoffs des PGL Major Singapore 2026 qualifiziert, doch die starke Konkurrenz im weiteren Turnierverlauf hält die Gewinnwahrscheinlichkeit in einem moderaten Bereich.",
-        "news_used": [
-          "NAVI Sweep Aurora, Book Playoff Spot at PGL Major Singapore 2026 - EGamersWorld",
-          "NAVI advance to the PGL Major Singapore 2026 playoffs - Natus Vincere",
-          "Prediction for NAVI vs Aurora — PGL Major Singapore 2026 - Skin.Club Community",
-          "December 6, 2026: Aurora Gaming vs. Natus Vincere: Map 2 Winner Esports Prediction Market - Robinhood",
-          "Falcons Out of PGL Major Singapore After Stage 3 Loss - Wisevoter",
-          "Aurora Gaming vs. Natus Vincere - Coinbase"
         ]
       }
     }
@@ -6596,6 +6594,18 @@
   ],
   "recent_runs": [
     {
+      "id": 1985,
+      "ts": "2026-12-06T19:46:47.317840+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1188,
+      "candidates_found": 16,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.69,
+      "errors": []
+    },
+    {
       "id": 1984,
       "ts": "2026-12-06T19:31:46.343591+00:00",
       "dry_run": 0,
@@ -6821,18 +6831,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.27,
-      "errors": []
-    },
-    {
-      "id": 1965,
-      "ts": "2026-12-06T14:01:49.486858+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1229,
-      "candidates_found": 22,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 53.79,
       "errors": []
     }
   ]
