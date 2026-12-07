@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:16:54.658654+00:00",
+  "generated_at": "2026-12-07T23:46:43.917202+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2331,
     "brier_market_score": 0.1989,
     "brier_unique_markets": 92,
-    "total_forecasts": 1746,
+    "total_forecasts": 1748,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -228,13 +228,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T07:36:13.698012+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T07:41:22.370133+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-07T23:46:43.581215+00:00",
+      "equity": 10371.69,
+      "cash": 9897.06,
+      "deployed_pct": 4.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4557,10 +4557,10 @@
       "current_price": 0.065,
       "current_value": 404.24,
       "unrealized_pnl": -513.45,
-      "p_yes": 0.9112,
-      "p_blended": 0.0888,
+      "p_yes": 0.8912,
+      "p_blended": 0.1088,
       "edge_net": 0.0,
-      "rationale": "Solange keine neuen Militärschläge oder Drohnenangriffe zwischen Israel und Iran verzeichnet werden, hält der Waffenstillstand voraussichtlich bis zum Fristdatum an."
+      "rationale": "Trotz anhaltender geopolitischer Spannungen in der Region bleibt die Wahrscheinlichkeit eines Fortbestehens des Waffenstillstands bis zum Stichtag moderat hoch, sofern keine unvorhergesehene Eskalation eintritt."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4594,6 +4594,65 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1748,
+      "ts": "2026-12-07T23:46:43.553739+00:00",
+      "market_id": "0x0131084d3518ddfff6a4977fe4e8cd29bb000000000000000000000000000000",
+      "question": "Will Bitcoin reach $56,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.1400",
+      "p_blended": "0.1217",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly based on Binance 1-minute BTC/USDT High candles during the specified week.",
+        "base_rate": 0.15,
+        "bull_case": "High crypto volatility (~80% annualized) and fat tails could trigger rapid spikes of +17.6% over a 7-day period.",
+        "bear_case": "Current spot is around $47,600, requiring a massive ~17.6% rally within days, while the trend remains subdued.",
+        "summary_de": "Der aktuelle Bitcoin-Preis liegt deutlich unter dem Zielwert von 56.000 US-Dollar, und obwohl die Krypto-Volatilität hoch ist, bleibt eine so starke Bewegung in einer Woche unwahrscheinlich.",
+        "news_used": [
+          "Doctor Profit Says Bitcoin Average Cost Is About $56,000 - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,603.20 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $56,000.00: +17.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-10.4%, distance = 1.56 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1747,
+      "ts": "2026-12-07T23:46:42.068678+00:00",
+      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.9350",
+      "p_blind": "0.6000",
+      "p_blended": "0.8912",
+      "confidence": "0.5500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires formal qualifying military action (air or missile strike directly impacting the other country) through December 15, 11:59 PM IRST.",
+        "base_rate": 0.65,
+        "bull_case": "Existing deterrence and international pressure make both sides hesitant to break a fragile ceasefire short-term.",
+        "bear_case": "Middle Eastern tensions remain volatile, and a sudden escalation or proxy retaliation could trigger qualifying airstrikes at any moment.",
+        "summary_de": "Trotz anhaltender geopolitischer Spannungen in der Region bleibt die Wahrscheinlichkeit eines Fortbestehens des Waffenstillstands bis zum Stichtag moderat hoch, sofern keine unvorhergesehene Eskalation eintritt.",
+        "news_used": []
+      }
+    },
     {
       "id": 1746,
       "ts": "2026-12-07T23:16:54.124664+00:00",
@@ -4712,7 +4771,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T23:45:41.568202+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "A general suspension of commercial flights across the Tehran FIR not due to weather will trigger YES.",
@@ -5038,7 +5097,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T21:30:54.196609+00:00",
+      "last_checked_ts": "2026-12-07T23:45:43.841374+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance BTC/USDT 1m candle Low price must hit or go below $38,000 between Dec 7 and Dec 13, 2026.",
@@ -5353,69 +5412,6 @@
           "Government shutdown looms. How Alabama could be affected - Montgomery Advertiser",
           "Arizona just days away from being impacted by possible government shutdown - 12News",
           "Government shutdown looming if budget deal isn't passed - 12News"
-        ]
-      }
-    },
-    {
-      "id": 1723,
-      "ts": "2026-12-07T19:34:57.381299+00:00",
-      "market_id": "0x3528a4c3273f224b7e72bd57a3dd13fecb1d718fa218c9db096ce2a05095f077",
-      "question": "Israel x Iran ceasefire continues through December 18?",
-      "category": "geopolitics",
-      "end_date": "2026-12-19T04:59:00+00:00",
-      "market_price": "0.9300",
-      "p_blind": "0.6500",
-      "p_blended": "0.8888",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T23:15:51.555837+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defines specific qualifying military actions (air strikes, surface-to-surface missile strikes, drones) required to break the ceasefire before December 18, 11:59 PM IRST.",
-        "base_rate": 0.7,
-        "bull_case": "An existing or fragile ceasefire between Israel and Iran has held without major reported air or missile strikes over the recent period.",
-        "bear_case": "Regional tensions remain extremely volatile, and any sudden escalation, proxy retaliation, or intelligence indicating an imminent strike could quickly trigger a 'No' resolution.",
-        "summary_de": "Unter der Annahme, dass der Waffenstillstand aktuell hält und keine akuten Berichte über Luft- oder Raketenangriffe vorliegen, stehen die Chancen für einen Fortbestand bis zum Fristende gut, allerdings bleibt das Nahost-Risiko hoch.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1722,
-      "ts": "2026-12-07T19:34:48.922612+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2550",
-      "p_blind": "0.2200",
-      "p_blended": "0.2391",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0209",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag löst mit 'Yes' aus, wenn ein echter Stillstand (lapse in appropriations mit Suspendierung nicht-notwendiger Tätigkeiten) bis zum 12. Dezember, 23:59 Uhr ET eintritt.",
-        "base_rate": 0.15,
-        "bull_case": "Haushaltsverhandlungen stecken fest, Fristen drohen abzulaufen und Medienberichte bestätigen ein akutes Stillstandsrisiko kurz vor dem Datum.",
-        "bear_case": "Kongress verabschiedet in letzter Minute typischerweise eine Verlängerung (Continuing Resolution), um einen kostspieligen Feiertags-Shutdown abzuwenden.",
-        "summary_de": "Trotz akuter Schlagzeilen über einen drohenden Regierungsstillstand zeigt die historische Erfahrung, dass der Kongress in letzter Sekunde meist eine Übergangsfinanzierung beschließt.",
-        "news_used": [
-          "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer",
-          "Government shutdown looms. How Alabama could be affected - Montgomery Advertiser",
-          "Arizona just days away from being impacted by possible government shutdown - 12News",
-          "Government shutdown looming if budget deal isn't passed - 12News",
-          "'Costly, disruptive and unnecessary': New government shutdown deadline looms over holiday travel—last year's cost $6.1 billion - Fortune",
-          "Explainer: Why would the US government shut down? - Reuters"
         ]
       }
     }
@@ -6574,6 +6570,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2069,
+      "ts": "2026-12-07T23:46:43.582506+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 23,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 63.33,
+      "errors": []
+    },
+    {
       "id": 2068,
       "ts": "2026-12-07T23:16:54.193812+00:00",
       "dry_run": 0,
@@ -6799,18 +6807,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 82.93,
-      "errors": []
-    },
-    {
-      "id": 2049,
-      "ts": "2026-12-07T18:02:26.925348+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1164,
-      "candidates_found": 20,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 84.45,
       "errors": []
     }
   ]
