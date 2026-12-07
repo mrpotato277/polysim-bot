@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:34:57.899465+00:00",
+  "generated_at": "2026-12-07T19:46:44.661778+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2458,
     "brier_market_score": 0.2091,
     "brier_unique_markets": 87,
-    "total_forecasts": 1723,
+    "total_forecasts": 1724,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -246,13 +246,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T06:26:12.716883+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T06:31:35.576876+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.52,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-07T19:46:44.022257+00:00",
+      "equity": 10258.15,
+      "cash": 9897.06,
+      "deployed_pct": 3.52,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1724,
+      "ts": "2026-12-07T19:46:44.007695+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2550",
+      "p_blind": "0.3500",
+      "p_blended": "0.2928",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0428",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "Congress is facing an imminent deadline with severe partisan gridlock, raising the immediate risk of a temporary funding lapse and government shutdown.",
+        "bear_case": "Congress typically manages to pass a short-term Continuing Resolution (CR) at the eleventh hour to avoid actual shutdowns, as seen in most fiscal showdowns.",
+        "summary_de": "Trotz kurzfristiger Haushaltsspannungen und Warnungen vor einem Stillstand gelingt es dem Kongress in letzter Minute meist noch, eine Übergangsfinanzierung zu beschließen.",
+        "news_used": [
+          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
+          "How Could Government Shutdown Impact Tennessee? - The Commercial Appeal",
+          "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer",
+          "Government shutdown looms. How Alabama could be affected - Montgomery Advertiser",
+          "Arizona just days away from being impacted by possible government shutdown - 12News",
+          "Government shutdown looming if budget deal isn't passed - 12News"
+        ]
+      }
+    },
     {
       "id": 1723,
       "ts": "2026-12-07T19:34:57.381299+00:00",
@@ -5139,7 +5174,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T17:45:53.385009+00:00",
+      "last_checked_ts": "2026-12-07T19:45:50.691182+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via Binance 1-minute candle at 12:00 ET on Dec 11, 2026.",
@@ -5390,39 +5425,6 @@
           "Athletic Club 1-1 Real Madrid: Huijsen snatches point for 10-man visitors - beIN SPORTS",
           "10-man Real Madrid draw in Bilbao to leave Barcelona eight points clear - Flashscore.com"
         ]
-      }
-    },
-    {
-      "id": 1699,
-      "ts": "2026-12-07T16:17:13.574855+00:00",
-      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.1650",
-      "p_blind": "0.1800",
-      "p_blended": "0.1705",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0105",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T18:30:56.016123+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price reaching $40,000 or lower during the specified date range.",
-        "base_rate": 0.15,
-        "bull_case": "High volatility (~80% annualized), recent sharp downward pressure, and heavy macro selloffs could spark a flash crash or wick down by 16.7% over the 7-day period.",
-        "bear_case": "Current spot is around $48,000, requiring a significant 16.7% drop within a week; existing supports may hold unless a major macro black swan occurs.",
-        "summary_de": "Bitcoin müsste innerhalb einer Woche um fast 17 Prozent fallen, um die Marke von 40.000 US-Dollar zu berühren, was angesichts der aktuellen Volatilität trotz bestehender Abwärtsrisiken eher unwahrscheinlich ist.",
-        "news_used": [
-          "Bitcoin falls to the $40,000 mark: Buy the dip or sell? - Vietnam.vn",
-          "How Low Will Bitcoin Go in 2026? $40K Dip Priced at 70% to 72% After Quantum-Fear Selloff - Action Network",
-          "Bitcoin price prediction: DVOL at 125, puts at $40,000 - CryptoTicker.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $48,010.80 (24h range: $45,508.30 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $40,000.00: -16.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.5d (1-sigma move = +/-10.7%, distance = 1.70 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6580,6 +6582,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2055,
+      "ts": "2026-12-07T19:46:44.022961+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1106,
+      "candidates_found": 22,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 57.75,
+      "errors": []
+    },
+    {
       "id": 2054,
       "ts": "2026-12-07T19:34:57.389954+00:00",
       "dry_run": 0,
@@ -6822,18 +6836,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.26,
-      "errors": []
-    },
-    {
-      "id": 2035,
-      "ts": "2026-12-07T13:31:56.904213+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1122,
-      "candidates_found": 13,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 63.88,
       "errors": []
     }
   ]
