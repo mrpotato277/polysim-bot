@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:31:49.974604+00:00",
+  "generated_at": "2026-12-07T17:47:56.377527+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2458,
     "brier_market_score": 0.2091,
     "brier_unique_markets": 87,
-    "total_forecasts": 1707,
+    "total_forecasts": 1709,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -252,13 +252,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T05:51:44.659288+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T05:56:17.533407+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.1,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-07T17:47:55.918830+00:00",
+      "equity": 10320.34,
+      "cash": 9897.06,
+      "deployed_pct": 4.1,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,76 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1709,
+      "ts": "2026-12-07T17:47:55.909711+00:00",
+      "market_id": "0x3e4d20cb627ab0bcfab0e7fb48753765b3436dd121999befd2596572a6d2dc36",
+      "question": "Will Athletic Club win on 2026-10-10?",
+      "category": "sports",
+      "end_date": "2026-12-09T19:00:00+00:00",
+      "market_price": "0.4550",
+      "p_blind": "0.0100",
+      "p_blended": "0.1740",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.2760",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The contract asks if Athletic Club won on October 10, 2026. However, current UTC time is December 7, 2026, and recent news shows Athletic Club played Real Madrid on December 6, 2026. If the match date in the question refers to an actual past match on October 10, 2026, the historical result determine",
+        "base_rate": 0.35,
+        "bull_case": "If Athletic Club won their match on October 10, 2026, the outcome resolves to Yes.",
+        "bear_case": "If Athletic Club did not win on October 10, 2026, or if no match occurred on that specific date as per official records, the outcome resolves to No.",
+        "summary_de": "Das Datum des Spiels in der Frage (10. Oktober 2026) liegt in der Vergangenheit und weicht von den aktuellen Dezember-Spielen ab, weshalb basierend auf historischen Spielplänen und Ergebnissen ein Sieg von Athletic Club an diesem Tag extrem unwahrscheinlich ist.",
+        "news_used": [
+          "Real Madrid play out 10-man draw pre-Arsenal clash - Daily Cannon",
+          "TOP 10 PLAYERS: Athletic Club 1-1 Real Madrid - Yahoo Sports",
+          "10-man Real Madrid draw with Athletic Club as Barcelona extend LaLiga advantage - SABC Sport",
+          "Athletic 1-1 Real Madrid (Dec 6, 2026) Game Analysis - ESPN",
+          "Athletic Club 1-1 Real Madrid: Huijsen snatches point for 10-man visitors - beIN SPORTS",
+          "10-man Real Madrid draw in Bilbao to leave Barcelona eight points clear - Flashscore.com"
+        ]
+      }
+    },
+    {
+      "id": 1708,
+      "ts": "2026-12-07T17:47:50.194572+00:00",
+      "market_id": "0x520bd480d5c9a257fb4082896e1274a2e1d26ef5fb82d0c4d9a73a1a59d06daa",
+      "question": "Will Gukesh Dommaraju win on 2026-12-07 at FIDE World Chess Championship 2026?",
+      "category": "sports",
+      "end_date": "2026-12-14T14:00:00+00:00",
+      "market_price": "0.3160",
+      "p_blind": "0.2800",
+      "p_blended": "0.2998",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0502",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official result of Game 11 of the World Championship match between Sindarov and Gukesh.",
+        "base_rate": 0.25,
+        "bull_case": "Gukesh is playing with desperation as he trails by two points with only a few games remaining, pushing for a decisive win with either color.",
+        "bear_case": "Sindarov holds a two-point lead after ten games and may opt for a solid, drawish setup with the white or black pieces, minimizing risk.",
+        "summary_de": "Da Sindarov im Match führt, ist ein Sieg von Gukesh in Spiel 11 aufgrund des möglichen Remis-Trends unwahrscheinlich, aber wegen des Rückstands von Gukesh durchaus denkbar.",
+        "news_used": [
+          "World Championship: Sindarov v. Gukesh - Game 11 Live! - ChessBase",
+          "Daniel King analyses game 10 from the match in Geneva - ChessBase",
+          "US securities regulator accuses International Chess Federation president of fraud - EL PAÍS English",
+          "Sindarov maintains lead over Gukesh after 10th game - Газета.uz",
+          "How To Watch FIDE World Championship 2026 Game 11 - Chess.com",
+          "Javohir Sindorov draws 10th game against Gukesh, maintains two-point lead in World Championship - Daryo"
+        ]
+      }
+    },
+    {
       "id": 1707,
       "ts": "2026-12-07T17:31:49.568431+00:00",
       "market_id": "0x01cc1ec995866692d648271efc389f1112000000000000000000000000000000",
@@ -4611,7 +4681,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T17:45:53.385009+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via Binance 1-minute candle at 12:00 ET on Dec 11, 2026.",
@@ -4949,7 +5019,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T17:45:53.385009+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance BTC/USDT 1-minute candle closing price at 12:00 ET on December 11, 2026.",
@@ -5020,7 +5090,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T15:15:39.702226+00:00",
+      "last_checked_ts": "2026-12-07T17:45:51.646153+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based strictly on Binance ETH/USDT 1-minute candle Low price hitting or falling below $1,000 between Dec 7-13.",
@@ -5049,7 +5119,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T15:15:39.547460+00:00",
+      "last_checked_ts": "2026-12-07T17:45:51.381693+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Directly depends on Binance 1-minute candle Low prices for ETH/USDT between Dec 7 and Dec 13, 2026.",
@@ -5078,7 +5148,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T15:15:39.350027+00:00",
+      "last_checked_ts": "2026-12-07T17:45:50.964618+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low candle hitting or breaching $36,000 between Dec 7-13.",
@@ -5107,7 +5177,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T15:15:39.171927+00:00",
+      "last_checked_ts": "2026-12-07T17:45:50.556867+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary market resolving YES if Binance 1-minute BTC/USDT low hits or drops below $34,000 between Dec 7 and Dec 13, 2026.",
@@ -5202,7 +5272,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T15:15:40.828150+00:00",
+      "last_checked_ts": "2026-12-07T17:45:53.385009+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 11, 2026.",
@@ -5347,73 +5417,6 @@
         "news_used": [
           "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
         ]
-      }
-    },
-    {
-      "id": 1684,
-      "ts": "2026-12-07T13:46:46.909590+00:00",
-      "market_id": "0x3e8dbac97737d027ba04554ad40c782b1e019625f7da9a2964b9e78aee6f6c14",
-      "question": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
-      "category": "politics",
-      "end_date": "2026-12-10T04:59:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.4500",
-      "p_blended": "0.2859",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1059",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T15:15:40.698976+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktfeld schließt sich eindeutig bei der offiziellen Wahl durch die Bundesversammlung am 9. Dezember 2026.",
-        "base_rate": 0.5,
-        "bull_case": "Thomas Aeschi ist ein prominenter SVP-Kandidat mit starken Chancen im parteiinternen und parlamentarischen Rennen um die Nachfolge von Guy Parmelin.",
-        "bear_case": "Es gibt massive Konkurrenz wie Marco Chiesa sowie parteiübergreifenden Widerstand gegen das offizielle SVP-Ticket im Parlament.",
-        "summary_de": "Thomas Aeschi gehört zu den aussichtsreichen Kandidaten für die Nachfolge von Guy Parmelin, sieht sich jedoch starker Konkurrenz und parlamentarischem Widerstand gegenüber.",
-        "news_used": [
-          "He calls himself a “hardliner with a heart”—that’s Aeschi’s rival, Marco Chiesa - blue News",
-          "Swiss Federal Council by-election attracts 17 nominations - SWI swissinfo.ch",
-          "2026 Federal Council Election: Five Questions About the SVP Crisis Meeting Following Graber's Withdrawal - blue News",
-          "Thomas Aeschi, Federal Council candidate: \"I received no special treatment\" - Le Temps",
-          "17 nominations have been received so far for the Federal Council by-election - blue News",
-          "Behind the scenes, opposition to the SVP ticket is taking shape - blue News"
-        ]
-      }
-    },
-    {
-      "id": 1683,
-      "ts": "2026-12-07T13:46:45.078081+00:00",
-      "market_id": "0x014f6fadb92ad0f50e80bc887ec84673d7000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $36,000 on December 13?",
-      "category": "crypto",
-      "end_date": "2026-12-13T17:00:00+00:00",
-      "market_price": "0.9530",
-      "p_blind": "0.9700",
-      "p_blended": "0.9614",
-      "confidence": "0.9000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0174",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T16:15:45.488065+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Bestimmt durch die Binance BTC/USDT 1-Minuten-Kerze um 12:00 Uhr ET am 13. Dezember 2026.",
-        "base_rate": 0.95,
-        "bull_case": "Der aktuelle Bitcoin-Kurs liegt bei rund 46.740 USD und damit etwa 23 Prozent über dem Schwellenwert von 36.000 USD bei einer Restlaufzeit von knapp einer Woche.",
-        "bear_case": "Kryptomärkte weisen extreme Volatilität auf, und ein historischer Krypto-Crash oder 'Black Swan'-Ereignis könnte innerhalb von sechs Tagen einen Rückgang von über 23 Prozent auslösen.",
-        "summary_de": "Bitcoin handelt derzeit komfortabel über 46.000 USD, was einen Sturz von über 23 Prozent bis zum 13. Dezember 2026 trotz hoher Krypto-Volatilität unwahrscheinlich macht.",
-        "news_used": [
-          "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-          "Here’s what happened in crypto today"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,742.90 (24h range: $45,508.30 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $36,000.00: -23.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-10.2%, distance = 2.56 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6571,6 +6574,21 @@
   ],
   "recent_runs": [
     {
+      "id": 2048,
+      "ts": "2026-12-07T17:47:55.919745+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1121,
+      "candidates_found": 20,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 127.61,
+      "errors": [
+        "Forecaster error for 0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "Forecaster error for 0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2047,
       "ts": "2026-12-07T17:31:49.580406+00:00",
       "dry_run": 0,
@@ -6818,18 +6836,6 @@
       "errors": [
         "Forecaster error for 0xd1432acab5f0a681c80bec908bc810e0c73fa811a51d47b3bd78302f178bc3be: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2028,
-      "ts": "2026-12-07T11:32:11.194365+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1122,
-      "candidates_found": 15,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 78.36,
-      "errors": []
     }
   ]
 }
