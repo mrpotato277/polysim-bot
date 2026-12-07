@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:46:44.920914+00:00",
+  "generated_at": "2026-12-07T17:17:20.893092+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10341.84,
-    "reconciled_equity_usd": 10341.84,
+    "equity_usd": 10335.98,
+    "reconciled_equity_usd": 10335.98,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 444.78,
-    "deployed_pct": 4.3,
-    "total_pnl_usd": 341.84,
-    "total_pnl_pct": 3.42,
-    "unrealized_pnl_usd": -771.55,
+    "positions_value_usd": 438.92,
+    "deployed_pct": 4.25,
+    "total_pnl_usd": 335.98,
+    "total_pnl_pct": 3.36,
+    "unrealized_pnl_usd": -777.41,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.18,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2458,
     "brier_market_score": 0.2091,
     "brier_unique_markets": 87,
-    "total_forecasts": 1705,
+    "total_forecasts": 1706,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 342.05,
     "politics": 8.89,
-    "other": 93.84
+    "economics": 87.98
   },
   "equity_curve": [
-    {
-      "ts": "2026-11-30T17:00:00+00:00",
-      "equity": 11334.05,
-      "cash": 11334.05,
-      "source": "polysim"
-    },
     {
       "ts": "2026-11-30T18:00:00+00:00",
       "equity": 11257.74,
@@ -258,13 +252,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T05:41:27.894654+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T05:46:38.005773+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 4.3,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-07T17:00:00+00:00",
+      "equity": 10335.97,
+      "cash": 10335.97,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-07T17:17:20.185479+00:00",
+      "equity": 10335.98,
+      "cash": 9897.06,
+      "deployed_pct": 4.25,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4580,13 +4580,13 @@
     {
       "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
       "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "other",
+      "category": "economics",
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.24,
-      "current_value": 93.84,
-      "unrealized_pnl": 15.64,
+      "current_price": 0.225,
+      "current_value": 87.98,
+      "unrealized_pnl": 9.78,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1706,
+      "ts": "2026-12-07T17:17:20.171714+00:00",
+      "market_id": "0x0131084d3518ddfff6a4977fe4e8cd29bb000000000000000000000000000000",
+      "question": "Will Bitcoin reach $56,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1250",
+      "p_blind": "0.1400",
+      "p_blended": "0.1291",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0091",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance BTC/USDT 1-minute high candles between Dec 7 and Dec 13 ET.",
+        "base_rate": 0.15,
+        "bull_case": "High crypto volatility and fat tails mean sudden 18% upside spikes are possible within a 7-day window if a major short squeeze occurs.",
+        "bear_case": "Bitcoin is trading significantly below $56,000 (~$47,432), requiring a sharp ~18% rally in a single week from a quiet market backdrop.",
+        "summary_de": "Bitcoin handelt deutlich unter der Marke von 56.000 US-Dollar, wodurch ein Anstieg um fast 18 Prozent innerhalb einer Woche statistisch unwahrscheinlich ist, trotz potenzieller Krypto-Volatilität.",
+        "news_used": [
+          "Doctor Profit Says Bitcoin Average Cost Is About $56,000 - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,432.00 (24h range: $45,508.30 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $56,000.00: +18.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.5d (1-sigma move = +/-10.6%, distance = 1.57 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 1705,
       "ts": "2026-12-07T16:46:44.476616+00:00",
@@ -4611,7 +4642,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T17:15:51.681508+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in before the Knesset by December 11, 2026, 11:59 PM ET.",
@@ -4643,7 +4674,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T17:15:53.696298+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules state market resolves to Yes if announcement or cessation of PM role occurs before the deadline.",
@@ -4674,7 +4705,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T17:15:53.875268+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on HLTV winner for PGL Major Singapore 2026, tournament runs through Dec 13, 2026, matching contract deadline.",
@@ -5234,7 +5265,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T14:31:03.602499+00:00",
+      "last_checked_ts": "2026-12-07T17:15:53.875268+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresoluten basiert klar auf dem Gewinner des PGL Major Singapore 2026 laut HLTV oder übereinstimmenden Berichten bis zum Fristdatum.",
@@ -5269,7 +5300,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T14:31:00.361887+00:00",
+      "last_checked_ts": "2026-12-07T17:15:52.357933+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Benjamin Netanyahu ceases to be Prime Minister or if an announcement/removal occurs before the deadline, based on official government info or credible reporting.",
@@ -5381,41 +5412,6 @@
           "Israel Election 2026 Live Updates - The Jerusalem Post",
           "Israeli president rejects Katz’s claim he asked Eisenkot to delay forming government - Middle East Eye",
           "Video: Israel’s Eisenkot announces new government formed for parliament approval - The Globe and Mail"
-        ]
-      }
-    },
-    {
-      "id": 1681,
-      "ts": "2026-12-07T13:46:41.448056+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1525",
-      "p_blind": "0.1500",
-      "p_blended": "0.1514",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0016",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T16:01:08.314163+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Event wird eindeutig über HLTV oder glaubwürdigen Konsens für den Sieger des PGL Major Singapore 2026 abgerechnet.",
-        "base_rate": 0.125,
-        "bull_case": "FUT hat sich erfolgreich für die Playoffs des PGL Major Singapore qualifiziert und zeigt starke Turnierleistungen gegen Top-Gegner wie Natus Vincere.",
-        "bear_case": "Das Teilnehmerfeld in den Playoffs ist extrem kompetitiv, und etablierte Tier-1-Teams wie NAVI oder andere Spitzenreiter stellen eine erhebliche Hürde dar.",
-        "summary_de": "FUT steht zwar in den Playoffs des PGL Major Singapore 2026, aber die starke Konkurrenz durch etablierte Top-Favoriten hält die Gewinnwahrscheinlichkeit auf einem moderaten Niveau.",
-        "news_used": [
-          "PGL Singapore Major Playoffs Predictions - Hotspawn",
-          "CS2 Singapore Major 2026 Playoffs Pick’Ems Guide: Road to Diamond Coin - TalkEsport",
-          "PGL Major Singapore 2026 - Natus Vincere",
-          "PGL Major Singapore Playoffs: Bracket, Times & Predictions - Everything Edinburgh",
-          "FUT vs. Natus Vincere at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "Playoff field set at PGL Major Singapore - Big News Network.com"
         ]
       }
     }
@@ -6574,6 +6570,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2046,
+      "ts": "2026-12-07T17:17:20.186390+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1155,
+      "candidates_found": 19,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 90.63,
+      "errors": []
+    },
+    {
       "id": 2045,
       "ts": "2026-12-07T16:46:44.486724+00:00",
       "dry_run": 0,
@@ -6823,18 +6831,6 @@
       "errors": [
         "Forecaster error for 0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2026,
-      "ts": "2026-12-07T11:01:59.286935+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1193,
-      "candidates_found": 16,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 51.6,
-      "errors": []
     }
   ]
 }
