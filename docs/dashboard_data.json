@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:17:22.018845+00:00",
+  "generated_at": "2026-12-07T22:32:11.106318+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.61,
-    "brier_score": 0.2039,
-    "brier_resolved_count": 658,
-    "brier_blind_score": 0.2379,
-    "brier_market_score": 0.2028,
-    "brier_unique_markets": 90,
-    "total_forecasts": 1743,
+    "brier_score": 0.2021,
+    "brier_resolved_count": 663,
+    "brier_blind_score": 0.2356,
+    "brier_market_score": 0.201,
+    "brier_unique_markets": 91,
+    "total_forecasts": 1745,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -234,13 +234,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T07:21:39.842800+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T07:26:23.277119+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-07T22:32:10.764549+00:00",
+      "equity": 10371.69,
+      "cash": 9897.06,
+      "deployed_pct": 4.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,73 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1745,
+      "ts": "2026-12-07T22:32:10.759725+00:00",
+      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1500",
+      "p_blind": "0.1400",
+      "p_blended": "0.1471",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0029",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Binance BTC/USDT 1-minute candle 'Low' reaching or dropping below $40,000 between the specified dates.",
+        "base_rate": 0.12,
+        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, and recent news headlines point to quantum fear and downside volatility testing the $40k level.",
+        "bear_case": "Bitcoin is currently trading near $47,800, requiring a swift 16% drop within a week, which is statistically improbable without an acute macro shock.",
+        "summary_de": "Trotz hoher Krypto-Volatilität ist ein Rücksetzer um 16 Prozent auf 40.000 US-Dollar innerhalb einer Woche statistisch unwahrscheinlich, bleibt aber durch Fat-Tail-Risiken möglich.",
+        "news_used": [
+          "Bitcoin falls to the $40,000 mark: Buy the dip or sell? - Vietnam.vn",
+          "How Low Will Bitcoin Go in 2026? $40K Dip Priced at 70% to 72% After Quantum-Fear Selloff - Action Network"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,814.20 (24h range: $45,508.30 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $40,000.00: -16.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-10.5%, distance = 1.70 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1744,
+      "ts": "2026-12-07T22:32:02.808144+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.3250",
+      "p_blind": "0.2200",
+      "p_blended": "0.2730",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0570",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends clearly on whether a funding lapse causes a federal government shutdown by December 12.",
+        "base_rate": 0.25,
+        "bull_case": "Congress faces a hard Friday deadline with ongoing gridlock, increasing the risk of a brief funding lapse and shutdown.",
+        "bear_case": "Congress historically passes continuing resolutions or short-term extensions at the eleventh hour to avert shutdowns.",
+        "summary_de": "Trotz der engen Frist am Freitag ist eine Last-Minute-Einigung oder eine kurzfristige Verlängerung zur Vermeidung eines Stillstands weiterhin der wahrscheinlichste Ausgang.",
+        "news_used": [
+          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
+          "Where does Congress stand on avoiding a government shutdown? What to know - USA Today",
+          "Congress faces Friday deadline to avoid government shutdown - The Hill",
+          "Past U.S. government shutdowns hit flights, TSA lines and airports - qz.com",
+          "What are the odds of another government shutdown this week? - Delawareonline.com",
+          "Will a Government Shutdown Start Soon? How Tennessee Could Be Affected - The Commercial Appeal"
+        ]
+      }
+    },
     {
       "id": 1743,
       "ts": "2026-12-07T22:17:21.570613+00:00",
@@ -4673,7 +4740,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear criteria requiring actual suspension of non-excepted federal operations due to a funding lapse by Dec 12, 11:59 PM ET.",
@@ -4867,7 +4934,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5035,7 +5102,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution criteria based on an actual lapse in appropriations causing suspended non-excepted operations by December 12, 11:59 PM ET.",
@@ -5102,7 +5169,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.555504+00:00",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify a shutdown requires a lapse in appropriations resulting in suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5137,7 +5204,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.104972+00:00",
+      "last_checked_ts": "2026-12-07T22:31:00.462601+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market requires an officially sworn-in government before the Knesset by December 15, 2026. Merely announcing or forming a coalition agreement is not sufficient; swearing-in is mandatory.",
@@ -5172,7 +5239,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.555504+00:00",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted operations due to a lapse in appropriations by December 12, 11:59 PM ET.",
@@ -5237,7 +5304,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.555504+00:00",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
@@ -5300,7 +5367,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.555504+00:00",
+      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag löst mit 'Yes' aus, wenn ein echter Stillstand (lapse in appropriations mit Suspendierung nicht-notwendiger Tätigkeiten) bis zum 12. Dezember, 23:59 Uhr ET eintritt.",
@@ -5350,76 +5417,6 @@
           "PGL Singapore Major Playoffs Predictions - Hotspawn",
           "CS2 Singapore Major 2026 Playoffs Pick’Ems Guide: Road to Diamond Coin - TalkEsport",
           "Singapore Major Stage 3: the 10 highest-rated players - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 1720,
-      "ts": "2026-12-07T19:02:13.286266+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2550",
-      "p_blind": "0.3500",
-      "p_blended": "0.2928",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0428",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.555504+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Deep partisan divisions in Congress make a last-minute budget deal or continuing resolution difficult, increasing shutdown risks.",
-        "bear_case": "Congress historically passes short-term stopgap measures at the eleventh hour to avoid politically damaging holiday shutdowns.",
-        "summary_de": "Trotz anhaltender Haushaltsstreitigkeiten und Schlagzeilen über einen drohenden Stillstand gelingt es dem Kongress in letzter Minute meist noch, eine Einigung oder Übergangslösung zu erzielen.",
-        "news_used": [
-          "Government shutdown looms. How Alabama could be affected - Montgomery Advertiser",
-          "Arizona just days away from being impacted by possible government shutdown - 12News",
-          "Government shutdown looming if budget deal isn't passed - 12News",
-          "New government shutdown deadline looms over holiday travel—last year's cost $6.1 billion - Fortune",
-          "Explainer: Why would the US government shut down? - Reuters",
-          "Will federal workers be furloughed again for government shutdown 2026? - Bergen Record"
-        ]
-      }
-    },
-    {
-      "id": 1719,
-      "ts": "2026-12-07T19:02:11.344100+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8650",
-      "p_blind": "0.7500",
-      "p_blended": "0.8183",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0517",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:30:55.104972+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt erfordert, dass eine neue Regierung offiziell vor der Knesset vereidigt wird, nicht nur dass sie gebildet oder angekündigt wird.",
-        "base_rate": 0.4,
-        "bull_case": "Gadi Eisenkot hat offiziell erklärt, dass er eine neue Regierung gebildet hat, die nun der Knesset zur Abstimmung und Vereidigung vorgelegt wird, was das Zeitfenster bis zum 15. Dezember bedient.",
-        "bear_case": "Die Regierung muss tatsächlich vor der Knesset vereidigt werden; da sie von einer Mehrheit abhängt (einschließlich Parteien wie Ra'am), kann es im letzten Moment zu Verzögerungen oder dem Scheitern der Koalition kommen.",
-        "summary_de": "Gegenwärtige Medienberichte deuten darauf hin, dass Gadi Eisenkot eine neue Regierung zur Abstimmung vorgelegt hat, was die Wahrscheinlichkeit einer erfolgreichen Vereidigung bis zum Fristende erhöht.",
-        "news_used": [
-          "Gadi Eisenkot Forms New Israeli Government for Knesset Approval to Oust Benjamin Netanyahu - NewsCord",
-          "Israeli opposition leader forms government in bid to oust Netanyahu - Scripps News",
-          "Eisenkot's Government Hinges on Ra'am - JFeed",
-          "Video: Israel's Eisenkot says he's formed new government for parliament approval - The Globe and Mail",
-          "On Forming Governments Here, And In Israel - Scoop - New Zealand News",
-          "Israel’s Gadi Eisenkot announces formation of government - NPR"
         ]
       }
     }
@@ -6578,6 +6575,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2066,
+      "ts": "2026-12-07T22:32:10.766070+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 21,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.24,
+      "errors": []
+    },
+    {
       "id": 2065,
       "ts": "2026-12-07T22:17:21.573146+00:00",
       "dry_run": 0,
@@ -6806,18 +6815,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.55,
-      "errors": []
-    },
-    {
-      "id": 2046,
-      "ts": "2026-12-07T17:17:20.186390+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1155,
-      "candidates_found": 19,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 90.63,
       "errors": []
     }
   ]
