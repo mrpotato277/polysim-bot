@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:01:51.084590+00:00",
+  "generated_at": "2026-12-07T21:16:52.902975+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10321.23,
-    "reconciled_equity_usd": 10321.23,
+    "equity_usd": 10340.59,
+    "reconciled_equity_usd": 10340.59,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 424.17,
-    "deployed_pct": 4.11,
-    "total_pnl_usd": 321.23,
-    "total_pnl_pct": 3.21,
-    "unrealized_pnl_usd": -792.16,
+    "positions_value_usd": 443.53,
+    "deployed_pct": 4.29,
+    "total_pnl_usd": 340.59,
+    "total_pnl_pct": 3.41,
+    "unrealized_pnl_usd": -772.8,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.61,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2404,
     "brier_market_score": 0.205,
     "brier_unique_markets": 89,
-    "total_forecasts": 1733,
+    "total_forecasts": 1736,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 342.05,
+    "geopolitics": 373.14,
     "politics": 9.78,
-    "economics": 72.34
+    "economics": 60.61
   },
   "equity_curve": [
     {
@@ -234,13 +234,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T06:56:23.818545+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T07:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-07T21:16:52.412949+00:00",
+      "equity": 10340.59,
+      "cash": 9897.06,
+      "deployed_pct": 4.29,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.055,
-      "current_value": 342.05,
-      "unrealized_pnl": -575.64,
+      "current_price": 0.06,
+      "current_value": 373.14,
+      "unrealized_pnl": -544.55,
       "p_yes": 0.9112,
       "p_blended": 0.0888,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.185,
-      "current_value": 72.34,
-      "unrealized_pnl": -5.86,
+      "current_price": 0.155,
+      "current_value": 60.61,
+      "unrealized_pnl": -17.59,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,107 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1736,
+      "ts": "2026-12-07T21:16:52.399273+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.4850",
+      "p_blind": "0.4200",
+      "p_blended": "0.4614",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "-0.0186",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin's high annualized volatility (~80%) and recent 24h lows near $45,500 mean a quick 7.5% drop to $44,000 is well within standard fat-tailed crypto market fluctuations during a weekly window.",
+        "bear_case": "Bitcoin is currently trading around $47,582, and upward momentum or strong support levels could prevent a deeper correction down to $44,000 over the remaining days of the week.",
+        "summary_de": "Mit einer aktuellen Spot-Bewegung und hoher Krypto-Volatilität besteht eine realistische Chance auf einen Rücksetzer zum Zielpreis, auch wenn das Momentum aktuell leicht darüber liegt.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,582.40 (24h range: $45,508.30 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $44,000.00: -7.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-10.5%, distance = 0.75 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1735,
+      "ts": "2026-12-07T21:16:50.764353+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2600",
+      "p_blind": "0.3500",
+      "p_blended": "0.2980",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0380",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "Congress is facing an imminent December 12 deadline amid ongoing partisan gridlock and lack of a finalized spending deal, raising real risks of a short-term funding lapse.",
+        "bear_case": "Congress typically passes a continuing resolution (CR) at the eleventh hour to avert shutdowns, as leaders on both sides prefer to avoid the negative optics and economic disruptions.",
+        "summary_de": "Trotz der aktuellen Verhandlungsfristen und Berichte über einen drohenden Stillstand bis zum 12. Dezember einigt sich der Kongress in letzter Minute meist auf eine Übergangsfinanzierung.",
+        "news_used": [
+          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
+          "Past U.S. government shutdowns hit flights, TSA lines and airports - qz.com",
+          "What are the odds of another government shutdown this week? - Delawareonline.com",
+          "Will a Government Shutdown Start Soon? How Tennessee Could Be Affected - The Commercial Appeal",
+          "Government shutdown looms Dec. 12. How it could affect Tennessee - The Commercial Appeal",
+          "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer"
+        ]
+      }
+    },
+    {
+      "id": 1734,
+      "ts": "2026-12-07T21:16:47.348877+00:00",
+      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
+      "question": "Will Vitality Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.3200",
+      "p_blended": "0.3338",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0062",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier wird auf HLTV getrackt und hat klare Regeln für den Gewinner.",
+        "base_rate": 0.25,
+        "bull_case": "Team Vitality geht als Turnierfavorit und aktuelles Top-Team in die Playoffs (Playoff-Match gegen 1win).",
+        "bear_case": "Die CS2-Konkurrenz an der Weltspitze ist extrem eng, und Teams wie Spirit oder FURIA stellen im Playoff-Baum eine schwere Hürde dar.",
+        "summary_de": "Vitality gilt als Favorit für das Major, aber in der engen Endphase des Turniers bleibt die Konkurrenz stark.",
+        "news_used": [
+          "Xizt on NIP’s Win Over Legacy at PGL Major Singapore 2026 - Skin.Club Community",
+          "PGL Singapore Major 2026 Playoffs Pick'Ems Predictions - Insider Gaming",
+          "PGL Major Singapore Playoff Bracket Set: FURIA Face Spirit, Vitality Meet 1win - Gambling.com",
+          "Pimp Names Vitality Favorites for PGL Major Singapore 2026 - Skin.Club Community",
+          "Singapore Major Stage 3: the 10 highest-rated players - Pley.gg",
+          "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled"
+        ]
+      }
+    },
     {
       "id": 1733,
       "ts": "2026-12-07T21:01:50.449885+00:00",
@@ -4744,7 +4845,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T21:15:44.510065+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Netanyahu ceases to be PM or resignation/removal is announced before the deadline.",
@@ -4946,7 +5047,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-07T21:15:45.779467+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defines specific qualifying military actions (air strikes, surface-to-surface missile strikes, drones) required to break the ceasefire before December 18, 11:59 PM IRST.",
@@ -5304,7 +5405,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T19:01:06.014473+00:00",
+      "last_checked_ts": "2026-12-07T21:15:44.712013+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier wird auf HLTV (Event 8302) dokumentiert; klare Regeln bezüglich Spielbeginn und Alphabet-Regel bei Mehrfachsiegen.",
@@ -5319,106 +5420,6 @@
           "Singapore Major Stage 3: the 10 highest-rated players - Pley.gg",
           "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled",
           "CS2 Major Playoffs Start December 10: Singapore Bracket, Times and the S$1,000 Four-Day Seat - Shane the Gamer"
-        ]
-      }
-    },
-    {
-      "id": 1711,
-      "ts": "2026-12-07T18:02:26.910031+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.8000",
-      "p_blind": "0.1500",
-      "p_blended": "0.6348",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1652",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:15:46.942581+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official MPC meeting outcome on December 17, 2026, regarding whether the Bank Rate is increased by 25 basis points.",
-        "base_rate": 0.2,
-        "bull_case": "Persistent UK inflation surprises to the upside leading the Bank of England to implement a precautionary 25 bps hike.",
-        "bear_case": "Softening economic data and easing global inflation trends prompt the MPC to hold rates steady or cut them.",
-        "summary_de": "Angesichts der langfristigen Inflations- und Wachstumstrends in Großbritannien ist eine Zinserhöhung im Dezember 2026 eher unwahrscheinlich, weshalb die Wahrscheinlichkeit für ein Ja gering bewertet wird.",
-        "news_used": [
-          "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says"
-        ]
-      }
-    },
-    {
-      "id": 1710,
-      "ts": "2026-12-07T18:02:18.202739+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3350",
-      "p_blind": "0.3200",
-      "p_blended": "0.3287",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0113",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T19:01:06.014473+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier endet am 13. Dezember 2026, die Frist ist der 15. Dezember 2026, was ausreichend Puffer bietet. Die Quelle ist klar definiert (HLTV).",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality gilt als einer der Top-Favoriten für das Turnier und Analysten schätzen ihre Chancen aufgrund ihrer starken Form sehr hoch ein.",
-        "bear_case": "In Counter-Strike Majors ist die Konkurrenz extrem dicht (z.B. NIP, Spirit, FaZe), und selbst als Favorit kann eine Niederlage im K.-o.-System der Playoffs schnell das Aus bedeuten.",
-        "summary_de": "Vitality geht als einer der Favoriten in die Playoffs des PGL Major Singapore 2026, doch die hohe Leistungsdichte im CS2-Spitzenteilnehmerfeld lässt die Gewinnwahrscheinlichkeit unter 50 Prozent.",
-        "news_used": [
-          "Xizt on NIP’s Win Over Legacy at PGL Major Singapore 2026 - Skin.Club Community",
-          "PGL Singapore Major 2026 Playoffs Pick'Ems Predictions - Insider Gaming",
-          "Pimp Names Vitality Favorites for PGL Major Singapore 2026 - Skin.Club Community",
-          "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled",
-          "CS2 Major Playoffs Start December 10: Singapore Bracket, Times and the S$1,000 Four-Day Seat - Shane the Gamer",
-          "PGL Major Singapore Playoffs: Bracket, Times & Predictions - Everything Edinburgh"
-        ]
-      }
-    },
-    {
-      "id": 1709,
-      "ts": "2026-12-07T17:47:55.909711+00:00",
-      "market_id": "0x3e4d20cb627ab0bcfab0e7fb48753765b3436dd121999befd2596572a6d2dc36",
-      "question": "Will Athletic Club win on 2026-10-10?",
-      "category": "sports",
-      "end_date": "2026-12-09T19:00:00+00:00",
-      "market_price": "0.4550",
-      "p_blind": "0.0100",
-      "p_blended": "0.1740",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.2760",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T20:15:46.772323+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract asks if Athletic Club won on October 10, 2026. However, current UTC time is December 7, 2026, and recent news shows Athletic Club played Real Madrid on December 6, 2026. If the match date in the question refers to an actual past match on October 10, 2026, the historical result determine",
-        "base_rate": 0.35,
-        "bull_case": "If Athletic Club won their match on October 10, 2026, the outcome resolves to Yes.",
-        "bear_case": "If Athletic Club did not win on October 10, 2026, or if no match occurred on that specific date as per official records, the outcome resolves to No.",
-        "summary_de": "Das Datum des Spiels in der Frage (10. Oktober 2026) liegt in der Vergangenheit und weicht von den aktuellen Dezember-Spielen ab, weshalb basierend auf historischen Spielplänen und Ergebnissen ein Sieg von Athletic Club an diesem Tag extrem unwahrscheinlich ist.",
-        "news_used": [
-          "Real Madrid play out 10-man draw pre-Arsenal clash - Daily Cannon",
-          "TOP 10 PLAYERS: Athletic Club 1-1 Real Madrid - Yahoo Sports",
-          "10-man Real Madrid draw with Athletic Club as Barcelona extend LaLiga advantage - SABC Sport",
-          "Athletic 1-1 Real Madrid (Dec 6, 2026) Game Analysis - ESPN",
-          "Athletic Club 1-1 Real Madrid: Huijsen snatches point for 10-man visitors - beIN SPORTS",
-          "10-man Real Madrid draw in Bilbao to leave Barcelona eight points clear - Flashscore.com"
         ]
       }
     }
@@ -6577,6 +6578,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2061,
+      "ts": "2026-12-07T21:16:52.413646+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1258,
+      "candidates_found": 21,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 71.17,
+      "errors": []
+    },
+    {
       "id": 2060,
       "ts": "2026-12-07T21:01:50.470791+00:00",
       "dry_run": 0,
@@ -6809,18 +6822,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 67.89,
-      "errors": []
-    },
-    {
-      "id": 2041,
-      "ts": "2026-12-07T15:16:52.429542+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1215,
-      "candidates_found": 19,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.27,
       "errors": []
     }
   ]
