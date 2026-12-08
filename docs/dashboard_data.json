@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:46:24.035037+00:00",
+  "generated_at": "2026-12-08T03:02:41.237611+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2385,
     "brier_market_score": 0.1961,
     "brier_unique_markets": 94,
-    "total_forecasts": 1762,
+    "total_forecasts": 1766,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "economics": 60.61
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-01T03:00:00+00:00",
-      "equity": 10699.54,
-      "cash": 10699.54,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-01T04:00:00+00:00",
       "equity": 10726.14,
@@ -216,13 +210,6 @@
       "equity": 10826.74,
       "cash": 10826.74,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T08:32:21.409935+00:00",
-      "equity": 10828.7,
-      "cash": 9897.06,
-      "deployed_pct": 8.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T08:36:27.732714+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.98,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T03:00:00+00:00",
+      "equity": 10306.82,
+      "cash": 10306.82,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-08T03:02:40.838658+00:00",
+      "equity": 10306.83,
+      "cash": 9897.06,
+      "deployed_pct": 3.98,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,130 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1766,
+      "ts": "2026-12-08T03:02:37.785232+00:00",
+      "market_id": "0x01c00a290f1a88576fd60618a891384886000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $38,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.0600",
+      "p_blended": "0.0954",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0246",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~79% annualized), making sudden flash crashes of ~18.8% structurally possible within a week.",
+        "bear_case": "Bitcoin is currently trading around $46,770, requiring a massive ~18.8% drop in a matter of days without any immediate catalyst or breaking news in sight.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um fast neunzehn Prozent fallen, um den Zielwert von 38.000 US-Dollar zu erreichen, was angesichts des aktuellen Spotpreises und fehlender Negativkatalysatoren unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,770.50 (24h range: $46,034.40 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $38,000.00: -18.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-10.3%, distance = 2.02 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1765,
+      "ts": "2026-12-08T03:02:30.395498+00:00",
+      "market_id": "0x01c7c313f3f0c643cf72e125444d589a83000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $34,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0455",
+      "p_blind": "0.0100",
+      "p_blended": "0.0285",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0175",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly relies on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.02,
+        "bull_case": "Severe crypto flash crashes or macro liquidation cascades can occasionally pierce deep support levels within a 7-day window.",
+        "bear_case": "Bitcoin is currently trading near $46,770, requiring a massive ~27.3% drop within a few days to reach $34,000, which exceeds standard short-term volatility expectations.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um über 27 Prozent fallen, um die Schwelle von 34.000 USD zu erreichen, was angesichts des aktuellen Kursniveaus extrem unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,770.50 (24h range: $46,034.40 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $34,000.00: -27.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-10.3%, distance = 3.11 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1764,
+      "ts": "2026-12-08T03:02:26.859395+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2850",
+      "p_blind": "0.2800",
+      "p_blended": "0.2828",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0072",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions are standard, focusing on a lapse in appropriations resulting in a suspension of non-excepted federal operations by the deadline.",
+        "base_rate": 0.25,
+        "bull_case": "Congress is running out of time with severe political standoffs and threats from Trump regarding troop and Ukraine aid policies, increasing the risk of missing the Dec 12 deadline.",
+        "bear_case": "Short-term continuing resolutions or last-minute legislative compromises remain the historical norm to avert actual shutdowns despite late-stage brinkmanship.",
+        "summary_de": "Trotz aktueller Verhandlungsengpässe und politischer Drohungen kurz vor der Frist am 12. Dezember ist eine Einigung oder eine kurzfristige Verlängerung weiterhin der historisch wahrscheinliche Ausgang.",
+        "news_used": [
+          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
+          "Hegseth prepares directive to end Ukraine support as government shutdown looms - USA Today",
+          "US risks fourth shutdown of Trump’s second term on Dec 12 - Nation Thailand",
+          "Trump warns of troop removal from around world if government shuts down - 12newsnow.com",
+          "Government shutdown odds at 27.3% as funding deadline approaches - Kalshi News",
+          "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times"
+        ]
+      }
+    },
+    {
+      "id": 1763,
+      "ts": "2026-12-08T03:02:22.920419+00:00",
+      "market_id": "0x019643b30191223e9c470c0ba7ae14bc0d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $36,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.0400",
+      "p_blended": "0.0576",
+      "confidence": "0.8500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0224",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute low price candles during the specified dates.",
+        "base_rate": 0.05,
+        "bull_case": "Significant macro shocks or sharp liquidation cascades could push Bitcoin down over 23% to retest the $36,000 support level.",
+        "bear_case": "Bitcoin is currently trading far above the threshold around $46,770, making a 23% drop within a week statistically unlikely without an extreme catalyst.",
+        "summary_de": "Da Bitcoin aktuell deutlich über dem Niveau von 36.000 US-Dollar gehandelt wird, ist ein so starker Kurseinbruch innerhalb einer Woche statistisch unwahrscheinlich.",
+        "news_used": [
+          "Bitfinex Says There Is a Risk That Bitcoin Could Retest the $36,000–$40,000 Range - Bitcoin Sistemi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,770.50 (24h range: $46,034.40 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $36,000.00: -23.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-10.3%, distance = 2.55 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 1762,
       "ts": "2026-12-08T02:31:48.673662+00:00",
       "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
@@ -4611,7 +4735,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T03:01:16.197244+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear criteria based on actual suspension of non-excepted federal operations due to a lapse in appropriations by December 12, 11:59 PM ET.",
@@ -4744,7 +4868,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T03:01:16.197244+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted federal operations due to funding lapse by Dec 12, 11:59 PM ET.",
@@ -4963,7 +5087,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T01:15:47.821825+00:00",
+      "last_checked_ts": "2026-12-08T03:01:16.197244+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5099,7 +5223,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T01:15:46.165399+00:00",
+      "last_checked_ts": "2026-12-08T03:01:15.547204+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal qualifying military action (air or missile strike directly impacting the other country) through December 15, 11:59 PM IRST.",
@@ -5193,7 +5317,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T01:15:47.821825+00:00",
+      "last_checked_ts": "2026-12-08T03:01:16.197244+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends clearly on whether a funding lapse causes a federal government shutdown by December 12.",
@@ -5270,136 +5394,6 @@
           "'I succeeded' | Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
           "Israel’s new government: Eisenkot informs President Herzog he has formed Change Bloc coalition - All Israel News",
           "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu - kare11.com"
-        ]
-      }
-    },
-    {
-      "id": 1741,
-      "ts": "2026-12-07T22:17:08.587383+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2850",
-      "p_blind": "0.3500",
-      "p_blended": "0.3114",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0314",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T01:15:47.821825+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear criteria requiring actual suspension of non-excepted federal operations due to a funding lapse by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress is facing an imminent Friday deadline with active legislative gridlock, increasing the probability of a temporary funding lapse or shutdown.",
-        "bear_case": "Lawmakers typically pass a continuing resolution (CR) or short-term extension at the eleventh hour to avert a government shutdown.",
-        "summary_de": "Trotz kurz vor dem Fristablauf stehender Verhandlungen und akuter Stillstandsgefahr gelingt es dem Kongress historisch gesehen meist im letzten Moment, einen Shutdown durch eine Übergangsfinanzierung abzuwenden.",
-        "news_used": [
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "Congress faces Friday deadline to avoid government shutdown - The Hill",
-          "Past U.S. government shutdowns hit flights, TSA lines and airports - qz.com",
-          "What are the odds of another government shutdown this week? - Delawareonline.com",
-          "Will a Government Shutdown Start Soon? How Tennessee Could Be Affected - The Commercial Appeal",
-          "Government shutdown looms Dec. 12. How it could affect Tennessee - The Commercial Appeal"
-        ]
-      }
-    },
-    {
-      "id": 1740,
-      "ts": "2026-12-07T22:02:17.409007+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1505",
-      "p_blind": "0.1800",
-      "p_blended": "0.1630",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0130",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T02:30:59.598534+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution via HLTV official tournament results for PGL Major Singapore 2026.",
-        "base_rate": 0.12,
-        "bull_case": "FUT Esports has advanced deep into the tournament playoffs, showing strong form and favorable matchups against top-tier contenders like Natus Vincere.",
-        "bear_case": "Heavyweights such as Team Vitality and other established tier-1 organizations remain fierce competition in the later playoff stages.",
-        "summary_de": "FUT Esports zeigt starke Leistungen in den Playoffs des PGL Major Singapore 2026, trifft jedoch auf hart umkämpfte Konkurrenz durch etablierte Favoriten.",
-        "news_used": [
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "Natus Vincere vs FUT Esports Betting Prediction – FUT Tipped to Handle NaVi at PGL Major Singapore 2026 - Freetips.com",
-          "PGL Singapore Major 2026 Playoffs Pick'Ems Predictions - Insider Gaming",
-          "Pimp Names Vitality Favorites for PGL Major Singapore 2026 - Skin.Club Community",
-          "PGL Singapore Major Playoffs Predictions - Hotspawn",
-          "CS2 Singapore Major 2026 Playoffs Pick’Ems Guide: Road to Diamond Coin - TalkEsport"
-        ]
-      }
-    },
-    {
-      "id": 1739,
-      "ts": "2026-12-07T22:02:14.487941+00:00",
-      "market_id": "0x84995cf78655e6815f5d9c95c3bd4de72e42f214ef508d4260a10a9dabe377e1",
-      "question": "Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-11T17:00:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.1800",
-      "p_blended": "0.1295",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T02:45:43.885722+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based on a specific automated tracker (xtracker.polymarket.com) counting posts, replies, and reposts within a precise timestamp window (Dec 4 12:00 PM ET to Dec 11 12:00 PM ET).",
-        "base_rate": 0.2,
-        "bull_case": "Musk often maintains a prolific tweeting and reposting schedule, which can easily average 45-50 posts per day, putting the 340-359 range within reach if activity spikes.",
-        "bear_case": "A total of 340 to 359 posts over a 7-day period requires an exceptionally high average of ~48-51 posts per day, which is slightly above his typical sustained baseline unless major news cycles occur.",
-        "summary_de": "Die Zielspanne von 340 bis 359 Beiträgen innerhalb einer Woche erfordert ein sehr hohes tägliches Tweet-Volumen, das statistisch gesehen über dem üblichen Durchschnitt liegt.",
-        "news_used": [
-          "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
-        ]
-      }
-    },
-    {
-      "id": 1738,
-      "ts": "2026-12-07T21:46:45.226854+00:00",
-      "market_id": "0x01c217c6615a2f96ecd43b7a195f17ff2f2c6c62eab209e2afb20c476a96217e",
-      "question": "Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-11T17:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1800",
-      "p_blended": "0.1522",
-      "confidence": "0.4000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0122",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T02:30:58.956686+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the official xtracker.polymarket.com tracker for the exact period Dec 4 12:00 PM ET to Dec 11 12:00 PM ET, counting posts, quote posts, and reposts excluding regular replies.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk maintains a high baseline posting frequency on X, often exceeding 50 posts per day, which easily scales into the 360-379 range over a 7-day period if he is active.",
-        "bear_case": "A total between 360 and 379 over exactly 7 days requires a very specific average of ~51 to 54 posts per day, making it sensitive to slight variations in his daily activity or major news distraction.",
-        "summary_de": "Elon Musks Tweet-Volumen schwankt stark, weshalb die genaue Trefferquote für den Bereich von 360 bis 379 Beiträgen in sieben Tagen statistisch unwahrscheinlich ist.",
-        "news_used": [
-          "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
         ]
       }
     }
@@ -6558,6 +6552,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2080,
+      "ts": "2026-12-08T03:02:40.839129+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1172,
+      "candidates_found": 27,
+      "llm_calls": 8,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 87.93,
+      "errors": [
+        "Forecaster error for 0x01e69b5daef26e4e999603eb3fb3449323000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2079,
       "ts": "2026-12-08T02:46:23.738158+00:00",
       "dry_run": 0,
@@ -6783,18 +6791,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 71.17,
-      "errors": []
-    },
-    {
-      "id": 2060,
-      "ts": "2026-12-07T21:01:50.470791+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1180,
-      "candidates_found": 22,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 47.27,
       "errors": []
     }
   ]
