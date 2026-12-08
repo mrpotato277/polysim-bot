@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:46:37.576858+00:00",
+  "generated_at": "2026-12-08T12:02:26.475189+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2557,
     "brier_market_score": 0.2115,
     "brier_unique_markets": 104,
-    "total_forecasts": 1812,
+    "total_forecasts": 1814,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "economics": 64.52
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-01T12:00:00+00:00",
-      "equity": 10845.4,
-      "cash": 10845.4,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-01T13:00:00+00:00",
       "equity": 10813.41,
@@ -174,13 +168,6 @@
       "equity": 10826.74,
       "cash": 10826.74,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T10:56:14.485744+00:00",
-      "equity": 10826.74,
-      "cash": 9897.06,
-      "deployed_pct": 8.59,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T11:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.71,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T12:00:00+00:00",
+      "equity": 10278.75,
+      "cash": 10278.75,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-08T12:02:25.620261+00:00",
+      "equity": 10278.75,
+      "cash": 9897.06,
+      "deployed_pct": 3.71,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4557,10 +4557,10 @@
       "current_price": 0.05,
       "current_value": 310.95,
       "unrealized_pnl": -606.74,
-      "p_yes": 0.8912,
-      "p_blended": 0.1088,
+      "p_yes": 0.9271,
+      "p_blended": 0.0729,
       "edge_net": 0.0,
-      "rationale": "Trotz anhaltender geopolitischer Spannungen in der Region bleibt die Wahrscheinlichkeit eines Fortbestehens des Waffenstillstands bis zum Stichtag moderat hoch, sofern keine unvorhergesehene Eskalation eintritt."
+      "rationale": "Da keine aktuellen Meldungen über eine Verletzung des Waffenstillstands vorliegen, ist eine Fortsetzung bis zum Fristdatum am wahrscheinlichsten, auch wenn das Risiko plötzlicher militärischer Zwischenfälle im Nahen Osten stets besteht."
     },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -4594,6 +4594,63 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1814,
+      "ts": "2026-12-08T12:02:25.615332+00:00",
+      "market_id": "0x0131084d3518ddfff6a4977fe4e8cd29bb000000000000000000000000000000",
+      "question": "Will Bitcoin reach $56,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1050",
+      "p_blind": "0.1400",
+      "p_blended": "0.1144",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Binance BTC/USDT 1-minute candle High prices between Dec 7-13, 2026.",
+        "base_rate": 0.12,
+        "bull_case": "High crypto volatility allows for sudden liquidations and upward spikes, requiring a ~17.4% move within the remaining week.",
+        "bear_case": "Current spot price is significantly below the $56,000 threshold and a 17.4% rally in a few days without major catalysts is statistically unlikely.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um rund 17,4 Prozent steigen, um die Marke von 56.000 US-Dollar zu erreichen, was angesichts des aktuellen Kursniveaus und der verbleibenden Zeit ein unwahrscheinliches, wenn auch im Kryptobereich nicht unmögliches Szenario darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,700.00 (24h range: $46,034.40 - $48,249.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $56,000.00: +17.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-10.0%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1813,
+      "ts": "2026-12-08T12:02:18.540288+00:00",
+      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+      "question": "Israel x Iran ceasefire continues through December 15?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.9500",
+      "p_blind": "0.8000",
+      "p_blended": "0.9271",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag definiert genau, was als qualifizierte militärische Handlung (Luft- oder Raketenangriff direkt auf das andere Land) bis zum 15. Dezember 23:59 IRST gilt.",
+        "base_rate": 0.75,
+        "bull_case": "Ein bestehender Waffenstillstand hält oft an, und es gibt aktuell keine Berichte über unmittelbare Angriffe oder Eskalationen.",
+        "bear_case": "Geopolitische Spannungen zwischen Israel und Iran sind chronisch volatil, und ein plötzlicher Drohnen- oder Raketenangriff kann den Waffenstillstand jederzeit sofort beenden.",
+        "summary_de": "Da keine aktuellen Meldungen über eine Verletzung des Waffenstillstands vorliegen, ist eine Fortsetzung bis zum Fristdatum am wahrscheinlichsten, auch wenn das Risiko plötzlicher militärischer Zwischenfälle im Nahen Osten stets besteht.",
+        "news_used": []
+      }
+    },
     {
       "id": 1812,
       "ts": "2026-12-08T11:46:37.283184+00:00",
@@ -4747,7 +4804,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T12:01:19.907146+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or credible consensus.",
@@ -4922,7 +4979,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T12:01:19.907146+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV or consensus reporting will clearly declare the tournament winner by the deadline.",
@@ -4985,7 +5042,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T12:01:17.781300+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026.",
@@ -5016,7 +5073,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T12:01:17.940728+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market requires the government to be officially sworn in before the Knesset by December 11, 2026; mere announcement or notification to the President is insufficient.",
@@ -5365,69 +5422,6 @@
           "Herzog Urges Leaders to Avoid New Elections - JFeed",
           "Video: Israel's Eisenkot says he's formed new government for parliament approval - The Globe and Mail"
         ]
-      }
-    },
-    {
-      "id": 1789,
-      "ts": "2026-12-08T08:01:56.890938+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3000",
-      "p_blind": "0.5500",
-      "p_blended": "0.4053",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1053",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T11:30:56.865901+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves to Yes if a federal government shutdown occurs due to a lapse in appropriations by December 12 at 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Deadlines are extremely tight, partisan stalemates persist over funding and policy riders (e.g., Ukraine support), and media reports indicate active preparations for a shutdown by December 11-12.",
-        "bear_case": "Congress frequently passes short-term Continuing Resolutions (CRs) at the last minute to avert shutdowns, as both parties typically wish to avoid holiday-season closures and associated political fallout.",
-        "summary_de": "Aufgrund akuter Budgetstreitigkeiten im Kongress und kurzfristiger Fristen bis zum 12. Dezember steigt die Wahrscheinlichkeit eines kurzzeitigen Regierungsstillstands.",
-        "news_used": [
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "North Koreans told to use app to donate for warships",
-          "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "Hegseth prepares directive to end Ukraine support as government shutdown looms - USA Today",
-          "US risks fourth shutdown of Trump’s second term on Dec 12 - Nation Thailand",
-          "A Government Shutdown for the Holidays? What Federal Employees and Contractors Need to Know - Clearance Jobs"
-        ]
-      }
-    },
-    {
-      "id": 1788,
-      "ts": "2026-12-08T07:47:02.278425+00:00",
-      "market_id": "0x3528a4c3273f224b7e72bd57a3dd13fecb1d718fa218c9db096ce2a05095f077",
-      "question": "Israel x Iran ceasefire continues through December 18?",
-      "category": "geopolitics",
-      "end_date": "2026-12-19T04:59:00+00:00",
-      "market_price": "0.9350",
-      "p_blind": "0.7000",
-      "p_blended": "0.9000",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T10:30:57.892743+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify exact definitions for a ceasefire violation through December 18, 11:59 PM IRST, requiring a qualifying air or missile strike directly impacting the other country.",
-        "base_rate": 0.65,
-        "bull_case": "An existing ceasefire remains intact with no recent escalation, and both parties currently have strong incentives to maintain stability through mid-December.",
-        "bear_case": "Geopolitical tensions in the region remain volatile, and a sudden miscalculation or proxy escalation could trigger a qualifying retaliatory air or missile strike before the deadline.",
-        "summary_de": "Unter Berücksichtigung der aktuellen Stabilität und der Abwesenheit von Eskalationszeichen bleibt ein Fortbestehen des Waffenstillstands bis zum Fristende wahrscheinlicher, obgleich die Nahost-Region volatil bleibt.",
-        "news_used": []
       }
     }
   ],
@@ -6585,6 +6579,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2109,
+      "ts": "2026-12-08T12:02:25.620641+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1205,
+      "candidates_found": 24,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.94,
+      "errors": []
+    },
+    {
       "id": 2108,
       "ts": "2026-12-08T11:46:37.297032+00:00",
       "dry_run": 0,
@@ -6812,18 +6818,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.7,
-      "errors": []
-    },
-    {
-      "id": 2089,
-      "ts": "2026-12-08T06:46:58.713250+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1212,
-      "candidates_found": 23,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 74.26,
       "errors": []
     }
   ]
