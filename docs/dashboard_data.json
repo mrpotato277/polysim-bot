@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:16:55.938554+00:00",
+  "generated_at": "2026-12-08T01:02:13.353189+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2331,
     "brier_market_score": 0.1989,
     "brier_unique_markets": 92,
-    "total_forecasts": 1754,
+    "total_forecasts": 1756,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "economics": 60.61
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-01T01:00:00+00:00",
-      "equity": 10952.38,
-      "cash": 10952.38,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-01T02:00:00+00:00",
       "equity": 10777.09,
@@ -222,13 +216,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T07:51:33.483497+00:00",
-      "equity": 10826.74,
-      "cash": 9897.06,
-      "deployed_pct": 8.59,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T07:56:34.805169+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 4.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T01:00:00+00:00",
+      "equity": 10371.68,
+      "cash": 10371.68,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-08T01:02:12.867716+00:00",
+      "equity": 10371.69,
+      "cash": 9897.06,
+      "deployed_pct": 4.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,64 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1756,
+      "ts": "2026-12-08T01:02:12.862128+00:00",
+      "market_id": "0x01fc4f245f4a00039e1123090b0997ee0f000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,200 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1750",
+      "p_blind": "0.1100",
+      "p_blended": "0.1539",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0161",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based strictly on Binance 1-minute ETH/USDT low candle hitting or breaching $1,200 between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.12,
+        "bull_case": "Crypto markets exhibit heavy fat tails and flash crashes; a 16.1% drop over a 7-day window with ~75% annualized volatility is well within historical intra-week tail risk bounds.",
+        "bear_case": "ETH is currently trading near $1,430, requiring a sustained or flash drop of over 16%. Absent a major macro or exchange-specific liquidity cascade, the statistical probability of reaching $1,200 within this exact week is moderate.",
+        "summary_de": "Ethereum müsste innerhalb der Dezemberwoche um rund 16 Prozent fallen, um die Marke von 1.200 USD auf Binance zu berühren, was angesichts der aktuellen Volatilität zwar im Bereich des Möglichen liegt, aber statistisch eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,430.53 (24h range: $1,411.60 - $1,516.96, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,200.00: -16.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-9.8%, distance = 1.79 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 1755,
+      "ts": "2026-12-08T01:02:11.060965+00:00",
+      "market_id": "0x0157abede4ab13a35df4397852a5f2de73000000000000000000000000000000",
+      "question": "Will Bitcoin reach $58,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0550",
+      "p_blind": "0.0400",
+      "p_blended": "0.0500",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle high price during December 7-13.",
+        "base_rate": 0.05,
+        "bull_case": "High crypto volatility and potential sudden short squeezes or flash spikes can cover a 24% gap within a week during high-momentum phases.",
+        "bear_case": "Bitcoin is currently trading near $46,800, requiring a massive ~24% surge in a matter of days without any immediate catalyst or macroeconomic driver.",
+        "summary_de": "Bitcoin liegt derzeit bei etwa 46.800 USD und ein plötzlicher Anstieg um fast 24 % auf 58.000 USD innerhalb weniger Tage ist angesichts fehlender Katalysatoren höchst unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,805.50 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $58,000.00: +23.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-10.3%, distance = 2.08 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 1754,
       "ts": "2026-12-08T00:16:55.286797+00:00",
@@ -4900,7 +4958,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T01:01:07.293548+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly depends on Binance BTC/USDT 1-minute candle 'Low' reaching or dropping below $40,000 between the specified dates.",
@@ -5099,7 +5157,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:15:50.541075+00:00",
+      "last_checked_ts": "2026-12-08T01:01:04.673305+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based on a specific automated tracker (xtracker.polymarket.com) counting posts, replies, and reposts within a precise timestamp window (Dec 4 12:00 PM ET to Dec 11 12:00 PM ET).",
@@ -5337,75 +5395,6 @@
           "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled",
           "CS2 Major Playoffs Start December 10: Singapore Bracket, Times and the S$1,000 Four-Day Seat - Shane the Gamer",
           "PGL Major Singapore Playoffs: Bracket, Times & Predictions - Everything Edinburgh"
-        ]
-      }
-    },
-    {
-      "id": 1731,
-      "ts": "2026-12-07T20:46:33.524563+00:00",
-      "market_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
-      "question": "Next Israeli government formed by December 11, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-12T04:59:00+00:00",
-      "market_price": "0.4350",
-      "p_blind": "0.8800",
-      "p_blended": "0.7085",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2660",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:45:49.220420+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in before the Knesset by December 11, 2026, 11:59 PM ET.",
-        "base_rate": 0.7,
-        "bull_case": "Gadi Eisenkot has publicly announced he has successfully formed a new coalition government and informed President Herzog, setting the stage for imminent parliament approval and swearing-in.",
-        "bear_case": "The Knesset could face last-minute procedural hurdles, opposition stalling, or failure to pass the final confidence vote before the deadline.",
-        "summary_de": "Da Gadi Eisenkot verkündet hat, eine neue Regierung gebildet zu haben, und die offizielle Vereidigung vor der Knesset unmittelbar bevorsteht, ist ein positiver Ausgang sehr wahrscheinlich.",
-        "news_used": [
-          "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu - The New York Times",
-          "Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
-          "'I succeeded' | Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
-          "Israel’s new government: Eisenkot informs President Herzog he has formed Change Bloc coalition - All Israel News",
-          "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu - kare11.com"
-        ]
-      }
-    },
-    {
-      "id": 1730,
-      "ts": "2026-12-07T20:46:27.919870+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2550",
-      "p_blind": "0.4200",
-      "p_blended": "0.3229",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0729",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution criteria based on an actual lapse in appropriations causing suspended non-excepted operations by December 12, 11:59 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Congress is facing an imminent December 12 deadline amid severe partisan gridlock and specific political ultimatums, increasing the risk of a short-term funding lapse.",
-        "bear_case": "Congress historically manages to pass last-minute continuing resolutions (CRs) to avert actual shutdowns even when deadlines loom close.",
-        "summary_de": "Angesichts des bevorstehenden Fristendes am 12. Dezember und akuter politischer Spannungen im Kongress besteht ein erhöhtes, aber historisch oft noch abgewendetes Risiko eines kurzzeitigen Regierungsstillstands.",
-        "news_used": [
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "Past U.S. government shutdowns hit flights, TSA lines and airports - qz.com",
-          "Will a Government Shutdown Start Soon? How Tennessee Could Be Affected - The Commercial Appeal",
-          "Government shutdown looms Dec. 12. How it could affect Tennessee - The Commercial Appeal",
-          "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down - CNN",
-          "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer"
         ]
       }
     }
@@ -6564,6 +6553,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2072,
+      "ts": "2026-12-08T01:02:12.868438+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1236,
+      "candidates_found": 24,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.93,
+      "errors": []
+    },
+    {
       "id": 2071,
       "ts": "2026-12-08T00:16:55.302415+00:00",
       "dry_run": 0,
@@ -6789,18 +6790,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 74.32,
-      "errors": []
-    },
-    {
-      "id": 2052,
-      "ts": "2026-12-07T18:46:43.114539+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1107,
-      "candidates_found": 22,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 61.2,
       "errors": []
     }
   ]
