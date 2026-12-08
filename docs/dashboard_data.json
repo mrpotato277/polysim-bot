@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:47:02.715487+00:00",
+  "generated_at": "2026-12-08T08:01:57.308607+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,38 +11,32 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10308.78,
-    "reconciled_equity_usd": 10308.78,
+    "equity_usd": 10307.89,
+    "reconciled_equity_usd": 10307.89,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 411.72,
+    "positions_value_usd": 410.83,
     "deployed_pct": 3.99,
-    "total_pnl_usd": 308.78,
-    "total_pnl_pct": 3.09,
-    "unrealized_pnl_usd": -804.61,
+    "total_pnl_usd": 307.89,
+    "total_pnl_pct": 3.08,
+    "unrealized_pnl_usd": -805.5,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.61,
-    "brier_score": 0.2081,
-    "brier_resolved_count": 702,
-    "brier_blind_score": 0.2442,
-    "brier_market_score": 0.1997,
-    "brier_unique_markets": 98,
-    "total_forecasts": 1788,
+    "brier_score": 0.2206,
+    "brier_resolved_count": 728,
+    "brier_blind_score": 0.2568,
+    "brier_market_score": 0.2117,
+    "brier_unique_markets": 100,
+    "total_forecasts": 1789,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 342.05,
-    "politics": 7.11,
+    "politics": 6.22,
     "economics": 62.56
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-01T08:00:00+00:00",
-      "equity": 10851.58,
-      "cash": 10851.58,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-01T09:00:00+00:00",
       "equity": 10859.2,
@@ -192,13 +186,6 @@
       "equity": 10828.7,
       "cash": 10828.7,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T09:36:36.515280+00:00",
-      "equity": 10826.74,
-      "cash": 9897.06,
-      "deployed_pct": 8.59,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T09:42:00.018099+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.99,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T08:00:00+00:00",
+      "equity": 10307.89,
+      "cash": 10307.89,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-08T08:01:56.914024+00:00",
+      "equity": 10307.89,
+      "cash": 9897.06,
+      "deployed_pct": 3.99,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.0035,
+      "current_value": 6.22,
+      "unrealized_pnl": -214.22,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4594,6 +4594,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1789,
+      "ts": "2026-12-08T08:01:56.890938+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.3000",
+      "p_blind": "0.5500",
+      "p_blended": "0.4053",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1053",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The market resolves to Yes if a federal government shutdown occurs due to a lapse in appropriations by December 12 at 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "Deadlines are extremely tight, partisan stalemates persist over funding and policy riders (e.g., Ukraine support), and media reports indicate active preparations for a shutdown by December 11-12.",
+        "bear_case": "Congress frequently passes short-term Continuing Resolutions (CRs) at the last minute to avert shutdowns, as both parties typically wish to avoid holiday-season closures and associated political fallout.",
+        "summary_de": "Aufgrund akuter Budgetstreitigkeiten im Kongress und kurzfristiger Fristen bis zum 12. Dezember steigt die Wahrscheinlichkeit eines kurzzeitigen Regierungsstillstands.",
+        "news_used": [
+          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
+          "North Koreans told to use app to donate for warships",
+          "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "Hegseth prepares directive to end Ukraine support as government shutdown looms - USA Today",
+          "US risks fourth shutdown of Trump’s second term on Dec 12 - Nation Thailand",
+          "A Government Shutdown for the Holidays? What Federal Employees and Contractors Need to Know - Clearance Jobs"
+        ]
+      }
+    },
     {
       "id": 1788,
       "ts": "2026-12-08T07:47:02.278425+00:00",
@@ -4674,7 +4709,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T08:01:03.206124+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in before the Knesset, not merely an announcement or claim of having formed a government.",
@@ -5350,41 +5385,6 @@
         "summary_de": "Bitcoin müsste innerhalb weniger Tage um über 27 Prozent fallen, um die Schwelle von 34.000 USD zu erreichen, was angesichts des aktuellen Kursniveaus extrem unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,770.50 (24h range: $46,034.40 - $48,736.60, 30d realized annualized vol: ~79%).\nDistance from live spot to $34,000.00: -27.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.1d (1-sigma move = +/-10.3%, distance = 3.11 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 1764,
-      "ts": "2026-12-08T03:02:26.859395+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2850",
-      "p_blind": "0.2800",
-      "p_blended": "0.2828",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0072",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T06:15:45.432340+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Definitions are standard, focusing on a lapse in appropriations resulting in a suspension of non-excepted federal operations by the deadline.",
-        "base_rate": 0.25,
-        "bull_case": "Congress is running out of time with severe political standoffs and threats from Trump regarding troop and Ukraine aid policies, increasing the risk of missing the Dec 12 deadline.",
-        "bear_case": "Short-term continuing resolutions or last-minute legislative compromises remain the historical norm to avert actual shutdowns despite late-stage brinkmanship.",
-        "summary_de": "Trotz aktueller Verhandlungsengpässe und politischer Drohungen kurz vor der Frist am 12. Dezember ist eine Einigung oder eine kurzfristige Verlängerung weiterhin der historisch wahrscheinliche Ausgang.",
-        "news_used": [
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "Hegseth prepares directive to end Ukraine support as government shutdown looms - USA Today",
-          "US risks fourth shutdown of Trump’s second term on Dec 12 - Nation Thailand",
-          "Trump warns of troop removal from around world if government shuts down - 12newsnow.com",
-          "Government shutdown odds at 27.3% as funding deadline approaches - Kalshi News",
-          "Trump Threatens to Halt Ukraine Aid if Government Shuts Down - The New York Times"
-        ]
       }
     }
   ],
@@ -6542,6 +6542,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2093,
+      "ts": "2026-12-08T08:01:56.914779+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1164,
+      "candidates_found": 25,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.03,
+      "errors": []
+    },
+    {
       "id": 2092,
       "ts": "2026-12-08T07:47:02.283984+00:00",
       "dry_run": 0,
@@ -6769,18 +6781,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 68.22,
-      "errors": []
-    },
-    {
-      "id": 2073,
-      "ts": "2026-12-08T01:16:43.438380+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1227,
-      "candidates_found": 25,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 60.13,
       "errors": []
     }
   ]
