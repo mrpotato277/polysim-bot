@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:47:02.480559+00:00",
+  "generated_at": "2026-12-08T23:02:06.507147+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2435,
     "brier_market_score": 0.2011,
     "brier_unique_markets": 110,
-    "total_forecasts": 1881,
+    "total_forecasts": 1884,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "other": 60.61
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-01T23:00:00+00:00",
-      "equity": 10888.93,
-      "cash": 10888.93,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-02T00:00:00+00:00",
       "equity": 10890.71,
@@ -138,13 +132,6 @@
       "equity": 10766.51,
       "cash": 10766.51,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T15:16:26.679816+00:00",
-      "equity": 10704.32,
-      "cash": 9897.06,
-      "deployed_pct": 7.54,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T15:31:45.549369+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.38,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T23:00:00+00:00",
+      "equity": 10243.74,
+      "cash": 10243.74,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-08T23:02:06.238677+00:00",
+      "equity": 10243.75,
+      "cash": 9897.06,
+      "deployed_pct": 3.38,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,105 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1884,
+      "ts": "2026-12-08T23:02:06.237404+00:00",
+      "market_id": "0x34d423f6a193bc34f7fddb962dd3bf6a7cb3d9f13470458e2df5d9b361e26784",
+      "question": "Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-11T17:00:00+00:00",
+      "market_price": "0.1225",
+      "p_blind": "0.1200",
+      "p_blended": "0.1218",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0012",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on official Polymarket xtracker count between Dec 4 12:00 PM ET and Dec 11 12:00 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "Elon Musk's posting activity over recent intervals has occasionally fallen into a narrow band of 440-459 total posts/reposts.",
+        "bear_case": "A range of 20 posts is extremely narrow for a rolling 7-day window where Musk's daily tweet volume typically fluctuates heavily based on news cycles.",
+        "summary_de": "Die Wahrscheinlichkeit für exakt 440 bis 459 Tweets in diesem Zeitraum ist gering, da ein so enges Intervall bei Musks volatiler Aktivität statistisch unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1883,
+      "ts": "2026-12-08T23:02:04.871794+00:00",
+      "market_id": "0x0186da0c9a23bf7d7598da60ea082cd51b000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $38,000 on December 15?",
+      "category": "crypto",
+      "end_date": "2026-12-15T17:00:00+00:00",
+      "market_price": "0.9450",
+      "p_blind": "0.9400",
+      "p_blended": "0.9430",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle close at 12:00 ET on Dec 15, 2026 for BTC/USDT.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is trading well above the $38,000 strike at roughly $47,511, providing a robust buffer of 20% against downside volatility over the remaining week.",
+        "bear_case": "Crypto markets exhibit high volatility (~80% annualized), and a severe macro shock or sudden deleveraging cascade could theoretically trigger a steep flash crash below $38,000.",
+        "summary_de": "Bitcoin handelt derzeit mit rund 20 Prozent Puffer deutlich über dem Schwellenwert von 38.000 US-Dollar, weshalb die Wahrscheinlichkeit für ein Halten dieses Niveaus bis zum Fristende sehr hoch ist.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "December 9, 2026: BTC price at 4 PM CST on Dec 9, 2026 Crypto Prediction Market - Robinhood",
+          "Bitcoin Price Prediction: Options Traders Eye $38K Downside - Coinpaper",
+          "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+          "Is the Bitcoin Bottom Already In? Has the BTC Price Triggered the Recovery to New Highs? - Cryptonews.net",
+          "BTC price at 4 PM CST on Dec 8, 2026 - Robinhood"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,511.10 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $38,000.00: -20.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.7d (1-sigma move = +/-10.8%, distance = 2.06 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1882,
+      "ts": "2026-12-08T23:01:57.820723+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2500",
+      "p_blind": "0.2200",
+      "p_blended": "0.2357",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0143",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations and suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "Congress is actively scrambling with deep divisions and looming deadlines, raising the immediate risk of a funding lapse.",
+        "bear_case": "Congress historically finds a way to pass short-term continuing resolutions at the eleventh hour to avoid politically damaging holiday shutdowns.",
+        "summary_de": "Trotz aktueller Haushaltsstreitigkeiten und kurzfristiger Fristen schafft es der Kongress in letzter Minute meist noch, einen Shutdown durch Übergangsfinanzierungen abzuwenden.",
+        "news_used": [
+          "Government shutdown looms before Christmas: Which Florida benefits are at risk? - WPEC",
+          "Pentagon signals it's ready to halt aid to Ukraine as government shutdown looms",
+          "Congress scrambles to avoid government shutdown looming days away - CNBC",
+          "Government shutdown could disrupt Christmas Travel: What holiday flyers need to know - The American Bazaar",
+          "Republicans pursue different paths to avoid a government shutdown - 12News",
+          "Expert explains how Congress works to avoid a government shutdown - 12News"
+        ]
+      }
+    },
+    {
       "id": 1881,
       "ts": "2026-12-08T22:47:02.017707+00:00",
       "market_id": "0xd383cd95d5296a23aa9983d89b946f5dd496ebfaa5b9cc968718defeffa7c13e",
@@ -4611,7 +4710,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T23:01:13.809447+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official Polymarket xtracker.polymarket.com count for Elon Musk's posts between Dec 4 and Dec 11, 2026.",
@@ -4639,7 +4738,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T23:01:14.929476+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution requires actual suspension of non-excepted federal operations due to a funding lapse by December 12, 11:59 PM ET.",
@@ -4808,7 +4907,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T23:01:14.929476+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -4843,7 +4942,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T23:01:14.929476+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspended non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -4878,7 +4977,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:15:43.097779+00:00",
+      "last_checked_ts": "2026-12-08T23:01:15.165883+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Zähler basiert auf xtracker.polymarket.com und erfasst Hauptbeiträge, Zitate und Reposts im definierten Zeitraum.",
@@ -4939,7 +5038,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:01:06.188918+00:00",
+      "last_checked_ts": "2026-12-08T23:01:13.937230+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low prices from Dec 7 to Dec 13, 2026.",
@@ -5140,7 +5239,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:01:08.392793+00:00",
+      "last_checked_ts": "2026-12-08T23:01:14.929476+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5175,7 +5274,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:01:08.392793+00:00",
+      "last_checked_ts": "2026-12-08T23:01:14.929476+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly define a shutdown as a lapse in appropriations causing non-excepted operations suspension by Dec 12, 11:59 PM ET.",
@@ -5281,111 +5380,6 @@
         "news_used": [
           "Netanyahu vows to lead protest against Eisenkot ‘government of disaster’",
           "How much will Lebanon pay for Hezbollah’s gamble?"
-        ]
-      }
-    },
-    {
-      "id": 1859,
-      "ts": "2026-12-08T19:17:01.407612+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.1500",
-      "p_blended": "0.2232",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0868",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:01:08.392793+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on a genuine lapse in appropriations causing suspended non-excepted operations by December 12.",
-        "base_rate": 0.25,
-        "bull_case": "Deep partisan divides and a tight December 11 funding deadline create a narrow window where a short lapse or standoff remains possible despite recent short-term bill introductions.",
-        "bear_case": "The House has already unveiled a short-term funding bill and bipartisan leadership is actively working to pass stopgap measures before the deadline to avoid a holiday shutdown.",
-        "summary_de": "Trotz bevorstehender Fristen haben Kongress und Senat kurzfristige Finanzierungsvorschläge vorgelegt, weshalb ein echter Regierungsstillstand unwahrscheinlich ist.",
-        "news_used": [
-          "Expert explains how Congress works to avoid a government shutdown - 12newsnow.com",
-          "US government shutdown odds ahead of December 11 funding deadline - Beinsure",
-          "Government shutdown 2026: What are the odds for December? - The Clarion-Ledger",
-          "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News",
-          "What closes during a government shutdown? What stays open in 2026? - Bergen Record",
-          "GOP senator: ‘Government shutdown over the holidays is abhorrent’ - The Hill"
-        ]
-      }
-    },
-    {
-      "id": 1858,
-      "ts": "2026-12-08T19:02:30.224445+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.1800",
-      "p_blended": "0.2441",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0659",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:01:08.392793+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves YES if a federal government shutdown occurs due to a lapse in appropriations by December 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress is facing a tight December 11 funding deadline with partisan gridlock and a short-term bill unveiled by the House still needing Senate agreement, raising the risk of a brief lapse.",
-        "bear_case": "Despite holiday posturing, leadership typically manages to pass short-term continuing resolutions (CRs) at the last minute to avoid politically damaging holiday shutdowns.",
-        "summary_de": "Obwohl die Haushaltsfrist im Dezember kurz bevorsteht und Verhandlungen schwierig sind, gelingt es dem Kongress in letzter Minute meist noch, Verlängerungen zu verabschieden, um einen Shutdown zu verhindern.",
-        "news_used": [
-          "US government shutdown odds ahead of December 11 funding deadline - Beinsure",
-          "Government shutdown 2026: What are the odds for December? - The Clarion-Ledger",
-          "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News",
-          "What closes during a government shutdown? What stays open in 2026? - Bergen Record",
-          "GOP senator: ‘Government shutdown over the holidays is abhorrent’ - The Hill",
-          "Prediction markets show rising odds of government shutdown - USA Today"
-        ]
-      }
-    },
-    {
-      "id": 1857,
-      "ts": "2026-12-08T18:46:33.787116+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.2500",
-      "p_blended": "0.2786",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0214",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T21:01:08.392793+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules clearly define a shutdown as a lapse in appropriations causing non-excepted federal operations to suspend by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "Congress is facing an imminent funding deadline with late-stage negotiations over a short-term continuing resolution, raising the risk of a brief lapse in appropriations.",
-        "bear_case": "Despite holiday rhetoric and brinkmanship, congressional leadership typically passes a stopgap funding bill at the eleventh hour to avert an actual government shutdown.",
-        "summary_de": "Trotz aktueller Haushaltsdebatten und kurzfristiger Risiken im Kongress wird in letzter Minute meist eine Einigung erzielt, um einen echten Regierungsstillstand zu verhindern.",
-        "news_used": [
-          "Government shutdown 2026: What are the odds for December? - The Clarion-Ledger",
-          "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News",
-          "What closes during a government shutdown? What stays open in 2026? - Bergen Record",
-          "GOP senator: ‘Government shutdown over the holidays is abhorrent’ - The Hill",
-          "Prediction markets show rising odds of government shutdown - USA Today",
-          "Why the risks for a government shutdown this week are rising in Washington - MarketWatch"
         ]
       }
     }
@@ -6544,6 +6538,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2147,
+      "ts": "2026-12-08T23:02:06.239116+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1154,
+      "candidates_found": 26,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 53.64,
+      "errors": []
+    },
+    {
       "id": 2146,
       "ts": "2026-12-08T22:47:02.022125+00:00",
       "dry_run": 0,
@@ -6776,18 +6782,6 @@
       "errors": [
         "Forecaster error for 0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e: All Gemini models failed for forecast: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
       ]
-    },
-    {
-      "id": 2127,
-      "ts": "2026-12-08T17:17:17.830686+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1214,
-      "candidates_found": 21,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 93.92,
-      "errors": []
     }
   ]
 }
