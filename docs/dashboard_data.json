@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:02:28.238299+00:00",
+  "generated_at": "2026-12-08T10:16:36.810183+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2591,
     "brier_market_score": 0.2151,
     "brier_unique_markets": 102,
-    "total_forecasts": 1799,
+    "total_forecasts": 1801,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -180,13 +180,6 @@
       "equity": 10826.74,
       "cash": 10826.74,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T10:21:51.014341+00:00",
-      "equity": 10826.74,
-      "cash": 9897.06,
-      "deployed_pct": 8.59,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T10:26:32.546424+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.0,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T10:16:36.465067+00:00",
+      "equity": 10309.85,
+      "cash": 9897.06,
+      "deployed_pct": 4.0,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1801,
+      "ts": "2026-12-08T10:16:36.463244+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.4350",
+      "p_blind": "0.3800",
+      "p_blended": "0.4196",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0104",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin experiences high volatility (80% annualized), and a sudden flush or cascade could easily trigger a 7.5% drop to $44,000 within the remaining week.",
+        "bear_case": "Current spot price is comfortably above $47,500 and recent sentiment leans bullish with strong support holding above $46,000, making a deeper correction unlikely before expiry.",
+        "summary_de": "Da Bitcoin aktuell bei rund 47.500 USD handelt und nur ein Rücksetzer von etwa 7,5% zum Auslösen erforderlich ist, besteht bei hoher Krypto-Volatilität eine moderate Wahrscheinlichkeit für einen Dip auf 44.000 USD.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,551.10 (24h range: $46,034.40 - $48,249.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $44,000.00: -7.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.8d (1-sigma move = +/-10.0%, distance = 0.77 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1800,
+      "ts": "2026-12-08T10:16:34.356531+00:00",
+      "market_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
+      "question": "Next Israeli government formed by December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-12T04:59:00+00:00",
+      "market_price": "0.6300",
+      "p_blind": "0.8500",
+      "p_blended": "0.7320",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1020",
+      "strategy_type": "news_lag",
+      "resolution_risk": "medium",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market requires the government to be officially sworn in before the Knesset by December 11, 2026; mere announcement or notification to the President is insufficient.",
+        "base_rate": 0.7,
+        "bull_case": "Gadi Eisenkot has announced to President Herzog that he successfully formed a coalition government before his deadline, setting the stage for swift parliamentary approval and swearing-in.",
+        "bear_case": "Although a government has been announced, it still requires official Knesset approval and swearing-in before the December 11 deadline, leaving room for parliamentary delays or political collapse.",
+        "summary_de": "Gadi Eisenkot hat dem Präsidenten die Bildung einer neuen Regierung gemeldet, wodurch die offizielle Vereidigung vor der Knesset kurz bevorsteht.",
+        "news_used": [
+          "Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Eisenkot announced he formed a government. What happens now? - The Times of Israel",
+          "'I succeeded' | Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Israel’s new government: Eisenkot informs President Herzog he has formed Change Bloc coalition - All Israel News",
+          "Gadi Eisenkot tells Herzog he has formed a government, paving way to replace Netanyahu - Ynetnews",
+          "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu - kare11.com"
+        ]
+      }
+    },
     {
       "id": 1799,
       "ts": "2026-12-08T10:02:27.822382+00:00",
@@ -5108,7 +5174,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T08:30:56.699083+00:00",
+      "last_checked_ts": "2026-12-08T10:15:41.069224+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance ETH/USDT 1-minute candle Low price during the exact date range (Dec 7-13). Standard exchange-specific low check.",
@@ -5168,7 +5234,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T08:45:40.170607+00:00",
+      "last_checked_ts": "2026-12-08T10:15:41.555958+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1m candles for BTC/USDT between Dec 7 and Dec 13, 2026.",
@@ -5201,7 +5267,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T08:30:57.065770+00:00",
+      "last_checked_ts": "2026-12-08T10:15:41.394476+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in before the Knesset by Dec 11, 2026. Announcement is not sufficient; actual inauguration is required.",
@@ -5236,7 +5302,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T08:45:40.170607+00:00",
+      "last_checked_ts": "2026-12-08T10:15:41.555958+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low price between Dec 7 and Dec 13, 2026.",
@@ -5326,7 +5392,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T08:30:55.862500+00:00",
+      "last_checked_ts": "2026-12-08T10:15:40.245651+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV or consensus reporting will clearly define the tournament winner by the December 15, 2026 deadline.",
@@ -5341,76 +5407,6 @@
           "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled",
           "CS2 Major Playoffs Start December 10: Singapore Bracket, Times and the S$1,000 Four-Day Seat - Shane the Gamer",
           "PGL Major Singapore Playoffs: Bracket, Times & Predictions - Everything Edinburgh"
-        ]
-      }
-    },
-    {
-      "id": 1776,
-      "ts": "2026-12-08T06:16:32.899170+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3450",
-      "p_blind": "0.3500",
-      "p_blended": "0.3467",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0067",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T08:45:41.378973+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules rely on HLTV or consensus reporting for the official tournament winner.",
-        "base_rate": 0.25,
-        "bull_case": "Vitality is entering the playoffs as top favorites, facing 1win in the initial playoff bracket with strong recent analyst backing.",
-        "bear_case": "Counter-Strike majors feature extreme volatility in single-elimination playoff brackets, with formidable contenders like Spirit and FURIA also in the running.",
-        "summary_de": "Vitality gilt als Favorit für das PGL Major Singapore, jedoch birgt die Playoffs-Phase im Counter-Strike hohe Unwägbarkeiten gegen starke Konkurrenz.",
-        "news_used": [
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "PGL Major Singapore Playoff Bracket Set: FURIA Face Spirit, Vitality Meet 1win - Gambling.com",
-          "Pimp Names Vitality Favorites for PGL Major Singapore 2026 - Skin.Club Community",
-          "Singapore Major Stage 3: the 10 highest-rated players - Pley.gg",
-          "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled",
-          "CS2 Major Playoffs Start December 10: Singapore Bracket, Times and the S$1,000 Four-Day Seat - Shane the Gamer"
-        ]
-      }
-    },
-    {
-      "id": 1775,
-      "ts": "2026-12-08T06:16:31.656825+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3150",
-      "p_blind": "0.5500",
-      "p_blended": "0.4148",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1048",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T10:01:13.473300+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if a lapse in appropriations results in suspended non-excepted federal operations by December 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress is facing a severe deadline with active brinkmanship, and recent reports indicate serious preparations for a shutdown amid deep partisan divides over funding and policy riders.",
-        "bear_case": "Congress frequently passes short-term continuing resolutions at the eleventh hour to avert shutdowns, as both sides ultimately prefer to avoid the political fallout.",
-        "summary_de": "Angesichts der kurz vor dem Ablauf stehenden Frist und akuter politischer Spannungen im Kongress besteht ein erhöhtes Risiko für einen kurzzeitigen Regierungsstillstand.",
-        "news_used": [
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "North Koreans told to use app to donate for warships",
-          "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "Hegseth prepares directive to end Ukraine support as government shutdown looms - USA Today",
-          "US risks fourth shutdown of Trump’s second term on Dec 12 - Nation Thailand",
-          "Trump warns of troop removal from around world if government shuts down - 12newsnow.com"
         ]
       }
     }
@@ -6569,6 +6565,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2102,
+      "ts": "2026-12-08T10:16:36.465816+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1121,
+      "candidates_found": 21,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.3,
+      "errors": []
+    },
+    {
       "id": 2101,
       "ts": "2026-12-08T10:02:27.830643+00:00",
       "dry_run": 0,
@@ -6794,18 +6802,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 83.96,
-      "errors": []
-    },
-    {
-      "id": 2082,
-      "ts": "2026-12-08T03:46:40.558095+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1216,
-      "candidates_found": 26,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 60.12,
       "errors": []
     }
   ]
