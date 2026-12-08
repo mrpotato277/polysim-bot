@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:02:30.732124+00:00",
+  "generated_at": "2026-12-08T19:17:20.754838+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.72,
-    "brier_score": 0.2131,
-    "brier_resolved_count": 766,
-    "brier_blind_score": 0.2474,
-    "brier_market_score": 0.2047,
-    "brier_unique_markets": 108,
-    "total_forecasts": 1858,
+    "brier_score": 0.2112,
+    "brier_resolved_count": 770,
+    "brier_blind_score": 0.2451,
+    "brier_market_score": 0.2028,
+    "brier_unique_markets": 109,
+    "total_forecasts": 1862,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -144,13 +144,6 @@
       "equity": 10828.7,
       "cash": 10828.7,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T13:06:46.143351+00:00",
-      "equity": 10828.7,
-      "cash": 9897.06,
-      "deployed_pct": 8.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T13:11:30.555167+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.68,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T19:17:20.365567+00:00",
+      "equity": 10274.84,
+      "cash": 9897.06,
+      "deployed_pct": 3.68,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,132 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1862,
+      "ts": "2026-12-08T19:17:20.361507+00:00",
+      "market_id": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.0495",
+      "p_blind": "0.0400",
+      "p_blended": "0.0465",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0105",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a general closure of Iranian airspace (Tehran FIR) for commercial flights, excluding weather-related closures.",
+        "base_rate": 0.05,
+        "bull_case": "A sudden military escalation, regional war, or imminent foreign strike could prompt Iran to completely close its airspace for safety or defensive reasons.",
+        "bear_case": "Complete airspace closures are rare, economically damaging, and typically avoided unless a full-scale war or immediate imminent attack is underway.",
+        "summary_de": "Eine vollständige und allgemeine Schließung des iranischen Luftraums ist ein extremes Ereignis, das historisch selten ohne unmittelbar bevorstehenden Krieg eintritt.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1861,
+      "ts": "2026-12-08T19:17:16.565470+00:00",
+      "market_id": "0x0115db43f7fc7c09e3629170d64790a366000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.2150",
+      "p_blind": "0.8500",
+      "p_blended": "0.4862",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2762",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based strictly on Binance 1-minute BTC/USDT low candle hitting <= $42,000 between Dec 7-13.",
+        "base_rate": 0.25,
+        "bull_case": "News headlines indicate Bitcoin recently dropped below $42,000 during the early days of the Dec 7-13 window, meaning the condition may have already been satisfied on Binance.",
+        "bear_case": "Live spot is currently around $47,671, and if the dip has already occurred and reversed or hasn't breached $42k on Binance specifically, current high volatility could still fail to breach the $42k mark before the window closes.",
+        "summary_de": "Aktuelle Marktdaten und Nachrichten deuten darauf hin, dass Bitcoin in dem relevanten Zeitraum bereits unter 42.000 USD gefallen ist, womit die Bedingung für ein Ja erfüllt sein dürfte.",
+        "news_used": [
+          "DOGE Rises to $0.05 as Dip Buyers Return After Bitcoin's Drop Below $42,000 - CryptoDaily",
+          "Crypto rallies as OpenAI, Anthropic ease quantum security fears - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,671.60 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $42,000.00: -11.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-9.7%, distance = 1.30 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1860,
+      "ts": "2026-12-08T19:17:03.463254+00:00",
+      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
+      "question": "Netanyahu out by December 13, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-14T04:59:00+00:00",
+      "market_price": "0.8150",
+      "p_blind": "0.3000",
+      "p_blended": "0.6234",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1766",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Netanyahu ceases to be Prime Minister by Dec 13, 2026, or if his resignation/removal is announced by then.",
+        "base_rate": 0.25,
+        "bull_case": "Political instability, coalition pressure, and ongoing opposition moves (such as Eisenkot's potential government formation efforts) could force Netanyahu out or trigger early elections/resignation.",
+        "bear_case": "Netanyahu has historically survived numerous political crises and legal challenges, maintaining tight control over his coalition despite heavy pressure.",
+        "summary_de": "Trotz anhaltender politischer Spannungen und Oppositionsversuche zur Regierungsbildung bleibt unklar, ob Netanyahu bis Mitte Dezember tatsächlich aus dem Amt scheidet.",
+        "news_used": [
+          "Netanyahu vows to lead protest against Eisenkot ‘government of disaster’",
+          "How much will Lebanon pay for Hezbollah’s gamble?"
+        ]
+      }
+    },
+    {
+      "id": 1859,
+      "ts": "2026-12-08T19:17:01.407612+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.1500",
+      "p_blended": "0.2232",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0868",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends on a genuine lapse in appropriations causing suspended non-excepted operations by December 12.",
+        "base_rate": 0.25,
+        "bull_case": "Deep partisan divides and a tight December 11 funding deadline create a narrow window where a short lapse or standoff remains possible despite recent short-term bill introductions.",
+        "bear_case": "The House has already unveiled a short-term funding bill and bipartisan leadership is actively working to pass stopgap measures before the deadline to avoid a holiday shutdown.",
+        "summary_de": "Trotz bevorstehender Fristen haben Kongress und Senat kurzfristige Finanzierungsvorschläge vorgelegt, weshalb ein echter Regierungsstillstand unwahrscheinlich ist.",
+        "news_used": [
+          "Expert explains how Congress works to avoid a government shutdown - 12newsnow.com",
+          "US government shutdown odds ahead of December 11 funding deadline - Beinsure",
+          "Government shutdown 2026: What are the odds for December? - The Clarion-Ledger",
+          "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News",
+          "What closes during a government shutdown? What stays open in 2026? - Bergen Record",
+          "GOP senator: ‘Government shutdown over the holidays is abhorrent’ - The Hill"
+        ]
+      }
+    },
     {
       "id": 1858,
       "ts": "2026-12-08T19:02:30.224445+00:00",
@@ -5015,7 +5141,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T17:45:47.422664+00:00",
+      "last_checked_ts": "2026-12-08T19:15:53.960105+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves according to official HLTV results for the PGL Major Singapore 2026 winner by the December 15, 2026 deadline.",
@@ -5120,7 +5246,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T17:45:47.725729+00:00",
+      "last_checked_ts": "2026-12-08T19:15:54.419631+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify official information or credible reporting of resignation/removal before the deadline.",
@@ -5185,7 +5311,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T17:30:55.992701+00:00",
+      "last_checked_ts": "2026-12-08T19:15:51.844787+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via Binance BTC/USDT 1-minute candle Low price during the specified date range.",
@@ -5216,7 +5342,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T17:30:56.155467+00:00",
+      "last_checked_ts": "2026-12-08T19:15:52.099285+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag verlangt eine offizielle Vereidigung vor der Knesset bis zum Stichtag, nicht nur eine Ankündigung.",
@@ -5298,140 +5424,6 @@
           "Chess-Spanish commentator apologises for racist remarks - Reuters",
           "Chess: Racist commentary allegations overshadow Gukesh’s Game 11 win - Al Jazeera",
           "Gukesh's comeback win over Sindarov overshadowed by alleged racial stereotyping - Rediff.com"
-        ]
-      }
-    },
-    {
-      "id": 1837,
-      "ts": "2026-12-08T16:02:05.432150+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.3500",
-      "p_blended": "0.3245",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0245",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T19:01:13.955271+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag schließt explizit nur Fälle ein, in denen tatsächlich nicht-ausgenommene Operationen eingestellt werden und bundesstaatliche Mitarbeiter beurlaubt werden.",
-        "base_rate": 0.25,
-        "bull_case": "Verhandlungen über den Haushalt stecken im Kongress fest, und Medienberichte über bevorstehende Abstimmungen deuten auf akutes Risiko eines Fristüberschreits hin.",
-        "bear_case": "Kongress und Präsident einigen sich in letzter Minute typischerweise auf eine erneute Übergangsfinanzierung (CR), um einen Regierungsstillstand zu vermeiden.",
-        "summary_de": "Trotz aktueller Verhandlungsschwierigkeiten und Medienaufmerksamkeit ist eine Last-Minute-Einigung zur Vermeidung eines Shutdowns weiterhin das wahrscheinlichste Szenario.",
-        "news_used": [
-          "What are the odds of a government shutdown in December 2026? - Delawareonline.com",
-          "How a government shutdown could affect holiday travel - Yahoo",
-          "Will a government shutdown impact holiday travel? What travelers should know - The Palm Beach Post",
-          "When can we expect Congress to vote to avoid a government shutdown? - PhillyBurbs",
-          "Hegseth threatening this drastic action if there’s a government shutdown - AL.com",
-          "Government shutdown 2026 update: When is the next Senate vote? - Bergen Record"
-        ]
-      }
-    },
-    {
-      "id": 1836,
-      "ts": "2026-12-08T15:47:08.657644+00:00",
-      "market_id": "0x01c7c313f3f0c643cf72e125444d589a83000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $34,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.0415",
-      "p_blind": "0.0100",
-      "p_blended": "0.0268",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T18:01:01.918229+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
-        "base_rate": 0.01,
-        "bull_case": "Extreme crypto flash crashes or exchange liquidations could trigger a sharp 27% drop within the week.",
-        "bear_case": "Bitcoin is currently trading near $46,600, requiring a massive and rapid 27.1% flash crash to reach $34,000, which is over 3 standard moves away in a short timeframe.",
-        "summary_de": "Bitcoin müsste innerhalb weniger Tage um über 27 Prozent abstürzen, um die Marke von 34.000 US-Dollar zu erreichen, was angesichts des aktuellen Kurses von rund 46.600 US-Dollar äußerst unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,612.10 (24h range: $46,437.50 - $48,249.70, 30d realized annualized vol: ~79%).\nDistance from live spot to $34,000.00: -27.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.6d (1-sigma move = +/-9.8%, distance = 3.22 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 1835,
-      "ts": "2026-12-08T15:47:04.309711+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1505",
-      "p_blind": "0.1200",
-      "p_blended": "0.1363",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0137",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T18:30:58.641623+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules rely on HLTV or credible consensus for the tournament winner.",
-        "base_rate": 0.15,
-        "bull_case": "FUT has reached the playoffs of the PGL Major Singapore 2026, showing strong form and tournament pedigree as playoff debutants.",
-        "bear_case": "FUT faces formidable, highly experienced tier-1 opponents like NAVI, Vitality, and Spirit in the playoffs, making them underdogs to win the entire event.",
-        "summary_de": "FUT hat sich zwar für die Playoffs des PGL Major Singapore 2026 qualifiziert, gilt gegen erfahrene Top-Favoriten wie NAVI und Vitality im Turnierverlauf jedoch als Außenseiter.",
-        "news_used": [
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
-          "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community",
-          "“It’s like we’re not playing together”: donk on Spirit’s comms - Pley.gg",
-          "Aleksib: \"NAVI Must Stay Humble Ahead of FUT Match\" - Skin.Club Community",
-          "FUT’s playoff debutants lead the Major’s first-timers - Pley.gg",
-          "PGL Major Singapore Playoffs: Bracket, 10-13 Dec - GameTrader.SG"
-        ]
-      }
-    },
-    {
-      "id": 1834,
-      "ts": "2026-12-08T15:46:59.587886+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.4000",
-      "p_blended": "0.3456",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0456",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T19:01:13.955271+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The resolution criteria are clear, requiring an actual lapse in appropriations causing suspended non-excepted operations by December 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress and the Senate are deeply split over funding legislation just days before the December 12 deadline, with media reports highlighting a looming shutdown.",
-        "bear_case": "Despite late-stage brinkmanship and divided positions, Congress typically passes a short-term continuing resolution at the eleventh hour to avert a shutdown.",
-        "summary_de": "Trotz anhaltender Haushaltsstreitigkeiten und eines drohenden Fristendes am 12. Dezember ist eine Einigung in letzter Minute durch eine Übergangsfinanzierung historisch am wahrscheinlichsten.",
-        "news_used": [
-          "How a government shutdown could affect holiday travel - Yahoo",
-          "Will a government shutdown impact holiday travel? What travelers should know - The Palm Beach Post",
-          "Hegseth threatening this drastic action if there’s a government shutdown - AL.com",
-          "Government Shutdown Looms Dec. 12 as Airlines Warn of Delays - deeparrival.com",
-          "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-          "Hegseth prepares directive to end Ukraine support as government shutdown looms - USA Today"
         ]
       }
     }
@@ -6590,6 +6582,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2135,
+      "ts": "2026-12-08T19:17:20.366058+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1103,
+      "candidates_found": 19,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 91.57,
+      "errors": []
+    },
+    {
       "id": 2134,
       "ts": "2026-12-08T19:02:30.233215+00:00",
       "dry_run": 0,
@@ -6831,21 +6835,6 @@
       "trades_executed": 0,
       "duration_sec": 62.97,
       "errors": []
-    },
-    {
-      "id": 2115,
-      "ts": "2026-12-08T14:02:30.344000+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1224,
-      "candidates_found": 25,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 85.21,
-      "errors": [
-        "Forecaster error for 0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0xd0b4d80c014e7e420eb11dc4a3b8716c644f11aaacad6b0d8d325d503c3fa0e4: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
