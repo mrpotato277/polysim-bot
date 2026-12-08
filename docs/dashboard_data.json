@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:01:53.320526+00:00",
+  "generated_at": "2026-12-08T22:31:39.381410+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10274.84,
-    "reconciled_equity_usd": 10274.84,
+    "equity_usd": 10243.75,
+    "reconciled_equity_usd": 10243.75,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 377.78,
-    "deployed_pct": 3.68,
-    "total_pnl_usd": 274.84,
-    "total_pnl_pct": 2.75,
-    "unrealized_pnl_usd": -838.55,
+    "positions_value_usd": 346.69,
+    "deployed_pct": 3.38,
+    "total_pnl_usd": 243.75,
+    "total_pnl_pct": 2.44,
+    "unrealized_pnl_usd": -869.64,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.72,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2435,
     "brier_market_score": 0.2011,
     "brier_unique_markets": 110,
-    "total_forecasts": 1877,
+    "total_forecasts": 1879,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 310.95,
+    "geopolitics": 279.86,
     "politics": 6.22,
     "other": 60.61
   },
@@ -132,13 +132,6 @@
       "equity": 10828.7,
       "cash": 10828.7,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T14:31:49.490335+00:00",
-      "equity": 10828.7,
-      "cash": 9897.06,
-      "deployed_pct": 8.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T15:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.68,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T22:31:39.048124+00:00",
+      "equity": 10243.75,
+      "cash": 9897.06,
+      "deployed_pct": 3.38,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.05,
-      "current_value": 310.95,
-      "unrealized_pnl": -606.74,
+      "current_price": 0.045,
+      "current_value": 279.86,
+      "unrealized_pnl": -637.83,
       "p_yes": 0.9271,
       "p_blended": 0.0729,
       "edge_net": 0.0,
@@ -4595,6 +4595,70 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1879,
+      "ts": "2026-12-08T22:31:39.043931+00:00",
+      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.2850",
+      "p_blind": "0.3800",
+      "p_blended": "0.3098",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0298",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle high reaching or exceeding $52,000 between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "High crypto volatility (~80% annualized) and heavy momentum can easily cover the 9.7% gap to $52k within a 7-day period if a breakout occurs.",
+        "bear_case": "Current spot price is near $47,419 and requires a substantial near-term rally of nearly 10% against recent resistance levels within the defined 7-day window.",
+        "summary_de": "Bitcoin handelt derzeit bei etwa 47.419 USD und benötigt einen Anstieg von rund 9,7 Prozent innerhalb einer Woche, um die Marke von 52.000 USD zu erreichen; angesichts der hohen Volatilität im Kryptomarkt ist dies möglich, aber keineswegs garantiert.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,419.20 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $52,000.00: +9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-9.6%, distance = 0.96 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 1878,
+      "ts": "2026-12-08T22:31:37.181037+00:00",
+      "market_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
+      "question": "Next Israeli government formed by December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-12T04:59:00+00:00",
+      "market_price": "0.8200",
+      "p_blind": "0.8500",
+      "p_blended": "0.8328",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0128",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt verlangt eine offizielle Vereidigung vor der Knesset bis zum 11. Dezember 2026, 23:59 Uhr ET.",
+        "base_rate": 0.3,
+        "bull_case": "Gadi Eisenkot hat offiziell erklärt, er habe eine neue Regierung gebildet und den Staatspräsidenten informiert, was unmittelbar vor der parlamentarischen Zustimmung steht.",
+        "bear_case": "Es handelt sich um eine Minderheitsregierung, und die formelle Vereidigung vor der Knesset könnte durch politische Hürden oder Verzögerungen bis nach die Frist scheitern.",
+        "summary_de": "Da Gadi Eisenkot die Bildung einer neuen Regierung verkündet hat und die parlamentarische Abstimmung unmittelbar bevorsteht, ist eine erfolgreiche Vereidigung vor Ablauf der Frist sehr wahrscheinlich.",
+        "news_used": [
+          "Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Eisenkot announced he formed a government. What happens now? - The Times of Israel",
+          "'I succeeded' | Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Gadi Eisenkot informed President of Israel about formation of minority government - 1Lurer"
+        ]
+      }
+    },
+    {
       "id": 1877,
       "ts": "2026-12-08T22:01:53.004973+00:00",
       "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
@@ -4611,7 +4675,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T22:30:53.944527+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt entscheidet sich eindeutig anhand des offiziellen Turniersiegers gemäß HLTV für den PGL Major Singapore 2026.",
@@ -4985,7 +5049,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T20:45:50.790896+00:00",
+      "last_checked_ts": "2026-12-08T22:30:53.418536+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Zählzeitraum endet am 11. Dezember 2026 um 12:00 PM ET; maßgeblich ist der offizielle XTracker von Polymarket.",
@@ -5324,73 +5388,6 @@
         "summary_de": "Ein Rücksetzer von Ethereum auf 1.100 US-Dollar innerhalb einer Woche erfordert einen beträchtlichen Einbruch von über 23 Prozent, welcher bei der aktuellen Marktvolatilität ohne spezifische Krisentreiber eher unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "ETH/USD live spot (Kraken): $1,438.72 (24h range: $1,405.44 - $1,475.29, 30d realized annualized vol: ~76%).\nDistance from live spot to $1,100.00: -23.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-9.2%, distance = 2.91 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 1854,
-      "ts": "2026-12-08T18:16:44.110936+00:00",
-      "market_id": "0x01ea42b3277a0713cd6db4952588e58627000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $38,000 on December 14?",
-      "category": "crypto",
-      "end_date": "2026-12-14T17:00:00+00:00",
-      "market_price": "0.9570",
-      "p_blind": "0.9400",
-      "p_blended": "0.9504",
-      "confidence": "0.8500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T20:16:01.105099+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution rules based on Binance 1-minute close at 12:00 ET on Dec 14, 2026 for BTC/USDT.",
-        "base_rate": 0.85,
-        "bull_case": "Bitcoin is currently trading near $47,500, offering a significant 20% buffer above the $38,000 threshold with less than a week remaining until expiration.",
-        "bear_case": "Extreme crypto market volatility and heavy fat tails present a non-zero risk of a severe flash crash over the next week.",
-        "summary_de": "Bitcoin handelt derzeit mit rund 20 Prozent Pfund komfortabel über der Marke von 38.000 US-Dollar, wodurch ein Verbleib über diesem Niveau bis zum Verfallsdatum sehr wahrscheinlich ist.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-          "Bitcoin at 12:00pm ET · US Treasury quarterly refunding - Coinbase",
-          "XRP price at Dec 8, 2026 at 5pm EST? - Coinbase",
-          "Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen - 24/7 Wall St."
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,492.00 (24h range: $46,180.00 - $48,249.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $38,000.00: -20.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-10.2%, distance = 2.19 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 1853,
-      "ts": "2026-12-08T18:02:21.317441+00:00",
-      "market_id": "0x019643b30191223e9c470c0ba7ae14bc0d000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $36,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.0550",
-      "p_blind": "0.0200",
-      "p_blended": "0.0359",
-      "confidence": "0.8500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0241",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T22:01:01.066397+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
-        "base_rate": 0.05,
-        "bull_case": "Bitfinex reports risk factors pointing to a potential correction or cascade toward the $36,000–$40,000 range, highlighting downside volatility.",
-        "bear_case": "Current spot is around $46,981, requiring a steep drop of over 23% within a week, which far exceeds standard expected volatility despite crypto fat tails.",
-        "summary_de": "Bitcoin liegt derzeit bei etwa 47.000 USD, weshalb ein Rücksetzer auf 36.000 USD innerhalb weniger Tage einen extremen und unwahrscheinlichen Kurssturz von über 23 Prozent erfordern würde.",
-        "news_used": [
-          "Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case - TradingView",
-          "Bitfinex Says There Is a Risk That Bitcoin Could Retest the $36,000–$40,000 Range - Bitcoin Sistemi"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,981.10 (24h range: $46,180.00 - $48,249.70, 30d realized annualized vol: ~79%).\nDistance from live spot to $36,000.00: -23.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.5d (1-sigma move = +/-9.7%, distance = 2.74 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6548,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2145,
+      "ts": "2026-12-08T22:31:39.049147+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1154,
+      "candidates_found": 22,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 48.65,
+      "errors": []
+    },
+    {
       "id": 2144,
       "ts": "2026-12-08T22:01:53.025208+00:00",
       "dry_run": 0,
@@ -6780,21 +6789,6 @@
       "trades_executed": 0,
       "duration_sec": 77.68,
       "errors": [
-        "Forecaster error for 0x105ccac0fac2e56f3ec455ef19e6ee42aa2d8a8edd07a18038b89555385463ca: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2125,
-      "ts": "2026-12-08T16:46:53.873492+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1116,
-      "candidates_found": 22,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 65.87,
-      "errors": [
-        "Forecaster error for 0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
         "Forecaster error for 0x105ccac0fac2e56f3ec455ef19e6ee42aa2d8a8edd07a18038b89555385463ca: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
