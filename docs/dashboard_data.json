@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:32:23.634662+00:00",
+  "generated_at": "2026-12-08T04:46:43.490268+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2385,
     "brier_market_score": 0.1961,
     "brier_unique_markets": 94,
-    "total_forecasts": 1770,
+    "total_forecasts": 1772,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -204,13 +204,6 @@
       "equity": 10826.74,
       "cash": 10826.74,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T08:51:35.296801+00:00",
-      "equity": 10828.7,
-      "cash": 9897.06,
-      "deployed_pct": 8.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T08:56:26.132465+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.98,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T04:46:43.174253+00:00",
+      "equity": 10306.83,
+      "cash": 9897.06,
+      "deployed_pct": 3.98,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,63 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1772,
+      "ts": "2026-12-08T04:46:43.171784+00:00",
+      "market_id": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.0455",
+      "p_blind": "0.0300",
+      "p_blended": "0.0403",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0077",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a general commercial airspace closure covering the Tehran FIR not solely due to weather before December 15, 2026, 11:59 PM ET.",
+        "base_rate": 0.05,
+        "bull_case": "Escalation of regional conflict could prompt Iranian authorities to close their airspace entirely for military defense or strategic reasons.",
+        "bear_case": "Full airspace closures are extremely rare outside of active, massive military campaigns or direct invasions, and Iran typically keeps commercial transit open to maintain revenue and basic logistics.",
+        "summary_de": "Eine vollständige und generelle Schließung des iranischen Luftraums für den kommerziellen Flugverkehr ist ein historisch seltenes Ereignis, das ohne extrem akute militärische Konflikte unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1771,
+      "ts": "2026-12-08T04:46:38.643815+00:00",
+      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1750",
+      "p_blind": "0.1400",
+      "p_blended": "0.1644",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0056",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.12,
+        "bull_case": "High crypto volatility (~80% annualized) and potential flash crashes or sudden macro shocks could bridge the 15.1% gap down to $40,000 within the week.",
+        "bear_case": "Current spot price is well above $47,000, requiring a significant 15% drop over a 6-day window without any immediate negative catalysts currently priced in.",
+        "summary_de": "Trotz hoher Krypto-Volatilität ist ein Rücksetzer um über 15 % auf 40.000 US-Dollar innerhalb von sechs Tagen bei einem aktuellen Kurs von rund 47.120 US-Dollar unwahrscheinlich, aber angesichts von Fat Tails nicht auszuschließen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,120.40 (24h range: $46,034.40 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $40,000.00: -15.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.0d (1-sigma move = +/-10.2%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 1770,
       "ts": "2026-12-08T04:32:23.190739+00:00",
@@ -4676,7 +4733,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T04:45:40.249417+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance ETH/USDT 1m candle low price during the specified window.",
@@ -5327,68 +5384,6 @@
           "Doctor Profit Says Bitcoin Average Cost Is About $56,000 - www.tokenpost.com"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,603.20 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $56,000.00: +17.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-10.4%, distance = 1.56 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 1747,
-      "ts": "2026-12-07T23:46:42.068678+00:00",
-      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
-      "question": "Israel x Iran ceasefire continues through December 15?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.9350",
-      "p_blind": "0.6000",
-      "p_blended": "0.8912",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T03:01:15.547204+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal qualifying military action (air or missile strike directly impacting the other country) through December 15, 11:59 PM IRST.",
-        "base_rate": 0.65,
-        "bull_case": "Existing deterrence and international pressure make both sides hesitant to break a fragile ceasefire short-term.",
-        "bear_case": "Middle Eastern tensions remain volatile, and a sudden escalation or proxy retaliation could trigger qualifying airstrikes at any moment.",
-        "summary_de": "Trotz anhaltender geopolitischer Spannungen in der Region bleibt die Wahrscheinlichkeit eines Fortbestehens des Waffenstillstands bis zum Stichtag moderat hoch, sofern keine unvorhergesehene Eskalation eintritt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1746,
-      "ts": "2026-12-07T23:16:54.124664+00:00",
-      "market_id": "0x01185e3824a5fe1775a06c64f89692b15f000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $38,000 on December 13?",
-      "category": "crypto",
-      "end_date": "2026-12-13T17:00:00+00:00",
-      "market_price": "0.9595",
-      "p_blind": "0.9400",
-      "p_blended": "0.9521",
-      "confidence": "0.8500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T03:45:42.246423+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves clearly based on the Binance 1-minute candle Close price for BTC/USDT at 12:00 ET on December 13, 2026.",
-        "base_rate": 0.85,
-        "bull_case": "Bitcoin trades near $48,000, providing a robust ~21% buffer above the $38,000 threshold with only about 6 days remaining until resolution.",
-        "bear_case": "High crypto volatility (~80% annualized) and speculative market conditions could trigger a sharp cascade or flash crash below $38,000 within the remaining week.",
-        "summary_de": "Bitcoin handelt mit rund 21 Prozent Sicherheitspuffer deutlich über der Marke von 38.000 US-Dollar, weshalb ein Absinken innerhalb von knapp einer Woche trotz hoher Krypto-Volatilität unwahrscheinlich ist.",
-        "news_used": [
-          "Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen - 24/7 Wall St.",
-          "Here’s what happened in crypto today",
-          "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-          "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally - Cryptonews.net"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,963.00 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $38,000.00: -20.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-10.1%, distance = 2.31 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6546,6 +6541,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2084,
+      "ts": "2026-12-08T04:46:43.175294+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1231,
+      "candidates_found": 24,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.08,
+      "errors": []
+    },
+    {
       "id": 2083,
       "ts": "2026-12-08T04:32:23.195762+00:00",
       "dry_run": 0,
@@ -6773,18 +6780,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 93.14,
-      "errors": []
-    },
-    {
-      "id": 2064,
-      "ts": "2026-12-07T22:02:17.422730+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1178,
-      "candidates_found": 24,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 70.07,
       "errors": []
     }
   ]
