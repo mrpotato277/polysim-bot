@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:46:43.917202+00:00",
+  "generated_at": "2026-12-08T00:02:10.070608+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2331,
     "brier_market_score": 0.1989,
     "brier_unique_markets": 92,
-    "total_forecasts": 1748,
+    "total_forecasts": 1753,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "economics": 60.61
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-01T00:00:00+00:00",
-      "equity": 10942.67,
-      "cash": 10942.67,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-01T01:00:00+00:00",
       "equity": 10952.38,
@@ -228,13 +222,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T07:41:22.370133+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T07:46:27.921749+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 4.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T00:00:00+00:00",
+      "equity": 10371.68,
+      "cash": 10371.68,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-08T00:02:09.705297+00:00",
+      "equity": 10371.69,
+      "cash": 9897.06,
+      "deployed_pct": 4.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,171 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1753,
+      "ts": "2026-12-08T00:02:09.703227+00:00",
+      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.3650",
+      "p_blind": "0.4200",
+      "p_blended": "0.3799",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0199",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle High prices for BTC/USDT between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin's high volatility (~80% annualized) makes a 9.6% upward surge feasible within a 7-day window if positive momentum or a short squeeze occurs.",
+        "bear_case": "Current spot is around $47,434, meaning Bitcoin needs to climb nearly 10% to breach $52,000, which exceeds the standard 1-sigma move expected over a 6-day period under current volatility.",
+        "summary_de": "Bitcoin handelt aktuell rund zehn Prozent unter der Marke von 52.000 US-Dollar, was trotz hoher Volatilität einen spürbaren Preisanstieg in der verbleibenden Wochenfrist erfordert.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,434.10 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $52,000.00: +9.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-10.4%, distance = 0.88 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1752,
+      "ts": "2026-12-08T00:02:08.001620+00:00",
+      "market_id": "0x01384a824208519046ce12f7f784e885a4000000000000000000000000000000",
+      "question": "Will Bitcoin reach $54,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.2000",
+      "p_blind": "0.2400",
+      "p_blended": "0.2151",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0151",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle high for BTC/USDT between Dec 7-13, 2026.",
+        "base_rate": 0.22,
+        "bull_case": "High volatility and fat tails in crypto can cover a ~13.8% gap within a 7-day period if a strong short squeeze or macro catalyst occurs.",
+        "bear_case": "Bitcoin is currently trading around $47,434, requiring a substantial ~13.8% rally in just a few days, making a touch of $54,000 unlikely without explosive news.",
+        "summary_de": "Bitcoin müsste innerhalb einer Woche um knapp 14 Prozent steigen, um die Marke von 54.000 US-Dollar zu erreichen, was angesichts der aktuellen Volatilität zwar möglich, aber unwahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,434.10 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $54,000.00: +13.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-10.4%, distance = 1.25 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 1751,
+      "ts": "2026-12-08T00:02:05.285945+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2650",
+      "p_blind": "0.4500",
+      "p_blended": "0.3413",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0813",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.3,
+        "bull_case": "Congress is facing a strict Friday deadline with active partisan standoffs and running out of time for a deal.",
+        "bear_case": "Congress historically passes continuing resolutions (CRs) or short-term extensions at the last minute to avert actual shutdowns.",
+        "summary_de": "Kurz vor der Frist am Freitag wird intensiv verhandelt, wobei historische Präzedenzfälle für kurzfristige Einigungen gegen einen tatsächlichen Stillstand sprechen.",
+        "news_used": [
+          "Trump warns of troop removal from around world if government shuts down - 12News",
+          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
+          "Where does Congress stand on avoiding a government shutdown? What to know - USA Today",
+          "Explainer: Why would the US government shut down? - Reuters",
+          "Congress faces Friday deadline to avoid government shutdown - The Hill",
+          "Past U.S. government shutdowns hit flights, TSA lines and airports - qz.com"
+        ]
+      }
+    },
+    {
+      "id": 1750,
+      "ts": "2026-12-08T00:02:04.055544+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.2050",
+      "p_blind": "0.1800",
+      "p_blended": "0.1931",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0169",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on official HLTV winner of the PGL Major Singapore 2026 by December 15, 2026.",
+        "base_rate": 0.2,
+        "bull_case": "FURIA has advanced to the playoffs of the PGL Major Singapore 2026 and demonstrated strong form in Stage 3, putting them within striking distance of the title.",
+        "bear_case": "FURIA faces Team Spirit in the opening playoff match and must also get past other elite contenders like Vitality to win the tournament.",
+        "summary_de": "FURIA hat die Playoffs des PGL Major Singapore 2026 erreicht, trifft dort jedoch im Viertelfinale auf starke Konkurrenz wie Team Spirit.",
+        "news_used": [
+          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
+          "PGL Singapore Major 2026 Playoffs Pick'Ems Predictions - Insider Gaming",
+          "PGL Major Singapore Playoff Bracket Set: FURIA Face Spirit, Vitality Meet 1win - Gambling.com",
+          "Singapore Major Stage 3: the 10 highest-rated players - Pley.gg",
+          "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled",
+          "CS2 Major Playoffs Start December 10: Singapore Bracket, Times and the S$1,000 Four-Day Seat - Shane the Gamer"
+        ]
+      }
+    },
+    {
+      "id": 1749,
+      "ts": "2026-12-08T00:02:01.882660+00:00",
+      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
+      "question": "Will Vitality Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.3500",
+      "p_blended": "0.3471",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0071",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official tournament winner via HLTV or consensus reporting.",
+        "base_rate": 0.25,
+        "bull_case": "Vitality has advanced to the playoffs (facing 1win) and is heavily favored by analysts and bookmakers due to their dominant form leading up to the final stages.",
+        "bear_case": "Counter-Strike is highly volatile in single-elimination playoff brackets, and top-tier contenders like Spirit or FURIA pose major threats.",
+        "summary_de": "Vitality hat sich als einer der Top-Favoriten für die Playoffs des PGL Major Singapore 2026 qualifiziert, muss sich jedoch in einem hochkarätigen und unberechenbaren Teilnehmerfeld durchsetzen.",
+        "news_used": [
+          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
+          "PGL Singapore Major 2026 Playoffs Pick'Ems Predictions - Insider Gaming",
+          "PGL Major Singapore Playoff Bracket Set: FURIA Face Spirit, Vitality Meet 1win - Gambling.com",
+          "Pimp Names Vitality Favorites for PGL Major Singapore 2026 - Skin.Club Community",
+          "Singapore Major Stage 3: the 10 highest-rated players - Pley.gg",
+          "PGL Major Singapore finalists prediction: Vitality is fairly priced - Spilled"
+        ]
+      }
+    },
     {
       "id": 1748,
       "ts": "2026-12-07T23:46:43.553739+00:00",
@@ -5242,176 +5407,6 @@
           "Murderer swaps places with daughter to escape Belgian prison",
           "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
           "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
-        ]
-      }
-    },
-    {
-      "id": 1728,
-      "ts": "2026-12-07T20:17:03.380526+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2600",
-      "p_blind": "0.4000",
-      "p_blended": "0.3181",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0581",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules clearly specify a shutdown requires a lapse in appropriations resulting in suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress is running out of time for a funding deal amid intense partisan gridlock, raising the immediate risk of a lapse in appropriations by the December 12 deadline.",
-        "bear_case": "Congress typically passes a continuing resolution (CR) at the eleventh hour to avoid politically damaging government shutdowns.",
-        "summary_de": "Angesichts anhaltender Haushaltsstreitigkeiten und des knappen Zeitfensters bis zum 12. Dezember ist das Risiko eines kurzzeitigen Stillstands der Regierungsgeschäfte erhöht.",
-        "news_used": [
-          "Past U.S. government shutdowns hit flights, TSA lines and airports - qz.com",
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "Will a Government Shutdown Start Soon? How Tennessee Could Be Affected - The Commercial Appeal",
-          "Government shutdown looms Dec. 12. How it could affect Tennessee - The Commercial Appeal",
-          "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer",
-          "When is next vote on government shutdown? Will the Senate vote today? - Bergen Record"
-        ]
-      }
-    },
-    {
-      "id": 1727,
-      "ts": "2026-12-07T20:16:51.561127+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8950",
-      "p_blind": "0.8200",
-      "p_blended": "0.8626",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:31:00.462601+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market requires an officially sworn-in government before the Knesset by December 15, 2026. Merely announcing or forming a coalition agreement is not sufficient; swearing-in is mandatory.",
-        "base_rate": 0.35,
-        "bull_case": "Opposition leader Gadi Eisenkot has publicly announced the formation of a new government and presented it for Knesset approval, bringing a credible chance of swearing-in before the deadline.",
-        "bear_case": "The government still requires Knesset approval and official swearing-in, which can face procedural delays, political resistance, or collapse before the tight December 15 deadline.",
-        "summary_de": "Gadi Eisenkot hat angekündigt, eine neue Regierung zur Bestätigung im Parlament gebildet zu haben, wodurch die Wahrscheinlichkeit einer offiziellen Vereidigung vor Fristablauf stark gestiegen ist.",
-        "news_used": [
-          "Eisenkot says he has formed government to replace Netanyahu as Israeli PM - Ceylon Daily News",
-          "Gadi Eisenkot Forms New Israeli Government for Knesset Approval to Oust Benjamin Netanyahu - NewsCord",
-          "Israeli opposition leader forms government in bid to oust Netanyahu - Scripps News",
-          "Eisenkot's Government Hinges on Ra'am - JFeed",
-          "Video: Israel's Eisenkot says he's formed new government for parliament approval - The Globe and Mail",
-          "On Forming Governments Here, And In Israel - Scoop - New Zealand News"
-        ]
-      }
-    },
-    {
-      "id": 1726,
-      "ts": "2026-12-07T20:02:08.590400+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2550",
-      "p_blind": "0.0800",
-      "p_blended": "0.1862",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0738",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual suspension of non-excepted operations due to a lapse in appropriations by December 12, 11:59 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Congressional gridlock on upcoming spending bills or short-term stopgap measures could cause a sudden lapse in appropriations.",
-        "bear_case": "Congress typically passes a continuing resolution to avoid shutdowns when deadlines approach, and current legislative momentum points toward averting a shutdown.",
-        "summary_de": "Historisch gesehen werden US-Regierungsstillstände in letzter Minute oft durch Übergangsfinanzierungen abgewendet, weshalb ein tatsächlicher Shutdown bis zum Fristdatum unwahrscheinlich ist.",
-        "news_used": [
-          "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-          "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "A California lawmaker wants to stop AI from being used to write the state's laws",
-          "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-          "India wants to be a chip powerhouse. What's standing in its way?",
-          "What hurdles remain for Eisenkot to become Israel's next PM?"
-        ]
-      }
-    },
-    {
-      "id": 1725,
-      "ts": "2026-12-07T20:02:01.290402+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.8000",
-      "p_blind": "0.1500",
-      "p_blended": "0.6283",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1717",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:15:50.913485+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Bank of England MPC decision on December 17, 2026 regarding the Bank Rate change.",
-        "base_rate": 0.15,
-        "bull_case": "Persistent inflation or unexpected wage growth forces the Bank of England to hike rates by 25 bps.",
-        "bear_case": "Economic cooling or stabilization leads the MPC to hold rates steady or cut them, making a 25 bps hike unlikely.",
-        "summary_de": "Die Wahrscheinlichkeit einer Zinserhöhung der Bank of England im Dezember 2026 um 25 Basispunkte wird als gering eingeschätzt, da die allgemeine Tendenz eher zu stabilen oder sinkenden Zinsen geht.",
-        "news_used": [
-          "Sterling steadies after trough as markets focus on Fed meeting - AOL.com"
-        ]
-      }
-    },
-    {
-      "id": 1724,
-      "ts": "2026-12-07T19:46:44.007695+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2550",
-      "p_blind": "0.3500",
-      "p_blended": "0.2928",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0428",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:31:02.687557+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congress is facing an imminent deadline with severe partisan gridlock, raising the immediate risk of a temporary funding lapse and government shutdown.",
-        "bear_case": "Congress typically manages to pass a short-term Continuing Resolution (CR) at the eleventh hour to avoid actual shutdowns, as seen in most fiscal showdowns.",
-        "summary_de": "Trotz kurzfristiger Haushaltsspannungen und Warnungen vor einem Stillstand gelingt es dem Kongress in letzter Minute meist noch, eine Übergangsfinanzierung zu beschließen.",
-        "news_used": [
-          "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post",
-          "How Could Government Shutdown Impact Tennessee? - The Commercial Appeal",
-          "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer",
-          "Government shutdown looms. How Alabama could be affected - Montgomery Advertiser",
-          "Arizona just days away from being impacted by possible government shutdown - 12News",
-          "Government shutdown looming if budget deal isn't passed - 12News"
         ]
       }
     }
@@ -6570,6 +6565,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2070,
+      "ts": "2026-12-08T00:02:09.706231+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1228,
+      "candidates_found": 26,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.55,
+      "errors": []
+    },
+    {
       "id": 2069,
       "ts": "2026-12-07T23:46:43.582506+00:00",
       "dry_run": 0,
@@ -6795,18 +6802,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 69.63,
-      "errors": []
-    },
-    {
-      "id": 2050,
-      "ts": "2026-12-07T18:17:07.193861+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1234,
-      "candidates_found": 19,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 82.93,
       "errors": []
     }
   ]
