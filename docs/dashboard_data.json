@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:02:10.070608+00:00",
+  "generated_at": "2026-12-08T00:16:55.938554+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2331,
     "brier_market_score": 0.1989,
     "brier_unique_markets": 92,
-    "total_forecasts": 1753,
+    "total_forecasts": 1754,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -222,13 +222,6 @@
       "equity": 10888.93,
       "cash": 10888.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T07:46:27.921749+00:00",
-      "equity": 10888.93,
-      "cash": 9897.06,
-      "deployed_pct": 9.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T07:51:33.483497+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T00:16:55.301566+00:00",
+      "equity": 10371.69,
+      "cash": 9897.06,
+      "deployed_pct": 4.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,37 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1754,
+      "ts": "2026-12-08T00:16:55.286797+00:00",
+      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.3550",
+      "p_blind": "0.4200",
+      "p_blended": "0.3790",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0290",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based on Binance 1-minute BTC/USDT high price reaching or exceeding $52,000 between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.38,
+        "bull_case": "Bitcoin's high annualized volatility (~80%) creates significant fat-tailed upside potential over a 6-day window, requiring a 9.6% move from current spot levels ($47,460), which is less than one standard deviation.",
+        "bear_case": "Current spot is well below $52,000 at $47,460, and achieving a nearly 10% spike within a week requires strong bullish momentum or a specific catalyst that may not materialize.",
+        "summary_de": "Bitcoin handelt nahe 47.460 US-Dollar und benötigt einen Anstieg von rund 9,6 Prozent innerhalb einer Woche, was angesichts der hohen Volatilität und der fat-tailed Verteilung im Kryptomarkt durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,460.60 (24h range: $45,846.10 - $48,736.60, 30d realized annualized vol: ~80%).\nDistance from live spot to $52,000.00: +9.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-10.4%, distance = 0.88 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
       "id": 1753,
       "ts": "2026-12-08T00:02:09.703227+00:00",
       "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
@@ -4611,7 +4642,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T00:15:43.752140+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance 1-minute candle High prices for BTC/USDT between Dec 7 and Dec 13, 2026.",
@@ -4640,7 +4671,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T00:15:43.589098+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle high for BTC/USDT between Dec 7-13, 2026.",
@@ -5033,7 +5064,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T00:15:45.860213+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via HLTV official tournament results for PGL Major Singapore 2026.",
@@ -5098,7 +5129,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-07T22:01:09.141609+00:00",
+      "last_checked_ts": "2026-12-08T00:15:44.366763+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official xtracker.polymarket.com tracker for the exact period Dec 4 12:00 PM ET to Dec 11 12:00 PM ET, counting posts, quote posts, and reposts excluding regular replies.",
@@ -5375,38 +5406,6 @@
           "Government shutdown looms Dec. 12. How it could affect Tennessee - The Commercial Appeal",
           "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down - CNN",
           "Government shutdown looms. What happens to Social Security, TSA, USPS? - Cincinnati Enquirer"
-        ]
-      }
-    },
-    {
-      "id": 1729,
-      "ts": "2026-12-07T20:17:09.684692+00:00",
-      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
-      "question": "Netanyahu out by December 13, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-14T04:59:00+00:00",
-      "market_price": "0.6550",
-      "p_blind": "0.2200",
-      "p_blended": "0.4495",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2005",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-07T23:15:49.402333+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if Netanyahu ceases to be PM or resignation/removal is announced before the deadline.",
-        "base_rate": 0.15,
-        "bull_case": "Gadi Eisenkot is actively forming an emergency government and negotiating to broaden a coalition to unseat Netanyahu.",
-        "bear_case": "Netanyahu has historically survived numerous coalition crises and political threats, and preliminary talks may collapse before an actual vote or resignation.",
-        "summary_de": "Aktuelle Berichte über Koalitionsgespräche und Versuche der Opposition, eine Regierung zu bilden, erhöhen den Druck auf Netanjahu, jedoch bleibt ein tatsächlicher Sturz bis zum Fristende ungewiss.",
-        "news_used": [
-          "Murderer swaps places with daughter to escape Belgian prison",
-          "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-          "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
         ]
       }
     }
@@ -6565,6 +6564,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2071,
+      "ts": "2026-12-08T00:16:55.302415+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1234,
+      "candidates_found": 26,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 73.46,
+      "errors": []
+    },
+    {
       "id": 2070,
       "ts": "2026-12-08T00:02:09.706231+00:00",
       "dry_run": 0,
@@ -6790,18 +6801,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.2,
-      "errors": []
-    },
-    {
-      "id": 2051,
-      "ts": "2026-12-07T18:32:03.994658+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1117,
-      "candidates_found": 19,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.63,
       "errors": []
     }
   ]
