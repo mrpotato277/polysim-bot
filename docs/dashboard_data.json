@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:02:18.894834+00:00",
+  "generated_at": "2026-12-08T16:17:18.375984+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10248.55,
-    "reconciled_equity_usd": 10248.55,
+    "equity_usd": 10247.66,
+    "reconciled_equity_usd": 10247.66,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 351.49,
-    "deployed_pct": 3.43,
-    "total_pnl_usd": 248.55,
-    "total_pnl_pct": 2.49,
-    "unrealized_pnl_usd": -864.84,
+    "positions_value_usd": 350.6,
+    "deployed_pct": 3.42,
+    "total_pnl_usd": 247.66,
+    "total_pnl_pct": 2.48,
+    "unrealized_pnl_usd": -865.73,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.69,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2497,
     "brier_market_score": 0.2065,
     "brier_unique_markets": 107,
-    "total_forecasts": 1838,
+    "total_forecasts": 1841,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 279.86,
-    "politics": 7.11,
+    "politics": 6.22,
     "economics": 64.52
   },
   "equity_curve": [
@@ -156,13 +156,6 @@
       "equity": 10828.7,
       "cash": 10828.7,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T12:06:36.189661+00:00",
-      "equity": 10828.7,
-      "cash": 9897.06,
-      "deployed_pct": 8.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T12:11:52.660249+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.43,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T16:17:17.913149+00:00",
+      "equity": 10247.66,
+      "cash": 9897.06,
+      "deployed_pct": 3.42,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.0035,
+      "current_value": 6.22,
+      "unrealized_pnl": -214.22,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4595,6 +4595,104 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1841,
+      "ts": "2026-12-08T16:17:17.902287+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.5950",
+      "p_blind": "0.3800",
+      "p_blended": "0.5358",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0642",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution via Binance BTC/USDT 1-minute candle Low price during the specified date range.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin's high volatility (~79% annualized) and a 5.2% gap to $44,000 mean a sharp intraday correction over the remaining days of the window could easily trigger the low.",
+        "bear_case": "Bitcoin is currently trading around $46,400 with upward momentum, making a drop of over 5% in a short remaining window statistically less likely than holding above $44,000.",
+        "summary_de": "Bitcoin handelt derzeit über 46.000 US-Dollar, wodurch ein Rücksetzer auf 44.000 US-Dollar innerhalb der verbleibenden Frist eine Bewegung von über 5 % erfordern würde, die trotz hoher Volatilität unwahrscheinlicher ist.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,408.40 (24h range: $46,180.00 - $48,249.70, 30d realized annualized vol: ~79%).\nDistance from live spot to $44,000.00: -5.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.5d (1-sigma move = +/-9.8%, distance = 0.54 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 1840,
+      "ts": "2026-12-08T16:17:12.355902+00:00",
+      "market_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
+      "question": "Next Israeli government formed by December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-12T04:59:00+00:00",
+      "market_price": "0.5550",
+      "p_blind": "0.8500",
+      "p_blended": "0.6985",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1485",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag verlangt eine offizielle Vereidigung vor der Knesset bis zum Stichtag, nicht nur eine Ankündigung.",
+        "base_rate": 0.4,
+        "bull_case": "Gadi Eisenkot hat offiziell erklärt, dass er eine neue Regierung gebildet hat, die nun dem Parlament zur Zustimmung vorgelegt wird.",
+        "bear_case": "Die formelle Vereidigung vor der Knesset könnte sich verzögern oder vor Ablauf der Frist am 11. Dezember scheitern.",
+        "summary_de": "Da Eisenkot die Bildung einer neuen Regierung verkündet hat und diese vor der Knesset steht, ist die Wahrscheinlichkeit einer fristgerechten Vereidigung hoch.",
+        "news_used": [
+          "Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Eisenkot announced he formed a government. What happens now? - The Times of Israel",
+          "'I succeeded' | Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com"
+        ]
+      }
+    },
+    {
+      "id": 1839,
+      "ts": "2026-12-08T16:16:59.500352+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.2500",
+      "p_blended": "0.2811",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0289",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations causing non-excepted federal operations suspension by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.2,
+        "bull_case": "Congress is facing an immediate deadline with active disputes over funding (e.g., Iran war funding), increasing the risk of a brief impasse or failure to pass a continuing resolution in time.",
+        "bear_case": "Despite last-minute brinkmanship and media speculation, Congress typically passes a short-term continuing resolution or omnibus package to avert shutdowns at the eleventh hour.",
+        "summary_de": "Trotz intensiver Verhandlungen im Kongress und kurzfristiger Haushaltsrisiken ist eine Einigung zur Vermeidung eines Stillstands weiterhin das historisch wahrscheinlichste Szenario.",
+        "news_used": [
+          "Will a government shutdown delay Social Security checks in December? - Delawareonline.com",
+          "What are the odds of a government shutdown in December 2026? - Delawareonline.com",
+          "How a government shutdown could affect holiday travel - Yahoo",
+          "Watch live: Senate Dems take aim at Iran war funding as shutdown deadline looms - The Hill",
+          "Will a government shutdown impact holiday travel? What travelers should know - The Palm Beach Post",
+          "When can we expect Congress to vote to avoid a government shutdown? - PhillyBurbs"
+        ]
+      }
+    },
+    {
       "id": 1838,
       "ts": "2026-12-08T16:02:18.485705+00:00",
       "market_id": "0x119b56fad54a115d77d9b86bb38e56ed222e798ebe10b86040141317aa0a9138",
@@ -4611,7 +4709,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T16:15:45.071155+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolvieren hängt vom offiziellen Ergebnis der zwölften Partie (Game 12) zwischen Gukesh und Sindarov ab.",
@@ -5235,7 +5333,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T14:30:56.851559+00:00",
+      "last_checked_ts": "2026-12-08T16:15:47.687077+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of Iranian airspace affecting the Tehran FIR not solely due to weather, verified by official aviation authorities.",
@@ -5311,99 +5409,6 @@
           "Trump Threatens Ukraine Aid Cuts If US Government Shuts Down - Bloomberg.com",
           "Congress is running out of time for a deal to avoid a government shutdown - The Washington Post"
         ]
-      }
-    },
-    {
-      "id": 1816,
-      "ts": "2026-12-08T12:46:48.906075+00:00",
-      "market_id": "0x01fe1c9269cc64e27c60cef6db8e9d33b6000000000000000000000000000000",
-      "question": "Will Ethereum reach $1,800 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.0465",
-      "p_blind": "0.0400",
-      "p_blended": "0.0444",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T14:30:58.127379+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle High price for ETH/USDT during Dec 7-13, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Crypto markets exhibit heavy fat tails and high volatility (~76% annualized), meaning a sudden macro catalyst or short squeeze could push ETH up 24% over the multi-day window.",
-        "bear_case": "ETH is currently trading far below the $1,800 threshold (around $1,452), requiring a massive ~24% rally within a matter of days, which is statistically improbable given current momentum and volatility levels.",
-        "summary_de": "Ethereum handelt derzeit weit unter der Marke von 1.800 US-Dollar, sodass ein plötzlicher Anstieg um 24 Prozent innerhalb weniger Tage statistisch sehr unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,452.02 (24h range: $1,422.33 - $1,484.54, 30d realized annualized vol: ~76%).\nDistance from live spot to $1,800.00: +24.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-9.4%, distance = 2.27 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 1815,
-      "ts": "2026-12-08T12:46:39.983381+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1505",
-      "p_blind": "0.1500",
-      "p_blended": "0.1503",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0003",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T15:15:48.033886+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "HLTV results and consensus reporting cleanly determine the winner before the deadline.",
-        "base_rate": 0.12,
-        "bull_case": "FUT has reached the playoffs with impressive performances from their debutants, proving they can compete with tier-one giants in Singapore.",
-        "bear_case": "FUT faces heavy tournament favorites like Vitality and Spirit in the playoffs, where experience and deeper tactical pools usually prevail against playoff debutants.",
-        "summary_de": "FUT hat sich zwar überraschend für die Playoffs des PGL Major Singapore qualifiziert, trifft dort jedoch auf deutlich etabliertere Top-Teams als klare Außenseiter.",
-        "news_used": [
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
-          "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community",
-          "“It’s like we’re not playing together”: donk on Spirit’s comms - Pley.gg",
-          "FUT’s playoff debutants lead the Major’s first-timers - Pley.gg",
-          "PGL Major Singapore Playoffs: Bracket, 10-13 Dec - GameTrader.SG",
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg"
-        ]
-      }
-    },
-    {
-      "id": 1814,
-      "ts": "2026-12-08T12:02:25.615332+00:00",
-      "market_id": "0x0131084d3518ddfff6a4977fe4e8cd29bb000000000000000000000000000000",
-      "question": "Will Bitcoin reach $56,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.1050",
-      "p_blind": "0.1400",
-      "p_blended": "0.1144",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T14:15:43.082475+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly depends on Binance BTC/USDT 1-minute candle High prices between Dec 7-13, 2026.",
-        "base_rate": 0.12,
-        "bull_case": "High crypto volatility allows for sudden liquidations and upward spikes, requiring a ~17.4% move within the remaining week.",
-        "bear_case": "Current spot price is significantly below the $56,000 threshold and a 17.4% rally in a few days without major catalysts is statistically unlikely.",
-        "summary_de": "Bitcoin müsste innerhalb weniger Tage um rund 17,4 Prozent steigen, um die Marke von 56.000 US-Dollar zu erreichen, was angesichts des aktuellen Kursniveaus und der verbleibenden Zeit ein unwahrscheinliches, wenn auch im Kryptobereich nicht unmögliches Szenario darstellt.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,700.00 (24h range: $46,034.40 - $48,249.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $56,000.00: +17.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-10.0%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6561,6 +6566,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2123,
+      "ts": "2026-12-08T16:17:17.914097+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1147,
+      "candidates_found": 24,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 94.91,
+      "errors": []
+    },
+    {
       "id": 2122,
       "ts": "2026-12-08T16:02:18.518385+00:00",
       "dry_run": 0,
@@ -6800,18 +6817,6 @@
       "errors": [
         "Forecaster error for 0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2103,
-      "ts": "2026-12-08T10:32:11.816937+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1123,
-      "candidates_found": 22,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 77.46,
-      "errors": []
     }
   ]
 }
