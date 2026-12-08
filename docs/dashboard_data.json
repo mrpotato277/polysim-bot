@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:02:32.579151+00:00",
+  "generated_at": "2026-12-08T20:17:02.455880+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2451,
     "brier_market_score": 0.2028,
     "brier_unique_markets": 109,
-    "total_forecasts": 1870,
+    "total_forecasts": 1871,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -138,13 +138,6 @@
       "equity": 10828.7,
       "cash": 10828.7,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T13:21:44.058545+00:00",
-      "equity": 10828.7,
-      "cash": 9897.06,
-      "deployed_pct": 8.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T13:26:33.477977+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.68,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-08T20:17:02.030361+00:00",
+      "equity": 10274.84,
+      "cash": 9897.06,
+      "deployed_pct": 3.68,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,37 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1871,
+      "ts": "2026-12-08T20:17:02.023629+00:00",
+      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.1200",
+      "p_blended": "0.1169",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low prices from Dec 7 to Dec 13, 2026.",
+        "base_rate": 0.08,
+        "bull_case": "Bitcoin has experienced sharp downward volatility approaching the $40,000 threshold, increasing the probability of a sharp flash crash wick hitting the level during the remaining days.",
+        "bear_case": "Current live spot is around $47,780, requiring a ~16.3% drop in a short time frame, which remains statistically unlikely despite high volatility.",
+        "summary_de": "Obwohl Bitcoin kurzzeitig unter Druck geraten ist, ist ein Rücksetzer auf 40.000 US-Dollar angesichts des aktuellen Abstands von rund 16 Prozent statistisch gesehen weiterhin weniger wahrscheinlich.",
+        "news_used": [
+          "Bitcoin Falls Near $40,000: Is Now a Good Time to Buy the Dip? - TradingKey"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,780.10 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $40,000.00: -16.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-9.7%, distance = 1.84 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
       "id": 1870,
       "ts": "2026-12-08T20:02:32.247570+00:00",
       "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
@@ -4611,7 +4642,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T20:15:59.142565+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance ETH/USDT 1-minute candle Low price during the exact timeframe December 7-13.",
@@ -4696,7 +4727,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-08T20:15:58.963889+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the specific XTracker Polymarket tool for posts between Dec 4 and Dec 11, 2026.",
@@ -5111,7 +5142,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T18:30:57.128329+00:00",
+      "last_checked_ts": "2026-12-08T20:16:01.105099+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance 1-minute close at 12:00 ET on Dec 14, 2026 for BTC/USDT.",
@@ -5362,41 +5393,6 @@
         "bear_case": "Hitting a precise 20-tweet window (380-399) requires a very specific total volume, making narrow bin markets statistically prone to missing the target range.",
         "summary_de": "Die Wahrscheinlichkeit, genau in einem engen Bereich von 20 Tweets zu landen, ist statistisch gering, obwohl Elon Musks Posting-Volumen hoch ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 1846,
-      "ts": "2026-12-08T17:16:56.105256+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1240",
-      "p_blind": "0.2500",
-      "p_blended": "0.1597",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0357",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-08T19:15:53.960105+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves according to official HLTV results for the PGL Major Singapore 2026 winner by the December 15, 2026 deadline.",
-        "base_rate": 0.2,
-        "bull_case": "Natus Vincere (NaVi) is a top-tier Counter-Strike organization that has successfully advanced deep into the PGL Major Singapore 2026 playoffs.",
-        "bear_case": "The tournament features multiple elite contenders (such as FUT Esports and Team Spirit), and competition in the playoff stage is extremely fierce.",
-        "summary_de": "Natus Vincere gehört zu den Spitzenmannschaften im Turnier, steht jedoch in den Playoffs starker Konkurrenz wie FUT Esports und Team Spirit gegenüber.",
-        "news_used": [
-          "December 10, 2026: Natus Vincere vs. FUT Esports: Map 2 Winner Esports Prediction Market - Robinhood",
-          "December 10, 2026: Natus Vincere vs. FUT Esports Esports Prediction Market - Robinhood",
-          "Natus Vincere vs FUT Esports Betting Prediction – FUT Tipped to Handle NaVi at PGL Major Singapore 2026 - Freetips.com",
-          "Team Spirit's decider match helps PGL Major Singapore Stage 3 hit 927K Peak Viewers - Esports Charts",
-          "Singapore to host another CS2 tournament by PGL in 2027 - GosuGamers",
-          "Playoff field set at PGL Major Singapore - Big News Network.com"
-        ]
       }
     }
   ],
@@ -6554,6 +6550,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2138,
+      "ts": "2026-12-08T20:17:02.030744+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1120,
+      "candidates_found": 19,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.94,
+      "errors": []
+    },
+    {
       "id": 2137,
       "ts": "2026-12-08T20:02:32.251764+00:00",
       "dry_run": 0,
@@ -6790,18 +6798,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 80.29,
-      "errors": []
-    },
-    {
-      "id": 2118,
-      "ts": "2026-12-08T14:46:49.365608+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1123,
-      "candidates_found": 20,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.99,
       "errors": []
     }
   ]
