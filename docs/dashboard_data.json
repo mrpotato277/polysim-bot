@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:16:30.111167+00:00",
+  "generated_at": "2026-12-09T10:31:59.285902+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10220.29,
-    "reconciled_equity_usd": 10220.29,
+    "equity_usd": 10218.33,
+    "reconciled_equity_usd": 10218.33,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 323.23,
-    "deployed_pct": 3.16,
-    "total_pnl_usd": 220.29,
-    "total_pnl_pct": 2.2,
-    "unrealized_pnl_usd": -893.1,
+    "positions_value_usd": 321.27,
+    "deployed_pct": 3.14,
+    "total_pnl_usd": 218.33,
+    "total_pnl_pct": 2.18,
+    "unrealized_pnl_usd": -895.06,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.98,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2408,
     "brier_market_score": 0.1979,
     "brier_unique_markets": 113,
-    "total_forecasts": 1944,
+    "total_forecasts": 1945,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 279.86,
-    "other": 43.37
+    "other": 41.41
   },
   "equity_curve": [
     {
@@ -125,13 +125,6 @@
       "equity": 10759.04,
       "cash": 10759.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T01:02:09.750437+00:00",
-      "equity": 10759.04,
-      "cash": 9897.06,
-      "deployed_pct": 8.01,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T01:32:00.962145+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.16,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T10:31:58.842180+00:00",
+      "equity": 10218.33,
+      "cash": 9897.06,
+      "deployed_pct": 3.14,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4583,9 +4583,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.095,
-      "current_value": 37.15,
-      "unrealized_pnl": -41.05,
+      "current_price": 0.09,
+      "current_value": 35.19,
+      "unrealized_pnl": -43.01,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4593,6 +4593,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1945,
+      "ts": "2026-12-09T10:31:58.835550+00:00",
+      "market_id": "0x0157abede4ab13a35df4397852a5f2de73000000000000000000000000000000",
+      "question": "Will Bitcoin reach $58,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0400",
+      "p_blind": "0.0700",
+      "p_blended": "0.0472",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle High for BTC/USDT during the specified week.",
+        "base_rate": 0.08,
+        "bull_case": "Crypto volatility and fat tails can produce sudden, massive upward squeezes of nearly 20% within a multi-day window.",
+        "bear_case": "Current spot is around $48,680, requiring a ~19.1% surge in a few days, while momentum remains far below that threshold.",
+        "summary_de": "Bitcoin liegt derzeit deutlich unter dem Zielwert von 58.000 US-Dollar, und ein so rapider Anstieg innerhalb der verbleibenden Frist ist statistisch unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,680.20 (24h range: $46,180.00 - $49,319.70, 30d realized annualized vol: ~81%).\nDistance from live spot to $58,000.00: +19.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.8d (1-sigma move = +/-9.2%, distance = 1.90 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 1944,
       "ts": "2026-12-09T10:16:29.788969+00:00",
@@ -4704,7 +4733,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T10:30:58.638694+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official Polymarket xtracker tool counting main feed posts, quote posts, and reposts within the exact timeframe.",
@@ -4852,7 +4881,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T10:30:56.460506+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
@@ -4996,7 +5025,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T08:30:56.045647+00:00",
+      "last_checked_ts": "2026-12-09T10:30:58.242884+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Definiert als tatsächliche Einstellung nicht-prioritärer Regierungsfunktionen aufgrund fehlender Bewilligungen vor dem Stichtag.",
@@ -5153,7 +5182,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T08:30:56.045647+00:00",
+      "last_checked_ts": "2026-12-09T10:30:58.242884+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5334,41 +5363,6 @@
           "Bitfinex Says There Is a Risk That Bitcoin Could Retest the $36,000–$40,000 Range - Bitcoin Sistemi"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,607.90 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~80%).\nDistance from live spot to $36,000.00: -24.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.9d (1-sigma move = +/-9.3%, distance = 3.02 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 1920,
-      "ts": "2026-12-09T06:02:12.467461+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1505",
-      "p_blind": "0.1500",
-      "p_blended": "0.1503",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0007",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T10:15:40.907654+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or credible consensus.",
-        "base_rate": 0.12,
-        "bull_case": "FUT has advanced deep into the tournament playoffs, evidenced by upcoming matches against top-tier opponents like NAVI, showing championship potential.",
-        "bear_case": "The competition features dominant historical favorites and powerhouse teams such as Vitality, Spirit, and NAVI, making FUT winning the entire tournament an underdog scenario.",
-        "summary_de": "FUT hat sich stark in den Playoffs des PGL Major Singapore 2026 positioniert, trifft jedoch auf extrem starke Turnierfavoriten wie NAVI und Vitality.",
-        "news_used": [
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC",
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
-          "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community",
-          "“It’s like we’re not playing together”: donk on Spirit’s comms - Pley.gg",
-          "Aleksib: \"NAVI Must Stay Humble Ahead of FUT Match\" - Skin.Club Community"
-        ]
       }
     }
   ],
@@ -6526,6 +6520,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2181,
+      "ts": "2026-12-09T10:31:58.842632+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1114,
+      "candidates_found": 27,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.74,
+      "errors": []
+    },
+    {
       "id": 2180,
       "ts": "2026-12-09T10:16:29.801191+00:00",
       "dry_run": 0,
@@ -6751,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 60.35,
-      "errors": []
-    },
-    {
-      "id": 2161,
-      "ts": "2026-12-09T03:46:47.704647+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1068,
-      "candidates_found": 22,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 68.1,
       "errors": []
     }
   ]
