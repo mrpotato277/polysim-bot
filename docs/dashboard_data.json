@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:02:00.867683+00:00",
+  "generated_at": "2026-12-09T19:16:58.267313+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2388,
     "brier_market_score": 0.1957,
     "brier_unique_markets": 115,
-    "total_forecasts": 1993,
+    "total_forecasts": 1994,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -126,13 +126,6 @@
       "equity": 10704.49,
       "cash": 10704.49,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T10:02:53.153585+00:00",
-      "equity": 10704.49,
-      "cash": 9897.06,
-      "deployed_pct": 7.54,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T10:16:43.684316+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.26,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T19:16:57.845494+00:00",
+      "equity": 10230.06,
+      "cash": 9897.06,
+      "deployed_pct": 3.26,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1994,
+      "ts": "2026-12-09T19:16:57.831003+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.3500",
+      "p_blended": "0.3235",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0235",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual suspension of non-excepted operations by Dec 12, 11:59 PM ET due to a lapse in appropriations.",
+        "base_rate": 0.25,
+        "bull_case": "Recent news indicates legislative gridlock with the House passing a short-term bill while Senate Democrats block measures, raising shutdown risks ahead of the December 12 deadline.",
+        "bear_case": "Congress historically passes continuing resolutions or short-term stopgap bills at the eleventh hour to avert actual shutdowns despite political posturing.",
+        "summary_de": "Trotz anhaltender Blockaden im Kongress und einem nahenden Fristdatum am 12. Dezember ist ein echter Regierungsstillstand aufgrund kurzfristiger Einigungen weiterhin weniger wahrscheinlich als eine rechtzeitige Verlängerung der Finanzierung.",
+        "news_used": [
+          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go",
+          "Will a government shutdown affect Social Security checks? - The Clarion-Ledger",
+          "House passes short-term government funding bill to avoid looming shutdown - 12News",
+          "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill",
+          "Senate, House embark on key shutdown votes - The Hill"
+        ]
+      }
+    },
     {
       "id": 1993,
       "ts": "2026-12-09T19:02:00.447943+00:00",
@@ -5082,7 +5117,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T17:15:57.240410+00:00",
+      "last_checked_ts": "2026-12-09T19:15:48.682226+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of the Tehran FIR affecting all commercial flights, excluding weather-only causes, verified by Dec 15, 2026.",
@@ -5138,7 +5173,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T17:15:58.844457+00:00",
+      "last_checked_ts": "2026-12-09T19:15:50.458493+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute high candles for ETH/USDT between Dec 7 and Dec 13, 2026.",
@@ -5259,7 +5294,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T17:15:59.357621+00:00",
+      "last_checked_ts": "2026-12-09T19:15:51.116779+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute high candles between Dec 7 and Dec 13, 2026.",
@@ -5370,35 +5405,6 @@
         "summary_de": "Bitcoin liegt derzeit nahe bei 50.442 USD und ist nur rund 3,1 Prozent von der Zielmarke von 52.000 USD entfernt, was angesichts der hohen Volatilität im Beobachtungszeitraum sehr wahrscheinlich noch erreicht wird.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $50,442.10 (24h range: $46,180.00 - $50,772.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,000.00: +3.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-9.4%, distance = 0.32 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 1969,
-      "ts": "2026-12-09T15:17:19.599134+00:00",
-      "market_id": "0x01384a824208519046ce12f7f784e885a4000000000000000000000000000000",
-      "question": "Will Bitcoin reach $54,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.3850",
-      "p_blind": "0.5200",
-      "p_blended": "0.4202",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0402",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T17:45:47.768696+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary condition relies strictly on Binance 1-minute candle high reaching $54,000 between Dec 7-13, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Bitcoin's high historical volatility (84% annualized) allows for rapid 7.1% upside spikes within a 7-day window, easily covering the distance given crypto fat tails.",
-        "bear_case": "Current spot is around $50,442 and needs a sustained or volatile spike of over 7% during the specific week, but momentum may cool or range-trade below $54,000.",
-        "summary_de": "Angesichts der hohen Volatilität von Bitcoin ist ein Anstieg um 7,1% auf 54.000 US-Dollar innerhalb der einwöchigen Frist durchaus wahrscheinlich, birgt jedoch erhebliche Restrisiken durch die aktuelle Marktspanne.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $50,442.10 (24h range: $46,180.00 - $50,772.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $54,000.00: +7.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-9.4%, distance = 0.72 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6556,6 +6562,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2212,
+      "ts": "2026-12-09T19:16:57.846528+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1156,
+      "candidates_found": 21,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.73,
+      "errors": []
+    },
+    {
       "id": 2211,
       "ts": "2026-12-09T19:02:00.459339+00:00",
       "dry_run": 0,
@@ -6793,18 +6811,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 57.77,
-      "errors": []
-    },
-    {
-      "id": 2192,
-      "ts": "2026-12-09T14:02:18.870209+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1237,
-      "candidates_found": 31,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 76.53,
       "errors": []
     }
   ]
