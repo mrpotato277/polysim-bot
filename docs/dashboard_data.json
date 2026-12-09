@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:46:27.680243+00:00",
+  "generated_at": "2026-12-09T17:02:19.701035+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10261.34,
-    "reconciled_equity_usd": 10261.34,
+    "equity_usd": 10224.2,
+    "reconciled_equity_usd": 10224.2,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 364.28,
-    "deployed_pct": 3.55,
-    "total_pnl_usd": 261.34,
-    "total_pnl_pct": 2.61,
-    "unrealized_pnl_usd": -852.05,
+    "positions_value_usd": 327.14,
+    "deployed_pct": 3.2,
+    "total_pnl_usd": 224.2,
+    "total_pnl_pct": 2.24,
+    "unrealized_pnl_usd": -889.19,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.98,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2388,
     "brier_market_score": 0.1957,
     "brier_unique_markets": 115,
-    "total_forecasts": 1979,
+    "total_forecasts": 1982,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 279.86,
     "politics": 6.22,
-    "other": 78.2
+    "other": 41.06
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-02T17:00:00+00:00",
-      "equity": 10704.32,
-      "cash": 10704.32,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-02T18:00:00+00:00",
       "equity": 10702.54,
@@ -132,13 +126,6 @@
       "equity": 10700.76,
       "cash": 10700.76,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T08:02:06.046246+00:00",
-      "equity": 10700.76,
-      "cash": 9897.06,
-      "deployed_pct": 7.51,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T08:16:53.752101+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.55,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T17:00:00+00:00",
+      "equity": 10224.19,
+      "cash": 10224.19,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-09T17:02:19.391400+00:00",
+      "equity": 10224.2,
+      "cash": 9897.06,
+      "deployed_pct": 3.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2,
-      "current_value": 78.2,
-      "unrealized_pnl": 0.0,
+      "current_price": 0.105,
+      "current_value": 41.06,
+      "unrealized_pnl": -37.14,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1982,
+      "ts": "2026-12-09T17:02:19.387135+00:00",
+      "market_id": "0x01f7fb17407f8088344bf1c65ef50ec678000000000000000000000000000000",
+      "question": "Will Ethereum reach $1,600 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.4550",
+      "p_blind": "0.4200",
+      "p_blended": "0.4456",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0244",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary outcome depends strictly on Binance 1-minute candle high prices for ETH/USDT between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Ethereum is currently around $1,508, requiring a ~6.1% move upwards over the remaining days of the target window to hit $1,600, which is well within normal crypto volatility given a 30-day realized volatility of ~79%.",
+        "bear_case": "ETH must reach $1,600 by December 13, and current spot prices trail below $1,510 with no immediate high-impact catalysts or news driving a sharp upward break.",
+        "summary_de": "Ethereum handelt bei rund 1508 USD und benötigt einen Anstieg von etwa 6,1 Prozent bis zum 13. Dezember, was angesichts der hohen Krypto-Volatilität durchaus möglich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,508.20 (24h range: $1,401.45 - $1,541.45, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,600.00: +6.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-8.8%, distance = 0.67 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 1981,
+      "ts": "2026-12-09T17:02:05.576752+00:00",
+      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
+      "question": "Will FUT Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1475",
+      "p_blind": "0.2200",
+      "p_blended": "0.1768",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0298",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The market resolves based on the official winner of the PGL Major Singapore 2026 as reported by HLTV.",
+        "base_rate": 0.25,
+        "bull_case": "FUT has advanced deep into the tournament, reaching the quarterfinals against NAVI, with their players featuring prominently in community fantasy lineups and showing strong form.",
+        "bear_case": "FUT faces elite competition in the playoffs like NAVI, and historical head-to-head or tournament depth statistics suggest they are not clear favorites to win the entire Major.",
+        "summary_de": "FUT hat die Playoffs des PGL Major Singapore 2026 erreicht, steht jedoch vor starker Konkurrenz im Viertelfinale gegen NAVI, was ihre Chancen auf den Gesamtsieg dämpft.",
+        "news_used": [
+          "FUT vs NAVI preview: 10-1 on maps against 21 played - Pley.gg",
+          "Singapore Major playoffs: where all 40 players come from - Pley.gg",
+          "FUT Players Selected in 75% of Major Playoff Fantasy Lineups - Skin.Club Community",
+          "NAVI vs FUT: Singapore Major 2026 Quarterfinal Preview and Stats - EGamersWorld",
+          "Singapore Major 2026 Playoffs Pick'Em: Our Bracket and Expert Predictions - EGamersWorld",
+          "PGL Major Singapore Quarterfinals: ET Times and Matchups - RG.org"
+        ]
+      }
+    },
+    {
+      "id": 1980,
+      "ts": "2026-12-09T17:02:03.630915+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.2800",
+      "p_blended": "0.2932",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0168",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations causing non-excepted federal operations suspension by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "House and Senate are currently pursuing divergent paths and conflicting funding bills as the December 12 deadline approaches, increasing the risk of a temporary lapse.",
+        "bear_case": "Congress routinely passes short-term continuing resolutions (CRs) at the eleventh hour to avert shutdowns, and leaders on both sides are incentivized to avoid a disruptive closure.",
+        "summary_de": "Trotz unterschiedlicher Pläne von Repräsentantenhaus und Senat kurz vor der Frist am 12. Dezember ist eine Last-Minute-Einigung oder Übergangsfinanzierung historisch gesehen der wahrscheinlichste Ausgang.",
+        "news_used": [
+          "US government faces shutdown threat if funding bill fails by Dec. 12 - Crypto Briefing",
+          "Republicans pursue different paths to avoid a government shutdown, complicating prospects - WTOP News",
+          "Government Shutdown 2026 Odds: Polymarket & Kalshi Shutdown Prices as the December 12 Deadline Nears - Action Network",
+          "Will the government shut down Friday? What the latest odds suggest - Delawareonline.com",
+          "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
+          "House and Senate push ahead with different plans to avoid government shutdown - CBS News"
+        ]
+      }
+    },
     {
       "id": 1979,
       "ts": "2026-12-09T16:32:43.559004+00:00",
@@ -5296,111 +5395,6 @@
           "TikTok first company to be fined under Australia's social media ban",
           "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
           "Could a government shutdown ruin Christmas travel? What airline passengers should know - Cleveland.com"
-        ]
-      }
-    },
-    {
-      "id": 1957,
-      "ts": "2026-12-09T13:46:22.818767+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3000",
-      "p_blind": "0.1500",
-      "p_blended": "0.2210",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0790",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T16:30:57.212584+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations causing suspended non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Congressional divisions and brinkmanship could delay funding past the deadline despite ongoing votes.",
-        "bear_case": "The US House is teeing up a vote to extend government funding and avert a shutdown.",
-        "summary_de": "Trotz politischer Differenzen im Kongress steht eine Abstimmung zur Verlängerung der Regierungsfinanzierung an, wodurch ein Shutdown unwahrscheinlich ist.",
-        "news_used": [
-          "Will there be a government shutdown in December 2026? See odds - Palm Beach Daily News",
-          "Iran in public shutdown over flu outbreak and gas shortages",
-          "TikTok first company to be fined under Australia's social media ban",
-          "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-          "Could a government shutdown ruin Christmas travel? What airline passengers should know - Cleveland.com",
-          "GOP at odds over how to avoid government shutdown - PBS"
-        ]
-      }
-    },
-    {
-      "id": 1956,
-      "ts": "2026-12-09T13:31:44.266412+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1495",
-      "p_blind": "0.1500",
-      "p_blended": "0.1497",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0007",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T16:01:10.654123+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or consensus reporting.",
-        "base_rate": 0.12,
-        "bull_case": "FUT has advanced to the quarterfinals of the PGL Major Singapore 2026, showing strong form and putting them just three series wins away from the championship.",
-        "bear_case": "FUT faces elite competition in the playoffs, starting with a tough quarterfinal matchup against NAVI, making them underdogs to win the entire tournament.",
-        "summary_de": "FUT hat die Playoffs des PGL Major Singapore 2026 erreicht, steht jedoch vor sehr starker Konkurrenz im Viertelfinale gegen NAVI.",
-        "news_used": [
-          "NAVI vs FUT: Singapore Major 2026 Quarterfinal Preview and Stats - EGamersWorld",
-          "Singapore Major 2026 Playoffs Pick'Em: Our Bracket and Expert Predictions - EGamersWorld",
-          "PGL Major Singapore Quarterfinals: ET Times and Matchups - RG.org",
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC",
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh"
-        ]
-      }
-    },
-    {
-      "id": 1955,
-      "ts": "2026-12-09T13:16:29.336431+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.1800",
-      "p_blended": "0.1936",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0164",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T16:45:41.155984+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official tournament winner per HLTV or consensus reporting, concluding by December 13, 2026.",
-        "base_rate": 0.12,
-        "bull_case": "FURIA has advanced deep into the playoffs of the PGL Major Singapore 2026, showcasing strong form and capturing expert attention as a serious contender to go all the way.",
-        "bear_case": "Counter-Strike majors feature an exceptionally competitive field with multiple elite tier-one teams, making any single team's chance of winning outright statistically low.",
-        "summary_de": "FURIA hat sich erfolgreich in die Playoffs des PGL Major Singapore 2026 gekämpft, steht jedoch in einem hochkarätigen Teilnehmerfeld starker Konkurrenten gegenüber.",
-        "news_used": [
-          "Singapore Major 2026 Playoffs Pick'Em: Our Bracket and Expert Predictions - EGamersWorld",
-          "Scrawny’s Singapore Major Playoff Pick’Em: Can FURIA Go All the Way? - Skin.Club Community",
-          "Peacemaker Predicts PGL Major Singapore 2026 Playoff Winner - Skin.Club Community",
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC",
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh"
         ]
       }
     }
@@ -6559,6 +6553,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2204,
+      "ts": "2026-12-09T17:02:19.392646+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1176,
+      "candidates_found": 22,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 73.14,
+      "errors": [
+        "Forecaster error for 0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2203,
       "ts": "2026-12-09T16:46:27.402070+00:00",
       "dry_run": 0,
@@ -6794,18 +6802,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 66.99,
-      "errors": []
-    },
-    {
-      "id": 2184,
-      "ts": "2026-12-09T11:31:49.566209+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1131,
-      "candidates_found": 24,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 54.99,
       "errors": []
     }
   ]
