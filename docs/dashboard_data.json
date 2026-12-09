@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:31:50.627369+00:00",
+  "generated_at": "2026-12-09T09:46:42.758808+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10216.38,
-    "reconciled_equity_usd": 10216.38,
+    "equity_usd": 10224.2,
+    "reconciled_equity_usd": 10224.2,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 319.32,
-    "deployed_pct": 3.13,
-    "total_pnl_usd": 216.38,
-    "total_pnl_pct": 2.16,
-    "unrealized_pnl_usd": -897.01,
+    "positions_value_usd": 327.14,
+    "deployed_pct": 3.2,
+    "total_pnl_usd": 224.2,
+    "total_pnl_pct": 2.24,
+    "unrealized_pnl_usd": -889.19,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.98,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2408,
     "brier_market_score": 0.1979,
     "brier_unique_markets": 113,
-    "total_forecasts": 1941,
+    "total_forecasts": 1942,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 279.86,
-    "other": 39.46
+    "other": 47.28
   },
   "equity_curve": [
     {
@@ -125,13 +125,6 @@
       "equity": 10759.04,
       "cash": 10759.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T00:02:16.982033+00:00",
-      "equity": 10759.04,
-      "cash": 9897.06,
-      "deployed_pct": 8.01,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T00:16:37.089547+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.13,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T09:46:42.295413+00:00",
+      "equity": 10224.2,
+      "cash": 9897.06,
+      "deployed_pct": 3.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4583,9 +4583,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.085,
-      "current_value": 33.24,
-      "unrealized_pnl": -44.96,
+      "current_price": 0.105,
+      "current_value": 41.06,
+      "unrealized_pnl": -37.14,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4593,6 +4593,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1942,
+      "ts": "2026-12-09T09:46:42.293207+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.3200",
+      "p_blended": "0.3092",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0092",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on Binance BTC/USDT 1-minute candle Low prices during December 7-13.",
+        "base_rate": 0.35,
+        "bull_case": "Crypto volatility remains high with fat tails, and an 8.6% drop from current levels is well within a normal weekly range for Bitcoin during a correction or flash crash.",
+        "bear_case": "Bitcoin is currently trading around $48,157 and would need a sharp 8.6% drop within the remaining days of the date window, while current sentiment and recent news tilt towards upward pressure.",
+        "summary_de": "Bitcoin müsste innerhalb des engen Zeitfensters um rund 8,6 Prozent fallen, um die Marke von 44.000 US-Dollar zu erreichen, was angesichts der aktuellen Volatilität zwar möglich, aber statistisch weniger wahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,157.20 (24h range: $46,180.00 - $48,600.00, 30d realized annualized vol: ~80%).\nDistance from live spot to $44,000.00: -8.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.8d (1-sigma move = +/-9.2%, distance = 0.98 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1941,
       "ts": "2026-12-09T09:31:50.180776+00:00",
@@ -4729,7 +4760,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T09:45:46.353434+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary market resolves YES if the Binance 1-minute ETH/USDT candle low reaches or dips below $1,300 between Dec 7 and Dec 13.",
@@ -5164,7 +5195,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T07:30:54.822265+00:00",
+      "last_checked_ts": "2026-12-09T09:45:44.788298+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance ETH/USDT 1m candle low price during Dec 7-13, 2026.",
@@ -5227,7 +5258,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T07:30:54.677958+00:00",
+      "last_checked_ts": "2026-12-09T09:45:44.636234+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute BTC/USDT low price reaching or dropping below $36,000 between Dec 7 and Dec 13, 2026.",
@@ -5344,34 +5375,6 @@
           "Team Spirit's decider match helps PGL Major Singapore Stage 3 hit 927K Peak Viewers - Esports Charts",
           "Singapore to host another CS2 tournament by PGL in 2027 - GosuGamers"
         ]
-      }
-    },
-    {
-      "id": 1917,
-      "ts": "2026-12-09T05:46:27.484470+00:00",
-      "market_id": "0x105ccac0fac2e56f3ec455ef19e6ee42aa2d8a8edd07a18038b89555385463ca",
-      "question": "Will Elon Musk post 380-399 tweets from December 4 to December 11, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-11T17:00:00+00:00",
-      "market_price": "0.1995",
-      "p_blind": "0.2200",
-      "p_blended": "0.2046",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0056",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T09:30:57.382269+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the official Polymarket Post Counter tracker for @elonmusk between Dec 4 and Dec 11, 2026, excluding direct replies unless main feed.",
-        "base_rate": 0.25,
-        "bull_case": "Elon Musk's average posting volume over a week often falls around 350-450 posts, making 380-399 a plausible range if his activity remains steady.",
-        "bear_case": "Tweet counts are highly volatile depending on his travel, business distractions, and platform engagement, making narrow 20-post bins difficult to hit precisely.",
-        "summary_de": "Da Elon Musks wöchentliches Tweet-Volumen stark schwankt, ist das Treffen eines engen Bereichs von 380 bis 399 Posts statistisch unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6529,6 +6532,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2178,
+      "ts": "2026-12-09T09:46:42.296064+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1097,
+      "candidates_found": 26,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.58,
+      "errors": []
+    },
+    {
       "id": 2177,
       "ts": "2026-12-09T09:31:50.210276+00:00",
       "dry_run": 0,
@@ -6754,18 +6769,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.31,
-      "errors": []
-    },
-    {
-      "id": 2158,
-      "ts": "2026-12-09T02:46:52.094227+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1098,
-      "candidates_found": 21,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.18,
       "errors": []
     }
   ]
