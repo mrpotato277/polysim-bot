@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:32:04.320989+00:00",
+  "generated_at": "2026-12-09T06:46:24.970430+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2408,
     "brier_market_score": 0.1979,
     "brier_unique_markets": 113,
-    "total_forecasts": 1921,
+    "total_forecasts": 1923,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -125,13 +125,6 @@
       "equity": 10702.54,
       "cash": 10702.54,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T21:16:53.303232+00:00",
-      "equity": 10702.54,
-      "cash": 9897.06,
-      "deployed_pct": 7.53,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T21:31:47.011217+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T06:46:24.680991+00:00",
+      "equity": 10208.56,
+      "cash": 9897.06,
+      "deployed_pct": 3.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4593,6 +4593,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1923,
+      "ts": "2026-12-09T06:46:24.671519+00:00",
+      "market_id": "0x01e69b5daef26e4e999603eb3fb3449323000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,100 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0650",
+      "p_blind": "0.0500",
+      "p_blended": "0.0602",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance ETH/USDT 1m candle low price during Dec 7-13, 2026.",
+        "base_rate": 0.04,
+        "bull_case": "Extremely high crypto volatility and fat tails could trigger a sharp flash crash of over 22% within the remaining days of the target week.",
+        "bear_case": "ETH is currently trading near $1,413, requiring a substantial drop of over 22% in a short window, which is statistically unlikely given standard volatility measures.",
+        "summary_de": "Ethereum müsste innerhalb der verbleibenden Tage der Kalenderwoche um mehr als 22 Prozent fallen, was angesichts der aktuellen Volatilität statistisch unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,413.04 (24h range: $1,401.45 - $1,465.99, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,100.00: -22.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.9d (1-sigma move = +/-8.7%, distance = 2.87 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 1922,
+      "ts": "2026-12-09T06:46:20.357620+00:00",
+      "market_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
+      "question": "Next Israeli government formed by December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-12T04:59:00+00:00",
+      "market_price": "0.8900",
+      "p_blind": "0.6500",
+      "p_blended": "0.8229",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "medium",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official swearing-in before the Knesset, not merely announcing a government or informing the President.",
+        "base_rate": 0.4,
+        "bull_case": "Gadi Eisenkot has publicly announced he successfully formed a government and notified the President, putting it up for parliament approval.",
+        "bear_case": "Eisenkot faces a fierce political battle to unseat Netanyahu, and parliamentary approval and official swearing-in may fail or face delays past the December 11 deadline.",
+        "summary_de": "Gadi Eisenkot hat die Bildung einer neuen Regierung verkündet, jedoch muss diese vor Ablauf der Frist noch offiziell von der Knesset vereidigt werden.",
+        "news_used": [
+          "Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Eisenkot announced he formed a government. What happens now? - The Times of Israel",
+          "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu - The New York Times",
+          "'I succeeded' | Israel's Eisenkot says he has formed a new government for parliament approval - kare11.com",
+          "Gadi Eisenkot informed President of Israel about formation of minority government - 1Lurer"
+        ]
+      }
+    },
     {
       "id": 1921,
       "ts": "2026-12-09T06:32:03.893012+00:00",
@@ -4712,7 +4775,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T06:45:39.683528+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner as declared by HLTV or consensus reporting.",
@@ -5124,7 +5187,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T04:15:49.555663+00:00",
+      "last_checked_ts": "2026-12-09T06:45:38.652432+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle Low price during December 7-13.",
@@ -5182,7 +5245,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T04:15:49.383521+00:00",
+      "last_checked_ts": "2026-12-09T06:45:38.507173+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auflösung erfolgt eindeutig über Binance ETH/USDT 1-Minuten-Kerzen im angegebenen Zeitraum.",
@@ -5276,7 +5339,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T04:15:50.836075+00:00",
+      "last_checked_ts": "2026-12-09T06:45:39.433126+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the specific post counter on Polymarket's xtracker tool between Dec 4 and Dec 11, 2026.",
@@ -5304,7 +5367,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T04:15:49.915680+00:00",
+      "last_checked_ts": "2026-12-09T06:45:38.940470+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
@@ -5317,76 +5380,6 @@
           "Crypto rallies as OpenAI, Anthropic ease quantum security fears - Crypto Briefing"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,351.10 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~79%).\nDistance from live spot to $42,000.00: -11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.1d (1-sigma move = +/-9.4%, distance = 1.27 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 1898,
-      "ts": "2026-12-09T01:16:29.256913+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.1500",
-      "p_blended": "0.1827",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0273",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T04:15:48.805572+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify HLTV as the primary resolution source for the winner of PGL Major Singapore 2026.",
-        "base_rate": 0.12,
-        "bull_case": "FURIA has qualified for the playoffs of the PGL Major Singapore 2026, demonstrating strong tournament form and a viable path to the title.",
-        "bear_case": "Counter-Strike majors feature fierce competition with dominant favorites like Team Vitality and other top-tier global contenders posing a severe challenge to FURIA's championship aspirations.",
-        "summary_de": "Obwohl FURIA die Playoffs des PGL Major Singapore 2026 erreicht hat, bleibt die Konkurrenz extrem stark, weshalb die Wahrscheinlichkeit eines Turniersiegs moderat eingeschätzt wird.",
-        "news_used": [
-          "Peacemaker Predicts PGL Major Singapore 2026 Playoff Winner - Skin.Club Community",
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC",
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
-          "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community",
-          "PGL Major Singapore Playoffs: Bracket, 10-13 Dec - GameTrader.SG"
-        ]
-      }
-    },
-    {
-      "id": 1897,
-      "ts": "2026-12-09T01:02:15.004474+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2750",
-      "p_blind": "0.2500",
-      "p_blended": "0.2632",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0168",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T06:31:03.145176+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag löst nur dann mit 'Ja' aus, wenn die US-Bundesregierung aufgrund fehlender Bewilligungen tatsächlich in den Stillstand ('Shutdown') gerät.",
-        "base_rate": 0.2,
-        "bull_case": "Die Fristen sind extrem eng, und anhaltende parteipolitische Differenzen über die Finanzierungspläne erhöhen das Risiko eines kurzzeitigen Stillstands.",
-        "bear_case": "Trotz hitziger Debatten in letzter Minute gelingt es dem Kongress historisch gesehen fast immer, ein kurzfristiges Übergangsgesetz (CR) zu verabschieden, um einen Shutdown abzuwenden.",
-        "summary_de": "Trotz aktueller Berichte über ein drohendes Fristende und parlamentarische Hürden ist ein echter Regierungsstillstand vor dem Stichtag unwahrscheinlich, da in letzter Minute meist noch Kompromisse zur Finanzierung gefunden werden.",
-        "news_used": [
-          "What are the odds of another government shutdown in December 2026? - The Coloradoan",
-          "Government shutdown looms before Christmas: Which Florida benefits are at risk? - WPEC",
-          "Congress scrambles to avoid government shutdown looming days away - CNBC",
-          "Government shutdown could disrupt Christmas Travel: What holiday flyers need to know - The American Bazaar",
-          "Federal workers face risk of government shutdown as funding plans diverge - Government Executive",
-          "Republicans pursue different paths to avoid a government shutdown - 12News"
-        ]
       }
     }
   ],
@@ -6544,6 +6537,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2169,
+      "ts": "2026-12-09T06:46:24.681753+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1094,
+      "candidates_found": 24,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 48.34,
+      "errors": []
+    },
+    {
       "id": 2168,
       "ts": "2026-12-09T06:32:03.898381+00:00",
       "dry_run": 0,
@@ -6769,18 +6774,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 73.33,
-      "errors": []
-    },
-    {
-      "id": 2149,
-      "ts": "2026-12-08T23:46:44.468219+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1160,
-      "candidates_found": 21,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.18,
       "errors": []
     }
   ]
