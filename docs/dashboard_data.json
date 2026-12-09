@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:16:54.974765+00:00",
+  "generated_at": "2026-12-09T11:31:50.580457+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2408,
     "brier_market_score": 0.1979,
     "brier_unique_markets": 113,
-    "total_forecasts": 1948,
+    "total_forecasts": 1949,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -125,13 +125,6 @@
       "equity": 10759.04,
       "cash": 10759.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T02:01:44.829470+00:00",
-      "equity": 10759.04,
-      "cash": 9897.06,
-      "deployed_pct": 8.01,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T02:46:26.090774+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.16,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T11:31:49.565243+00:00",
+      "equity": 10220.29,
+      "cash": 9897.06,
+      "deployed_pct": 3.16,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4593,6 +4593,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1949,
+      "ts": "2026-12-09T11:31:49.547392+00:00",
+      "market_id": "0x0125c5750f6859c9785bd0e1df0b5f11d3000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.7250",
+      "p_blind": "0.7200",
+      "p_blended": "0.7231",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0069",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary market resolves YES if Binance 1-minute BTC/USDT high hits or exceeds $50,000 during December 7-13.",
+        "base_rate": 0.65,
+        "bull_case": "Bitcoin trades near $48,700 and needs only a 2.6% spike within the remaining window, well within historical multi-day volatility range.",
+        "bear_case": "Current price is capped below $49,300 with downward pressure, and time remaining in the specific date range is short.",
+        "summary_de": "Bitcoin handelt nahe 48.700 USD und benötigt lediglich einen Kursanstieg von rund 2,6 Prozent, um die Marke von 50.000 USD im verbleibenden Zeitraum zu erreichen.",
+        "news_used": [
+          "Can Bitcoin reclaim $50,000 after the December Fed decision? - Crypto News",
+          "'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That",
+          "Bitcoin Climbs Back Above $47,000 After $42,000 Plunge, but $50,000 Remains Out of Reach - BigGo Finance",
+          "Bitcoin Nears $47K as On-Chain Activity Hits Highest Level Since July 2025 - The Crypto Times",
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,713.20 (24h range: $46,180.00 - $49,319.70, 30d realized annualized vol: ~81%).\nDistance from live spot to $50,000.00: +2.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-9.2%, distance = 0.28 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1948,
       "ts": "2026-12-09T11:16:54.542641+00:00",
@@ -4732,7 +4767,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T11:30:56.466932+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of Iranian airspace (Tehran FIR) for commercial flights, excluding weather-only causes.",
@@ -4885,7 +4920,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T09:30:55.788399+00:00",
+      "last_checked_ts": "2026-12-09T11:30:55.799495+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance 1-minute BTC/USDT high candles between Dec 7 and Dec 13, 2026.",
@@ -5062,7 +5097,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T09:30:55.967925+00:00",
+      "last_checked_ts": "2026-12-09T11:30:55.936688+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear definitions of qualifying military actions (air strikes, surface-to-surface missiles, drones) affecting either country directly through the deadline.",
@@ -5324,41 +5359,6 @@
           "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
           "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
           "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community",
-          "PGL Major Singapore Playoffs: Bracket, 10-13 Dec - GameTrader.SG"
-        ]
-      }
-    },
-    {
-      "id": 1924,
-      "ts": "2026-12-09T07:16:31.056976+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3450",
-      "p_blind": "0.3500",
-      "p_blended": "0.3467",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0067",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T11:15:44.493086+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution via HLTV or consensus for the winner of PGL Major Singapore 2026, ending Dec 13, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality remains one of the dominant forces in CS2, currently competing in the playoffs of the PGL Major Singapore with strong community backing and consistent top-tier form.",
-        "bear_case": "Counter-Strike majors feature high variance and intense competition from other elite contenders like THE ONE or dark horses in the playoff bracket, making any single team's outright victory far from guaranteed.",
-        "summary_de": "Vitality gehört zu den Top-Favoriten bei den PGL Major Singapore Playoffs, jedoch ist das Teilnehmerfeld im Counter-Strike extrem eng und unberechenbar.",
-        "news_used": [
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC",
-          "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
-          "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
-          "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community",
-          "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs - Decrypt",
           "PGL Major Singapore Playoffs: Bracket, 10-13 Dec - GameTrader.SG"
         ]
       }
@@ -6518,6 +6518,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2184,
+      "ts": "2026-12-09T11:31:49.566209+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1131,
+      "candidates_found": 24,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 54.99,
+      "errors": []
+    },
+    {
       "id": 2183,
       "ts": "2026-12-09T11:16:54.563012+00:00",
       "dry_run": 0,
@@ -6743,18 +6755,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.45,
-      "errors": []
-    },
-    {
-      "id": 2164,
-      "ts": "2026-12-09T05:16:42.462719+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1129,
-      "candidates_found": 20,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.36,
       "errors": []
     }
   ]
