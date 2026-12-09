@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:16:51.581856+00:00",
+  "generated_at": "2026-12-09T20:32:11.971792+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,29 +11,29 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10228.11,
-    "reconciled_equity_usd": 10228.11,
+    "equity_usd": 10230.06,
+    "reconciled_equity_usd": 10230.06,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 331.05,
-    "deployed_pct": 3.24,
-    "total_pnl_usd": 228.11,
-    "total_pnl_pct": 2.28,
-    "unrealized_pnl_usd": -885.28,
+    "positions_value_usd": 333.0,
+    "deployed_pct": 3.26,
+    "total_pnl_usd": 230.06,
+    "total_pnl_pct": 2.3,
+    "unrealized_pnl_usd": -883.33,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.98,
-    "brier_score": 0.2042,
-    "brier_resolved_count": 790,
-    "brier_blind_score": 0.2388,
-    "brier_market_score": 0.1957,
-    "brier_unique_markets": 115,
-    "total_forecasts": 2001,
+    "brier_score": 0.2058,
+    "brier_resolved_count": 823,
+    "brier_blind_score": 0.2409,
+    "brier_market_score": 0.1968,
+    "brier_unique_markets": 117,
+    "total_forecasts": 2004,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 279.86,
-    "other": 51.19
+    "other": 53.14
   },
   "equity_curve": [
     {
@@ -125,13 +125,6 @@
       "equity": 10642.3,
       "cash": 10642.3,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T11:02:08.713361+00:00",
-      "equity": 10642.3,
-      "cash": 9897.06,
-      "deployed_pct": 7.0,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T11:17:28.929565+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.24,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T20:32:11.511788+00:00",
+      "equity": 10230.06,
+      "cash": 9897.06,
+      "deployed_pct": 3.26,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4583,9 +4583,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.115,
-      "current_value": 44.97,
-      "unrealized_pnl": -33.23,
+      "current_price": 0.12,
+      "current_value": 46.92,
+      "unrealized_pnl": -31.28,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4593,6 +4593,101 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2004,
+      "ts": "2026-12-09T20:32:11.504535+00:00",
+      "market_id": "0x01fc4f245f4a00039e1123090b0997ee0f000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,200 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0700",
+      "p_blind": "0.0250",
+      "p_blended": "0.0520",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0180",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance ETH/USDT 1-minute candle Low price during Dec 7-13.",
+        "base_rate": 0.03,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~77% annualized), meaning a sudden liquidation cascade could push ETH down roughly 19% over a few days.",
+        "bear_case": "ETH is currently trading near $1,485 and requires a drop of over 19% within a very short remaining window, making it statistically unlikely given current realized volatility.",
+        "summary_de": "Ethereum handelt derzeit bei rund 1485 US-Dollar, weshalb ein Rücksetzer um fast 20% auf 1200 US-Dollar innerhalb der verbleibenden Tage zwar statistisch möglich, aber aufgrund der Volatilität eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,484.86 (24h range: $1,401.45 - $1,541.45, 30d realized annualized vol: ~77%).\nDistance from live spot to $1,200.00: -19.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.4d (1-sigma move = +/-8.5%, distance = 2.52 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2003,
+      "ts": "2026-12-09T20:32:09.462866+00:00",
+      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0550",
+      "p_blind": "0.9500",
+      "p_blended": "0.4286",
+      "confidence": "0.9000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1m candle Low price during December 7-13, 2026. Current time is December 9, meaning the target timeframe is active and past candles are checkable.",
+        "base_rate": 0.05,
+        "bull_case": "Recent news headlines indicate Bitcoin has already experienced significant downward pressure near the $40,000 level during the specified date range.",
+        "bear_case": "Live spot price is significantly higher around $49,690, making a deep flash crash or drop to $40,000 within the remaining window statistically improbable without an extreme black-swan event.",
+        "summary_de": "Aktuelle Nachrichten und Kursdaten deuten darauf hin, dass Bitcoin im angegebenen Zeitraum bereits nahe an die Marke von 40.000 US-Dollar gefallen ist und der Kontrakt mit hoher Wahrscheinlichkeit mit Ja gewertet wird.",
+        "news_used": [
+          "Bitcoin Falls Near $40,000: Is Now a Good Time to Buy the Dip? - TradingKey"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $49,690.70 (24h range: $46,800.00 - $51,077.80, 30d realized annualized vol: ~82%).\nDistance from live spot to $40,000.00: -19.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.4d (1-sigma move = +/-9.0%, distance = 2.41 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 2002,
+      "ts": "2026-12-09T20:32:07.392313+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2600",
+      "p_blind": "0.1500",
+      "p_blended": "0.2007",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0593",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt verlangt einen tatsächlichen Regierungsstillstand aufgrund einer Finanzierungslücke bis zum 12. Dezember, 23:59 Uhr ET.",
+        "base_rate": 0.25,
+        "bull_case": "Der Senat kämpft mit strategischen Differenzen, und die Zeit bis zum Ablauf der Frist am 12. Dezember ist extrem knapp, was kurzzeitig zu einer Finanzierungslücke führen könnte.",
+        "bear_case": "Das US-Repräsentantenhaus hat bereits einen kurzfristigen Finanzierungsentwurf verabschiedet, und der Kongress findet in letzter Minute üblicherweise Wege, einen Shutdown durch Verlängerungen abzuwenden.",
+        "summary_de": "Trotz hitziger Debatten im Senat und einer drohenden Frist hat das Repräsentantenhaus einen kurzfristigen Gesetzentwurf zur Vermeidung des Shutdowns verabschiedet, womit ein Stillstand weiterhin unwahrscheinlich bleibt.",
+        "news_used": [
+          "Government shutdown looms: Deadline, odds, Mississippi impacts - The Clarion-Ledger",
+          "5 things to watch as government shutdown talks continue in Congress - azcentral.com and The Arizona Republic",
+          "US House votes to avert shutdown as Senate struggles to align on a strategy - Reuters",
+          "House passes short-term government funding bill to avoid looming shutdown - 12newsnow.com",
+          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go",
+          "Will a government shutdown affect Social Security checks? - The Clarion-Ledger"
+        ]
+      }
+    },
     {
       "id": 2001,
       "ts": "2026-12-09T20:16:51.070670+00:00",
@@ -4767,7 +4862,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a lapse in appropriations suspends non-excepted federal operations by December 12, 11:59 PM ET.",
@@ -4802,7 +4897,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify a lapse in appropriations leading to suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -4837,7 +4932,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted operations by Dec 12, 11:59 PM ET due to a lapse in appropriations.",
@@ -4907,7 +5002,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag löst genau dann mit 'Ja' aus, wenn ein echter Shutdown durch Appropriations-Lücke bis zum 12. Dezember, 23:59 Uhr ET, eintritt.",
@@ -5005,7 +5100,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt schließt am 13. Dezember 2026 um 04:59 Uhr UTC; Stichtag für den Shutdown ist der 12. Dezember, 23:59 Uhr ET.",
@@ -5180,7 +5275,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T18:31:00.583034+00:00",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted operations by December 12, 11:59 PM ET due to an appropriations lapse.",
@@ -5308,7 +5403,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T18:31:00.583034+00:00",
+      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing non-excepted federal operations suspension by Dec 12, 11:59 PM ET.",
@@ -5324,91 +5419,6 @@
           "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
           "House and Senate push ahead with different plans to avoid government shutdown - CBS News"
         ]
-      }
-    },
-    {
-      "id": 1979,
-      "ts": "2026-12-09T16:32:43.559004+00:00",
-      "market_id": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
-      "question": "Iran full airspace closure by December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.0550",
-      "p_blind": "0.0300",
-      "p_blended": "0.0461",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0119",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T19:15:48.682226+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a general closure of the Tehran FIR affecting all commercial flights, excluding weather-only causes, verified by Dec 15, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Sudden escalation in regional conflict leading Iran to shut down its airspace for security and military defense purposes.",
-        "bear_case": "Complete airspace closures are extremely rare outside of active, full-scale total war or major direct strikes, and routine operations typically continue despite tensions.",
-        "summary_de": "Eine vollständige und allgemeine Schließung des iranischen Luftraums ist ohne akuten, umfassenden Krieg ein sehr seltenes Ereignis, weshalb das Eintreten bis zum Fristdatum unwahrscheinlich bleibt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1978,
-      "ts": "2026-12-09T16:32:15.631059+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.8850",
-      "p_blind": "0.1200",
-      "p_blended": "0.7166",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:15:47.614770+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official MPC meeting outcome on December 17, 2026, regarding whether the Bank Rate increases by 25 bps.",
-        "base_rate": 0.15,
-        "bull_case": "Persistent inflation surprises or unexpected economic resilience in the UK could force the BoE to hike rates further by late 2026.",
-        "bear_case": "Central bank consensus points toward gradual easing or steady rates over the medium term, making a hike in December statistically unlikely.",
-        "summary_de": "Da Zinserhöhungen der Bank of England im aktuellen geldpolitischen Zyklus weniger wahrscheinlich sind als Zinssenkungen oder Pausen, ist eine Zinserhöhung um 25 Basispunkte im Dezember 2026 unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1977,
-      "ts": "2026-12-09T16:32:05.560920+00:00",
-      "market_id": "0x01fe1c9269cc64e27c60cef6db8e9d33b6000000000000000000000000000000",
-      "question": "Will Ethereum reach $1,800 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.0645",
-      "p_blind": "0.0700",
-      "p_blended": "0.0661",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T19:15:50.458493+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Binance 1-minute high candles for ETH/USDT between Dec 7 and Dec 13, 2026.",
-        "base_rate": 0.08,
-        "bull_case": "Crypto markets exhibit heavy fat tails and high volatility (~79% annualized), meaning a sudden macroeconomic catalyst or short squeeze could trigger a rapid +18.7% spike over the remaining days of the interval.",
-        "bear_case": "Ethereum is currently trading around $1,515, requiring an ~18.7% move upwards within a very narrow remaining timeframe, which exceeds normal 4.5-day statistical expected ranges (~1.94 sigma).",
-        "summary_de": "Ethereum müsste innerhalb der verbleibenden Frist um knapp 19 Prozent steigen, was angesichts der aktuellen Volatilität statistisch unwahrscheinlich ist, aber aufgrund der Krypto-Volatilität eine geringe Restwahrscheinlichkeit behält.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,515.94 (24h range: $1,401.45 - $1,541.45, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,800.00: +18.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-8.8%, distance = 1.94 sigma): Gaussian one-touch ('dip/reach/hit') "
       }
     }
   ],
@@ -6566,6 +6576,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2216,
+      "ts": "2026-12-09T20:32:11.512720+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1098,
+      "candidates_found": 18,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.85,
+      "errors": []
+    },
+    {
       "id": 2215,
       "ts": "2026-12-09T20:16:51.080258+00:00",
       "dry_run": 0,
@@ -6800,22 +6822,6 @@
       "trades_executed": 0,
       "duration_sec": 107.93,
       "errors": []
-    },
-    {
-      "id": 2196,
-      "ts": "2026-12-09T15:02:59.228758+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1153,
-      "candidates_found": 28,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 101.88,
-      "errors": [
-        "Forecaster error for 0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x01a17599b085d7331120ed3e5ec0ea4fca000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
