@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:32:04.452653+00:00",
+  "generated_at": "2026-12-09T22:46:50.337492+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2406,
     "brier_market_score": 0.1952,
     "brier_unique_markets": 118,
-    "total_forecasts": 2018,
+    "total_forecasts": 2020,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -126,13 +126,6 @@
       "equity": 10644.26,
       "cash": 10644.26,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T13:17:12.385135+00:00",
-      "equity": 10646.93,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T13:32:17.601171+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T22:46:49.952549+00:00",
+      "equity": 10158.89,
+      "cash": 9897.06,
+      "deployed_pct": 2.58,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2020,
+      "ts": "2026-12-09T22:46:49.785657+00:00",
+      "market_id": "0x0157abede4ab13a35df4397852a5f2de73000000000000000000000000000000",
+      "question": "Will Bitcoin reach $58,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0660",
+      "p_blind": "0.1600",
+      "p_blended": "0.0850",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle High price during December 7-13. Clear and objective.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto volatility and historical fat tails mean a 15.4% upside surge over a 7-day window is achievable during aggressive momentum rallies.",
+        "bear_case": "Bitcoin is currently trading near $50,274 and would need a rapid +15.4% move within a few remaining days, exceeding typical expected one-touch probabilities.",
+        "summary_de": "Bitcoin müsste innerhalb des verbleibenden Zeitfensters um über 15 Prozent steigen, was angesichts der aktuellen Volatilität und des Abstands zur Marke von 58.000 US-Dollar eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $50,273.90 (24h range: $46,800.00 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $58,000.00: +15.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-9.0%, distance = 1.58 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 2019,
+      "ts": "2026-12-09T22:46:48.219632+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.2000",
+      "p_blended": "0.1919",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0119",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations causing non-excepted operations suspension by December 12, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "GOP infighting in the House and Senate struggles over strategy increase the risk of a last-minute impasse or failure to pass a stopgap measure before the deadline.",
+        "bear_case": "The US House has already voted to avert a shutdown, and historically, last-minute continuing resolutions or extensions are typically passed to avoid the economic and political fallout of a shutdown.",
+        "summary_de": "Trotz anhaltender republikanischer Meinungsverschiedenheiten und einer drohenden Frist zeigt die jüngste Abstimmung im Repräsentantenhaus, dass ein herkömmlicher Kompromiss oder eine Verlängerung wahrscheinlicher ist als ein echter Stillstand.",
+        "news_used": [
+          "Will there be a government shutdown this weekend? See odds here - Newport Daily News",
+          "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "GOP infighting breaks out over shutdown strategy - CNN",
+          "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+          "Government shutdown looms: Deadline, odds, Mississippi impacts - The Clarion-Ledger",
+          "5 things to watch as government shutdown talks continue in Congress - azcentral.com and The Arizona Republic"
+        ]
+      }
+    },
     {
       "id": 2018,
       "ts": "2026-12-09T22:32:03.954532+00:00",
@@ -4899,7 +4963,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T22:45:47.434606+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle High price strictly governs resolution.",
@@ -5182,7 +5246,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T21:01:08.727451+00:00",
+      "last_checked_ts": "2026-12-09T22:45:45.925970+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet am 13. Dezember 2026, Frist für das Marktende ist der 15. Dezember 2026. Es gibt keine ungewöhnlichen Definitionsfallen.",
@@ -5245,7 +5309,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T21:01:08.727451+00:00",
+      "last_checked_ts": "2026-12-09T22:45:45.925970+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier wird auf HLTV getrackt und hat klare Deadlines. Keine Unklarheiten bezüglich der Regeln.",
@@ -5280,7 +5344,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T21:01:08.515282+00:00",
+      "last_checked_ts": "2026-12-09T22:45:45.422898+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Netanyahu ceases to be Prime Minister or if resignation/removal is announced before the deadline.",
@@ -5325,76 +5389,6 @@
           "Will a government shutdown affect Social Security checks? - The Clarion-Ledger",
           "House passes stopgap to prevent shutdown, fund government through March 19 - The Hill",
           "Republicans are on divergent paths as they try to avoid another government shutdown"
-        ]
-      }
-    },
-    {
-      "id": 1995,
-      "ts": "2026-12-09T19:32:13.680882+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2950",
-      "p_blind": "0.0200",
-      "p_blended": "0.0681",
-      "confidence": "0.9500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2198",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules clearly specify a lapse in appropriations leading to suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "Last-minute legislative stalemates in Congress could prevent funding passage despite imminent deadlines.",
-        "bear_case": "The House just passed a stopgap funding bill to fund the government through March 19, significantly reducing shutdown risk.",
-        "summary_de": "Das Repräsentantenhaus hat einen Übergangshaushalt verabschiedet, der die Finanzierung bis März sichert, weshalb ein Stillstand extrem unwahrscheinlich ist.",
-        "news_used": [
-          "House passes short-term government funding bill to avoid looming shutdown - 12newsnow.com",
-          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go",
-          "Will a government shutdown affect Social Security checks? - The Clarion-Ledger",
-          "House passes stopgap to prevent shutdown, fund government through March 19 - The Hill",
-          "Republicans are on divergent paths as they try to avoid another government shutdown",
-          "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill"
-        ]
-      }
-    },
-    {
-      "id": 1994,
-      "ts": "2026-12-09T19:16:57.831003+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.3500",
-      "p_blended": "0.3235",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0235",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual suspension of non-excepted operations by Dec 12, 11:59 PM ET due to a lapse in appropriations.",
-        "base_rate": 0.25,
-        "bull_case": "Recent news indicates legislative gridlock with the House passing a short-term bill while Senate Democrats block measures, raising shutdown risks ahead of the December 12 deadline.",
-        "bear_case": "Congress historically passes continuing resolutions or short-term stopgap bills at the eleventh hour to avert actual shutdowns despite political posturing.",
-        "summary_de": "Trotz anhaltender Blockaden im Kongress und einem nahenden Fristdatum am 12. Dezember ist ein echter Regierungsstillstand aufgrund kurzfristiger Einigungen weiterhin weniger wahrscheinlich als eine rechtzeitige Verlängerung der Finanzierung.",
-        "news_used": [
-          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go",
-          "Will a government shutdown affect Social Security checks? - The Clarion-Ledger",
-          "House passes short-term government funding bill to avoid looming shutdown - 12News",
-          "Republicans are on divergent paths as they try to avoid another government shutdown",
-          "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill",
-          "Senate, House embark on key shutdown votes - The Hill"
         ]
       }
     }
@@ -6553,6 +6547,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2225,
+      "ts": "2026-12-09T22:46:49.953284+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1114,
+      "candidates_found": 22,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.31,
+      "errors": []
+    },
+    {
       "id": 2224,
       "ts": "2026-12-09T22:32:04.008328+00:00",
       "dry_run": 0,
@@ -6783,18 +6789,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.84,
-      "errors": []
-    },
-    {
-      "id": 2205,
-      "ts": "2026-12-09T17:17:06.606948+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1156,
-      "candidates_found": 22,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.63,
       "errors": []
     }
   ]
