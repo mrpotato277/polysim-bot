@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:16:29.632319+00:00",
+  "generated_at": "2026-12-09T01:31:50.273887+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2424,
     "brier_market_score": 0.1993,
     "brier_unique_markets": 111,
-    "total_forecasts": 1898,
+    "total_forecasts": 1901,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -132,13 +132,6 @@
       "equity": 10704.32,
       "cash": 10704.32,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T17:16:39.029327+00:00",
-      "equity": 10704.32,
-      "cash": 9897.06,
-      "deployed_pct": 7.54,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T17:31:38.517983+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.38,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T01:31:49.954925+00:00",
+      "equity": 10243.75,
+      "cash": 9897.06,
+      "deployed_pct": 3.38,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,96 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1901,
+      "ts": "2026-12-09T01:31:49.942091+00:00",
+      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
+      "question": "Netanyahu out by December 13, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-14T04:59:00+00:00",
+      "market_price": "0.8700",
+      "p_blind": "0.1800",
+      "p_blended": "0.6487",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2213",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if Netanyahu ceases to be Prime Minister or an announcement of resignation/removal occurs before the deadline.",
+        "base_rate": 0.15,
+        "bull_case": "Political instability, shifting coalitions, and intense opposition pressure could lead to a sudden government collapse or resignation before December 13, 2026.",
+        "bear_case": "Netanyahu has historically survived numerous political crises and coalition threats, retaining a strong grip on power despite ongoing protests and political maneuvering.",
+        "summary_de": "Trotz anhaltenden politischen Drucks und Proteste bleibt Netanyahus Koalition bisher stabil, weshalb ein Rücktritt bis zum Fristende unwahrscheinlich ist.",
+        "news_used": [
+          "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’"
+        ]
+      }
+    },
+    {
+      "id": 1900,
+      "ts": "2026-12-09T01:31:48.730994+00:00",
+      "market_id": "0x97892f7a4597b04f4d91fd14f2660b5ae98e5d3d73055b4eddece56149214a7a",
+      "question": "Will Elon Musk post 460-479 tweets from December 4 to December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-11T17:00:00+00:00",
+      "market_price": "0.0700",
+      "p_blind": "0.0800",
+      "p_blended": "0.0726",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the specific post counter on Polymarket's xtracker tool between Dec 4 and Dec 11, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Elon Musk's average weekly tweet volume sometimes falls precisely in the 460-479 range during active news cycles.",
+        "bear_case": "A specific narrow range of 20 tweets over a week is extremely difficult to land precisely on, making a NO outcome statistically much more likely.",
+        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk genau in einem so engen Intervall von 20 Tweets landet, ist historisch gering, wodurch Nein deutlich favorisiert wird.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 1899,
+      "ts": "2026-12-09T01:31:47.659662+00:00",
+      "market_id": "0x0115db43f7fc7c09e3629170d64790a366000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.2350",
+      "p_blind": "0.8500",
+      "p_blended": "0.5031",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2731",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.25,
+        "bull_case": "News headlines and recent volatility indicate Bitcoin already dropped below $42,000 or experienced high downward pressure during the start of the window.",
+        "bear_case": "Live spot is currently around $47,351, leaving a significant buffer of over 11% away from the $42,000 threshold with only a few days remaining.",
+        "summary_de": "Da Bitcoin kürzlich bereits unter die Marke von 42.000 USD gefallen ist und Berichte dies bestätigen, steht die Wahrscheinlichkeit eines erfolgreichen Markttreffers (YES) sehr hoch.",
+        "news_used": [
+          "DOGE Rises to $0.05 as Dip Buyers Return After Bitcoin's Drop Below $42,000 - CryptoDaily",
+          "Crypto rallies as OpenAI, Anthropic ease quantum security fears - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,351.10 (24h range: $46,180.00 - $48,143.70, 30d realized annualized vol: ~79%).\nDistance from live spot to $42,000.00: -11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.1d (1-sigma move = +/-9.4%, distance = 1.27 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
       "id": 1898,
       "ts": "2026-12-09T01:16:29.256913+00:00",
       "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
@@ -4611,7 +4701,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T01:30:52.038262+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify HLTV as the primary resolution source for the winner of PGL Major Singapore 2026.",
@@ -4780,7 +4870,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T01:30:52.714683+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in before the Knesset by December 11, 2026, 11:59 PM ET.",
@@ -4849,7 +4939,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T01:30:52.038262+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolving erfolgt anhand des offiziellen Turniersiegers gemäß HLTV für das PGL Major Singapore 2026.",
@@ -5269,7 +5359,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-08T23:30:53.386164+00:00",
+      "last_checked_ts": "2026-12-09T01:30:52.714683+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt verlangt eine offizielle Vereidigung vor der Knesset bis zum 11. Dezember 2026, 23:59 Uhr ET.",
@@ -5317,111 +5407,6 @@
           "Aleksib: \"NAVI Must Stay Humble Ahead of FUT Match\" - Skin.Club Community",
           "FUT’s playoff debutants lead the Major’s first-timers - Pley.gg",
           "PGL Major Singapore Playoffs: Bracket, 10-13 Dec - GameTrader.SG"
-        ]
-      }
-    },
-    {
-      "id": 1876,
-      "ts": "2026-12-08T21:46:58.140222+00:00",
-      "market_id": "0x22273401868d8fffce222dbb615c4e34e198642bcd093e0dde37048889fe3eb1",
-      "question": "Next Israeli government formed by December 12, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.8900",
-      "p_blind": "0.7500",
-      "p_blended": "0.8477",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T01:01:03.535822+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Erfordert, dass die neue Regierung offiziell vor der Knesset vereidigt wird (nicht nur angekündigt), bis zum 12. Dezember 2026, 23:59 Uhr ET.",
-        "base_rate": 0.3,
-        "bull_case": "Berichte zeigen, dass Gadi Eisenkot erklärt hat, er habe eine Regierung gebildet und die notwendigen Stimmen, um Netanyahu abzulösen, was kurzfristig zu einer schnellen Vereidigung führen könnte.",
-        "bear_case": "Eine angekündigte Regierungsbildung bedeutet nicht automatisch, dass die offizielle Vereidigung vor der Knesset vor dem Fristdatum erfolgreich abgeschlossen wird, da politische Hürden und Verzögerungen auftreten können.",
-        "summary_de": "Da Berichte darauf hindeuten, dass Gadi Eisenkot eine Regierungsmehrheit gebildet hat und bereit ist, Netanyahu abzulösen, stehen die Chancen gut, dass die Vereidigung vor der Frist erfolgt.",
-        "news_used": [
-          "Gadi Eisenkot’s bid to form Israel’s government is a gamble - The Economist",
-          "Eisenkot Calls Katz 'Liar' Over Claim Coalition Was Formed to Block Iran Strike - Haaretz",
-          "Ex-general Eisenkot forms Israeli government. What’s next? - Al Jazeera",
-          "Eisenkot announced he formed a government. What happens now? - The Times of Israel",
-          "Gadi Eisenkot says he is ready to form Israeli government to replace Netanyahu - Plataforma Media",
-          "Israel’s Eisenkot says he has votes to oust Netanyahu and form government - The Washington Post"
-        ]
-      }
-    },
-    {
-      "id": 1875,
-      "ts": "2026-12-08T21:46:53.930747+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2450",
-      "p_blind": "0.1200",
-      "p_blended": "0.1782",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0718",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T01:15:46.062152+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations causing suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Deep partisan divisions over the upcoming federal budget deadline on December 11 create a high risk of a brief standoff or miscalculation leading to a lapse in appropriations.",
-        "bear_case": "Congress routinely passes short-term Continuing Resolutions (CRs) at the eleventh hour to avert shutdowns, as both parties strongly prefer to avoid holiday-season travel and economic disruptions.",
-        "summary_de": "Trotz anhaltender Haushaltsstreitigkeiten kurz vor der Frist am 11. Dezember ist ein echter Stillstand unwahrscheinlich, da der Kongress in letzter Minute üblicherweise Übergangsfinanzierungen verabschiedet.",
-        "news_used": [
-          "Government shutdown could disrupt Christmas Travel: What holiday flyers need to know - The American Bazaar",
-          "Republicans pursue different paths to avoid a government shutdown - 12newsnow.com",
-          "Expert explains how Congress works to avoid a government shutdown - 12News",
-          "US government shutdown odds ahead of December 11 funding deadline - Beinsure",
-          "’Tis the Season: The December 2026 Government Shutdown Deadline and Its Immigration Impact - Reddy Neumann Brown PC",
-          "Government shutdown 2026: What are the odds for December? - The Clarion-Ledger"
-        ]
-      }
-    },
-    {
-      "id": 1874,
-      "ts": "2026-12-08T21:16:51.157934+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2450",
-      "p_blind": "0.0500",
-      "p_blended": "0.1097",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1285",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T01:15:46.062152+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations causing suspended non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "Congress frequently flirts with deadlines and last-minute partisan stalemates can occasionally trigger brief technical shutdowns.",
-        "bear_case": "House has already unveiled a short-term funding bill and bipartisan leadership is actively working to pass stopgap measures to avoid a shutdown.",
-        "summary_de": "Da das Repräsentantenhaus bereits kurzfristige Finanzierungsgesetze zur Vermeidung eines Stillstands vorgestellt hat und eine Einigung wahrscheinlich ist, bleibt das Risiko eines Shutdowns sehr gering.",
-        "news_used": [
-          "Republicans pursue different paths to avoid a government shutdown - 12newsnow.com",
-          "Expert explains how Congress works to avoid a government shutdown - 12News",
-          "US government shutdown odds ahead of December 11 funding deadline - Beinsure",
-          "’Tis the Season: The December 2026 Government Shutdown Deadline and Its Immigration Impact - Reddy Neumann Brown PC",
-          "Government shutdown 2026: What are the odds for December? - The Clarion-Ledger",
-          "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News"
         ]
       }
     }
@@ -6580,6 +6565,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2155,
+      "ts": "2026-12-09T01:31:49.955784+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1152,
+      "candidates_found": 25,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.78,
+      "errors": []
+    },
+    {
       "id": 2154,
       "ts": "2026-12-09T01:16:29.275747+00:00",
       "dry_run": 0,
@@ -6807,18 +6804,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 47.36,
-      "errors": []
-    },
-    {
-      "id": 2135,
-      "ts": "2026-12-08T19:17:20.366058+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1103,
-      "candidates_found": 19,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 91.57,
       "errors": []
     }
   ]
