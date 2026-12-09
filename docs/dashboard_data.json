@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:02:19.701035+00:00",
+  "generated_at": "2026-12-09T17:17:07.081615+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2388,
     "brier_market_score": 0.1957,
     "brier_unique_markets": 115,
-    "total_forecasts": 1982,
+    "total_forecasts": 1983,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -126,13 +126,6 @@
       "equity": 10700.76,
       "cash": 10700.76,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T08:16:53.752101+00:00",
-      "equity": 10700.76,
-      "cash": 9897.06,
-      "deployed_pct": 7.51,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T08:31:42.514699+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.2,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T17:17:06.606469+00:00",
+      "equity": 10224.2,
+      "cash": 9897.06,
+      "deployed_pct": 3.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1983,
+      "ts": "2026-12-09T17:17:06.601404+00:00",
+      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $46,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.2230",
+      "p_blind": "0.3200",
+      "p_blended": "0.2475",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0335",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low price between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.28,
+        "bull_case": "Bitcoin's high volatility (~85% annualized) means a ~9.8% dip from current spot levels ($50,970) to $46,000 is well within standard fat-tailed crypto tail-risk over a 7-day window.",
+        "bear_case": "Current spot is comfortably above $46,000 and the 24h low already tested $46,350 without breaking; further downside requires a fresh macro or liquidity shock during the remaining timeframe.",
+        "summary_de": "Der Bitcoin-Kurs notiert aktuell bei rund 50.970 US-Dollar, womit ein Rücksetzer auf 46.000 US-Dollar innerhalb der restlichen Frist eine Bewegung von knapp 9,8 Prozent erfordert, die angesichts der hohen Volatilität im Bereich des Möglichen liegt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $50,970.80 (24h range: $46,350.20 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $46,000.00: -9.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-9.5%, distance = 1.08 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 1982,
       "ts": "2026-12-09T17:02:19.387135+00:00",
@@ -4710,7 +4739,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T17:15:57.240410+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of the Tehran FIR affecting all commercial flights, excluding weather-only causes, verified by Dec 15, 2026.",
@@ -4766,7 +4795,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T17:15:58.844457+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute high candles for ETH/USDT between Dec 7 and Dec 13, 2026.",
@@ -4887,7 +4916,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T15:45:55.490601+00:00",
+      "last_checked_ts": "2026-12-09T17:15:59.357621+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute high candles between Dec 7 and Dec 13, 2026.",
@@ -5361,41 +5390,6 @@
           "Crypto rallies as OpenAI, Anthropic ease quantum security fears - Crypto Briefing"
         ],
         "market_data": "BTC/USD live spot (Kraken): $49,626.70 (24h range: $46,180.00 - $49,872.40, 30d realized annualized vol: ~82%).\nDistance from live spot to $42,000.00: -15.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-9.3%, distance = 1.80 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 1958,
-      "ts": "2026-12-09T14:02:07.619889+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.1500",
-      "p_blended": "0.2196",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0904",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T16:30:57.212584+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "House GOP leadership and Congress face fierce budget battles with a very tight deadline, and a Wednesday vote could fail or face Senate/Presidential gridlock.",
-        "bear_case": "The US House is already teeing up a Wednesday vote to extend funding and avert a shutdown, making a last-minute continuing resolution highly likely.",
-        "summary_de": "Trotz aktueller Haushaltsstreitigkeiten bereitet das US-Repräsentantenhaus eine Abstimmung zur Verlängerung der Finanzierung vor, weshalb ein tatsächlicher Shutdown bis zum Fristende unwahrscheinlich bleibt.",
-        "news_used": [
-          "Watch live: House GOP leaders speak as shutdown fight comes to a head - The Hill",
-          "Will there be a government shutdown in December 2026? See odds - Tallahassee Democrat",
-          "Iran in public shutdown over flu outbreak and gas shortages",
-          "TikTok first company to be fined under Australia's social media ban",
-          "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-          "Could a government shutdown ruin Christmas travel? What airline passengers should know - Cleveland.com"
-        ]
       }
     }
   ],
@@ -6553,6 +6547,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2205,
+      "ts": "2026-12-09T17:17:06.606948+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1156,
+      "candidates_found": 22,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 71.63,
+      "errors": []
+    },
+    {
       "id": 2204,
       "ts": "2026-12-09T17:02:19.392646+00:00",
       "dry_run": 0,
@@ -6790,18 +6796,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 48.23,
-      "errors": []
-    },
-    {
-      "id": 2185,
-      "ts": "2026-12-09T11:46:47.147364+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1098,
-      "candidates_found": 28,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 66.99,
       "errors": []
     }
   ]
