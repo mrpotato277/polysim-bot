@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:33:05.334958+00:00",
+  "generated_at": "2026-12-09T21:46:59.011795+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,29 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10204.65,
-    "reconciled_equity_usd": 10204.65,
+    "equity_usd": 10185.99,
+    "reconciled_equity_usd": 10185.99,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 307.59,
-    "deployed_pct": 3.01,
-    "total_pnl_usd": 204.65,
-    "total_pnl_pct": 2.05,
-    "unrealized_pnl_usd": -908.74,
+    "positions_value_usd": 288.93,
+    "deployed_pct": 2.84,
+    "total_pnl_usd": 185.99,
+    "total_pnl_pct": 1.86,
+    "unrealized_pnl_usd": -927.4,
     "total_trades": 674,
     "win_rate_pct": 63.6,
-    "max_drawdown_pct": -23.01,
+    "max_drawdown_pct": -23.15,
     "brier_score": 0.2058,
     "brier_resolved_count": 823,
     "brier_blind_score": 0.2409,
     "brier_market_score": 0.1968,
     "brier_unique_markets": 117,
-    "total_forecasts": 2010,
+    "total_forecasts": 2011,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 279.86,
-    "other": 27.73
+    "geopolitics": 261.2,
+    "other": 6.22,
+    "economics": 21.51
   },
   "equity_curve": [
     {
@@ -125,13 +126,6 @@
       "equity": 10642.3,
       "cash": 10642.3,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T12:16:58.177764+00:00",
-      "equity": 10644.26,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T12:31:56.577970+00:00",
@@ -4543,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.01,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T21:46:58.589322+00:00",
+      "equity": 10185.99,
+      "cash": 9897.06,
+      "deployed_pct": 2.84,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4553,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.045,
-      "current_value": 279.86,
-      "unrealized_pnl": -637.83,
+      "current_price": 0.042,
+      "current_value": 261.2,
+      "unrealized_pnl": -656.49,
       "p_yes": 0.9184,
       "p_blended": 0.0816,
       "edge_net": 0.0,
@@ -4579,7 +4580,7 @@
     {
       "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
       "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "other",
+      "category": "economics",
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
@@ -4593,6 +4594,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2011,
+      "ts": "2026-12-09T21:46:58.573662+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2700",
+      "p_blind": "0.1200",
+      "p_blended": "0.1819",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0881",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual lapse in appropriations causing non-excepted operations suspension by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "The Senate struggles to align on strategy while the deadline approaches rapidly, creating a high-stakes standoff.",
+        "bear_case": "The US House has already voted to pass a short-term funding bill to avert the shutdown, signaling strong intent and likelihood of Senate passage.",
+        "summary_de": "Da das Repräsentantenhaus bereits für einen kurzfristigen Übergangshaushalt gestimmt hat, sinkt die Wahrscheinlichkeit eines Shutdowns deutlich, trotz anhaltender Senatsverhandlungen.",
+        "news_used": [
+          "Will there be a government shutdown this weekend? See odds here - Newport Daily News",
+          "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+          "Government shutdown looms: Deadline, odds, Mississippi impacts - The Clarion-Ledger",
+          "5 things to watch as government shutdown talks continue in Congress - azcentral.com and The Arizona Republic",
+          "House passes short-term government funding bill to avoid looming shutdown - 12newsnow.com",
+          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go"
+        ]
+      }
+    },
     {
       "id": 2010,
       "ts": "2026-12-09T21:33:04.955917+00:00",
@@ -4668,7 +4704,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T21:45:45.022708+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle High for BTC/USDT must reach or exceed $52,000 between Dec 7-13, 2026.",
@@ -4763,7 +4799,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T21:45:47.350345+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Markets resolves to the official HLTV tournament winner of PGL Major Singapore 2026.",
@@ -5155,7 +5191,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:01:03.789935+00:00",
+      "last_checked_ts": "2026-12-09T21:45:47.350345+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV results-based resolution; standard tournament winner rules apply with no tricky definitions.",
@@ -5253,7 +5289,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:01:03.789935+00:00",
+      "last_checked_ts": "2026-12-09T21:45:47.350345+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner via HLTV or consensus reporting.",
@@ -5373,41 +5409,6 @@
           "Playoff battles at CS2 Singapore Major: Best teams in extreme arena matches - Esports.gg",
           "CS2 Major Pick'em: PGL Singapore Playoff Picks 2026 - Everything Edinburgh",
           "Tedd on PGL Major Singapore Playoffs: “I Still Think We Live in the Vitality Era” - Skin.Club Community"
-        ]
-      }
-    },
-    {
-      "id": 1986,
-      "ts": "2026-12-09T17:46:58.645769+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.1800",
-      "p_blended": "0.1931",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0169",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:45:41.677575+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves cleanly according to the official tournament winner listed on HLTV or via consensus reporting.",
-        "base_rate": 0.12,
-        "bull_case": "FURIA has advanced to the playoffs of the PGL Major Singapore 2026, putting them within striking distance of the title as analysts discuss their championship potential.",
-        "bear_case": "In a competitive Counter-Strike Major playoff bracket featuring top international contenders, FURIA faces strong opposition and historically struggles to secure the ultimate tournament trophy.",
-        "summary_de": "FURIA hat sich für die Playoffs des PGL Major Singapore 2026 qualifiziert, trifft dort jedoch auf starke internationale Konkurrenz im Kampf um den Titel.",
-        "news_used": [
-          "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld",
-          "Singapore Major playoffs: where all 40 players come from - Pley.gg",
-          "Singapore Major 2026 Playoffs Pick'Em: Our Bracket and Expert Predictions - EGamersWorld",
-          "Scrawny’s Singapore Major Playoff Pick’Em: Can FURIA Go All the Way? - Skin.Club Community",
-          "Peacemaker Predicts PGL Major Singapore 2026 Playoff Winner - Skin.Club Community",
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC"
         ]
       }
     }
@@ -6566,6 +6567,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2221,
+      "ts": "2026-12-09T21:46:58.590061+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1121,
+      "candidates_found": 21,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.6,
+      "errors": []
+    },
+    {
       "id": 2220,
       "ts": "2026-12-09T21:33:04.962581+00:00",
       "dry_run": 0,
@@ -6797,18 +6810,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 109.16,
-      "errors": []
-    },
-    {
-      "id": 2201,
-      "ts": "2026-12-09T16:16:29.493220+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1166,
-      "candidates_found": 24,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 44.02,
       "errors": []
     }
   ]
