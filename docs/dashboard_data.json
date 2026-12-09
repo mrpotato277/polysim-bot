@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:32:04.210886+00:00",
+  "generated_at": "2026-12-09T15:47:07.117859+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2388,
     "brier_market_score": 0.1957,
     "brier_unique_markets": 115,
-    "total_forecasts": 1973,
+    "total_forecasts": 1974,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -126,13 +126,6 @@
       "equity": 10762.95,
       "cash": 10762.95,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T06:46:53.958313+00:00",
-      "equity": 10762.95,
-      "cash": 9897.06,
-      "deployed_pct": 8.05,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T07:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.27,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T15:47:06.625437+00:00",
+      "equity": 10232.02,
+      "cash": 9897.06,
+      "deployed_pct": 3.27,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,34 @@
   ],
   "recent_forecasts": [
     {
+      "id": 1974,
+      "ts": "2026-12-09T15:47:06.623146+00:00",
+      "market_id": "0x31ee83fdb9442111c2fa5797e6eaad6f181e3bfd758272a4768a838f0d56d7fa",
+      "question": "Will Elon Musk post 400-419 tweets from December 4 to December 11, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-11T17:00:00+00:00",
+      "market_price": "0.1925",
+      "p_blind": "0.1200",
+      "p_blended": "0.1711",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0229",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on the official xtracker.polymarket.com tracker for the specified time window.",
+        "base_rate": 0.15,
+        "bull_case": "Elon Musk maintains a high baseline posting frequency of around 50 to 60 posts per day, which over the course of roughly 7 days naturally falls within the 400-419 range.",
+        "bear_case": "The exact tweet count is highly volatile and sensitive to his schedule and platform engagement, making narrow 20-tweet buckets difficult to hit precisely.",
+        "summary_de": "Die Wahrscheinlichkeit für exakt 400 bis 419 Tweets in diesem Zeitraum ist aufgrund der hohen Volatilität von Elon Musks Aktivität gering, obwohl sein tägliches Durchschnittsvolumen in diese Nähe kommen kann.",
+        "news_used": []
+      }
+    },
+    {
       "id": 1973,
       "ts": "2026-12-09T15:32:03.805029+00:00",
       "market_id": "0x01a17599b085d7331120ed3e5ec0ea4fca000000000000000000000000000000",
@@ -4611,7 +4639,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T15:45:55.490601+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute high candles between Dec 7 and Dec 13, 2026.",
@@ -4875,7 +4903,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T15:45:57.472351+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute candle Low price between Dec 7 and Dec 13, 2026.",
@@ -5378,41 +5406,6 @@
           "Gadi Eisenkot Forms New Israeli Government for Knesset Approval to Oust Benjamin Netanyahu - NewsCord",
           "Israeli opposition leader forms government in bid to oust Netanyahu - Scripps News"
         ]
-      }
-    },
-    {
-      "id": 1949,
-      "ts": "2026-12-09T11:31:49.547392+00:00",
-      "market_id": "0x0125c5750f6859c9785bd0e1df0b5f11d3000000000000000000000000000000",
-      "question": "Will Bitcoin reach $50,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.7250",
-      "p_blind": "0.7200",
-      "p_blended": "0.7231",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0069",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": "Yes",
-      "brier_score": "0.076674",
-      "last_checked_ts": "2026-12-09T13:45:42.226291+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary market resolves YES if Binance 1-minute BTC/USDT high hits or exceeds $50,000 during December 7-13.",
-        "base_rate": 0.65,
-        "bull_case": "Bitcoin trades near $48,700 and needs only a 2.6% spike within the remaining window, well within historical multi-day volatility range.",
-        "bear_case": "Current price is capped below $49,300 with downward pressure, and time remaining in the specific date range is short.",
-        "summary_de": "Bitcoin handelt nahe 48.700 USD und benötigt lediglich einen Kursanstieg von rund 2,6 Prozent, um die Marke von 50.000 USD im verbleibenden Zeitraum zu erreichen.",
-        "news_used": [
-          "Can Bitcoin reclaim $50,000 after the December Fed decision? - Crypto News",
-          "'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That",
-          "Bitcoin Climbs Back Above $47,000 After $42,000 Plunge, but $50,000 Remains Out of Reach - BigGo Finance",
-          "Bitcoin Nears $47K as On-Chain Activity Hits Highest Level Since July 2025 - The Crypto Times",
-          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $48,713.20 (24h range: $46,180.00 - $49,319.70, 30d realized annualized vol: ~81%).\nDistance from live spot to $50,000.00: +2.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-9.2%, distance = 0.28 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6570,6 +6563,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2199,
+      "ts": "2026-12-09T15:47:06.625830+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1110,
+      "candidates_found": 26,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.94,
+      "errors": [
+        "Forecaster error for 0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2198,
       "ts": "2026-12-09T15:32:03.822546+00:00",
       "dry_run": 0,
@@ -6801,18 +6808,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 50.49,
-      "errors": []
-    },
-    {
-      "id": 2179,
-      "ts": "2026-12-09T10:01:47.620263+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1130,
-      "candidates_found": 25,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 49.08,
       "errors": []
     }
   ]
