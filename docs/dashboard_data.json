@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:02:39.428735+00:00",
+  "generated_at": "2026-12-09T22:17:07.320073+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,29 +11,29 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10211.76,
-    "reconciled_equity_usd": 10211.76,
+    "equity_usd": 10196.21,
+    "reconciled_equity_usd": 10196.21,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 314.7,
-    "deployed_pct": 3.08,
-    "total_pnl_usd": 211.76,
-    "total_pnl_pct": 2.12,
-    "unrealized_pnl_usd": -901.63,
+    "positions_value_usd": 299.15,
+    "deployed_pct": 2.93,
+    "total_pnl_usd": 196.21,
+    "total_pnl_pct": 1.96,
+    "unrealized_pnl_usd": -917.18,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.15,
-    "brier_score": 0.2058,
-    "brier_resolved_count": 823,
-    "brier_blind_score": 0.2409,
-    "brier_market_score": 0.1968,
-    "brier_unique_markets": 117,
-    "total_forecasts": 2015,
+    "brier_score": 0.2042,
+    "brier_resolved_count": 830,
+    "brier_blind_score": 0.2406,
+    "brier_market_score": 0.1952,
+    "brier_unique_markets": 118,
+    "total_forecasts": 2017,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 286.08,
-    "other": 7.11,
+    "geopolitics": 270.53,
+    "politics": 7.11,
     "economics": 21.51
   },
   "equity_curve": [
@@ -120,13 +120,6 @@
       "equity": 10642.3,
       "cash": 10642.3,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T12:46:31.039850+00:00",
-      "equity": 10644.26,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T13:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.08,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T22:17:06.430285+00:00",
+      "equity": 10196.21,
+      "cash": 9897.06,
+      "deployed_pct": 2.93,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.046,
-      "current_value": 286.08,
-      "unrealized_pnl": -631.61,
+      "current_price": 0.0435,
+      "current_value": 270.53,
+      "unrealized_pnl": -647.16,
       "p_yes": 0.9184,
       "p_blended": 0.0816,
       "edge_net": 0.0,
@@ -4565,7 +4565,7 @@
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
       "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
-      "category": "other",
+      "category": "politics",
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
@@ -4594,6 +4594,65 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2017,
+      "ts": "2026-12-09T22:17:06.418491+00:00",
+      "market_id": "0x01a17599b085d7331120ed3e5ec0ea4fca000000000000000000000000000000",
+      "question": "Will Ethereum reach $1,700 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1100",
+      "p_blind": "0.1800",
+      "p_blended": "0.1271",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute high candles.",
+        "base_rate": 0.15,
+        "bull_case": "High crypto volatility allows sharp rallies of 13% within a weekly window under favorable macro conditions.",
+        "bear_case": "ETH spot is currently around $1,505, requiring a substantial upward move of 13% against ongoing bearish momentum.",
+        "summary_de": "Ethereum müsste um rund 13 Prozent steigen, um die Marke von 1700 US-Dollar auf Binance zu erreichen, was angesichts der aktuellen Volatilität unwahrscheinlich, aber im Krypto-Markt nicht völlig ausgeschlossen ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,504.84 (24h range: $1,401.45 - $1,541.45, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,700.00: +13.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-8.5%, distance = 1.43 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2016,
+      "ts": "2026-12-09T22:17:04.978547+00:00",
+      "market_id": "0x778047d3ee8e49a43968538b9e008a4b16ef78c5beb83107061a7705469cef67",
+      "question": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+      "category": "economics",
+      "end_date": "2026-12-15T00:00:00+00:00",
+      "market_price": "0.8050",
+      "p_blind": "0.6500",
+      "p_blended": "0.7706",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0294",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt löst sich eindeutig anhand der offiziellen Erklärung der Zentralbank von Chile im Dezember 2026 hinsichtlich der Zinsänderung in Basispunkten auf.",
+        "base_rate": 0.65,
+        "bull_case": "Zentralbanken belassen die Zinsen in Phasen wirtschaftlicher Stabilität oder abklingender Inflation häufig unverändert, um die Kreditbedingungen zu stabilisieren.",
+        "bear_case": "Überraschende Inflationsdaten oder makroökonomische Schocks könnten kurzfristig eine Zinssenkung oder -erhöhung erzwingen.",
+        "summary_de": "Da keine außergewöhnlichen Schocks vorliegen, ist eine Beibehaltung des aktuellen Leitzinses durch die Zentralbank von Chile bei der Dezember-Sitzung das wahrscheinlichste Szenario.",
+        "news_used": [
+          "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again"
+        ]
+      }
+    },
     {
       "id": 2015,
       "ts": "2026-12-09T22:02:38.996606+00:00",
@@ -4640,7 +4699,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T22:15:50.041198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt schließt klar nach dem regulären Spielvergebnis zwischen Málaga CF und FC Barcelona gemäß La-Liga-Regeln.",
@@ -4706,7 +4765,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspended non-excepted operations by December 12, 11:59 PM ET.",
@@ -4741,7 +4800,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing non-excepted operations suspension by Dec 12, 11:59 PM ET.",
@@ -4894,7 +4953,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T22:15:53.093077+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear HLTV tournament winner resolution standard.",
@@ -5024,7 +5083,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt verlangt einen tatsächlichen Regierungsstillstand aufgrund einer Finanzierungslücke bis zum 12. Dezember, 23:59 Uhr ET.",
@@ -5216,7 +5275,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
+      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if a lapse in appropriations suspends non-excepted federal operations by December 12, 11:59 PM ET.",
@@ -5251,7 +5310,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
+      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify a lapse in appropriations leading to suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5286,7 +5345,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
+      "last_checked_ts": "2026-12-09T22:15:50.420960+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted operations by Dec 12, 11:59 PM ET due to a lapse in appropriations.",
@@ -5337,69 +5396,6 @@
           "Singapore Major playoffs: where all 40 players come from - Pley.gg",
           "FUT Players Selected in 75% of Major Playoff Fantasy Lineups - Skin.Club Community"
         ]
-      }
-    },
-    {
-      "id": 1992,
-      "ts": "2026-12-09T19:01:58.152730+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.3250",
-      "p_blind": "0.3500",
-      "p_blended": "0.3360",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0160",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:31:00.975070+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag löst genau dann mit 'Ja' aus, wenn ein echter Shutdown durch Appropriations-Lücke bis zum 12. Dezember, 23:59 Uhr ET, eintritt.",
-        "base_rate": 0.25,
-        "bull_case": "Republikaner und Demokraten sind im Kongress zerstritten, divergierende Gesetzesentwürfe von Haus und Senat wurden blockiert, was das Risiko eines Fristversäumnisses am 12. Dezember erhöht.",
-        "bear_case": "Trotz hitziger Debatten und kurzfristiger Blockaden finden Kongressführer in letzter Minute meist einen Kompromiss oder eine Verlängerung (Continuing Resolution), um einen Shutdown zu verhindern.",
-        "summary_de": "Angesichts der kurz vor dem Ablauf stehenden Frist und Differenzen zwischen Republikanern und Demokraten besteht ein erhöhtes Shutdown-Risiko, wenngleich eine Einigung in letzter Minute weiterhin wahrscheinlich ist.",
-        "news_used": [
-          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go",
-          "Republicans are on divergent paths as they try to avoid another government shutdown",
-          "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill",
-          "Experts warn a government shutdown could jeopardize national security - 12newsnow.com",
-          "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
-          "US government faces shutdown threat if funding bill fails by Dec. 12 - Crypto Briefing"
-        ]
-      }
-    },
-    {
-      "id": 1991,
-      "ts": "2026-12-09T18:47:10.003065+00:00",
-      "market_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
-      "question": "Next Israeli government formed by December 11, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-12T04:59:00+00:00",
-      "market_price": "0.9300",
-      "p_blind": "0.0200",
-      "p_blended": "0.6377",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T20:45:42.726870+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 11, 2026, 11:59 PM ET.",
-        "base_rate": 0.05,
-        "bull_case": "An unexpected rapid coalition agreement and swift swearing-in occurs within the tight remaining window.",
-        "bear_case": "Government formation in Israel is notoriously protracted and complex, and forming and swearing in a cabinet within days without active breaking momentum is exceedingly unlikely.",
-        "summary_de": "Die Regierungsbildung in Israel erfordert komplexe Koalitionsverhandlungen, weshalb eine offizielle Vereidigung innerhalb des sehr kurzen Zeitfensters bis zum 11. Dezember 2026 extrem unwahrscheinlich ist.",
-        "news_used": []
       }
     }
   ],
@@ -6557,6 +6553,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2223,
+      "ts": "2026-12-09T22:17:06.431513+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1167,
+      "candidates_found": 26,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 78.37,
+      "errors": []
+    },
+    {
       "id": 2222,
       "ts": "2026-12-09T22:02:39.005097+00:00",
       "dry_run": 0,
@@ -6789,20 +6797,6 @@
       "duration_sec": 73.14,
       "errors": [
         "Forecaster error for 0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2203,
-      "ts": "2026-12-09T16:46:27.402070+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1114,
-      "candidates_found": 24,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 48.23,
-      "errors": [
-        "Forecaster error for 0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
