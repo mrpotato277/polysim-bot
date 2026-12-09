@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:47:07.117859+00:00",
+  "generated_at": "2026-12-09T16:02:03.786321+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10232.02,
-    "reconciled_equity_usd": 10232.02,
+    "equity_usd": 10226.15,
+    "reconciled_equity_usd": 10226.15,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 334.96,
-    "deployed_pct": 3.27,
-    "total_pnl_usd": 232.02,
-    "total_pnl_pct": 2.32,
-    "unrealized_pnl_usd": -881.37,
+    "positions_value_usd": 329.09,
+    "deployed_pct": 3.22,
+    "total_pnl_usd": 226.15,
+    "total_pnl_pct": 2.26,
+    "unrealized_pnl_usd": -887.24,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -22.98,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2388,
     "brier_market_score": 0.1957,
     "brier_unique_markets": 115,
-    "total_forecasts": 1974,
+    "total_forecasts": 1975,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 279.86,
     "politics": 6.22,
-    "other": 48.88
+    "other": 43.01
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-02T16:00:00+00:00",
-      "equity": 10704.32,
-      "cash": 10704.32,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-02T17:00:00+00:00",
       "equity": 10704.32,
@@ -132,13 +126,6 @@
       "equity": 10762.95,
       "cash": 10762.95,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T07:01:54.950876+00:00",
-      "equity": 10762.95,
-      "cash": 9897.06,
-      "deployed_pct": 8.05,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T07:16:22.961099+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.27,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T16:00:00+00:00",
+      "equity": 10226.15,
+      "cash": 10226.15,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-09T16:02:03.406316+00:00",
+      "equity": 10226.15,
+      "cash": 9897.06,
+      "deployed_pct": 3.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.125,
-      "current_value": 48.88,
-      "unrealized_pnl": -29.32,
+      "current_price": 0.11,
+      "current_value": 43.01,
+      "unrealized_pnl": -35.19,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1975,
+      "ts": "2026-12-09T16:02:03.398482+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.1800",
+      "p_blended": "0.1468",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0168",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based strictly on Binance 1-minute BTC/USDT low candles during the specified dates.",
+        "base_rate": 0.15,
+        "bull_case": "High market volatility and recent downward pressure could trigger a sharp liquidation wick below $44,000.",
+        "bear_case": "Current spot price is significantly above the target, and a drop of 13% within the remaining timeframe requires extreme downward velocity.",
+        "summary_de": "Der aktuelle Bitcoin-Preis liegt deutlich über der Marke von 44.000 US-Dollar, weshalb ein Rücksetzer in diesem engen Zeitfenster unwahrscheinlich, aber im volatilen Kryptomarkt nicht ausgeschlossen ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $50,552.10 (24h range: $46,180.00 - $50,888.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $44,000.00: -13.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-9.4%, distance = 1.48 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 1974,
       "ts": "2026-12-09T15:47:06.623146+00:00",
@@ -4670,7 +4699,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T16:01:10.654123+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official tournament winner according to HLTV or consensus reporting for the PGL Major Singapore 2026.",
@@ -4740,7 +4769,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T16:01:09.428439+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly rely on Binance 1-minute candle high prices for BTC/USDT between Dec 7 and Dec 13, 2026.",
@@ -4769,7 +4798,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T16:01:09.270069+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition relies strictly on Binance 1-minute candle high reaching $54,000 between Dec 7-13, 2026.",
@@ -4868,7 +4897,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T16:01:10.654123+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresultat hängt eindeutig vom Turniersieger gemäß HLTV ab.",
@@ -4967,7 +4996,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T16:01:09.963223+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the specific tracker on Polymarket (xtracker.polymarket.com) counting posts, quote posts, and reposts between Dec 4 12:00 PM ET and Dec 11 12:00 PM ET.",
@@ -5202,7 +5231,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T14:15:43.252120+00:00",
+      "last_checked_ts": "2026-12-09T16:01:10.654123+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or consensus reporting.",
@@ -5372,40 +5401,6 @@
         "bear_case": "A range of 20 tweets (420-439) is very narrow for a weekly total where typical volumes fluctuate significantly above or below this specific bracket.",
         "summary_de": "Das Intervall von 420 bis 439 Tweets ist sehr schmal, was die Wahrscheinlichkeit eines Treffers statistisch gering hält, da Musks Aktivität stark schwanken kann.",
         "news_used": []
-      }
-    },
-    {
-      "id": 1950,
-      "ts": "2026-12-09T11:46:42.211494+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.9300",
-      "p_blind": "0.9000",
-      "p_blended": "0.9189",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T14:45:41.849761+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.85,
-        "bull_case": "Multiple credible reports indicate Gadi Eisenkot has formed a new government and presented it ahead of the Knesset confidence vote.",
-        "bear_case": "A last-minute collapse in coalition agreements or failure to pass the final Knesset confidence vote could delay the swearing-in past the deadline.",
-        "summary_de": "Da Gadi Eisenkot laut Medienberichten bereits eine neue Regierung gebildet hat und die Vertrauensabstimmung bevorsteht, ist eine Vereidigung bis zum Fristende sehr wahrscheinlich.",
-        "news_used": [
-          "Strained and Derided, Israeli Democracy Proves Its Resilience Once Again - Middle East Forum",
-          "Gadi Eisenkot Tells President Herzog He Formed Government Ahead of Seven-Day Knesset Confidence Vote - NewsCord",
-          "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges - Al Jazeera",
-          "Gadi Eisenkot Forms New Israeli Government for Knesset Approval to Oust Benjamin Netanyahu - NewsCord",
-          "Israeli opposition leader forms government in bid to oust Netanyahu - Scripps News"
-        ]
       }
     }
   ],
@@ -6563,6 +6558,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2200,
+      "ts": "2026-12-09T16:02:03.406966+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1154,
+      "candidates_found": 25,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.11,
+      "errors": []
+    },
+    {
       "id": 2199,
       "ts": "2026-12-09T15:47:06.625830+00:00",
       "dry_run": 0,
@@ -6796,18 +6803,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.74,
-      "errors": []
-    },
-    {
-      "id": 2180,
-      "ts": "2026-12-09T10:16:29.801191+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1225,
-      "candidates_found": 24,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 50.49,
       "errors": []
     }
   ]
