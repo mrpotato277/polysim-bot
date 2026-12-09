@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:16:58.267313+00:00",
+  "generated_at": "2026-12-09T19:32:14.139777+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2388,
     "brier_market_score": 0.1957,
     "brier_unique_markets": 115,
-    "total_forecasts": 1994,
+    "total_forecasts": 1995,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -126,13 +126,6 @@
       "equity": 10704.49,
       "cash": 10704.49,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T10:16:43.684316+00:00",
-      "equity": 10704.49,
-      "cash": 9897.06,
-      "deployed_pct": 7.54,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T10:32:34.674482+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.26,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T19:32:13.687340+00:00",
+      "equity": 10230.06,
+      "cash": 9897.06,
+      "deployed_pct": 3.26,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1995,
+      "ts": "2026-12-09T19:32:13.680882+00:00",
+      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+      "question": "Government shutdown by December 12?",
+      "category": "politics",
+      "end_date": "2026-12-13T04:59:00+00:00",
+      "market_price": "0.2950",
+      "p_blind": "0.0200",
+      "p_blended": "0.0681",
+      "confidence": "0.9500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2198",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules clearly specify a lapse in appropriations leading to suspension of non-excepted operations by Dec 12, 11:59 PM ET.",
+        "base_rate": 0.2,
+        "bull_case": "Last-minute legislative stalemates in Congress could prevent funding passage despite imminent deadlines.",
+        "bear_case": "The House just passed a stopgap funding bill to fund the government through March 19, significantly reducing shutdown risk.",
+        "summary_de": "Das Repräsentantenhaus hat einen Übergangshaushalt verabschiedet, der die Finanzierung bis März sichert, weshalb ein Stillstand extrem unwahrscheinlich ist.",
+        "news_used": [
+          "House passes short-term government funding bill to avoid looming shutdown - 12newsnow.com",
+          "Possible Government Shutdown on Dec. 12 Could Disrupt Christmas Air Travel - Avi-Go",
+          "Will a government shutdown affect Social Security checks? - The Clarion-Ledger",
+          "House passes stopgap to prevent shutdown, fund government through March 19 - The Hill",
+          "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill"
+        ]
+      }
+    },
     {
       "id": 1994,
       "ts": "2026-12-09T19:16:57.831003+00:00",
@@ -5376,35 +5411,6 @@
           "When is next government shutdown vote? Will Senate vote today? - Bergen Record",
           "Watch live: House GOP leaders speak as shutdown fight comes to a head - The Hill"
         ]
-      }
-    },
-    {
-      "id": 1970,
-      "ts": "2026-12-09T15:17:31.230928+00:00",
-      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
-      "question": "Will Bitcoin reach $52,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.7250",
-      "p_blind": "0.7800",
-      "p_blended": "0.7410",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0210",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T17:45:47.953618+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules explicitly rely on Binance 1-minute candle high prices for BTC/USDT between Dec 7 and Dec 13, 2026.",
-        "base_rate": 0.7,
-        "bull_case": "Bitcoin is currently trading near $50,442, only about 3.1% away from the $52,000 threshold with several days remaining in the window, easily reachable given high crypto volatility (~84% annualized).",
-        "bear_case": "If macroeconomic headwinds or sudden downward pressure prevent BTC from rallying ~3.1% over the remaining hours/days of the window, the price might not touch the $52,000 mark.",
-        "summary_de": "Bitcoin liegt derzeit nahe bei 50.442 USD und ist nur rund 3,1 Prozent von der Zielmarke von 52.000 USD entfernt, was angesichts der hohen Volatilität im Beobachtungszeitraum sehr wahrscheinlich noch erreicht wird.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $50,442.10 (24h range: $46,180.00 - $50,772.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,000.00: +3.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-9.4%, distance = 0.32 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6562,6 +6568,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2213,
+      "ts": "2026-12-09T19:32:13.687737+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1160,
+      "candidates_found": 20,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 68.94,
+      "errors": []
+    },
+    {
       "id": 2212,
       "ts": "2026-12-09T19:16:57.846528+00:00",
       "dry_run": 0,
@@ -6799,18 +6817,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 47.64,
-      "errors": []
-    },
-    {
-      "id": 2193,
-      "ts": "2026-12-09T14:16:36.808333+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1208,
-      "candidates_found": 31,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.77,
       "errors": []
     }
   ]
