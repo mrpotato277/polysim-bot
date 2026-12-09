@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:46:40.911157+00:00",
+  "generated_at": "2026-12-09T09:02:17.475156+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2408,
     "brier_market_score": 0.1979,
     "brier_unique_markets": 113,
-    "total_forecasts": 1938,
+    "total_forecasts": 1940,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -36,12 +36,6 @@
     "other": 37.5
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-02T09:00:00+00:00",
-      "equity": 10828.7,
-      "cash": 10828.7,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-02T10:00:00+00:00",
       "equity": 10826.74,
@@ -125,13 +119,6 @@
       "equity": 10762.95,
       "cash": 10762.95,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-02T23:16:30.069690+00:00",
-      "equity": 10759.04,
-      "cash": 9897.06,
-      "deployed_pct": 8.01,
-      "source": "bot"
     },
     {
       "ts": "2026-12-02T23:31:54.124354+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-09T09:00:00+00:00",
+      "equity": 10214.42,
+      "cash": 10214.42,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-09T09:02:17.078446+00:00",
+      "equity": 10214.42,
+      "cash": 9897.06,
+      "deployed_pct": 3.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4593,6 +4593,66 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 1940,
+      "ts": "2026-12-09T09:02:17.075989+00:00",
+      "market_id": "0x01384a824208519046ce12f7f784e885a4000000000000000000000000000000",
+      "question": "Will Bitcoin reach $54,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.2200",
+      "p_blended": "0.1790",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0190",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based strictly on Binance BTC/USDT 1-minute candle highs during the specified date range.",
+        "base_rate": 0.25,
+        "bull_case": "High volatility (~80% annualized) and historical crypto fat-tails give a meaningful probability of a +11.7% spike over a 7-day window.",
+        "bear_case": "Current spot is around $48,345, requiring a substantial upward move of nearly 12% within a few days, which exceeds normal 1-sigma expected moves.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um fast zwölf Prozent steigen, um den Schwellenwert von 54.000 US-Dollar zu erreichen, was trotz hoher Krypto-Volatilität ein eher unwahrscheinliches Szenario darstellt.",
+        "news_used": [
+          "Bitcoin Has 63% Odds of Hitting $50K This Week - The Crypto Times"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,345.10 (24h range: $46,180.00 - $48,532.30, 30d realized annualized vol: ~80%).\nDistance from live spot to $54,000.00: +11.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.8d (1-sigma move = +/-9.2%, distance = 1.20 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 1939,
+      "ts": "2026-12-09T09:02:15.447234+00:00",
+      "market_id": "0x0131084d3518ddfff6a4977fe4e8cd29bb000000000000000000000000000000",
+      "question": "Will Bitcoin reach $56,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.1500",
+      "p_blended": "0.0919",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute BTC/USDT high candles between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.12,
+        "bull_case": "High intrinsic crypto volatility and potential sudden flash spikes or macro headlines could trigger a +15.8% move within the remaining weekly window.",
+        "bear_case": "Bitcoin currently trades near $48,345, requiring a substantial 15.8% surge in a short timeframe against current macroeconomic and technical momentum.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um rund 15,8 Prozent ansteigen, um die Marke von 56.000 US-Dollar zu erreichen, was angesichts der aktuellen Spot-Preise und Volatilität ein eher unwahrscheinliches, wenn auch im Kryptomarkt mögliches Szenario darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,345.10 (24h range: $46,180.00 - $48,532.30, 30d realized annualized vol: ~80%).\nDistance from live spot to $56,000.00: +15.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.8d (1-sigma move = +/-9.2%, distance = 1.59 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 1938,
       "ts": "2026-12-09T08:46:40.499430+00:00",
@@ -4701,7 +4761,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T09:01:14.698784+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolved strictly via Binance ETH/USDT 1-minute candle Low prices during Dec 7-13, 2026.",
@@ -4877,7 +4937,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T09:01:16.794126+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify official government info or credible reporting of resignation/removal.",
@@ -4905,7 +4965,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T09:01:15.222174+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Strict reliance on Binance 1-minute BTC/USDT low candles between Dec 7 and Dec 13, 2026.",
@@ -5041,7 +5101,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T09:01:16.963017+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via HLTV or consensus for the winner of PGL Major Singapore 2026, ending Dec 13, 2026.",
@@ -5105,7 +5165,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-09T09:01:15.047948+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in before the Knesset, not merely announcing a government or informing the President.",
@@ -5241,7 +5301,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T06:45:39.683528+00:00",
+      "last_checked_ts": "2026-12-09T09:01:16.344770+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner as declared by HLTV or consensus reporting.",
@@ -5311,69 +5371,6 @@
         "bull_case": "Musk's typical posting volume over an 8-day period can occasionally fall into a narrow range of 420-439 if activity is moderately high.",
         "bear_case": "Predicting an exact narrow count of 20 tweets over a week is inherently difficult, and his actual volume is often either much lower or significantly higher than 420-439.",
         "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk exakt zwischen 420 und 439 Tweets in diesem Zeitraum absetzt, ist statistisch gering, da seine Aktivität stark schwankt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 1915,
-      "ts": "2026-12-09T05:31:52.983394+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.2450",
-      "p_blind": "0.0500",
-      "p_blended": "0.1097",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1285",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T08:30:56.045647+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations resulting in suspension of non-excepted operations by December 12.",
-        "base_rate": 0.25,
-        "bull_case": "Last-minute congressional stalemates over temporary spending bills frequently threaten shutdowns, leaving a narrow window for error.",
-        "bear_case": "The Senate and House have already released text for a temporary spending bill and teed up a vote to avert the shutdown.",
-        "summary_de": "Da der Senat den Text für ein Übergangsgesetz zur Vermeidung des Shutdowns bereits veröffentlicht hat und eine Abstimmung im Repräsentantenhaus bevorsteht, ist ein Regierungsstillstand äußerst unwahrscheinlich.",
-        "news_used": [
-          "Senate releases text of temporary spending bill to avert December 12 US government shutdown - 93.3 The Drive",
-          "Senate releases text of temporary spending bill to avert December 12 US government shutdown By Reuters - Investing.com",
-          "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-          "What are the odds of another government shutdown in December 2026? - The Coloradoan",
-          "Government shutdown looms before Christmas: Which Florida benefits are at risk? - WPEC",
-          "Congress scrambles to avoid government shutdown looming days away - CNBC"
-        ]
-      }
-    },
-    {
-      "id": 1914,
-      "ts": "2026-12-09T05:16:42.076000+00:00",
-      "market_id": "0x34d423f6a193bc34f7fddb962dd3bf6a7cb3d9f13470458e2df5d9b361e26784",
-      "question": "Will Elon Musk post 440-459 tweets from December 4 to December 11, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-11T17:00:00+00:00",
-      "market_price": "0.1095",
-      "p_blind": "0.1800",
-      "p_blended": "0.1250",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T08:45:42.340278+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on specific tracker data from Polymarket's xtracker.polymarket.com between Dec 4 and Dec 11, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Elon Musk's normal posting frequency often falls into specific ranges depending on current events and news cycles, and 440-459 over a week is achievable if he maintains a high daily average of around 60 posts.",
-        "bear_case": "Tweet counts are highly volatile and dependent on external distractions, making a precise bin of 20 tweets (440-459) statistically difficult to land in compared to wider ranges.",
-        "summary_de": "Die genaue Trefferquote in einem engen Bereich von zwanzig Tweets ist statistisch unwahrscheinlich, weshalb die Wahrscheinlichkeit für dieses spezifische Intervall eher gering ist.",
         "news_used": []
       }
     }
@@ -6532,6 +6529,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2176,
+      "ts": "2026-12-09T09:02:17.078850+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1124,
+      "candidates_found": 31,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.81,
+      "errors": []
+    },
+    {
       "id": 2175,
       "ts": "2026-12-09T08:46:40.502226+00:00",
       "dry_run": 0,
@@ -6757,18 +6766,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 55.64,
-      "errors": []
-    },
-    {
-      "id": 2156,
-      "ts": "2026-12-09T02:02:10.322793+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 25,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.13,
       "errors": []
     }
   ]
