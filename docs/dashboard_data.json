@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:16:51.697802+00:00",
+  "generated_at": "2026-12-10T16:32:32.624423+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2457,
     "brier_market_score": 0.195,
     "brier_unique_markets": 134,
-    "total_forecasts": 2129,
+    "total_forecasts": 2132,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -126,13 +126,6 @@
       "equity": 10644.08,
       "cash": 10644.08,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T07:01:50.272906+00:00",
-      "equity": 10644.08,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T07:31:33.688517+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.43,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T16:32:32.159646+00:00",
+      "equity": 10355.9,
+      "cash": 9897.06,
+      "deployed_pct": 4.43,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2132,
+      "ts": "2026-12-10T16:32:31.871001+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.3100",
+      "p_blind": "0.2800",
+      "p_blended": "0.3015",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0085",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Binance 1-minute BTC/USDT low candles between December 7 and December 13.",
+        "base_rate": 0.35,
+        "bull_case": "High volatility in crypto markets and fat tails can easily produce sudden 7.5% drawdowns within a 7-day window.",
+        "bear_case": "Current spot is $47,582, requiring a substantial drop without any major negative macroeconomic catalyst or breaking news in the last 48 hours.",
+        "summary_de": "Bitcoin wird nahe 47.500 US-Dollar gehandelt, sodass ein Rücksetzer auf 44.000 US-Dollar innerhalb der verbleibenden Frist zwar durch Krypto-Volatilität möglich, aber angesichts des Abstands und fehlender negativer Katalysatoren eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,582.30 (24h range: $47,137.90 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $44,000.00: -7.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.5d (1-sigma move = +/-8.4%, distance = 0.93 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 2131,
+      "ts": "2026-12-10T16:32:29.814247+00:00",
+      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
+      "question": "Will Spirit Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.3500",
+      "p_blended": "0.2080",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0780",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Turniersieger wird klar über HLTV oder glaubwürdige Berichterstattung definiert; das Event läuft derzeit bis zum 13. Dezember 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Team Spirit hat sich erfolgreich bis in die Playoffs vorgekämpft (Viertelfinale gegen FURIA) und gehört als eines der weltbesten Teams zum engen Favoritenkreis auf den Titel.",
+        "bear_case": "Spirit wird in jüngsten Berichten als teilweise inkonsistent beschrieben, und starke Konkurrenten wie NAVI und G2 stehen bereits im Halbfinale oder befinden sich im Turnierbaum.",
+        "summary_de": "Team Spirit steht im Viertelfinale des PGL Major Singapore 2026, muss sich aber gegen starke Konkurrenz durchsetzen, weshalb ihre Siegchancen bei rund 35 Prozent liegen.",
+        "news_used": [
+          "Prediction for FURIA vs Spirit at PGL Major Singapore 2026 - Skin.Club Community",
+          "Stage 3 action continues at $1.25M PGL Major Singapore - Field Level Media",
+          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
+          "G2, NAVI advance to PGL Major Singapore semifinals - www.malaysiasun.com",
+          "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com",
+          "PGL Singapore Major Playoffs: What to Expect - DANAMIC"
+        ]
+      }
+    },
+    {
+      "id": 2130,
+      "ts": "2026-12-10T16:32:25.494917+00:00",
+      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
+      "question": "Will Vitality Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.3500",
+      "p_blended": "0.3472",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0072",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard tournament winner market referencing HLTV or consensus reporting, resolving by December 15, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Team Vitality is currently in the playoffs/quarter-finals of the PGL Major Singapore 2026, demonstrating strong tournament form as a top-tier contender.",
+        "bear_case": "The tournament is still ongoing with tough competitors remaining in the bracket, and single-elimination playoff stages in CS2 majors carry high variance.",
+        "summary_de": "Team Vitality hat sich erfolgreich in die Playoffs des PGL Major Singapore 2026 gekämpft, muss sich aber im weiteren Turnierverlauf gegen starke Konkurrenz beweisen.",
+        "news_used": [
+          "Prediction for Vitality vs 1win at PGL Major Singapore 2026 Playoffs - Skin.Club Community",
+          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
+          "G2 Sweep NiP 2-0, Reach PGL Major Singapore 2026 Semifinals - EGamersWorld",
+          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "The One vs Team Vitality Betting Prediction – Team Vitality to Breeze past The One in PGL Major Singapore - Freetips.com",
+          "Falcons Bench kyousuke and karrigan After Early Exit From PGL Major Singapore 2026 - EGamersWorld"
+        ]
+      }
+    },
     {
       "id": 2129,
       "ts": "2026-12-10T16:16:51.371706+00:00",
@@ -5310,109 +5409,6 @@
           "Polymarket Odds Today: Predict.fun FDV, TIME POY And TNF - RG.org"
         ],
         "market_data": "BTC/USD live spot (Kraken): $48,104.70 (24h range: $47,457.60 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $46,000.00: -4.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.6d (1-sigma move = +/-8.5%, distance = 0.53 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2107,
-      "ts": "2026-12-10T13:46:53.635789+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.1500",
-      "p_blended": "0.1390",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0090",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T15:15:45.201441+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "GOP leaders in the House and Senate remain at odds over the funding strategy as the Friday deadline looms, increasing the risk of a temporary lapse.",
-        "bear_case": "The House has already passed a short-term funding bill, indicating strong momentum and bipartisan pressure to avert a shutdown before the deadline.",
-        "summary_de": "Obwohl Meinungsverschiedenheiten zwischen Repräsentantenhaus und Senat bestehen, hat das Repräsentantenhaus bereits einen Übergangsfinanzierungsetat verabschiedet, was die Wahrscheinlichkeit eines tatsächlichen Shutdowns verringert.",
-        "news_used": [
-          "Will there be a government shutdown this weekend? See odds - Tallahassee Democrat",
-          "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "House and Senate race to avoid a government shutdown - WTOP News",
-          "Showdown over potential government shutdown - 12newsnow.com",
-          "The House passes a short-term government funding bill to avoid a looming shutdown - WTOP News",
-          "U.S. Government Shutdown December 12, 2026: Senate Standoff, House Stopgap Bill & What Closes - theoptimist.news"
-        ]
-      }
-    },
-    {
-      "id": 2106,
-      "ts": "2026-12-10T13:31:45.949020+00:00",
-      "market_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
-      "question": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.3150",
-      "p_blind": "0.4200",
-      "p_blended": "0.3530",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0430",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T15:45:44.089634+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Meeting must be official, direct or indirect, for diplomacy or negotiation, including humanitarian issues, before Dec 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "International pressure from the Trump administration and ongoing quiet back-channel talks or humanitarian negotiations (e.g., prisoner exchanges) frequently lead to brief official encounters.",
-        "bear_case": "Deep-seated animosity, ongoing intense military escalation, and lack of formal preconditions for peace talks make a direct or indirect diplomatic meeting within the tight upcoming days unlikely.",
-        "summary_de": "Die Wahrscheinlichkeit eines offiziellen diplomatischen Treffens zwischen Russland und Ukraine bis Mitte Dezember 2026 bleibt moderat, da laufende Vermittlungsversuche und humanitäre Gespräche jederzeit zu einem kurzfristigen Kontakt führen können.",
-        "news_used": [
-          "Belarusian and Russian Foreign Ministries Hold Consultations on Russia’s War Against Ukraine - REFORM.news",
-          "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-          "Russia strikes another mall in Ukraine",
-          "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "Tracing the victims of one of Russia's deadliest attacks on Ukraine"
-        ]
-      }
-    },
-    {
-      "id": 2105,
-      "ts": "2026-12-10T13:16:56.062943+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1495",
-      "p_blind": "0.2500",
-      "p_blended": "0.1892",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0462",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T15:30:58.577042+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on official HLTV tournament winner listing for PGL Major Singapore 2026, matching standard esports market rules.",
-        "base_rate": 0.2,
-        "bull_case": "Natus Vincere remains a tier-one powerhouse active deep in the playoffs of the PGL Major Singapore 2026, currently facing FUT Esports.",
-        "bear_case": "The tournament features fierce competition from other elite squads like Vitality, Team Spirit, and FURIA, making an outright tournament win highly competitive and uncertain.",
-        "summary_de": "Natus Vincere kämpft sich tief durch die Playoffs des PGL Major Singapore 2026, trifft jedoch auf starke internationale Konkurrenz im Turnierverlauf.",
-        "news_used": [
-          "December 10, 2026: Natus Vincere vs. FUT Esports: Map 2 Winner Esports Prediction Market - Robinhood",
-          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "PGL Major Singapore 2026: against FUT - Natus Vincere",
-          "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com",
-          "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld"
-        ]
       }
     }
   ],
@@ -6570,6 +6566,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2287,
+      "ts": "2026-12-10T16:32:32.160456+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1120,
+      "candidates_found": 23,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 86.87,
+      "errors": []
+    },
+    {
       "id": 2286,
       "ts": "2026-12-10T16:16:51.382557+00:00",
       "dry_run": 0,
@@ -6806,18 +6814,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 59.07,
-      "errors": []
-    },
-    {
-      "id": 2267,
-      "ts": "2026-12-10T10:31:54.317024+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1132,
-      "candidates_found": 23,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 55.99,
       "errors": []
     }
   ]
