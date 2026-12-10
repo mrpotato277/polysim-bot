@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:16:43.774175+00:00",
+  "generated_at": "2026-12-10T05:46:35.642350+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10119.41,
-    "reconciled_equity_usd": 10119.41,
+    "equity_usd": 10113.38,
+    "reconciled_equity_usd": 10113.38,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 222.35,
-    "deployed_pct": 2.2,
-    "total_pnl_usd": 119.41,
-    "total_pnl_pct": 1.19,
-    "unrealized_pnl_usd": -993.98,
+    "positions_value_usd": 216.32,
+    "deployed_pct": 2.14,
+    "total_pnl_usd": 113.38,
+    "total_pnl_pct": 1.13,
+    "unrealized_pnl_usd": -1000.01,
     "total_trades": 674,
     "win_rate_pct": 63.6,
-    "max_drawdown_pct": -23.66,
+    "max_drawdown_pct": -23.7,
     "brier_score": 0.2084,
     "brier_resolved_count": 913,
     "brier_blind_score": 0.2434,
     "brier_market_score": 0.197,
     "brier_unique_markets": 127,
-    "total_forecasts": 2061,
+    "total_forecasts": 2062,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 199.01,
+    "geopolitics": 192.79,
     "politics": 7.11,
-    "economics": 16.23
+    "economics": 16.42
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10642.13,
       "cash": 10642.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T19:46:44.527462+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T20:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.2,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T05:46:35.277633+00:00",
+      "equity": 10113.38,
+      "cash": 9897.06,
+      "deployed_pct": 2.14,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.032,
-      "current_value": 199.01,
-      "unrealized_pnl": -718.68,
+      "current_price": 0.031,
+      "current_value": 192.79,
+      "unrealized_pnl": -724.9,
       "p_yes": 0.9184,
       "p_blended": 0.0816,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.0415,
-      "current_value": 16.23,
-      "unrealized_pnl": -61.97,
+      "current_price": 0.042,
+      "current_value": 16.42,
+      "unrealized_pnl": -61.78,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2062,
+      "ts": "2026-12-10T05:46:35.272591+00:00",
+      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $46,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.4765",
+      "p_blind": "0.5300",
+      "p_blended": "0.4908",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0188",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during the specified dates.",
+        "base_rate": 0.5,
+        "bull_case": "Bitcoin is currently trading near $48,500 with high volatility (~84% annualized), and a drop of ~5.3% is well within normal fluctuations over a multi-day period.",
+        "bear_case": "BTC has already held above $47,400 in the last 24 hours, and with only a few days left in the window, further downward pressure might not reach the $46,000 threshold.",
+        "summary_de": "Bitcoin liegt aktuell bei rund 48.500 USD und weist eine hohe Volatilität auf, sodass ein Rücksetzer auf 46.000 USD im verbleibenden Zeitraum durchaus im Bereich des Möglichen liegt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,571.90 (24h range: $47,413.00 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $46,000.00: -5.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-8.8%, distance = 0.62 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 2061,
       "ts": "2026-12-10T05:16:43.402962+00:00",
@@ -4704,7 +4733,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T05:45:38.196676+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag schließt sich klar an die offizielle Entscheidung des MPC der Bank of England am 17. Dezember 2026 an.",
@@ -4949,7 +4978,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T04:01:06.200772+00:00",
+      "last_checked_ts": "2026-12-10T05:45:40.253410+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard La Liga match resolution rules apply; game scheduled for December 12, 2026.",
@@ -5273,7 +5302,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T04:01:06.200772+00:00",
+      "last_checked_ts": "2026-12-10T05:45:40.253410+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard La Liga match outcome market. Resolves to Yes if FC Barcelona wins, otherwise No.",
@@ -5351,41 +5380,6 @@
         "bear_case": "A full airspace closure is an extreme economic and logistical disruption that Iran typically avoids even during heightened tensions, preferring targeted or temporary NOTAMs for specific routes or altitudes.",
         "summary_de": "Eine vollständige und allgemeine Schließung des iranischen Luftraums ist ein seltenes und extremes Ereignis, das trotz geopolitischer Spannungen historisch gesehen unwahrscheinlich ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2037,
-      "ts": "2026-12-10T00:46:56.557593+00:00",
-      "market_id": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1465",
-      "p_blind": "0.1500",
-      "p_blended": "0.1480",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0020",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T05:15:47.404944+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird gemäß HLTV-Ergebnissen ausgewertet, mit Deadline nach Turnierende.",
-        "base_rate": 0.12,
-        "bull_case": "FUT hat sich bis in die Playoffs des PGL Major Singapore 2026 gekämpft und zeigt starke Turnierform.",
-        "bear_case": "In den Playoffs trifft FUT auf hochkarätige Gegner wie Natus Vincere, und die historische Dominanz anderer Teams macht den Gesamtsieg unwahrscheinlich.",
-        "summary_de": "FUT steht in den Playoffs des PGL Major Singapore, trifft dort jedoch auf starke Konkurrenz wie Natus Vincere, weshalb die Siegchancen gering sind.",
-        "news_used": [
-          "PGL Major Singapore 2026: against FUT - Natus Vincere",
-          "Prediction for FUT vs NAVI at PGL Major Singapore 2026 Playoffs - Skin.Club Community",
-          "Prediction for G2 vs Ninjas in Pyjamas at PGL Major Singapore - Skin.Club Community",
-          "Falcons Bench kyousuke and karrigan After Early Exit From PGL Major Singapore 2026 - EGamersWorld",
-          "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld",
-          "FUT Esports VS NaVi: 10.12.2026 at 12:00. Counter-Strike (CS2) ➥ Betting Tips, Stream, LiveScore, Results on EGW☕ - EGamersWorld"
-        ]
       }
     }
   ],
@@ -6543,6 +6537,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2249,
+      "ts": "2026-12-10T05:46:35.278396+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1113,
+      "candidates_found": 25,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.51,
+      "errors": []
+    },
+    {
       "id": 2248,
       "ts": "2026-12-10T05:16:43.414480+00:00",
       "dry_run": 0,
@@ -6770,18 +6776,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.98,
-      "errors": []
-    },
-    {
-      "id": 2229,
-      "ts": "2026-12-09T23:46:25.551450+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1222,
-      "candidates_found": 22,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 45.03,
       "errors": []
     }
   ]
