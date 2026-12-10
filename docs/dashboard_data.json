@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:46:49.160541+00:00",
+  "generated_at": "2026-12-10T20:02:16.881918+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10233.65,
-    "reconciled_equity_usd": 10233.65,
+    "equity_usd": 10246.09,
+    "reconciled_equity_usd": 10246.09,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 336.59,
-    "deployed_pct": 3.29,
-    "total_pnl_usd": 233.65,
-    "total_pnl_pct": 2.34,
-    "unrealized_pnl_usd": -879.74,
+    "positions_value_usd": 349.03,
+    "deployed_pct": 3.41,
+    "total_pnl_usd": 246.09,
+    "total_pnl_pct": 2.46,
+    "unrealized_pnl_usd": -867.3,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2421,
     "brier_market_score": 0.1934,
     "brier_unique_markets": 136,
-    "total_forecasts": 2143,
+    "total_forecasts": 2144,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 251.87,
+    "geopolitics": 264.31,
     "other": 7.11,
     "economics": 77.61
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-03T20:00:00+00:00",
-      "equity": 10636.26,
-      "cash": 10636.26,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-03T21:00:00+00:00",
       "equity": 10642.13,
@@ -126,13 +120,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T10:32:03.547620+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T10:46:45.133568+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.29,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T20:00:00+00:00",
+      "equity": 10246.09,
+      "cash": 10246.09,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-10T20:02:16.487236+00:00",
+      "equity": 10246.09,
+      "cash": 9897.06,
+      "deployed_pct": 3.41,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0405,
-      "current_value": 251.87,
-      "unrealized_pnl": -665.82,
+      "current_price": 0.0425,
+      "current_value": 264.31,
+      "unrealized_pnl": -653.38,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4594,6 +4594,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2144,
+      "ts": "2026-12-10T20:02:16.481938+00:00",
+      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $46,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.5940",
+      "p_blind": "0.3800",
+      "p_blended": "0.5370",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0650",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln beziehen sich präzise auf Binance 1-Minuten-Kerzen des BTC/USDT Paares im angegebenen Zeitraum.",
+        "base_rate": 0.45,
+        "bull_case": "Mit Bitcoin bei ca. 47.489 USD ist ein Rücksetzer um etwa 3,1% innerhalb des Beobachtungszeitraums bei hoher Krypto-Volatilität (86% annualisiert) durchaus realistisch, da intraday-Schwankungen diese Distanz leicht überbrücken können.",
+        "bear_case": "Der aktuelle Spot-Kurs liegt rund 3,1% über der Zielmarke von 46.000 USD, und der Großteil des Zeitfensters (7.-13. Dezember) ist bereits vergangen, sodass nur noch wenig Zeit für den verbleibenden Rücksetzer bleibt.",
+        "summary_de": "Da der Bitcoin-Kurs aktuell bei rund 47.489 USD notiert und ein Großteil des Zeitfensters bereits verstrichen ist, erscheint ein Dip auf 46.000 USD bis zum Fristende zwar möglich, aber weniger wahrscheinlich.",
+        "news_used": [
+          "Polymarket Odds Today: Predict.fun FDV, TIME POY And TNF - RG.org"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,489.00 (24h range: $47,137.90 - $50,629.70, 30d realized annualized vol: ~86%).\nDistance from live spot to $46,000.00: -3.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-8.2%, distance = 0.39 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 2143,
       "ts": "2026-12-10T18:16:38.953321+00:00",
@@ -5004,7 +5035,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T18:01:03.431925+00:00",
+      "last_checked_ts": "2026-12-10T20:01:08.659914+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Turniersieger wird klar über HLTV oder glaubwürdige Berichterstattung definiert; das Event läuft derzeit bis zum 13. Dezember 2026.",
@@ -5103,7 +5134,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T18:01:03.113864+00:00",
+      "last_checked_ts": "2026-12-10T20:01:08.530435+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome dependent strictly on Binance BTC/USDT 1-minute high candles reaching or exceeding $52,000 during the date range December 7-13.",
@@ -5379,40 +5410,6 @@
         "summary_de": "Da keine unmittelbaren Anzeichen für einen Bruch des Waffenstillstands vorliegen, überwiegt die Wahrscheinlichkeit, dass dieser bis zum Fristende hält.",
         "news_used": [
           "Netanyahu out, Eisenkot in: What changes for Iran?"
-        ]
-      }
-    },
-    {
-      "id": 2119,
-      "ts": "2026-12-10T15:16:44.479359+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.8950",
-      "p_blind": "0.1500",
-      "p_blended": "0.5412",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T19:45:50.106520+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office according to The Numbers or Box Office Mojo.",
-        "base_rate": 0.35,
-        "bull_case": "As an anticipated Avengers ensemble film opening during the Christmas holiday corridor, high pre-sales and massive hype could push the 3-day domestic opening past the $400M threshold.",
-        "bear_case": "A $400M domestic 3-day opening weekend is unprecedented (the current record is Avengers: Endgame with $357M), making $400M an extremely high bar even for a massive Marvel tentpole.",
-        "summary_de": "Ein inländisches Einspielergebnis von 400 Millionen US-Dollar am Startwochenende hat bisher noch kein Film erreicht, was die Wahrscheinlichkeit für ein Überschreiten dieser Marke stark einschränkt.",
-        "news_used": [
-          "Can ‘Avengers: Doomsday’ Salvage Marvel’s Multiverse Saga? - The Ringer",
-          "Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy - Polygon.com",
-          "Dune Part Three Opens to the Lowest Rotten Tomatoes Score of the Trilogy but Eyes a Record Box Office Debut Despite Avengers Doomsday Clash ",
-          "Christmas box office 2026: Avengers: Doomsday, Dune 3, King and Jumanji - Business Today",
-          "Spider-Man Is Officially an Apple TV Favorite Ahead of ‘Avengers: Doomsday’ - Collider"
         ]
       }
     }
@@ -6571,6 +6568,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2299,
+      "ts": "2026-12-10T20:02:16.487927+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1229,
+      "candidates_found": 23,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.24,
+      "errors": []
+    },
+    {
       "id": 2298,
       "ts": "2026-12-10T19:46:48.639029+00:00",
       "dry_run": 0,
@@ -6812,18 +6821,6 @@
       "errors": [
         "Forecaster error for 0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2279,
-      "ts": "2026-12-10T14:02:29.267032+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1143,
-      "candidates_found": 27,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.03,
-      "errors": []
     }
   ]
 }
