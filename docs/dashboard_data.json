@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:01:53.696663+00:00",
+  "generated_at": "2026-12-10T05:16:43.774175+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10119.6,
-    "reconciled_equity_usd": 10119.6,
+    "equity_usd": 10119.41,
+    "reconciled_equity_usd": 10119.41,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 222.54,
+    "positions_value_usd": 222.35,
     "deployed_pct": 2.2,
-    "total_pnl_usd": 119.6,
-    "total_pnl_pct": 1.2,
-    "unrealized_pnl_usd": -993.79,
+    "total_pnl_usd": 119.41,
+    "total_pnl_pct": 1.19,
+    "unrealized_pnl_usd": -993.98,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.66,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2434,
     "brier_market_score": 0.197,
     "brier_unique_markets": 127,
-    "total_forecasts": 2060,
+    "total_forecasts": 2061,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 199.01,
     "politics": 7.11,
-    "economics": 16.42
+    "economics": 16.23
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10642.13,
       "cash": 10642.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T19:32:09.310164+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T19:46:44.527462+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.2,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T05:16:43.413177+00:00",
+      "equity": 10119.41,
+      "cash": 9897.06,
+      "deployed_pct": 2.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.042,
-      "current_value": 16.42,
-      "unrealized_pnl": -61.78,
+      "current_price": 0.0415,
+      "current_value": 16.23,
+      "unrealized_pnl": -61.97,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2061,
+      "ts": "2026-12-10T05:16:43.402962+00:00",
+      "market_id": "0x01f7fb17407f8088344bf1c65ef50ec678000000000000000000000000000000",
+      "question": "Will Ethereum reach $1,600 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.2750",
+      "p_blind": "0.3800",
+      "p_blended": "0.3031",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0331",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute ETH/USDT high candles during the specified date range.",
+        "base_rate": 0.35,
+        "bull_case": "Ethereum has high short-term volatility (~78% annualized), making an 8.1% upside spike entirely feasible within a 4-day window if positive momentum materializes.",
+        "bear_case": "ETH is currently trading around $1,480, and reaching $1,600 requires a significant upward deviation that hasn't been supported by recent market trends or major positive catalysts.",
+        "summary_de": "Ethereum notiert aktuell bei rund 1.480 USD, womit ein Anstieg auf 1.600 USD innerhalb der verbleibenden Tage eine Kursbewegung von etwa 8 % erfordert. Angesichts der hohen Krypto-Volatilität ist dies zwar möglich, bleibt jedoch ein ambitioniertes Ziel.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,480.10 (24h range: $1,412.12 - $1,541.45, 30d realized annualized vol: ~78%).\nDistance from live spot to $1,600.00: +8.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-8.2%, distance = 0.95 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 2060,
       "ts": "2026-12-10T05:01:53.410956+00:00",
@@ -4831,7 +4860,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T05:15:45.377823+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance 1-minute candle high price for BTC/USDT between Dec 7 and Dec 13, 2026.",
@@ -5341,7 +5370,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T03:30:56.831567+00:00",
+      "last_checked_ts": "2026-12-10T05:15:47.404944+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier wird gemäß HLTV-Ergebnissen ausgewertet, mit Deadline nach Turnierende.",
@@ -5356,39 +5385,6 @@
           "Falcons Bench kyousuke and karrigan After Early Exit From PGL Major Singapore 2026 - EGamersWorld",
           "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld",
           "FUT Esports VS NaVi: 10.12.2026 at 12:00. Counter-Strike (CS2) ➥ Betting Tips, Stream, LiveScore, Results on EGW☕ - EGamersWorld"
-        ]
-      }
-    },
-    {
-      "id": 2036,
-      "ts": "2026-12-10T00:46:54.665860+00:00",
-      "market_id": "0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338",
-      "question": "Will James Talarico be TIME Person of the Year 2026?",
-      "category": "general",
-      "end_date": "2026-12-31T00:00:00+00:00",
-      "market_price": "0.3700",
-      "p_blind": "0.0100",
-      "p_blended": "0.0580",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2917",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T04:15:44.376636+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official announcement of the TIME Person of the Year for 2026.",
-        "base_rate": 0.01,
-        "bull_case": "James Talarico could gain significant national prominence and capture the title through major political movements.",
-        "bear_case": "Current prediction markets and news heavily favor Zohran Mamdani, leaving very little probability for Talarico.",
-        "summary_de": "Aktuelle Medienberichte und Prognosemärkte deuten stark auf andere Favoriten wie Zohran Mamdani hin, weshalb die Wahrscheinlichkeit für James Talarico minimal ist.",
-        "news_used": [
-          "Zohran Mamdani leads TIME Person of the year odds - The American Bazaar",
-          "TIME Person of the Year odds: Zohran Mamdani surges to 90% on eve of Dec. 10 announcement - Kalshi News",
-          "Mamdani Given 19 Percent Chance at Time's Person of the Year, Kalshi Odds Show - Wisevoter",
-          "NYC Mayor Mamdani has great odds of being Time’s ‘Person of the Year’ - The Independent"
         ]
       }
     }
@@ -6547,6 +6543,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2248,
+      "ts": "2026-12-10T05:16:43.414480+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1109,
+      "candidates_found": 26,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.8,
+      "errors": []
+    },
+    {
       "id": 2247,
       "ts": "2026-12-10T05:01:53.422740+00:00",
       "dry_run": 0,
@@ -6774,18 +6782,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 45.03,
-      "errors": []
-    },
-    {
-      "id": 2228,
-      "ts": "2026-12-09T23:32:25.390942+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1144,
-      "candidates_found": 22,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 87.19,
       "errors": []
     }
   ]
