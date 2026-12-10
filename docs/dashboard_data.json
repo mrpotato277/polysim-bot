@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:02:30.472931+00:00",
+  "generated_at": "2026-12-10T16:16:51.697802+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10365.03,
-    "reconciled_equity_usd": 10365.03,
+    "equity_usd": 10355.9,
+    "reconciled_equity_usd": 10355.9,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 467.97,
-    "deployed_pct": 4.51,
-    "total_pnl_usd": 365.03,
-    "total_pnl_pct": 3.65,
-    "unrealized_pnl_usd": -748.36,
+    "positions_value_usd": 458.84,
+    "deployed_pct": 4.43,
+    "total_pnl_usd": 355.9,
+    "total_pnl_pct": 3.56,
+    "unrealized_pnl_usd": -757.49,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2457,
     "brier_market_score": 0.195,
     "brier_unique_markets": 134,
-    "total_forecasts": 2125,
+    "total_forecasts": 2129,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 416.68,
+    "geopolitics": 407.35,
     "other": 7.11,
-    "economics": 44.18
+    "economics": 44.38
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10642.13,
       "cash": 10642.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T06:46:30.649633+00:00",
-      "equity": 10644.08,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T07:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 4.51,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T16:16:51.381627+00:00",
+      "equity": 10355.9,
+      "cash": 9897.06,
+      "deployed_pct": 4.43,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.067,
-      "current_value": 416.68,
-      "unrealized_pnl": -501.01,
+      "current_price": 0.0655,
+      "current_value": 407.35,
+      "unrealized_pnl": -510.34,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.113,
-      "current_value": 44.18,
-      "unrealized_pnl": -34.02,
+      "current_price": 0.1135,
+      "current_value": 44.38,
+      "unrealized_pnl": -33.82,
       "p_yes": 0.1759,
       "p_blended": 0.1759,
       "edge_net": 0.0,
@@ -4594,6 +4594,136 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2129,
+      "ts": "2026-12-10T16:16:51.371706+00:00",
+      "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.1600",
+      "p_blended": "0.1776",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0124",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance ETH/USDT 1-minute candle Low price between Dec 7-13.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~79% annualized), and a drop of 11.3% over a multi-day window is well within typical market fluctuations.",
+        "bear_case": "ETH currently trades around $1,465, meaning it requires a drop of over 11% in the remaining days of the window, while the current trend remains relatively stable above $1,440.",
+        "summary_de": "Ethereum notiert derzeit rund 11,3 Prozent über der Marke von 1.300 US-Dollar, weshalb ein Rücksetzer im verbleibenden Beobachtungszeitraum bei hoher Krypto-Volatilität zwar möglich, aber statistisch weniger wahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,465.08 (24h range: $1,445.98 - $1,523.55, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,300.00: -11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.5d (1-sigma move = +/-7.7%, distance = 1.55 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2128,
+      "ts": "2026-12-10T16:16:45.069531+00:00",
+      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.1800",
+      "p_blended": "0.1507",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0207",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary outcome dependent strictly on Binance BTC/USDT 1-minute high candles reaching or exceeding $52,000 during the date range December 7-13.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin recently traded near $51,077.80, leaving a remaining gap of under 2% to reach $52,000. High volatility in crypto makes a short squeeze through a known resistance level entirely plausible within the multi-day window.",
+        "bear_case": "Current spot is around $47,474, meaning Bitcoin is nearly 9.5% away from the $52,000 threshold with the date range closing or closed by December 13, and a documented $61M sell wall at $52K.",
+        "summary_de": "Bitcoin liegt aktuell rund 9,5 Prozent unter der Marke von 52.000 US-Dollar, und angesichts des nahenden Fristendes ist ein Durchbruch in dieser Spanne eher unwahrscheinlich, wenngleich Krypto-Volatilität kurzzeitige Spitzen begünstigen kann.",
+        "news_used": [
+          "Bitcoin Price Faces $61M Sell Wall at $52K as Fed Raises Interest Rates - Blockonomi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,474.00 (24h range: $47,137.90 - $51,077.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $52,000.00: +9.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.5d (1-sigma move = +/-8.4%, distance = 1.08 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 2127,
+      "ts": "2026-12-10T16:16:33.717910+00:00",
+      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.2360",
+      "p_blind": "0.4500",
+      "p_blended": "0.3270",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0970",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier wird klar durch HLTV oder glaubwürdige Berichterstattung entschieden, keine ungewöhnlichen Fallen.",
+        "base_rate": 0.35,
+        "bull_case": "NAVI hat FUT Esports im Viertelfinale 2-0 besiegt, steht im Halbfinale des PGL Major Singapore 2026 und gehört zu den Top-Favoriten des Turniers.",
+        "bear_case": "NAVI muss noch das Halbfinale gegen G2 Esports und ein mögliches Finale gegen andere starke Teams (wie Vitality oder 1win) gewinnen.",
+        "summary_de": "NAVI hat das Halbfinale des PGL Major Singapore 2026 erreicht, muss aber noch zwei schwere Matches gegen Weltklasseteams gewinnen, um den Titel zu holen.",
+        "news_used": [
+          "NAVI Sweeps FUT 2-0 in Quarterfinals to Reach PGL Singapore Major Semis - TalkEsport",
+          "G2, NAVI advance to PGL Major Singapore semifinals - Big News Network.com",
+          "December 12, 2026: Natus Vincere vs. G2 Esports Prediction Market - Robinhood",
+          "December 10, 2026: Natus Vincere vs. FUT Esports Esports Prediction Market - Robinhood",
+          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "PGL Major Singapore 2026: against FUT - Natus Vincere"
+        ]
+      }
+    },
+    {
+      "id": 2126,
+      "ts": "2026-12-10T16:16:29.683278+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1800",
+      "p_blind": "0.2200",
+      "p_blended": "0.1979",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0179",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt schließt klar gemäß HLTV-Ergebnis für den Turniersieger des PGL Major Singapore 2026.",
+        "base_rate": 0.25,
+        "bull_case": "FURIA hat sich erfolgreich bis in das Viertelfinale des PGL Major Singapore 2026 vorgekämpft und zeigt starke Turnierleistungen.",
+        "bear_case": "Im Viertelfinale wartet mit Team Spirit ein extrem starker Gegner, und auch danach gäbe es weitere hochkarätige Titelanwärter wie Vitality.",
+        "summary_de": "FURIA steht im Viertelfinale des PGL Major Singapore 2026 und trifft dort auf Team Spirit, bleibt angesichts der starken Konkurrenz jedoch der Außenseiter im Turnierverlauf.",
+        "news_used": [
+          "Prediction for FURIA vs Spirit at PGL Major Singapore 2026 - Skin.Club Community",
+          "Stage 3 action continues at $1.25M PGL Major Singapore - Field Level Media",
+          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
+          "“Whatever price he names, it’s paid”: Legacy tried to buy KSCERATO - Pley.gg",
+          "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com",
+          "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld"
+        ]
+      }
+    },
     {
       "id": 2125,
       "ts": "2026-12-10T15:46:48.683458+00:00",
@@ -4806,7 +4936,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T16:15:42.472815+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office according to The Numbers or Box Office Mojo.",
@@ -4968,7 +5098,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T16:15:43.700754+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor dem Fristdatum am 15. Dezember 2026. Maßgeblich ist der offizielle HLTV-Gewinner.",
@@ -5282,137 +5412,6 @@
           "PGL Major Singapore 2026: against FUT - Natus Vincere",
           "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com",
           "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld"
-        ]
-      }
-    },
-    {
-      "id": 2104,
-      "ts": "2026-12-10T13:01:55.202365+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.1180",
-      "p_blind": "0.4500",
-      "p_blended": "0.1759",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T14:45:48.694272+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Persistent economic uncertainty and sticky inflation could cause the BoE to hold rates steady at the December meeting.",
-        "bear_case": "Shifting macroeconomic conditions or cooling inflation trends often prompt rate cuts or hikes, making an unchanged rate less than certain.",
-        "summary_de": "Da die Zinssitzung der Bank of England im Dezember 2026 erst noch bevorsteht, bleibt eine Zinspause angesichts der ungewissen Konjunkturlage eine plausible, wenn auch nicht dominante Option.",
-        "news_used": [
-          "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
-        ]
-      }
-    },
-    {
-      "id": 2103,
-      "ts": "2026-12-10T12:31:38.978431+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.3000",
-      "p_blended": "0.1810",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0510",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T14:45:48.073097+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on HLTV winner of PGL Major Singapore 2026, standard tournament outcome rules apply.",
-        "base_rate": 0.25,
-        "bull_case": "Team Spirit remains one of the top-tier CS2 contenders with elite star power capable of winning any major tournament.",
-        "bear_case": "Team Spirit has shown inconsistency leading up to and during the event, facing strong competition from other top playoff contenders like FURIA.",
-        "summary_de": "Team Spirit gehört zu den Favoriten des Turniers, zeigt jedoch eine gewisse Inkonstanz, weshalb die Siegchancen gegen ein starkes Teilnehmerfeld moderat eingeschätzt werden.",
-        "news_used": [
-          "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com",
-          "PGL Singapore Major Playoffs: What to Expect - DANAMIC"
-        ]
-      }
-    },
-    {
-      "id": 2102,
-      "ts": "2026-12-10T12:31:37.353626+00:00",
-      "market_id": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-      "question": "Next Israeli government formed by December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.9560",
-      "p_blind": "0.9000",
-      "p_blended": "0.9327",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T15:15:44.826514+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026.",
-        "base_rate": 0.85,
-        "bull_case": "Multiple credible news sources report that Gadi Eisenkot is expected to win the upcoming parliamentary confidence vote on Thursday to replace Benjamin Netanyahu.",
-        "bear_case": "Last-minute political shifts or coalition fractures could delay the confidence vote or prevent the government from being officially sworn in before the deadline.",
-        "summary_de": "Aktuelle Berichte deuten darauf hin, dass die Knesset vor der Frist eine neue Regierung unter Gadi Eisenkot vereidigen wird.",
-        "news_used": [
-          "The Netanyahu era is ending! Hours left until Eisenkot's confidence vote - Haberler.com",
-          "From Netanyahu to Eisenkot: How Israel's new gov't will be sworn in and what comes next - explainer - The Jerusalem Post",
-          "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-          "Gadi Eisenkot is about to become Israel’s prime minister. What will (and won’t) change? - Vox",
-          "Strained and Derided, Israeli Democracy Proves Its Resilience Once Again - Middle East Forum"
-        ]
-      }
-    },
-    {
-      "id": 2101,
-      "ts": "2026-12-10T12:31:36.096009+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.2000",
-      "p_blended": "0.1748",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0248",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T15:15:45.201441+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules clearly specify a shutdown requires both a lapse in appropriations and actual suspension of non-excepted federal operations.",
-        "base_rate": 0.25,
-        "bull_case": "GOP leaders remain at odds in the House and Senate over funding strategies, creating a standoff right before the Friday deadline.",
-        "bear_case": "The House has already passed a short-term stopgap bill, and Congress typically manages to pass a continuing resolution at the last minute to avoid a shutdown.",
-        "summary_de": "Trotz Meinungsverschiedenheiten im Kongress und einer bevorstehenden Frist verabschiedet das Repräsentantenhaus oft in letzter Sekunde Übergangsgesetze, weshalb ein echter Regierungsstillstand unwahrscheinlich bleibt.",
-        "news_used": [
-          "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "Showdown over potential government shutdown - 12newsnow.com",
-          "The House passes a short-term government funding bill to avoid a looming shutdown - WTOP News",
-          "U.S. Government Shutdown December 12, 2026: Senate Standoff, House Stopgap Bill & What Closes - theoptimist.news",
-          "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-          "Why is a U.S. government shutdown looming on December 12? - The Hindu"
         ]
       }
     }
@@ -6571,6 +6570,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2286,
+      "ts": "2026-12-10T16:16:51.382557+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1108,
+      "candidates_found": 23,
+      "llm_calls": 7,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.38,
+      "errors": []
+    },
+    {
       "id": 2285,
       "ts": "2026-12-10T16:02:29.968209+00:00",
       "dry_run": 0,
@@ -6807,18 +6818,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 55.99,
-      "errors": []
-    },
-    {
-      "id": 2266,
-      "ts": "2026-12-10T10:16:25.072442+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1200,
-      "candidates_found": 23,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 43.35,
       "errors": []
     }
   ]
