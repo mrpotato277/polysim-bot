@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:01:56.481073+00:00",
+  "generated_at": "2026-12-10T00:16:32.383688+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10122.13,
-    "reconciled_equity_usd": 10122.13,
+    "equity_usd": 10121.54,
+    "reconciled_equity_usd": 10121.54,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 225.07,
+    "positions_value_usd": 224.48,
     "deployed_pct": 2.22,
-    "total_pnl_usd": 122.13,
+    "total_pnl_usd": 121.54,
     "total_pnl_pct": 1.22,
-    "unrealized_pnl_usd": -991.26,
+    "unrealized_pnl_usd": -991.85,
     "total_trades": 674,
     "win_rate_pct": 63.6,
-    "max_drawdown_pct": -23.63,
-    "brier_score": 0.2036,
-    "brier_resolved_count": 892,
-    "brier_blind_score": 0.2367,
-    "brier_market_score": 0.1954,
-    "brier_unique_markets": 124,
-    "total_forecasts": 2031,
+    "max_drawdown_pct": -23.64,
+    "brier_score": 0.2063,
+    "brier_resolved_count": 902,
+    "brier_blind_score": 0.2394,
+    "brier_market_score": 0.1978,
+    "brier_unique_markets": 125,
+    "total_forecasts": 2032,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 202.12,
     "politics": 7.11,
-    "economics": 15.84
+    "economics": 15.25
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10646.92,
       "cash": 10646.92,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T14:47:24.801611+00:00",
-      "equity": 10646.93,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T15:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.22,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T00:16:32.077009+00:00",
+      "equity": 10121.54,
+      "cash": 9897.06,
+      "deployed_pct": 2.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.0405,
-      "current_value": 15.84,
-      "unrealized_pnl": -62.36,
+      "current_price": 0.039,
+      "current_value": 15.25,
+      "unrealized_pnl": -62.95,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2032,
+      "ts": "2026-12-10T00:16:32.049153+00:00",
+      "market_id": "0x69f5fada6e9083e7e2e4065d16454019a018aa7db8f0461c5695b842d3d29ab5",
+      "question": "Will Gold (GC) dip to (LOW) $3,500 by end of December?",
+      "category": "markets",
+      "end_date": "2026-12-31T00:00:00+00:00",
+      "market_price": "0.1600",
+      "p_blind": "0.2800",
+      "p_blended": "0.1873",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0273",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if the official CME daily settlement price of the active Gold futures contract hits or falls below $3,500 on any trading day through December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Gold is trading around $3,846, meaning a drop to $3,500 requires roughly an 9% correction from current levels, well within historical volatility bounds over a multi-week span if macroeconomic conditions shift rapidly.",
+        "bear_case": "Gold has shown strong underlying momentum and support well above $3,700, and a near 9% drop in just a few weeks without a major systemic catalyst or liquidity crunch is less probable given current macroeconomic tailwinds.",
+        "summary_de": "Da Gold aktuell bei etwa 3.846 USD notiert, erfordert ein Rückgang auf 3.500 USD eine Korrektur von rund 9 Prozent innerhalb weniger Wochen. Angesichts der starken Unterstützung und des aktuellen Momentums erscheint dieses Szenario zwar möglich, aber weniger wahrscheinlich.",
+        "news_used": [
+          "Gold's Maximum Drawdown Nears 40%: Is It Time to Buy the Dip Now? - TradingKey"
+        ],
+        "market_data": "Gold Futures (GC=F) live reference: 3,846.10 (prev close: 3,783.30, +1.66%)."
+      }
+    },
     {
       "id": 2031,
       "ts": "2026-12-10T00:01:56.056466+00:00",
@@ -4611,7 +4642,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T00:15:44.523066+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the official announcement of the TIME Person of the Year for 2026.",
@@ -4644,7 +4675,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T00:15:44.241421+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag löst sich mit 'Yes', wenn Zohran Mamdani explizit zur TIME Person of the Year 2026 ernannt wird.",
@@ -4846,7 +4877,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T00:15:45.189606+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle High for ETH/USDT between Dec 7 and Dec 13, 2026.",
@@ -4973,7 +5004,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T00:15:44.634397+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle High price during December 7-13. Clear and objective.",
@@ -5131,7 +5162,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-09T22:31:01.432464+00:00",
+      "last_checked_ts": "2026-12-10T00:15:44.874450+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute BTC/USDT low price during the specified date range.",
@@ -5366,35 +5397,6 @@
           "Bitcoin Price Faces $61M Sell Wall at $52K as Fed Raises Interest Rates - Blockonomi"
         ],
         "market_data": "BTC/USD live spot (Kraken): $50,250.50 (24h range: $46,800.00 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,000.00: +3.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-9.1%, distance = 0.38 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2007,
-      "ts": "2026-12-09T21:02:16.093383+00:00",
-      "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,300 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.1200",
-      "p_blended": "0.1307",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0093",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-09T23:15:43.412514+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle Low price for ETH/USDT between Dec 7 and Dec 13, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Mit einer aktuellen Volatilität von ~79% und einem Abstand von knapp 14% zum Zielkurs von $1,300 ist ein kurzzeitiger Dip im Rahmen normaler Krypto-Schwankungen durchaus erreichbar, insbesondere bei plötzlichem Marktabverkauf.",
-        "bear_case": "Der aktuelle Spotpreis liegt bei über $1,500, weshalb ein Rücksetzer um fast 14% innerhalb der verbleibenden Zeitspanne bei stabilen Marktbedingungen unwahrscheinlich ist.",
-        "summary_de": "Der aktuelle Spotpreis von Ethereum liegt mit rund 1506 US-Dollar noch etwa 14 Prozent über dem Zielwert von 1300 US-Dollar, was trotz hoher Krypto-Volatilität einen Dip bis zum Fristende eher unwahrscheinlich macht.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,506.15 (24h range: $1,401.45 - $1,541.45, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,300.00: -13.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-8.6%, distance = 1.72 sigma): Gaussian one-touch ('dip/reach/hit') "
       }
     }
   ],
@@ -6552,6 +6554,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2231,
+      "ts": "2026-12-10T00:16:32.077818+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1121,
+      "candidates_found": 24,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 49.07,
+      "errors": []
+    },
+    {
       "id": 2230,
       "ts": "2026-12-10T00:01:56.072228+00:00",
       "dry_run": 0,
@@ -6780,18 +6794,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.73,
-      "errors": []
-    },
-    {
-      "id": 2211,
-      "ts": "2026-12-09T19:02:00.459339+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1167,
-      "candidates_found": 20,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.52,
       "errors": []
     }
   ]
