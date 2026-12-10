@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:16:52.063619+00:00",
+  "generated_at": "2026-12-10T22:32:08.918015+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10184.69,
-    "reconciled_equity_usd": 10184.69,
+    "equity_usd": 10184.49,
+    "reconciled_equity_usd": 10184.49,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 287.63,
+    "positions_value_usd": 287.43,
     "deployed_pct": 2.82,
-    "total_pnl_usd": 184.69,
-    "total_pnl_pct": 1.85,
-    "unrealized_pnl_usd": -928.7,
+    "total_pnl_usd": 184.49,
+    "total_pnl_pct": 1.84,
+    "unrealized_pnl_usd": -928.9,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
-    "brier_score": 0.2127,
-    "brier_resolved_count": 1050,
-    "brier_blind_score": 0.2512,
-    "brier_market_score": 0.2038,
-    "brier_unique_markets": 138,
-    "total_forecasts": 2156,
+    "brier_score": 0.2114,
+    "brier_resolved_count": 1073,
+    "brier_blind_score": 0.253,
+    "brier_market_score": 0.2017,
+    "brier_unique_markets": 140,
+    "total_forecasts": 2158,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 202.12,
     "other": 7.11,
-    "economics": 78.4
+    "economics": 78.2
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T12:46:40.911590+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T13:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.82,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T22:32:08.398335+00:00",
+      "equity": 10184.49,
+      "cash": 9897.06,
+      "deployed_pct": 2.82,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2005,
-      "current_value": 78.4,
-      "unrealized_pnl": 0.2,
+      "current_price": 0.2,
+      "current_value": 78.2,
+      "unrealized_pnl": 0.0,
       "p_yes": 0.1759,
       "p_blended": 0.1759,
       "edge_net": 0.0,
@@ -4594,6 +4594,64 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2158,
+      "ts": "2026-12-10T22:32:08.395111+00:00",
+      "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.1800",
+      "p_blended": "0.1464",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0164",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance 1-minute candle Low price for ETH/USDT between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~79% annualized), meaning an 11.1% drop over the remaining window is well within normal tail risk.",
+        "bear_case": "ETH is currently trading around $1,462, requiring a substantial downward move of over 11% in a short time frame with no major breaking macro catalysts driving it lower right now.",
+        "summary_de": "Ethereum müsste ausgehend von rund 1.462 USD um über 11 % fallen, um die Marke von 1.300 USD zu erreichen. Trotz hoher Krypto-Volatilität ist ein solcher Rückgang in der verbleibenden Zeit eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,461.66 (24h range: $1,445.98 - $1,516.20, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,300.00: -11.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-7.5%, distance = 1.57 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2157,
+      "ts": "2026-12-10T22:32:06.366693+00:00",
+      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1050",
+      "p_blind": "0.1500",
+      "p_blended": "0.1161",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candles 'High' price from Dec 7 to Dec 13. Current time is Dec 10, meaning part of the period has already passed and part remains.",
+        "base_rate": 0.3,
+        "bull_case": "Bitcoin has already shown volatility reaching above $50k recently, and high crypto volatility over a multi-day window leaves a non-trivial probability of spiking another 9.7% to touch $52,000 before December 13.",
+        "bear_case": "Current spot is around $47,400, requiring a significant ~9.7% surge in a short timeframe, and much of the eligible date range has already elapsed without hitting the $52k threshold.",
+        "summary_de": "Bitcoin müsste ausgehend vom aktuellen Spotpreis von rund 47.400 US-Dollar noch um fast 10 Prozent steigen, und ein Großteil des relevanten Zeitfensters ist bereits verstrichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,389.60 (24h range: $47,137.90 - $50,629.70, 30d realized annualized vol: ~86%).\nDistance from live spot to $52,000.00: +9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-8.1%, distance = 1.14 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 2156,
       "ts": "2026-12-10T22:16:51.633767+00:00",
@@ -4709,7 +4767,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T22:31:05.343259+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt entscheidet sich klar nach dem offiziellen Sieger des PGL Major Singapore 2026 laut HLTV oder übereinstimmender Berichterstattung.",
@@ -4744,7 +4802,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T22:31:04.372811+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based on Binance BTC/USDT 1-minute candle Low price between Dec 7 and Dec 13, 2026.",
@@ -5024,7 +5082,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T20:31:05.370099+00:00",
+      "last_checked_ts": "2026-12-10T22:31:03.232372+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers or Box Office Mojo final domestic opening weekend figures for December 18-20, 2026.",
@@ -5152,7 +5210,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T20:45:47.238847+00:00",
+      "last_checked_ts": "2026-12-10T22:31:04.013681+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle High price strictly governs resolution for the specified date range.",
@@ -5181,7 +5239,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T20:45:48.548482+00:00",
+      "last_checked_ts": "2026-12-10T22:31:05.343259+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor dem Fristende, HLTV dient als verlässliche Auflösungsquelle.",
@@ -5334,70 +5392,6 @@
           "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
           "Tracing the victims of one of Russia's deadliest attacks on Ukraine"
         ]
-      }
-    },
-    {
-      "id": 2133,
-      "ts": "2026-12-10T16:46:46.703930+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3450",
-      "p_blind": "0.3500",
-      "p_blended": "0.3472",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0072",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T20:45:49.238540+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresultat hängt klar vom offiziellen HLTV-Ergebnis des PGL Major Singapore 2026 ab.",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality zeigt im Turnierverlauf starke Leistungen und steht im fortgeschrittenen Turnierabschnitt (Playoffs/Viertelfinale), was ihre Chancen auf den Turniersieg maximiert.",
-        "bear_case": "In den Playoffs und der Endphase des Majors lauern extrem starke Kontrahenten (wie G2, Spirit etc.), und ein überraschender Aussetzer kann das Aus bedeuten.",
-        "summary_de": "Team Vitality gehört zu den Top-Anwärtern beim PGL Major Singapore 2026, muss sich jedoch in der finalen Turnierphase gegen hochkarätige Konkurrenz durchsetzen.",
-        "news_used": [
-          "PGL Major Singapore triple overtime prediction: Don’t bet - spilled.gg",
-          "Prediction for Vitality vs 1win at PGL Major Singapore 2026 Playoffs - Skin.Club Community",
-          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "G2 Sweep NiP 2-0, Reach PGL Major Singapore 2026 Semifinals - EGamersWorld",
-          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "The One vs Team Vitality Betting Prediction – Team Vitality to Breeze past The One in PGL Major Singapore - Freetips.com"
-        ]
-      }
-    },
-    {
-      "id": 2132,
-      "ts": "2026-12-10T16:32:31.871001+00:00",
-      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $44,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.3100",
-      "p_blind": "0.2800",
-      "p_blended": "0.3015",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0085",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T20:45:47.065344+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly depends on Binance 1-minute BTC/USDT low candles between December 7 and December 13.",
-        "base_rate": 0.35,
-        "bull_case": "High volatility in crypto markets and fat tails can easily produce sudden 7.5% drawdowns within a 7-day window.",
-        "bear_case": "Current spot is $47,582, requiring a substantial drop without any major negative macroeconomic catalyst or breaking news in the last 48 hours.",
-        "summary_de": "Bitcoin wird nahe 47.500 US-Dollar gehandelt, sodass ein Rücksetzer auf 44.000 US-Dollar innerhalb der verbleibenden Frist zwar durch Krypto-Volatilität möglich, aber angesichts des Abstands und fehlender negativer Katalysatoren eher unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,582.30 (24h range: $47,137.90 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $44,000.00: -7.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.5d (1-sigma move = +/-8.4%, distance = 0.93 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6555,6 +6549,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2308,
+      "ts": "2026-12-10T22:32:08.398696+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1132,
+      "candidates_found": 22,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.84,
+      "errors": []
+    },
+    {
       "id": 2307,
       "ts": "2026-12-10T22:16:51.649406+00:00",
       "dry_run": 0,
@@ -6780,20 +6786,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 69.32,
-      "errors": [
-        "Forecaster error for 0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2288,
-      "ts": "2026-12-10T16:46:54.660023+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1213,
-      "candidates_found": 24,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 73.17,
       "errors": [
         "Forecaster error for 0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
