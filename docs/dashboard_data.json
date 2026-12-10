@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:16:48.401851+00:00",
+  "generated_at": "2026-12-10T03:31:41.436832+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2394,
     "brier_market_score": 0.1978,
     "brier_unique_markets": 125,
-    "total_forecasts": 2051,
+    "total_forecasts": 2053,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -120,13 +120,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T17:46:54.514936+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T18:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.22,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T03:31:41.123161+00:00",
+      "equity": 10122.13,
+      "cash": 9897.06,
+      "deployed_pct": 2.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,66 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2053,
+      "ts": "2026-12-10T03:31:41.118193+00:00",
+      "market_id": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.4250",
+      "p_blind": "0.5800",
+      "p_blended": "0.4808",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0608",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by Binance 1-minute candle high price for BTC/USDT between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.52,
+        "bull_case": "Bitcoin is currently trading near $49.1k with high realized volatility (~84%), and a 6% gap upward can easily be breached during aggressive intraday crypto spikes, supported by heavy liquidity clusters around $52k.",
+        "bear_case": "BTC has already hit a 24h high of $51,077.80 without breaking $52k, and with the current spot price around $49k and limited time left in the date range, upside momentum may stall below the resistance wall.",
+        "summary_de": "Da Bitcoin bereits nahe an die Widerstandsmarke herangestiegen ist und die implizite Volatilität hoch ist, besteht eine moderate Chance, dass die Marke von 52.000 USD im verbleibenden Zeitraum noch kurzzeitig berührt wird.",
+        "news_used": [
+          "Bitcoin Price Faces $61M Sell Wall at $52K as Fed Raises Interest Rates - Blockonomi"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $49,078.60 (24h range: $46,834.20 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,000.00: +6.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-8.9%, distance = 0.65 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 2052,
+      "ts": "2026-12-10T03:31:39.566095+00:00",
+      "market_id": "0x0131084d3518ddfff6a4977fe4e8cd29bb000000000000000000000000000000",
+      "question": "Will Bitcoin reach $56,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.1500",
+      "p_blended": "0.1003",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Binance 1-minute high price check for BTC/USDT during the specified UTC/ET window.",
+        "base_rate": 0.18,
+        "bull_case": "High crypto volatility and potential sudden liquidation squeezes or macro news could rapidly spike BTC by 14.1% over a multi-day window.",
+        "bear_case": "BTC is currently trading around $49,078 and needs a significant 14.1% rally within a short remaining timeframe, making a touch of $56,000 unlikely without a major unforeseen catalyst.",
+        "summary_de": "Bitcoin müsste in kurzer Zeit um über 14 Prozent steigen, um die Marke von 56.000 US-Dollar auf Binance zu erreichen, was angesichts des aktuellen Niveaus von rund 49.000 US-Dollar und des verbleibenden Zeitfensters unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $49,078.60 (24h range: $46,834.20 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $56,000.00: +14.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-8.9%, distance = 1.49 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 2051,
       "ts": "2026-12-10T03:16:47.955612+00:00",
@@ -5061,7 +5121,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T01:15:47.179526+00:00",
+      "last_checked_ts": "2026-12-10T03:30:56.831567+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier wird gemäß HLTV-Ergebnissen ausgewertet, mit Deadline nach Turnierende.",
@@ -5345,70 +5405,6 @@
           "The House passes a short-term government funding bill to avoid a looming shutdown - WTOP News",
           "Will there be a government shutdown this weekend? See odds here - Cape Cod Times",
           "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
-        ]
-      }
-    },
-    {
-      "id": 2028,
-      "ts": "2026-12-09T23:32:25.381974+00:00",
-      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $46,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.2715",
-      "p_blind": "0.3800",
-      "p_blended": "0.3004",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0294",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T01:45:47.679406+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Based strictly on Binance BTC/USDT 1-minute candle Low prices from Dec 7 to Dec 13, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin's high volatility (~84% annualized) combined with a live spot price only about 8.7% away from the $46,000 threshold leaves ample room for a sudden flash dip or intraday correction during the remaining days of the target range.",
-        "bear_case": "BTC is currently trading above $50,300 with the 24-hour low at $46,800, and with less than two days remaining in the tracking window, a drop of over 8% requires a significant downward impulse that may not materialize without fresh macro catalysts.",
-        "summary_de": "Bitcoin handelt aktuell bei rund 50.360 US-Dollar, womit die Marke von 46.000 US-Dollar etwa 8,7 Prozent entfernt ist; angesichts der verbleibenden Laufzeit und historischer Volatilität bleibt ein Dip zwar möglich, aber unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $50,361.80 (24h range: $46,800.00 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $46,000.00: -8.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.2d (1-sigma move = +/-9.0%, distance = 1.00 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2027,
-      "ts": "2026-12-09T23:32:23.534480+00:00",
-      "market_id": "0x0293808a62c73ebb8366403da9ca5c64f3000300000000000000000000000200",
-      "question": "Will FC Barcelona win on 2026-12-12?",
-      "category": "sports",
-      "end_date": "2026-12-12T17:30:00+00:00",
-      "market_price": "0.8750",
-      "p_blind": "0.8000",
-      "p_blended": "0.8565",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0235",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T01:45:48.217753+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard La Liga match outcome market with clear postponement/abandonment rules extending to Dec 14.",
-        "base_rate": 0.78,
-        "bull_case": "FC Barcelona is in strong overall form (e.g., recent win against Manchester City) and possesses superior squad quality compared to Málaga CF.",
-        "bear_case": "Away matches in La Liga can be tricky, fixture congestion after Champions League commitments could cause fatigue, and Málaga CF will be highly motivated.",
-        "summary_de": "Der FC Barcelona geht als klarer Favorit in das Auswärtsspiel gegen Málaga CF, weshalb ein Sieg der Gäste das wahrscheinlichste Resultat ist.",
-        "news_used": [
-          "Málaga CF - FC Barcelona prediction & tips 12.12.2026 - Transfermarkt",
-          "Malaga vs Barcelona Betting Odds, Tips, Predictions, Preview 12th December 2026 - Easyodds.com",
-          "Maresca: Man City deserved at least a draw against Barcelona - beIN SPORTS",
-          "Barcelona 2-1 Man City (Dec 8, 2026) Game Analysis - ESPN",
-          "Malaga CF vs Barcelona Prediction, 12/13/2026 Soccer Pick, Tips and Odds - Doc's Sports",
-          "Prediction FC Barcelona vs Manchester City: analysis, odds and betting tips - BetMines"
         ]
       }
     }
@@ -6567,6 +6563,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2241,
+      "ts": "2026-12-10T03:31:41.123634+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1139,
+      "candidates_found": 27,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 47.46,
+      "errors": []
+    },
+    {
       "id": 2240,
       "ts": "2026-12-10T03:16:47.961860+00:00",
       "dry_run": 0,
@@ -6796,18 +6804,6 @@
         "Forecaster error for 0x778047d3ee8e49a43968538b9e008a4b16ef78c5beb83107061a7705469cef67: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
         "Forecaster error for 0x01a17599b085d7331120ed3e5ec0ea4fca000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2221,
-      "ts": "2026-12-09T21:46:58.590061+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1121,
-      "candidates_found": 21,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.6,
-      "errors": []
     }
   ]
 }
