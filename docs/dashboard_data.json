@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:31:39.282081+00:00",
+  "generated_at": "2026-12-10T13:01:55.624478+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10112.92,
-    "reconciled_equity_usd": 10112.92,
+    "equity_usd": 10121.33,
+    "reconciled_equity_usd": 10121.33,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 215.86,
-    "deployed_pct": 2.13,
-    "total_pnl_usd": 112.92,
-    "total_pnl_pct": 1.13,
-    "unrealized_pnl_usd": -1000.47,
+    "positions_value_usd": 224.27,
+    "deployed_pct": 2.22,
+    "total_pnl_usd": 121.33,
+    "total_pnl_pct": 1.21,
+    "unrealized_pnl_usd": -992.06,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2477,
     "brier_market_score": 0.1916,
     "brier_unique_markets": 132,
-    "total_forecasts": 2103,
+    "total_forecasts": 2104,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 171.02,
     "politics": 7.11,
-    "economics": 37.73
+    "economics": 46.14
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-03T13:00:00+00:00",
-      "equity": 10644.26,
-      "cash": 10644.26,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-03T14:00:00+00:00",
       "equity": 10646.92,
@@ -126,13 +120,6 @@
       "equity": 10640.17,
       "cash": 10640.17,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T03:16:54.070903+00:00",
-      "equity": 10642.13,
-      "cash": 9897.06,
-      "deployed_pct": 7.0,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T03:31:52.869747+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.13,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T13:00:00+00:00",
+      "equity": 10121.33,
+      "cash": 10121.33,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-10T13:01:55.214718+00:00",
+      "equity": 10121.33,
+      "cash": 9897.06,
+      "deployed_pct": 2.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,16 +4584,47 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.0965,
-      "current_value": 37.73,
-      "unrealized_pnl": -40.47,
-      "p_yes": 0.3612,
-      "p_blended": 0.3612,
-      "edge_net": 0.1596,
-      "rationale": "Die Wahrscheinlichkeit für keine Zinsänderung der Bank of England nach der Dezembersitzung 2026 wird als moderat hoch eingeschätzt, da eine stabile Wirtschaftsentwicklung einen Zinsschritt überflüssig machen könnte."
+      "current_price": 0.118,
+      "current_value": 46.14,
+      "unrealized_pnl": -32.06,
+      "p_yes": 0.1759,
+      "p_blended": 0.1759,
+      "edge_net": 0.0,
+      "rationale": "Da die Zinssitzung der Bank of England im Dezember 2026 erst noch bevorsteht, bleibt eine Zinspause angesichts der ungewissen Konjunkturlage eine plausible, wenn auch nicht dominante Option."
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2104,
+      "ts": "2026-12-10T13:01:55.202365+00:00",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.1180",
+      "p_blind": "0.4500",
+      "p_blended": "0.1759",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Persistent economic uncertainty and sticky inflation could cause the BoE to hold rates steady at the December meeting.",
+        "bear_case": "Shifting macroeconomic conditions or cooling inflation trends often prompt rate cuts or hikes, making an unchanged rate less than certain.",
+        "summary_de": "Da die Zinssitzung der Bank of England im Dezember 2026 erst noch bevorsteht, bleibt eine Zinspause angesichts der ungewissen Konjunkturlage eine plausible, wenn auch nicht dominante Option.",
+        "news_used": [
+          "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
+        ]
+      }
+    },
     {
       "id": 2103,
       "ts": "2026-12-10T12:31:38.978431+00:00",
@@ -4642,7 +4673,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T13:01:10.015640+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 15, 2026.",
@@ -4676,7 +4707,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T13:01:10.424147+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify a shutdown requires both a lapse in appropriations and actual suspension of non-excepted federal operations.",
@@ -4746,7 +4777,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T13:01:09.766174+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auflösung basiert präzise auf Binance 1-Minuten-Kerzen für BTC/USDT im vorgegebenen Zeitraum vom 7. bis 13. Dezember.",
@@ -4845,7 +4876,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T13:01:10.424147+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations and suspension of non-excepted operations by December 12, 11:59 PM ET.",
@@ -5011,7 +5042,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T11:15:42.596955+00:00",
+      "last_checked_ts": "2026-12-10T13:01:10.424147+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
@@ -5139,7 +5170,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T11:15:42.596955+00:00",
+      "last_checked_ts": "2026-12-10T13:01:10.424147+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen für einen Shutdown sind klar definiert (Mangel an Appropriations und Aussetzung nicht-ausgenommener Operationen bis 11:59 PM ET am 12. Dezember).",
@@ -5174,7 +5205,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T11:15:42.596955+00:00",
+      "last_checked_ts": "2026-12-10T13:01:10.424147+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual lapse in appropriations causing suspended non-excepted operations by Dec 12, 11:59 PM ET.",
@@ -5378,39 +5409,6 @@
         "summary_de": "Der Bitcoin-Preis liegt aktuell mehr als zwanzig Prozent über der Marke von 38.000 US-Dollar, weshalb ein Rücksetzer in der verbleibenden Zeit äußerst unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $47,671.70 (24h range: $47,501.00 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -20.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.8d (1-sigma move = +/-8.7%, distance = 2.59 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2079,
-      "ts": "2026-12-10T09:01:58.315917+00:00",
-      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
-      "question": "Netanyahu out by December 13, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-14T04:59:00+00:00",
-      "market_price": "0.9400",
-      "p_blind": "0.8500",
-      "p_blended": "0.9051",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T11:45:47.626556+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if Netanyahu ceases to be PM or resignation/removal is announced before the deadline.",
-        "base_rate": 0.15,
-        "bull_case": "Recent news reports indicate the Israeli parliament is expected to vote on a new government with Gadi Eisenkot replacing Netanyahu as PM on Thursday.",
-        "bear_case": "Political deals in Israel frequently collapse at the last minute, and Netanyahu has repeatedly survived seemingly insurmountable coalition crises.",
-        "summary_de": "Aktuelle Berichte deuten auf eine bevorstehende Abstimmung im israelischen Parlament hin, die Benjamin Netanyahu als Premierminister ablösen könnte.",
-        "news_used": [
-          "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-          "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-          "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-          "What can Germany's far-right AfD do with its new power in east?"
-        ]
       }
     }
   ],
@@ -6568,6 +6566,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2275,
+      "ts": "2026-12-10T13:01:55.215545+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 23,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 48.22,
+      "errors": []
+    },
+    {
       "id": 2274,
       "ts": "2026-12-10T12:31:38.983089+00:00",
       "dry_run": 0,
@@ -6795,18 +6805,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 49.15,
-      "errors": []
-    },
-    {
-      "id": 2255,
-      "ts": "2026-12-10T07:16:48.948097+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1114,
-      "candidates_found": 23,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 66.38,
       "errors": []
     }
   ]
