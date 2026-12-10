@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:46:52.161306+00:00",
+  "generated_at": "2026-12-10T15:03:17.582151+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10122.06,
-    "reconciled_equity_usd": 10122.64,
-    "equity_discrepancy_usd": -0.58,
+    "equity_usd": 10121.29,
+    "reconciled_equity_usd": 10121.29,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 225.58,
-    "deployed_pct": 2.23,
-    "total_pnl_usd": 122.06,
-    "total_pnl_pct": 1.22,
-    "unrealized_pnl_usd": -990.75,
+    "positions_value_usd": 224.23,
+    "deployed_pct": 2.22,
+    "total_pnl_usd": 121.29,
+    "total_pnl_pct": 1.21,
+    "unrealized_pnl_usd": -992.1,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2466,
     "brier_market_score": 0.1912,
     "brier_unique_markets": 133,
-    "total_forecasts": 2112,
+    "total_forecasts": 2116,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 180.35,
+    "geopolitics": 177.24,
     "politics": 7.11,
-    "economics": 38.12
+    "economics": 39.88
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-03T15:00:00+00:00",
-      "equity": 10646.92,
-      "cash": 10646.92,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-03T16:00:00+00:00",
       "equity": 10646.04,
@@ -126,13 +120,6 @@
       "equity": 10642.13,
       "cash": 10642.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T05:02:00.210174+00:00",
-      "equity": 10642.13,
-      "cash": 9897.06,
-      "deployed_pct": 7.0,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T05:46:42.409517+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.23,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T15:00:00+00:00",
+      "equity": 10118.19,
+      "cash": 10118.19,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-10T15:03:17.212475+00:00",
+      "equity": 10121.29,
+      "cash": 9897.06,
+      "deployed_pct": 2.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.029,
-      "current_value": 180.35,
-      "unrealized_pnl": -737.34,
+      "current_price": 0.0285,
+      "current_value": 177.24,
+      "unrealized_pnl": -740.45,
       "p_yes": 0.9184,
       "p_blended": 0.0816,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.0975,
-      "current_value": 38.12,
-      "unrealized_pnl": -40.08,
+      "current_price": 0.102,
+      "current_value": 39.88,
+      "unrealized_pnl": -38.32,
       "p_yes": 0.1759,
       "p_blended": 0.1759,
       "edge_net": 0.0,
@@ -4594,6 +4594,131 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2116,
+      "ts": "2026-12-10T15:03:17.205838+00:00",
+      "market_id": "0x0115db43f7fc7c09e3629170d64790a366000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1250",
+      "p_blind": "0.1200",
+      "p_blended": "0.1236",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0036",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly refer to Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~85% annualized), making a sudden 12% flash crash or localized liquidity cascade entirely possible within a week.",
+        "bear_case": "Bitcoin is currently trading comfortably above $47,500, requiring a significant correction of roughly 12% in the remaining hours of the target date range to hit $42,000.",
+        "summary_de": "Bitcoin handelt aktuell deutlich über der Marke von 47.500 USD, weshalb ein plötzlicher Absturz auf 42.000 USD in den verbleibenden Stunden der Frist trotz hoher Krypto-Volatilität unwahrscheinlich bleibt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,552.90 (24h range: $47,457.60 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,000.00: -11.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.6d (1-sigma move = +/-8.5%, distance = 1.47 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 2115,
+      "ts": "2026-12-10T15:03:15.689413+00:00",
+      "market_id": "0x01fc25b02b541b39f6013d01712de0ccf8000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,400 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.5685",
+      "p_blind": "0.6200",
+      "p_blended": "0.5829",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0259",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute ETH/USDT low candle hitting or breaching $1,400 between December 7-13.",
+        "base_rate": 0.6,
+        "bull_case": "ETH spot is currently trading near $1,455, only ~3.8% above the $1,400 target. Given high 30-day realized volatility (~79%), a minor intraday pullback or flash wick over the remainder of the specified week easily spans this short distance.",
+        "bear_case": "ETH has already held above $1,448 over the past 24 hours, and volatility may compress or downward momentum could stall before reaching the exact $1,400 threshold.",
+        "summary_de": "Ethereum handelt nahe dem Zielpreis von 1.400 USD, und aufgrund der hohen Krypto-Volatilität ist ein kurzer Rücksetzer im Zeitraum bis zum 13. Dezember sehr wahrscheinlich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,455.19 (24h range: $1,448.60 - $1,541.45, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,400.00: -3.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.6d (1-sigma move = +/-7.8%, distance = 0.49 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 2114,
+      "ts": "2026-12-10T15:03:14.117048+00:00",
+      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
+      "question": "Will Spirit Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.3500",
+      "p_blended": "0.2080",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0780",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier endet laut Zeitplan vor dem Fristdatum am 15. Dezember 2026. Maßgeblich ist der offizielle HLTV-Gewinner.",
+        "base_rate": 0.25,
+        "bull_case": "Team Spirit gehört zu den weltbesten CS2-Teams und hat sich souverän bis in das Viertelfinale des PGL Major Singapore 2026 vorgekämpft.",
+        "bear_case": "Spirit zeigt laut aktuellen Berichten eine gewisse Inkonsistenz, und im Viertelfinale warten harte Konkurrenten wie FURIA sowie andere Weltklasseteams.",
+        "summary_de": "Team Spirit steht im Viertelfinale des PGL Major Singapore 2026, muss sich jedoch gegen starke Konkurrenten durchsetzen, was die Titelchancen offen hält.",
+        "news_used": [
+          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
+          "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com",
+          "PGL Singapore Major Playoffs: What to Expect - DANAMIC"
+        ]
+      }
+    },
+    {
+      "id": 2113,
+      "ts": "2026-12-10T15:03:12.326236+00:00",
+      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
+      "question": "Will Vitality Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.3500",
+      "p_blended": "0.3472",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0072",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier endet am 13. Dezember 2026, Frist für die Abrechnung ist der 15. Dezember 2026. HLTV dient als offizielle Quelle.",
+        "base_rate": 0.25,
+        "bull_case": "Team Vitality hat sich erfolgreich für die Viertelfinals qualifiziert und gehört zu den Top-Favoriten des Turniers.",
+        "bear_case": "In der Playoff-Phase gibt es starke Konkurrenten wie Spirit oder NAVI, und in Best-of-3-Matches im KO-System ist die Varianz im Counter-Strike hoch.",
+        "summary_de": "Team Vitality hat das Viertelfinale beim PGL Major Singapore 2026 erreicht, steht jedoch in der KO-Phase starker Konkurrenz gegenüber.",
+        "news_used": [
+          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
+          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "The One vs Team Vitality Betting Prediction – Team Vitality to Breeze past The One in PGL Major Singapore - Freetips.com",
+          "Falcons Bench kyousuke and karrigan After Early Exit From PGL Major Singapore 2026 - EGamersWorld",
+          "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld",
+          "NAVI vs FUT: Singapore Major 2026 Quarterfinal Preview and Stats - EGamersWorld"
+        ]
+      }
+    },
     {
       "id": 2112,
       "ts": "2026-12-10T14:46:51.675687+00:00",
@@ -4744,7 +4869,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T15:01:08.770093+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance BTC/USDT 1m candle low price during Dec 7-13, 2026.",
@@ -5044,7 +5169,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T13:01:09.766174+00:00",
+      "last_checked_ts": "2026-12-10T15:01:08.770093+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auflösung basiert präzise auf Binance 1-Minuten-Kerzen für BTC/USDT im vorgegebenen Zeitraum vom 7. bis 13. Dezember.",
@@ -5289,134 +5414,6 @@
           "Singapore Major 2026 Playoffs: Teams, Bracket and Schedule - EGamersWorld",
           "NAVI vs FUT: Singapore Major 2026 Quarterfinal Preview and Stats - EGamersWorld",
           "Singapore Major 2026 Playoffs Pick'Em: Our Bracket and Expert Predictions - EGamersWorld"
-        ]
-      }
-    },
-    {
-      "id": 2091,
-      "ts": "2026-12-10T11:02:07.605613+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.3500",
-      "p_blended": "0.2238",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0738",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T13:01:10.424147+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual suspension of non-excepted federal operations due to a lapse in appropriations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "Congress is deadlocked with a Senate stall over stopgap funding bills just hours before the December 12 deadline, raising the risk of an accidental or intentional shutdown.",
-        "bear_case": "Congress typically passes a last-minute continuing resolution (CR) or short-term extension to avoid politically damaging government shutdowns, even amid eleventh-hour standoffs.",
-        "summary_de": "Trotz des festgefahrenen Senatsstreits und des drohenden Fristendes am 12. Dezember schaffen es Kongress und Präsident in letzter Minute meist noch, einen Shutdown durch Übergangsgesetze abzuwenden.",
-        "news_used": [
-          "U.S. Government Shutdown December 12, 2026: Senate Standoff, House Stopgap Bill & What Closes - theoptimist.news",
-          "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-          "Why is a U.S. government shutdown looming on December 12? - The Hindu",
-          "House and Senate race to avoid a government shutdown - WTOP News",
-          "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-          "Shutdown looms as Senate plan stalls, even as House passes funding package - The Washington Post"
-        ]
-      }
-    },
-    {
-      "id": 2090,
-      "ts": "2026-12-10T10:31:54.246606+00:00",
-      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $44,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.2950",
-      "p_blind": "0.2800",
-      "p_blended": "0.2908",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0008",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T13:30:52.294448+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during December 7-13.",
-        "base_rate": 0.35,
-        "bull_case": "High crypto volatility (~85% annualized) and heavy downside tails mean an 8.1% drop over the remaining days of the window is well within normal market fluctuations.",
-        "bear_case": "Current spot is comfortably above $47,400 with only a few days left in the specified date range, making a drop of over 8% increasingly unlikely as time decays.",
-        "summary_de": "Bitcoin liegt derzeit rund 8,1 Prozent über der Marke von 44.000 US-Dollar, und mit dem nahen Ende des Beobachtungsfensters sinkt die Wahrscheinlichkeit eines deutlichen Rücksetzers trotz hoher Volatilität.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,858.20 (24h range: $47,457.60 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $44,000.00: -8.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.8d (1-sigma move = +/-8.6%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2089,
-      "ts": "2026-12-10T10:31:52.338514+00:00",
-      "market_id": "0x778047d3ee8e49a43968538b9e008a4b16ef78c5beb83107061a7705469cef67",
-      "question": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
-      "category": "economics",
-      "end_date": "2026-12-15T00:00:00+00:00",
-      "market_price": "0.8050",
-      "p_blind": "0.7000",
-      "p_blended": "0.7809",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0291",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T13:15:50.767717+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Central Bank of Chile monetary policy meeting decision statement on December 15, 2026.",
-        "base_rate": 0.65,
-        "bull_case": "Central banks typically hold rates steady at year-end meetings unless major inflation or macroeconomic shocks occur, making 'no change' the most frequent historical outcome.",
-        "bear_case": "Persistent domestic inflation or unexpected currency depreciation could force the Central Bank of Chile to implement a rate hike or cut unexpectedly at the December meeting.",
-        "summary_de": "Zentralbanken belassen ihre Leitzinsen bei Jahresschlussitzungen häufig unverändert, sofern keine unvorhergesehenen makroökonomischen Schocks eintreten.",
-        "news_used": [
-          "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-          "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again"
-        ]
-      }
-    },
-    {
-      "id": 2088,
-      "ts": "2026-12-10T10:31:51.070580+00:00",
-      "market_id": "0x22273401868d8fffce222dbb615c4e34e198642bcd093e0dde37048889fe3eb1",
-      "question": "Next Israeli government formed by December 12, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.9335",
-      "p_blind": "0.8800",
-      "p_blended": "0.9098",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T12:30:56.038411+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official swearing-in of a new government before the Knesset by December 12, 2026.",
-        "base_rate": 0.3,
-        "bull_case": "Gadi Eisenkot is scheduled for a Knesset confidence vote this Thursday to approve the new government and replace Netanyahu.",
-        "bear_case": "Unforeseen political defections or procedural delays could stall the vote past the December 12 deadline.",
-        "summary_de": "Da Gadi Eisenkot kurz vor der erwarteten Vertrauensabstimmung im israelischen Parlament steht, ist die Bildung einer neuen Regierung bis zum Fristende hochwahrscheinlich.",
-        "news_used": [
-          "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-          "Israel’s Eisenkot seeks Knesset approval for his government on Thursday - Al Jazeera",
-          "Rubio on Israel's incoming government: 'We can't prejudge it' - Israel Hayom",
-          "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’ - Al Jazeera"
         ]
       }
     }
@@ -6575,6 +6572,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2281,
+      "ts": "2026-12-10T15:03:17.213317+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1104,
+      "candidates_found": 21,
+      "llm_calls": 7,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 132.27,
+      "errors": [
+        "Forecaster error for 0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2280,
       "ts": "2026-12-10T14:46:51.695099+00:00",
       "dry_run": 0,
@@ -6805,18 +6816,6 @@
       "errors": [
         "Forecaster error for 0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2261,
-      "ts": "2026-12-10T09:02:00.256677+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1142,
-      "candidates_found": 23,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 60.79,
-      "errors": []
     }
   ]
 }
