@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:46:53.732942+00:00",
+  "generated_at": "2026-12-10T09:02:00.577836+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,38 +11,32 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10122.13,
-    "reconciled_equity_usd": 10122.52,
-    "equity_discrepancy_usd": -0.39,
+    "equity_usd": 10123.1,
+    "reconciled_equity_usd": 10123.1,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 225.46,
+    "positions_value_usd": 226.04,
     "deployed_pct": 2.23,
-    "total_pnl_usd": 122.13,
-    "total_pnl_pct": 1.22,
-    "unrealized_pnl_usd": -990.87,
+    "total_pnl_usd": 123.1,
+    "total_pnl_pct": 1.23,
+    "unrealized_pnl_usd": -990.29,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.7,
-    "brier_score": 0.2061,
-    "brier_resolved_count": 917,
-    "brier_blind_score": 0.2452,
-    "brier_market_score": 0.1941,
-    "brier_unique_markets": 129,
-    "total_forecasts": 2078,
+    "brier_score": 0.2046,
+    "brier_resolved_count": 918,
+    "brier_blind_score": 0.2441,
+    "brier_market_score": 0.1926,
+    "brier_unique_markets": 130,
+    "total_forecasts": 2080,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 202.12,
     "politics": 7.11,
-    "economics": 16.23
+    "economics": 16.81
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-03T09:00:00+00:00",
-      "equity": 10700.76,
-      "cash": 10700.76,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-03T10:00:00+00:00",
       "equity": 10704.49,
@@ -120,13 +114,6 @@
       "equity": 10642.13,
       "cash": 10642.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T22:46:31.443562+00:00",
-      "equity": 10642.13,
-      "cash": 9897.06,
-      "deployed_pct": 7.0,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T23:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.23,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T09:00:00+00:00",
+      "equity": 10122.32,
+      "cash": 10122.32,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-10T09:02:00.255781+00:00",
+      "equity": 10123.1,
+      "cash": 9897.06,
+      "deployed_pct": 2.23,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.0415,
-      "current_value": 16.23,
-      "unrealized_pnl": -61.97,
+      "current_price": 0.043,
+      "current_value": 16.81,
+      "unrealized_pnl": -61.39,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,68 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2080,
+      "ts": "2026-12-10T09:02:00.244804+00:00",
+      "market_id": "0x01c00a290f1a88576fd60618a891384886000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $38,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0515",
+      "p_blind": "0.0200",
+      "p_blended": "0.0391",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based on Binance BTC/USDT 1-minute candle Low during the specified date range.",
+        "base_rate": 0.01,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~85% annualized), meaning extreme flash crashes can occur suddenly.",
+        "bear_case": "Current spot price is ~20.3% above the $38,000 threshold, requiring a massive and rapid drop within the remaining hours of the date range.",
+        "summary_de": "Der Bitcoin-Preis liegt aktuell mehr als zwanzig Prozent über der Marke von 38.000 US-Dollar, weshalb ein Rücksetzer in der verbleibenden Zeit äußerst unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,671.70 (24h range: $47,501.00 - $51,077.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -20.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.8d (1-sigma move = +/-8.7%, distance = 2.59 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 2079,
+      "ts": "2026-12-10T09:01:58.315917+00:00",
+      "market_id": "0x1cea3bf2fbcf0d8919909e902c86c7e19db01e868053c991490831f097b54538",
+      "question": "Netanyahu out by December 13, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-14T04:59:00+00:00",
+      "market_price": "0.9400",
+      "p_blind": "0.8500",
+      "p_blended": "0.9051",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Netanyahu ceases to be PM or resignation/removal is announced before the deadline.",
+        "base_rate": 0.15,
+        "bull_case": "Recent news reports indicate the Israeli parliament is expected to vote on a new government with Gadi Eisenkot replacing Netanyahu as PM on Thursday.",
+        "bear_case": "Political deals in Israel frequently collapse at the last minute, and Netanyahu has repeatedly survived seemingly insurmountable coalition crises.",
+        "summary_de": "Aktuelle Berichte deuten auf eine bevorstehende Abstimmung im israelischen Parlament hin, die Benjamin Netanyahu als Premierminister ablösen könnte.",
+        "news_used": [
+          "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+          "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+          "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+          "What can Germany's far-right AfD do with its new power in east?"
+        ]
+      }
+    },
     {
       "id": 2078,
       "ts": "2026-12-10T08:46:53.298188+00:00",
@@ -4736,7 +4798,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-10T09:01:04.511605+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official tournament winner according to HLTV for PGL Major Singapore 2026.",
@@ -4938,7 +5000,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T07:15:44.762488+00:00",
+      "last_checked_ts": "2026-12-10T09:01:04.511605+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear HLTV-based resolution for the PGL Major Singapore 2026 winner.",
@@ -5043,7 +5105,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T07:01:08.665230+00:00",
+      "last_checked_ts": "2026-12-10T09:01:03.456916+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt entscheidet sich klar über den offiziellen HLTV-Gewinner des PGL Major Singapore 2026 bis zum 13. Dezember.",
@@ -5335,70 +5397,6 @@
         "summary_de": "Bitcoin handelt aktuell bei rund 48.877 USD und erfordert für einen Rücksetzer auf 44.000 USD einen Kursrückgang von etwa 10 Prozent, was angesichts der verbleibenden Zeit und der hohen Volatilität möglich, aber unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $48,877.10 (24h range: $47,305.50 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $44,000.00: -10.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-8.8%, distance = 1.19 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2055,
-      "ts": "2026-12-10T04:02:11.439272+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.0500",
-      "p_blended": "0.0807",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0493",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T07:30:55.960062+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves YES if a federal government shutdown occurs by December 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "The House and Senate have divergent funding packages, and legislative gridlock could prevent a final bill from passing before the deadline.",
-        "bear_case": "The House has just passed a short-term funding bill to avert a shutdown, reducing the immediate risk of a funding lapse.",
-        "summary_de": "Das Repräsentantenhaus hat einen kurzfristigen Finanzierungsentwurf verabschiedet, womit ein Stillstand der US-Regierung vor dem Fristablauf sehr unwahrscheinlich wird.",
-        "news_used": [
-          "The House passes a short-term government funding bill to avoid a looming shutdown - WTOP News",
-          "House votes to avert shutdown, daring Senate to risk 'crisis at Christmas' - USA Today",
-          "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive - The New York Times",
-          "US House votes to avert shutdown as Senate fails to advance its own package - Reuters",
-          "Republicans pursue different paths to avoid a government shutdown, complicating prospects - WTOP News",
-          "Here is what could happen in Colorado if the government shuts down - The Coloradoan"
-        ]
-      }
-    },
-    {
-      "id": 2054,
-      "ts": "2026-12-10T03:46:33.331846+00:00",
-      "market_id": "0x01384a824208519046ce12f7f784e885a4000000000000000000000000000000",
-      "question": "Will Bitcoin reach $54,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.3200",
-      "p_blended": "0.2173",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0373",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T07:01:08.364995+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle high for BTC/USDT during Dec 7-13, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "High volatility in crypto allows for a 10.2% upward spike to reach $54,000 within the remaining days of the date range.",
-        "bear_case": "Current spot is around $48,991, requiring a significant and rapid rally of over 10% against recent trading ranges before the December 13 cutoff.",
-        "summary_de": "Bitcoin müsste innerhalb der verbleibenden Frist um über zehn Prozent steigen, was angesichts der aktuellen Volatilität möglich, aber unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $48,991.50 (24h range: $47,124.10 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $54,000.00: +10.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-8.9%, distance = 1.10 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6556,6 +6554,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2261,
+      "ts": "2026-12-10T09:02:00.256677+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 23,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.79,
+      "errors": []
+    },
+    {
       "id": 2260,
       "ts": "2026-12-10T08:46:53.304841+00:00",
       "dry_run": 0,
@@ -6785,18 +6795,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 52.93,
-      "errors": []
-    },
-    {
-      "id": 2241,
-      "ts": "2026-12-10T03:31:41.123634+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1139,
-      "candidates_found": 27,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 47.46,
       "errors": []
     }
   ]
