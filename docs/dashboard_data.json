@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:31:41.436832+00:00",
+  "generated_at": "2026-12-10T03:46:33.746680+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10122.13,
-    "reconciled_equity_usd": 10122.13,
+    "equity_usd": 10121.54,
+    "reconciled_equity_usd": 10121.54,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 225.07,
+    "positions_value_usd": 224.48,
     "deployed_pct": 2.22,
-    "total_pnl_usd": 122.13,
+    "total_pnl_usd": 121.54,
     "total_pnl_pct": 1.22,
-    "unrealized_pnl_usd": -991.26,
+    "unrealized_pnl_usd": -991.85,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.64,
-    "brier_score": 0.2063,
-    "brier_resolved_count": 902,
-    "brier_blind_score": 0.2394,
-    "brier_market_score": 0.1978,
-    "brier_unique_markets": 125,
-    "total_forecasts": 2053,
+    "brier_score": 0.2101,
+    "brier_resolved_count": 911,
+    "brier_blind_score": 0.2453,
+    "brier_market_score": 0.1985,
+    "brier_unique_markets": 126,
+    "total_forecasts": 2054,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 202.12,
     "politics": 7.11,
-    "economics": 15.84
+    "economics": 15.25
   },
   "equity_curve": [
     {
@@ -126,13 +126,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-03T18:02:22.069227+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-03T18:16:43.151705+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.22,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-10T03:46:33.369325+00:00",
+      "equity": 10121.54,
+      "cash": 9897.06,
+      "deployed_pct": 2.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.0405,
-      "current_value": 15.84,
-      "unrealized_pnl": -62.36,
+      "current_price": 0.039,
+      "current_value": 15.25,
+      "unrealized_pnl": -62.95,
       "p_yes": 0.3612,
       "p_blended": 0.3612,
       "edge_net": 0.1596,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2054,
+      "ts": "2026-12-10T03:46:33.331846+00:00",
+      "market_id": "0x01384a824208519046ce12f7f784e885a4000000000000000000000000000000",
+      "question": "Will Bitcoin reach $54,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3200",
+      "p_blended": "0.2173",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0373",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle high for BTC/USDT during Dec 7-13, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "High volatility in crypto allows for a 10.2% upward spike to reach $54,000 within the remaining days of the date range.",
+        "bear_case": "Current spot is around $48,991, requiring a significant and rapid rally of over 10% against recent trading ranges before the December 13 cutoff.",
+        "summary_de": "Bitcoin müsste innerhalb der verbleibenden Frist um über zehn Prozent steigen, was angesichts der aktuellen Volatilität möglich, aber unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,991.50 (24h range: $47,124.10 - $51,077.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $54,000.00: +10.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-8.9%, distance = 1.10 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 2053,
       "ts": "2026-12-10T03:31:41.118193+00:00",
@@ -5370,41 +5399,6 @@
           "TIME Person of the Year odds: Zohran Mamdani surges to 90% on eve of Dec. 10 announcement - Kalshi News",
           "Mamdani Given 19 Percent Chance at Time's Person of the Year, Kalshi Odds Show - Wisevoter",
           "NYC Mayor Mamdani has great odds of being Time’s ‘Person of the Year’ - The Independent"
-        ]
-      }
-    },
-    {
-      "id": 2029,
-      "ts": "2026-12-09T23:46:25.534937+00:00",
-      "market_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-      "question": "Government shutdown by December 12?",
-      "category": "politics",
-      "end_date": "2026-12-13T04:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.0500",
-      "p_blended": "0.0970",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0930",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T01:45:48.504228+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations causing suspended non-excepted operations by Dec 12, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "Senate struggles to align on strategy while a looming deadline approaches, potentially causing a brief technical lapse despite House action.",
-        "bear_case": "The House has passed a short-term government funding bill to avert the shutdown, drastically reducing the probability of an actual lapse.",
-        "summary_de": "Das Repräsentantenhaus hat ein kurzfristiges Finanzierungsgesetz verabschiedet, womit ein Regierungsstillstand trotz anhaltender Senatsdebatten äußerst unwahrscheinlich wird.",
-        "news_used": [
-          "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
-          "Republicans pursue different paths to avoid a government shutdown, complicating prospects - WTOP News",
-          "Here is what could happen in Colorado if the government shuts down - The Coloradoan",
-          "The House passes a short-term government funding bill to avoid a looming shutdown - WTOP News",
-          "Will there be a government shutdown this weekend? See odds here - Cape Cod Times",
-          "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
         ]
       }
     }
@@ -6563,6 +6557,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2242,
+      "ts": "2026-12-10T03:46:33.370845+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1137,
+      "candidates_found": 24,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 52.93,
+      "errors": []
+    },
+    {
       "id": 2241,
       "ts": "2026-12-10T03:31:41.123634+00:00",
       "dry_run": 0,
@@ -6789,21 +6795,6 @@
       "trades_executed": 0,
       "duration_sec": 78.37,
       "errors": []
-    },
-    {
-      "id": 2222,
-      "ts": "2026-12-09T22:02:39.005097+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1165,
-      "candidates_found": 26,
-      "llm_calls": 8,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 96.67,
-      "errors": [
-        "Forecaster error for 0x778047d3ee8e49a43968538b9e008a4b16ef78c5beb83107061a7705469cef67: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x01a17599b085d7331120ed3e5ec0ea4fca000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
