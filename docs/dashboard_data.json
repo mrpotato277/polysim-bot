@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:02:11.985140+00:00",
+  "generated_at": "2026-12-11T23:17:07.033482+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10097.29,
-    "reconciled_equity_usd": 10097.29,
+    "equity_usd": 10097.1,
+    "reconciled_equity_usd": 10097.1,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 200.23,
+    "positions_value_usd": 200.04,
     "deployed_pct": 1.98,
-    "total_pnl_usd": 97.29,
+    "total_pnl_usd": 97.1,
     "total_pnl_pct": 0.97,
-    "unrealized_pnl_usd": -1016.1,
+    "unrealized_pnl_usd": -1016.29,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
-    "brier_score": 0.1959,
-    "brier_resolved_count": 1410,
-    "brier_blind_score": 0.2315,
-    "brier_market_score": 0.1901,
-    "brier_unique_markets": 161,
-    "total_forecasts": 2338,
+    "brier_score": 0.1974,
+    "brier_resolved_count": 1417,
+    "brier_blind_score": 0.2353,
+    "brier_market_score": 0.1893,
+    "brier_unique_markets": 162,
+    "total_forecasts": 2341,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 136.82,
     "other": 7.11,
-    "economics": 56.3
+    "economics": 56.11
   },
   "equity_curve": [
     {
@@ -138,13 +138,6 @@
       "equity": 10769.17,
       "cash": 10769.17,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T16:16:34.483802+00:00",
-      "equity": 10769.18,
-      "cash": 9897.06,
-      "deployed_pct": 8.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T16:31:45.026108+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.98,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T23:17:06.614908+00:00",
+      "equity": 10097.1,
+      "cash": 9897.06,
+      "deployed_pct": 1.98,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.144,
-      "current_value": 56.3,
-      "unrealized_pnl": -21.9,
+      "current_price": 0.1435,
+      "current_value": 56.11,
+      "unrealized_pnl": -22.09,
       "p_yes": 0.3191,
       "p_blended": 0.3191,
       "edge_net": 0.1081,
@@ -4594,6 +4594,104 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2341,
+      "ts": "2026-12-11T23:17:06.610467+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.2800",
+      "p_blended": "0.1841",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0341",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary outcome depends strictly on Binance BTC/USDT 1-minute candle lows touching or dropping below $44,000 between Dec 7 and Dec 13, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin is currently trading near $46,849 and experienced a 24h low of $45,623, requiring a further drop of about 6.1% to hit $44,000. Given high crypto volatility (~86% annualized), sudden flash crashes or liquidations within the active date window can easily bridge a 6% gap.",
+        "bear_case": "With live spot sitting above $46.8k and only hours remaining in the monitoring window (ending Dec 13), Bitcoin would need a rapid, sharp decline without current macroeconomic or crypto-specific catalysts driving such downside velocity.",
+        "summary_de": "Bitcoin handelt aktuell nahe 46.850 USD, sodass ein Rücksetzer auf 44.000 USD einen plötzlichen Rückgang von rund 6,1 Prozent erfordern würde. Angesichts der verbleibenden Zeit im Beobachtungsfenster ist ein solcher Sturz zwar möglich, aber statistisch weniger wahrscheinlich als ein Halten über diesem Niveau.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,849.10 (24h range: $45,623.80 - $47,424.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $44,000.00: -6.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.2d (1-sigma move = +/-6.8%, distance = 0.93 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 2340,
+      "ts": "2026-12-11T23:17:04.896426+00:00",
+      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.8600",
+      "p_blind": "0.2000",
+      "p_blended": "0.6477",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2123",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on the official MPC meeting outcome and Bank Rate announcement on December 17, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Standard Chartered and other forecasts suggest persistent domestic inflation could force the BoE into a hawkish surprise rate hike at the December meeting.",
+        "bear_case": "Central bank consensus globally is pointing toward pausing or cutting rates, and historical BoE patterns favor steady rates or smaller adjustments unless inflation shocks are extreme.",
+        "summary_de": "Trotz einiger hawkisher Prognosen bleibt eine Zinserhöhung der Bank of England im Dezember statistisch eher unwahrscheinlich, da die globale Tendenz zu stabilen oder sinkenden Raten geht.",
+        "news_used": [
+          "Standard Chartered expects Bank of England rate hike next week, advances forecast - The Economic Times",
+          "Major central banks keep hiking rates, but next year could see some cuts - WTVB",
+          "Below 1.3050: British Pound slips as Fed lifts rates, with US CPI inflation data due - www.tmgm.com",
+          "British Pound weakens below 1.3050 following Fed rate hike, with US CPI inflation data due - www.tmgm.com",
+          "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms - FXStreet"
+        ]
+      }
+    },
+    {
+      "id": 2339,
+      "ts": "2026-12-11T23:16:58.147828+00:00",
+      "market_id": "0xc213d825f293770a581d0c6ded5a85bc12737edf8b97f5ca0a2f6c846fd16b81",
+      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.0715",
+      "p_blind": "0.2200",
+      "p_blended": "0.1234",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules rely on HLTV or credible consensus for the tournament winner; standard CS2 tournament rules apply.",
+        "base_rate": 0.25,
+        "bull_case": "1win (The One) just pulled off a massive 2-0 upset against Team Vitality to reach the semifinals, showing peak momentum and form.",
+        "bear_case": "They are still in the semifinals and face tough competition (like FURIA and other remaining top contenders), making a full tournament victory an uphill battle from underdog status.",
+        "summary_de": "Nach einem überraschenden Sieg über Vitality stehen 1win im Halbfinale des PGL Major Singapore, gehören aber gegen verbleibende Top-Konkurrenten weiterhin zu den Außenseitern.",
+        "news_used": [
+          "PGL Major Singapore Semifinals set as 1win claim massive upset over Vitality, FURIA push past Spirit - Dust2.us",
+          "FURIA, The One reach PGL Major Singapore semifinals - Big News Network.com",
+          "Vitality get a ninja-defuse send-off at Singapore Major, HLTV reports - Digg",
+          "THE ONE (1win) Hits 8% on Polymarket After Stunning Vitality at the PGL Major Singapore 2026 - shattered.io",
+          "1win Beat Vitality 2:0 and Reach Semi-Final at PGL Major 2026 - Skin.Club Community",
+          "1win Upsets Vitality to Reach PGL Singapore Semi-Finals - TalkEsport"
+        ]
+      }
+    },
     {
       "id": 2338,
       "ts": "2026-12-11T23:02:11.316035+00:00",
@@ -4667,7 +4765,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T23:15:47.307759+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV event outcome determines the winner cleanly according to standard rules.",
@@ -5173,7 +5271,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T21:15:42.834375+00:00",
+      "last_checked_ts": "2026-12-11T23:15:46.566362+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the final gift counter figure on the NORAD Tracks Santa website for Christmas 2026.",
@@ -5234,8 +5332,8 @@
       "edge_net": "0.0730",
       "strategy_type": "news_lag",
       "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
+      "resolved_outcome": "Yes",
+      "brier_score": "0.059049",
       "last_checked_ts": "2026-12-11T21:15:43.230844+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
@@ -5281,105 +5379,6 @@
         "summary_de": "Bitcoin müsste im laufenden Dezember noch um rund 23 Prozent steigen, um die Marke von 57.500 US-Dollar zu erreichen, was angesichts der verbleibenden Zeit und des aktuellen Kursniveaus von etwa 46.700 US-Dollar ein eher unwahrscheinliches, wenn auch volatiles Szenario darstellt.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,706.30 (24h range: $45,623.80 - $47,629.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $57,500.00: +23.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.4d (1-sigma move = +/-20.4%, distance = 1.02 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2316,
-      "ts": "2026-12-11T19:46:53.828887+00:00",
-      "market_id": "0x685ccb1b69d19c23edc048fb463c3edb31b3e93e6547a2994b192056a89dd84f",
-      "question": "Government shutdown by December 31?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1250",
-      "p_blind": "0.0500",
-      "p_blended": "0.0774",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0526",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T21:45:47.064189+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a formal lapse in appropriations resulting in suspension of non-excepted operations by December 31, 11:59 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Last-minute congressional stalemates over spending bills frequently push right up against funding deadlines, creating a persistent risk of short-term shutdowns.",
-        "bear_case": "The Senate is poised to pass the spending bill to avert the shutdown, and leadership on both sides is actively moving to avoid a funding lapse.",
-        "summary_de": "Der US-Senat steht kurz vor der Verabschiedung eines Ausgabengesetzes, womit ein Stillstand der Regierung extrem unwahrscheinlich wird.",
-        "news_used": [
-          "Will the government shut down tonight? See the latest odds - The Clarion-Ledger",
-          "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-          "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "US Senate poised to pass spending bill to avert government shutdown - Devdiscourse",
-          "Senate inches closer on vote to avoid an end-of-day government shutdown",
-          "GOP leaders at odds on how to fund government. And, Israel to swear in a new government"
-        ]
-      }
-    },
-    {
-      "id": 2315,
-      "ts": "2026-12-11T19:46:51.994848+00:00",
-      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
-      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8400",
-      "p_blind": "0.7800",
-      "p_blended": "0.8126",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0074",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T21:15:43.230844+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official announcement or credible consensus of a mutually agreed suspension of direct military engagement effective by Dec 31, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Donald Trump has just announced that Russian President Putin has agreed to holiday ceasefires over New Year and a prisoner exchange.",
-        "bear_case": "Reports of ongoing attacks (e.g. hitting buses) and historical difficulties in sustaining ceasefires without a broader political settlement suggest high implementation risk.",
-        "summary_de": "Aktuelle Berichte über eine von Trump verkündete Feiertagsfeuerpause erhöhen die Wahrscheinlichkeit eines formellen Waffenstillstands bis Jahresende erheblich.",
-        "news_used": [
-          "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - Channel 3000",
-          "Kushner says ‘considerable’ work left to end Ukraine war - Al Jazeera",
-          "Trump Announces ‘Holiday Ceasefire’ In Russia-Ukraine War - Forbes Middle East",
-          "Trump says Putin agreed to two short ceasefires with Ukraine - DW.com",
-          "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce - Yahoo",
-          "Trump says Putin agreed to holiday ceasefire in Ukraine over New Year - 3News"
-        ]
-      }
-    },
-    {
-      "id": 2314,
-      "ts": "2026-12-11T19:31:56.720215+00:00",
-      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
-      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.8150",
-      "p_blind": "0.8200",
-      "p_blended": "0.8165",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0065",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T21:30:53.308223+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary outcome dependent strictly on Binance 1-minute candle Low hitting or breaching $45,000 before the end of the year.",
-        "base_rate": 0.85,
-        "bull_case": "Bitcoin's spot price is currently around $46,692, meaning a minor downward volatility spike of only ~3.6% is required to touch $45,000 over the remaining weeks of December, easily covered by typical crypto drawdowns and high annualized volatility (~86%).",
-        "bear_case": "Bitcoin has recently bounced off the mid-$45k range (24h low $45,623) and if bullish momentum accelerates into year-end window dressing, the price may avoid touching the $45,000 threshold entirely before January 1, 2027.",
-        "summary_de": "Da der Bitcoin-Kurs aktuell nur rund 3,6 Prozent über der Marke von 45.000 US-Dollar liegt und die Volatilität hoch ist, ist ein kurzer Rücksetzer vor Jahresende sehr wahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,692.30 (24h range: $45,623.80 - $47,629.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $45,000.00: -3.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.4d (1-sigma move = +/-20.4%, distance = 0.18 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6537,6 +6536,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2396,
+      "ts": "2026-12-11T23:17:06.616000+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1119,
+      "candidates_found": 42,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 82.8,
+      "errors": []
+    },
+    {
       "id": 2395,
       "ts": "2026-12-11T23:02:11.324659+00:00",
       "dry_run": 0,
@@ -6762,18 +6773,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 89.42,
-      "errors": []
-    },
-    {
-      "id": 2376,
-      "ts": "2026-12-11T18:02:29.162174+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1088,
-      "candidates_found": 48,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 89.6,
       "errors": []
     }
   ]
