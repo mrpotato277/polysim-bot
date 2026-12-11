@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:16:51.760904+00:00",
+  "generated_at": "2026-12-11T12:32:32.084034+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10124.79,
-    "reconciled_equity_usd": 10124.79,
-    "equity_discrepancy_usd": 0.0,
+    "equity_usd": 10120.88,
+    "reconciled_equity_usd": 10127.1,
+    "equity_discrepancy_usd": -6.22,
     "cash_usd": 9897.06,
-    "positions_value_usd": 227.73,
-    "deployed_pct": 2.25,
-    "total_pnl_usd": 124.79,
-    "total_pnl_pct": 1.25,
-    "unrealized_pnl_usd": -988.6,
+    "positions_value_usd": 230.04,
+    "deployed_pct": 2.27,
+    "total_pnl_usd": 120.88,
+    "total_pnl_pct": 1.21,
+    "unrealized_pnl_usd": -986.29,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
-    "brier_score": 0.2072,
-    "brier_resolved_count": 1266,
-    "brier_blind_score": 0.2446,
-    "brier_market_score": 0.201,
-    "brier_unique_markets": 151,
-    "total_forecasts": 2249,
+    "brier_score": 0.2059,
+    "brier_resolved_count": 1269,
+    "brier_blind_score": 0.2432,
+    "brier_market_score": 0.1998,
+    "brier_unique_markets": 152,
+    "total_forecasts": 2253,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 133.71,
+    "geopolitics": 139.93,
     "other": 8.0,
-    "economics": 86.02
+    "economics": 82.11
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10646.92,
       "cash": 10646.92,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T02:31:48.377421+00:00",
-      "equity": 10709.12,
-      "cash": 9897.06,
-      "deployed_pct": 7.58,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T02:46:28.713190+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.25,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T12:32:31.680056+00:00",
+      "equity": 10120.88,
+      "cash": 9897.06,
+      "deployed_pct": 2.27,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0215,
-      "current_value": 133.71,
-      "unrealized_pnl": -783.98,
+      "current_price": 0.0225,
+      "current_value": 139.93,
+      "unrealized_pnl": -777.76,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,16 +4584,144 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.22,
-      "current_value": 86.02,
-      "unrealized_pnl": 7.82,
-      "p_yes": 0.2087,
-      "p_blended": 0.2087,
-      "edge_net": 0.0647,
-      "rationale": "Da die Dezember-Sitzung der Bank of England im Jahr 2026 in der Zukunft liegt, bleibt eine Zinsänderung aufgrund möglicher Inflationsentwicklungen eine offene Wahrscheinlichkeit."
+      "current_price": 0.21,
+      "current_value": 82.11,
+      "unrealized_pnl": 3.91,
+      "p_yes": 0.2918,
+      "p_blended": 0.2918,
+      "edge_net": 0.0928,
+      "rationale": "Die Umfragen zeigen ein sehr knappe Mehrheit für eine Beibehaltung des Zinssatzes durch die Bank of England, während einige Analysten eine Anhebung erwarten."
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2253,
+      "ts": "2026-12-11T12:32:31.677168+00:00",
+      "market_id": "0x9efa3ded1559ac74bc3083145861cd7a8c9093b8cb28fc2013694c41bc1feb65",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4600",
+      "p_blind": "0.4000",
+      "p_blended": "0.4443",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0157",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official arithmetic mean of finalized daily settled values of the Ornn OCPI-H200 index for December 2026.",
+        "base_rate": 0.45,
+        "bull_case": "High enterprise demand for H200 chips and constrained cloud supply could keep rental prices elevated above $6.50 throughout December 2026.",
+        "bear_case": "Rapid advancements in newer GPU architectures (such as Blackwell or subsequent generations) and increasing supply could drive H200 rental rates well below $6.50 by late 2026.",
+        "summary_de": "Aufgrund des technologischen Fortschritts und steigender Verfügbarkeit neuerer GPU-Generationen ist bis Dezember 2026 mit einem Preisrückgang bei H200-Mieten zu rechnen, weshalb ein Durchschnittspreis über 6,50 USD weniger wahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2252,
+      "ts": "2026-12-11T12:32:26.250488+00:00",
+      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.2935",
+      "p_blind": "0.4500",
+      "p_blended": "0.3593",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0683",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Turnier läuft planmäßig und endet vor der Frist; die Quelle ist HLTV.",
+        "base_rate": 0.25,
+        "bull_case": "Natus Vincere hat das Halbfinale souverän mit 2-0 gegen FUT erreicht und gehört zu den Top-Favoriten des Turniers.",
+        "bear_case": "Konkurrenten wie G2 sind ebenfalls im Halbfinale und Natus Vincere muss noch zwei schwere Best-of-Matches gewinnen, um den Titel zu holen.",
+        "summary_de": "Natus Vincere steht im Halbfinale des PGL Major Singapore 2026, hat aber noch starke Konkurrenz vor sich, weshalb die Chancen für den Turniersieg ausgewogen sind.",
+        "news_used": [
+          "G2 vs. Natus Vincere at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "PGL Major Singapore 2026: CS2 Playoffs Schedule, Teams and Pick’Em - Happy Gamer",
+          "G2 and NAVI pick up 2-0 wins to kick off the PGL Major Singapore playoffs - Dust2.us",
+          "Natus Vincere Defeats FUT 2-0 to Reach PGL Singapore Major 2026 Semifinals - Wisevoter",
+          "NAVI Sweeps FUT 2-0 in Quarterfinals to Reach PGL Singapore Major Semis - TalkEsport",
+          "G2, NAVI advance to PGL Major Singapore semifinals - Big News Network.com"
+        ]
+      }
+    },
+    {
+      "id": 2251,
+      "ts": "2026-12-11T12:32:22.819224+00:00",
+      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8750",
+      "p_blind": "0.4500",
+      "p_blended": "0.7697",
+      "confidence": "0.6000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1103",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
+        "base_rate": 0.4,
+        "bull_case": "Google's aggressive scaling and frequent updates to the Gemini family consistently push them to the cutting edge of capability, making a top spot on the LMSYS leaderboard highly plausible by year-end 2026.",
+        "bear_case": "OpenAI, Anthropic, and open-source challengers continue to move rapidly, frequently leapfrogging Google's flagship models in human preference evaluations on Chatbot Arena.",
+        "summary_de": "Google konkurriert hart um die Spitzenposition im LMSYS Chatbot Arena Leaderboard, allerdings bleibt OpenAIs und Anthropics Konkurrenz äußerst stark.",
+        "news_used": [
+          "Gemini Notebook upgrade promises 93% fewer hallucinations"
+        ]
+      }
+    },
+    {
+      "id": 2250,
+      "ts": "2026-12-11T12:32:20.950094+00:00",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.2100",
+      "p_blind": "0.5200",
+      "p_blended": "0.2918",
+      "confidence": "0.5000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0928",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official MPC meeting announcement on December 17, 2026, comparing the Bank Rate change in basis points relative to the pre-meeting level.",
+        "base_rate": 0.55,
+        "bull_case": "A narrow majority of economists polled by Reuters expect the Bank of England to hold rates steady at 4.00% on December 17.",
+        "bear_case": "Some major institutions like Standard Chartered and other analysts forecast a rate hike due to sticky inflation pressures.",
+        "summary_de": "Die Umfragen zeigen ein sehr knappe Mehrheit für eine Beibehaltung des Zinssatzes durch die Bank of England, während einige Analysten eine Anhebung erwarten.",
+        "news_used": [
+          "Success comes from adapting to any rate environment, Roma director says - Mortgage Professional America",
+          "Standard Chartered says Bank of England to raise interest rates next week - Reuters",
+          "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll - Reuters",
+          "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027 - Seeking Alpha",
+          "Our latest views on the major central banks - ING Think",
+          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
+        ]
+      }
+    },
     {
       "id": 2249,
       "ts": "2026-12-11T12:16:51.232650+00:00",
@@ -4668,7 +4796,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:05.146868+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based strictly on Binance BTC/USDT 1-minute candle Low during the specified date range.",
@@ -4700,7 +4828,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:05.820692+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The criteria rely on specific measurable thresholds (NVDA down 50% from ATH, SOXX down 40% from ATH, bankruptcies, acquisitions, H100 pricing, or Taiwan hardware supplier collapse) occurring within a 90-day window, making objective verification clear.",
@@ -4893,7 +5021,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:06.182314+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based on the official Ornn OCPI-B200 index daily settled values for December 2026, relying on data.ornn.com.",
@@ -4923,7 +5051,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:06.373765+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if any 1-minute Binance BTC/USDT high candle hits or exceeds $55,000 before the deadline.",
@@ -4959,7 +5087,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:06.022848+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based specifically on Binance ETH/USDT 1-minute candlestick low prices.",
@@ -5018,7 +5146,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:05.820692+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The resolution criteria are clearly defined based on at least three specific quantitative or corporate events occurring within the specified timeframe.",
@@ -5053,7 +5181,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:05.603546+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low price candles up to Dec 31, 2026, 23:59 ET.",
@@ -5085,7 +5213,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:31:05.422702+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low candles up to December 31, 2026.",
@@ -5176,7 +5304,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T11:01:03.291264+00:00",
+      "last_checked_ts": "2026-12-11T12:31:05.820692+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt erfordert das Eintreten von mindestens drei präzisen Bedingungen innerhalb von 90 Tagen bis zum 31. Dezember 2026.",
@@ -5211,7 +5339,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:45:44.356514+00:00",
+      "last_checked_ts": "2026-12-11T12:31:03.598596+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official MPC meeting statement on December 17, 2026, regarding any 25 bps rate hike.",
@@ -5258,127 +5386,6 @@
           "Intel says AI demand depletes CPU inventory, plans to double Granite Rapids output - Crypto Briefing",
           "Intel Runs Out of Finished CPUs as AI Demand Surges, Plans to Double Granite Rapids Output - PrimeXBT"
         ]
-      }
-    },
-    {
-      "id": 2228,
-      "ts": "2026-12-11T09:47:04.491562+00:00",
-      "market_id": "0x0115db43f7fc7c09e3629170d64790a366000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $42,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.1600",
-      "p_blind": "0.0500",
-      "p_blended": "0.1143",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0457",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T11:15:45.020014+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly depends on Binance 1-minute BTC/USDT low candles between Dec 7 and Dec 13, 2026.",
-        "base_rate": 0.18,
-        "bull_case": "High crypto volatility and fat tails mean a 10% drop over a multi-day window is entirely plausible if macro shocks hit.",
-        "bear_case": "Current spot is around $46,650 and the timeframe runs out in less than two days (Dec 14 deadline, window ends Dec 13), making a sudden 10% flash crash unlikely without an active catalyst.",
-        "summary_de": "Da der Bitcoin-Kurs derzeit bei rund 46.650 USD steht und das Zeitfenster fast abgelaufen ist, ist ein Rücksetzer auf 42.000 USD ohne akuten Marktschock sehr unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,648.90 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $42,000.00: -10.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-7.6%, distance = 1.39 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2227,
-      "ts": "2026-12-11T09:47:03.026970+00:00",
-      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.0680",
-      "p_blind": "0.0400",
-      "p_blended": "0.0580",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0150",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:45:44.821060+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
-        "base_rate": 0.05,
-        "bull_case": "Crypto markets exhibit heavy fat tails and sudden flash crashes, meaning a 14.3% drop within a few days remains structurally possible.",
-        "bear_case": "Bitcoin is currently trading near $46,650, requiring a significant flash crash exceeding 14% in a short time frame against current momentum.",
-        "summary_de": "Der aktuelle Bitcoin-Preis liegt rund 14 Prozent über der Zielmarke von 40.000 US-Dollar, weshalb ein Rücksetzer in diesem engen Zeitfenster unwahrscheinlich, aber im Krypto-Bereich aufgrund von Volatilität nicht völlig ausgeschlossen ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,648.90 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -14.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-7.6%, distance = 2.03 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2226,
-      "ts": "2026-12-11T09:47:01.212911+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3450",
-      "p_blind": "0.3800",
-      "p_blended": "0.3575",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0175",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T11:30:53.341479+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier endet am 13. Dezember 2026, die Frist ist der 15. Dezember 2026, basierend auf offiziellen HLTV-Ergebnissen.",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality gehört zu den dominanten Teams im aktuellen Counter-Strike-Circuit und hat das Viertelfinale des PGL Major Singapore 2026 erreicht.",
-        "bear_case": "Die verbleibende Konkurrenz im Turnier (wie Spirit, FURIA oder NAVI) ist extrem stark, und in Single-Elimination-Playoffs ist die Varianz im E-Sport hoch.",
-        "summary_de": "Vitality steht im Viertelfinale des PGL Major Singapore 2026, gehört zu den Top-Favoriten auf den Titel, muss sich aber gegen verbleibende Weltklasse-Teams durchsetzen.",
-        "news_used": [
-          "Vitality win Best Esports Team at The Game Awards again - Pley.gg",
-          "PGL Major Singapore quarter-finals live: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "Prediction for Vitality vs 1win at PGL Major Singapore 2026 Playoffs - Skin.Club Community",
-          "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld",
-          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us"
-        ]
-      }
-    },
-    {
-      "id": 2225,
-      "ts": "2026-12-11T09:32:35.401825+00:00",
-      "market_id": "0x096961377d74a7014436580668d38d25fcba754bff1f75b61f25abe91e4a54f8",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2350",
-      "p_blind": "0.3000",
-      "p_blended": "0.2508",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0208",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T11:15:44.778836+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Es wird geprüft, ob der durchschnittliche Ornn OCPI-H100 Indexwert im Dezember 2026 über 3,00 USD liegt, basierend auf den offiziellen täglichen Abrechnungswerten von data.ornn.com.",
-        "base_rate": 0.35,
-        "bull_case": "Anhaltend hohe Nachfrage nach KI-Infrastruktur und knappes Angebot an H100-GPUs könnten die Mietpreise hoch halten.",
-        "bear_case": "Technologische Fortschritte, Effizienzsteigerungen und die Verlagerung hin zu neueren GPU-Generationen (wie Blackwell) treiben den Preis älterer H100-Karten weiter nach unten.",
-        "summary_de": "Aufgrund des anhaltenden Preisverfalls bei älteren GPU-Mietpreisen durch technologische Substitution ist ein Anstieg des monatlichen Durchschnittspreises über 3,00 USD im Dezember 2026 eher unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6536,6 +6543,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2356,
+      "ts": "2026-12-11T12:32:31.680548+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1240,
+      "candidates_found": 37,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 90.18,
+      "errors": []
+    },
+    {
       "id": 2355,
       "ts": "2026-12-11T12:16:51.235501+00:00",
       "dry_run": 0,
@@ -6763,18 +6782,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 67.48,
-      "errors": []
-    },
-    {
-      "id": 2336,
-      "ts": "2026-12-11T07:02:20.964152+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1270,
-      "candidates_found": 44,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 74.79,
       "errors": []
     }
   ]
