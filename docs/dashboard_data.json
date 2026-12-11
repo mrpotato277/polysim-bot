@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:01:47.251086+00:00",
+  "generated_at": "2026-12-11T02:16:31.492382+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10140.51,
-    "reconciled_equity_usd": 10140.51,
+    "equity_usd": 10139.33,
+    "reconciled_equity_usd": 10139.33,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 243.45,
-    "deployed_pct": 2.4,
-    "total_pnl_usd": 140.51,
-    "total_pnl_pct": 1.41,
-    "unrealized_pnl_usd": -972.88,
+    "positions_value_usd": 242.27,
+    "deployed_pct": 2.39,
+    "total_pnl_usd": 139.33,
+    "total_pnl_pct": 1.39,
+    "unrealized_pnl_usd": -974.06,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
-    "brier_score": 0.2101,
-    "brier_resolved_count": 1239,
-    "brier_blind_score": 0.2485,
-    "brier_market_score": 0.2038,
-    "brier_unique_markets": 146,
-    "total_forecasts": 2167,
+    "brier_score": 0.209,
+    "brier_resolved_count": 1255,
+    "brier_blind_score": 0.2469,
+    "brier_market_score": 0.2029,
+    "brier_unique_markets": 147,
+    "total_forecasts": 2169,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 167.91,
     "other": 7.11,
-    "economics": 68.43
+    "economics": 67.25
   },
   "equity_curve": [
     {
@@ -114,13 +114,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T15:46:50.663694+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T16:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.4,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T02:16:31.177274+00:00",
+      "equity": 10139.33,
+      "cash": 9897.06,
+      "deployed_pct": 2.39,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.175,
-      "current_value": 68.43,
-      "unrealized_pnl": -9.77,
+      "current_price": 0.172,
+      "current_value": 67.25,
+      "unrealized_pnl": -10.95,
       "p_yes": 0.2813,
       "p_blended": 0.2813,
       "edge_net": 0.0983,
@@ -4594,6 +4594,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2169,
+      "ts": "2026-12-11T02:16:31.174047+00:00",
+      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $46,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.6825",
+      "p_blind": "0.7800",
+      "p_blended": "0.7126",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0376",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle Low prices for BTC/USDT between Dec 7 and Dec 13.",
+        "base_rate": 0.78,
+        "bull_case": "Bitcoin is currently trading near $47,029, only about 2.2% above the $46,000 threshold, and high volatility leaves ample room for a quick wick downwards over the remaining monitoring window.",
+        "bear_case": "Bitcoin has recently held above the mid-$46k range and may sustain support or bounce before dipping the required 2.2% down to the $46,000 level.",
+        "summary_de": "Da der aktuelle Bitcoin-Kurs nur knapp über der Marke von 46.000 US-Dollar liegt und die Volatilität hoch ist, besteht eine hohe Wahrscheinlichkeit, dass der Kurs vor Ablauf der Frist kurzzeitig auf diesen Wert fällt.",
+        "news_used": [
+          "Polymarket Odds Today: Predict.fun FDV, TIME POY And TNF - RG.org"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,029.20 (24h range: $46,646.40 - $49,233.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $46,000.00: -2.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.1d (1-sigma move = +/-8.0%, distance = 0.28 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 2168,
+      "ts": "2026-12-11T02:16:29.906275+00:00",
+      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.2285",
+      "p_blind": "0.4000",
+      "p_blended": "0.2841",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0561",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on official HLTV winner of the PGL Major Singapore 2026.",
+        "base_rate": 0.25,
+        "bull_case": "NAVI has advanced smoothly to the semifinals with a dominant 2-0 win over FUT and looks in top form.",
+        "bear_case": "NAVI now faces G2 in the semifinals, and potential finals opponent will be tough; tournament elimination remains a high-variance risk in playoffs.",
+        "summary_de": "Natus Vincere steht nach einem klaren Viertelfinalsieg im Halbfinale des PGL Major Singapore 2026, trifft dort jedoch auf G2 und hat noch einen harten Weg bis zum Turniersieg vor sich.",
+        "news_used": [
+          "G2 and NAVI pick up 2-0 wins to kick off the PGL Major Singapore playoffs - Dust2.us",
+          "Natus Vincere Defeats FUT 2-0 to Reach PGL Singapore Major 2026 Semifinals - Wisevoter",
+          "NAVI Sweeps FUT 2-0 in Quarterfinals to Reach PGL Singapore Major Semis - TalkEsport",
+          "December 12, 2026: Natus Vincere vs. G2: Map 1 Winner Esports Prediction Market - Robinhood",
+          "G2, NAVI advance to PGL Major Singapore semifinals - Big News Network.com",
+          "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld"
+        ]
+      }
+    },
     {
       "id": 2167,
       "ts": "2026-12-11T01:02:13.620329+00:00",
@@ -4641,7 +4707,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T02:15:47.208275+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV.",
@@ -4959,7 +5025,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T23:45:43.697451+00:00",
+      "last_checked_ts": "2026-12-11T02:15:47.208275+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves clearly based on HLTV winner of PGL Major Singapore 2026.",
@@ -5275,7 +5341,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T23:45:42.497404+00:00",
+      "last_checked_ts": "2026-12-11T02:15:45.932491+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresultat hängt strikt von der offiziellen Zinssatzerhöhung der Banco Central de Chile um exakt 25 bps im Dezember 2026 ab.",
@@ -5321,72 +5387,6 @@
           "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
           "G2, NAVI advance to PGL Major Singapore semifinals - www.malaysiasun.com",
           "FURIA vs Team Spirit Betting Prediction – FURIA Can Beat the Inconsistent Spirit at PGL Major Singapore 2026 - Freetips.com"
-        ]
-      }
-    },
-    {
-      "id": 2144,
-      "ts": "2026-12-10T20:02:16.481938+00:00",
-      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $46,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.5940",
-      "p_blind": "0.3800",
-      "p_blended": "0.5370",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0650",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T02:01:02.569672+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln beziehen sich präzise auf Binance 1-Minuten-Kerzen des BTC/USDT Paares im angegebenen Zeitraum.",
-        "base_rate": 0.45,
-        "bull_case": "Mit Bitcoin bei ca. 47.489 USD ist ein Rücksetzer um etwa 3,1% innerhalb des Beobachtungszeitraums bei hoher Krypto-Volatilität (86% annualisiert) durchaus realistisch, da intraday-Schwankungen diese Distanz leicht überbrücken können.",
-        "bear_case": "Der aktuelle Spot-Kurs liegt rund 3,1% über der Zielmarke von 46.000 USD, und der Großteil des Zeitfensters (7.-13. Dezember) ist bereits vergangen, sodass nur noch wenig Zeit für den verbleibenden Rücksetzer bleibt.",
-        "summary_de": "Da der Bitcoin-Kurs aktuell bei rund 47.489 USD notiert und ein Großteil des Zeitfensters bereits verstrichen ist, erscheint ein Dip auf 46.000 USD bis zum Fristende zwar möglich, aber weniger wahrscheinlich.",
-        "news_used": [
-          "Polymarket Odds Today: Predict.fun FDV, TIME POY And TNF - RG.org"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,489.00 (24h range: $47,137.90 - $50,629.70, 30d realized annualized vol: ~86%).\nDistance from live spot to $46,000.00: -3.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-8.2%, distance = 0.39 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2143,
-      "ts": "2026-12-10T18:16:38.953321+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0840",
-      "p_blind": "0.3200",
-      "p_blended": "0.1542",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T00:01:11.597776+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers or Box Office Mojo final domestic opening weekend figures for December 18-20, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Massive domestic presales hitting $200M point to a potential record-breaking opening weekend that could land squarely in the $360M-$400M range if tracking holds.",
-        "bear_case": "Presales can heavily frontload, and expectations targeting over $400M could push actuals higher than this specific bracket or cause disappointment if word-of-mouth softens.",
-        "summary_de": "Trotz starker Vorverkaufszahlen und Rekorderwartungen für Avengers: Doomsday bleibt das Einspielergebnis unsicher, weshalb eine moderate Eintrittswahrscheinlichkeit für das 360m-400m-Fenster gerechtfertigt ist.",
-        "news_used": [
-          "'Dunesday' box office showdown could smash Hollywood record - Reuters",
-          "Avengers: Doomsday Box Office Tracking: Record in Reach? - Culture.org",
-          "Avengers: Doomsday Hits $200M in Domestic Presales as $400M+ Looms - Murphy's Multiverse",
-          "\"Doomsday\" could break the box-office record for a single weekend — what this \"battle of the titans\" is about - Українські Національні Новин",
-          "Avengers: Doomsday Advance Booking Surpasses Ranbir Kapoor’s Ramayana Opening-Day Collection, Eyes Rs 70 Crore - NewsX",
-          "Avengers: Doomsday China Box Office: Marvel’s Multiverse Epic Surpasses Avatar 2 As The 3rd Biggest Pre-Sales For Hollywood Post-COVID - Koi"
         ]
       }
     }
@@ -6545,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2319,
+      "ts": "2026-12-11T02:16:31.178368+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1163,
+      "candidates_found": 20,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 46.44,
+      "errors": []
+    },
+    {
       "id": 2318,
       "ts": "2026-12-11T02:01:46.643694+00:00",
       "dry_run": 0,
@@ -6770,18 +6782,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.75,
-      "errors": []
-    },
-    {
-      "id": 2299,
-      "ts": "2026-12-10T20:02:16.487927+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1229,
-      "candidates_found": 23,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 70.24,
       "errors": []
     }
   ]
