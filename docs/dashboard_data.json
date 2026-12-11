@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:31:57.074350+00:00",
+  "generated_at": "2026-12-11T19:46:56.042903+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10094.2,
-    "reconciled_equity_usd": 10094.2,
+    "equity_usd": 10096.35,
+    "reconciled_equity_usd": 10096.35,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 197.14,
-    "deployed_pct": 1.95,
-    "total_pnl_usd": 94.2,
-    "total_pnl_pct": 0.94,
-    "unrealized_pnl_usd": -1019.19,
+    "positions_value_usd": 199.29,
+    "deployed_pct": 1.97,
+    "total_pnl_usd": 96.35,
+    "total_pnl_pct": 0.96,
+    "unrealized_pnl_usd": -1017.04,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
-    "brier_score": 0.2015,
-    "brier_resolved_count": 1344,
-    "brier_blind_score": 0.2377,
-    "brier_market_score": 0.1956,
-    "brier_unique_markets": 156,
-    "total_forecasts": 2314,
+    "brier_score": 0.2004,
+    "brier_resolved_count": 1400,
+    "brier_blind_score": 0.2368,
+    "brier_market_score": 0.1945,
+    "brier_unique_markets": 157,
+    "total_forecasts": 2317,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 130.6,
     "other": 7.11,
-    "economics": 59.43
+    "economics": 61.58
   },
   "equity_curve": [
     {
@@ -132,13 +132,6 @@
       "equity": 10803.29,
       "cash": 10803.29,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T11:46:39.221252+00:00",
-      "equity": 10803.3,
-      "cash": 9897.06,
-      "deployed_pct": 8.39,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T12:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T19:46:55.596585+00:00",
+      "equity": 10096.35,
+      "cash": 9897.06,
+      "deployed_pct": 1.97,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.152,
-      "current_value": 59.43,
-      "unrealized_pnl": -18.77,
+      "current_price": 0.1575,
+      "current_value": 61.58,
+      "unrealized_pnl": -16.62,
       "p_yes": 0.3191,
       "p_blended": 0.3191,
       "edge_net": 0.1081,
@@ -4594,6 +4594,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2317,
+      "ts": "2026-12-11T19:46:55.571890+00:00",
+      "market_id": "0x0107917c952bc2e99e2a8a0281942c7c3d000000000000000000000000000000",
+      "question": "Will Bitcoin reach $57,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1500",
+      "p_blind": "0.3200",
+      "p_blended": "0.1879",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0379",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any Binance 1-minute BTC/USDT high candle reaches or exceeds $57,500 before the end of December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "High crypto volatility and historical fat tails mean a 23.1% rally from current levels (~$46,700) within the remaining days of December is well within historical intra-month extremes.",
+        "bear_case": "Bitcoin is currently trading substantially below $57,500 with limited time left in December, and momentum would require a massive macro catalyst that is not currently present.",
+        "summary_de": "Bitcoin müsste im laufenden Dezember noch um rund 23 Prozent steigen, um die Marke von 57.500 US-Dollar zu erreichen, was angesichts der verbleibenden Zeit und des aktuellen Kursniveaus von etwa 46.700 US-Dollar ein eher unwahrscheinliches, wenn auch volatiles Szenario darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,706.30 (24h range: $45,623.80 - $47,629.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $57,500.00: +23.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.4d (1-sigma move = +/-20.4%, distance = 1.02 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2316,
+      "ts": "2026-12-11T19:46:53.828887+00:00",
+      "market_id": "0x685ccb1b69d19c23edc048fb463c3edb31b3e93e6547a2994b192056a89dd84f",
+      "question": "Government shutdown by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1250",
+      "p_blind": "0.0500",
+      "p_blended": "0.0774",
+      "confidence": "0.8500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0526",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a formal lapse in appropriations resulting in suspension of non-excepted operations by December 31, 11:59 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "Last-minute congressional stalemates over spending bills frequently push right up against funding deadlines, creating a persistent risk of short-term shutdowns.",
+        "bear_case": "The Senate is poised to pass the spending bill to avert the shutdown, and leadership on both sides is actively moving to avoid a funding lapse.",
+        "summary_de": "Der US-Senat steht kurz vor der Verabschiedung eines Ausgabengesetzes, womit ein Stillstand der Regierung extrem unwahrscheinlich wird.",
+        "news_used": [
+          "Will the government shut down tonight? See the latest odds - The Clarion-Ledger",
+          "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "US Senate poised to pass spending bill to avert government shutdown - Devdiscourse",
+          "Senate inches closer on vote to avoid an end-of-day government shutdown",
+          "GOP leaders at odds on how to fund government. And, Israel to swear in a new government"
+        ]
+      }
+    },
+    {
+      "id": 2315,
+      "ts": "2026-12-11T19:46:51.994848+00:00",
+      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
+      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8400",
+      "p_blind": "0.7800",
+      "p_blended": "0.8126",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0074",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official announcement or credible consensus of a mutually agreed suspension of direct military engagement effective by Dec 31, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Donald Trump has just announced that Russian President Putin has agreed to holiday ceasefires over New Year and a prisoner exchange.",
+        "bear_case": "Reports of ongoing attacks (e.g. hitting buses) and historical difficulties in sustaining ceasefires without a broader political settlement suggest high implementation risk.",
+        "summary_de": "Aktuelle Berichte über eine von Trump verkündete Feiertagsfeuerpause erhöhen die Wahrscheinlichkeit eines formellen Waffenstillstands bis Jahresende erheblich.",
+        "news_used": [
+          "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - Channel 3000",
+          "Kushner says ‘considerable’ work left to end Ukraine war - Al Jazeera",
+          "Trump Announces ‘Holiday Ceasefire’ In Russia-Ukraine War - Forbes Middle East",
+          "Trump says Putin agreed to two short ceasefires with Ukraine - DW.com",
+          "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce - Yahoo",
+          "Trump says Putin agreed to holiday ceasefire in Ukraine over New Year - 3News"
+        ]
+      }
+    },
     {
       "id": 2314,
       "ts": "2026-12-11T19:31:56.720215+00:00",
@@ -4611,7 +4710,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T19:45:43.163858+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome dependent strictly on Binance 1-minute candle Low hitting or breaching $45,000 before the end of the year.",
@@ -5192,7 +5291,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T19:45:45.310392+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official Bank of England MPC decision on December 17, 2026, tracking basis point changes to the Bank Rate.",
@@ -5299,107 +5398,6 @@
         "bear_case": "Historically, U.S. measles cases rarely exceed a few thousand per year (e.g., around 1,200 in 2019), making 10,000+ an extreme outlier far above typical baseline trends.",
         "summary_de": "Historische Daten und die historische Seltenheit von über 10.000 Masernfällen in den USA machen ein Erreichen dieser Marke im Jahr 2026 extrem unwahrscheinlich.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2292,
-      "ts": "2026-12-11T18:02:27.639044+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.2170",
-      "p_blind": "0.4500",
-      "p_blended": "0.2682",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0572",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Economic data leading into late 2026 may show persistent sticky inflation or stable growth, prompting the BoE to hold rates steady at the December meeting.",
-        "bear_case": "Macroeconomic softening or global central bank easing cycles could force the Bank of England to cut rates during the December meeting.",
-        "summary_de": "Die Wahrscheinlichkeit basiert auf makroökonomischen Prognosen für die Zinsentwicklung der Bank of England im Dezember 2026, wobei Zinssenkungen oder -erhöhungen als ernsthafte Alternativen zu einer Zinspause im Raum stehen.",
-        "news_used": [
-          "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
-        ]
-      }
-    },
-    {
-      "id": 2291,
-      "ts": "2026-12-11T18:02:20.306637+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.5350",
-      "p_blind": "0.3500",
-      "p_blended": "0.4555",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0845",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T18:45:47.338470+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier endet laut Zeitplan vor der Frist im Dezember 2026; HLTV dient als offizielle Quelle.",
-        "base_rate": 0.25,
-        "bull_case": "FURIA hat gerade Team Spirit eliminiert und steht im Halbfinale des PGL Major Singapore 2026, was ihre Titelambitionen untermauert.",
-        "bear_case": "Im Halbfinale und einem potenziellen Finale warten extrem starke Konkurrenten wie G2, NAVI oder The One, und FURIA hat noch den schwersten Weg vor sich.",
-        "summary_de": "FURIA hat sich nach einem Sieg über Spirit für das Halbfinale des PGL Major Singapore qualifiziert, muss sich aber gegen verbleibende Top-Teams durchsetzen, um das Turnier zu gewinnen.",
-        "news_used": [
-          "FURIA, The One reach PGL Major Singapore semifinals - Field Level Media",
-          "The One and FURIA round out the Top 4 at the CS2 Singapore Major - GosuGamers",
-          "Singapore Major semi-finals: G2 vs NAVI, then THE ONE get another shot at FURIA - Pley.gg",
-          "FURIA Slay Spirit And Reach PGL Major Singapore 2026 Semi-Finals - Hotspawn",
-          "FURIA eliminate Spirit to reach semifinals at PGL Major Singapore 2026 - Skin.Club Community",
-          "FalleN pushes FURIA to reach Major semi-final over Spirit 2-1: \"It took us everything\" - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 2290,
-      "ts": "2026-12-11T18:02:11.103154+00:00",
-      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
-      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8200",
-      "p_blind": "0.6500",
-      "p_blended": "0.7576",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0624",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T19:30:53.181661+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official announcement or credible consensus of a mutually agreed suspension of direct military engagement by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Recent breaking reports indicate Donald Trump claims Vladimir Putin has agreed to a holiday ceasefire and prisoner exchange following discussions.",
-        "bear_case": "Historically, temporary holiday ceasefires or sudden diplomatic breakthroughs announced via intermediaries frequently fail to materialize or lack formal mutual implementation details from Kyiv.",
-        "summary_de": "Aktuelle Berichte über eine von Trump verkündete Feiertagsfeuerpause erhöhen die Wahrscheinlichkeit eines Waffenstillstandsabkommens bis Jahresende deutlich.",
-        "news_used": [
-          "Putin agreed to a holiday ceasefire with Ukraine, Trump said - Корабелов.ІНФО",
-          "Trump says Putin agreed to Ukraine 'Holiday Ceasefire' and 3,404-prisoner swap - MLQ.ai",
-          "Trump says Russia's Putin has agreed to a holiday ceasefire - The Economic Times",
-          "Trump Says Putin Has Agreed to a Holiday Ceasefire - The Moscow Times",
-          "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - Boston Herald",
-          "Donald Trump, Vladimir Putin agree to holiday ceasefire in Ukraine in phone call, leaders say - The Jerusalem Post"
-        ]
       }
     }
   ],
@@ -6557,6 +6555,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2383,
+      "ts": "2026-12-11T19:46:55.597929+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1122,
+      "candidates_found": 39,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 74.31,
+      "errors": []
+    },
+    {
       "id": 2382,
       "ts": "2026-12-11T19:31:56.723003+00:00",
       "dry_run": 0,
@@ -6794,18 +6804,6 @@
       "errors": [
         "Forecaster error for 0x01c00a290f1a88576fd60618a891384886000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2363,
-      "ts": "2026-12-11T14:46:51.697399+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1134,
-      "candidates_found": 46,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.99,
-      "errors": []
     }
   ]
 }
