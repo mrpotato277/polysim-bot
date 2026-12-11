@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:46:56.046527+00:00",
+  "generated_at": "2026-12-11T11:02:21.422669+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10131.93,
-    "reconciled_equity_usd": 10131.93,
+    "equity_usd": 10137.25,
+    "reconciled_equity_usd": 10137.25,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 234.87,
-    "deployed_pct": 2.32,
-    "total_pnl_usd": 131.93,
-    "total_pnl_pct": 1.32,
-    "unrealized_pnl_usd": -981.46,
+    "positions_value_usd": 240.19,
+    "deployed_pct": 2.37,
+    "total_pnl_usd": 137.25,
+    "total_pnl_pct": 1.37,
+    "unrealized_pnl_usd": -976.14,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2446,
     "brier_market_score": 0.201,
     "brier_unique_markets": 151,
-    "total_forecasts": 2233,
+    "total_forecasts": 2235,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 130.6,
+    "geopolitics": 124.38,
     "other": 7.11,
-    "economics": 97.16
+    "economics": 108.7
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-04T11:00:00+00:00",
-      "equity": 10646.04,
-      "cash": 10646.04,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-04T12:00:00+00:00",
       "equity": 10646.04,
@@ -120,13 +114,6 @@
       "equity": 10647.81,
       "cash": 10647.81,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T00:46:26.592905+00:00",
-      "equity": 10708.23,
-      "cash": 9897.06,
-      "deployed_pct": 7.58,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T01:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.32,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T11:00:00+00:00",
+      "equity": 10137.25,
+      "cash": 10137.25,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-11T11:02:21.030997+00:00",
+      "equity": 10137.25,
+      "cash": 9897.06,
+      "deployed_pct": 2.37,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.021,
-      "current_value": 130.6,
-      "unrealized_pnl": -787.09,
+      "current_price": 0.02,
+      "current_value": 124.38,
+      "unrealized_pnl": -793.31,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2485,
-      "current_value": 97.16,
-      "unrealized_pnl": 18.96,
+      "current_price": 0.278,
+      "current_value": 108.7,
+      "unrealized_pnl": 30.5,
       "p_yes": 0.2087,
       "p_blended": 0.2087,
       "edge_net": 0.0647,
@@ -4594,6 +4594,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2235,
+      "ts": "2026-12-11T11:02:21.016826+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3720",
+      "p_blind": "0.3800",
+      "p_blended": "0.3750",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0070",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low price candles up to Dec 31, 2026, 23:59 ET.",
+        "base_rate": 0.45,
+        "bull_case": "High realized volatility and recent macro shocks or quantum computing FUD (such as Google's recent paper) can drive sharp flash crashes down to $40k with roughly 20 days remaining.",
+        "bear_case": "Bitcoin is currently trading near $46,776, requiring a further drop of about 14.5% in a short window of less than three weeks, which exceeds standard expected moves unless a major liquidation cascade occurs.",
+        "summary_de": "Mit Bitcoin knapp über 46.700 USD und nur noch rund drei Wochen verbleibender Laufzeit ist ein Rücksetzer auf 40.000 USD zwar durch Krypto-Volatilität möglich, aber statistisch weniger wahrscheinlich.",
+        "news_used": [
+          "Bitcoin Tests $50,000 on Google’s Quantum Paper - FinanceFeeds",
+          "The Bitcoin Bottom Battle: Before March 2027, Is There Still a Chance to See $40,000? - 深潮TechFlow"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,776.10 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -14.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.7d (1-sigma move = +/-20.6%, distance = 0.76 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2234,
+      "ts": "2026-12-11T11:02:15.602154+00:00",
+      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1585",
+      "p_blind": "0.2200",
+      "p_blended": "0.1739",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0179",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low candles up to December 31, 2026.",
+        "base_rate": 0.2,
+        "bull_case": "High crypto volatility and potential macro shocks or severe bear market cycles could push Bitcoin down by 25% from current levels before the end of 2026.",
+        "bear_case": "Bitcoin is currently trading around $46,776, requiring a significant 25.2% drop. If the broader trend remains stable or bullish, a dip to $35k within the timeframe is less likely.",
+        "summary_de": "Bitcoin liegt derzeit rund 25 Prozent über der Marke von 35.000 US-Dollar, weshalb ein Rücksetzer auf diesen Wert vor Ablauf des Jahres 2026 bei anhaltender Marktstabilität weniger wahrscheinlich ist.",
+        "news_used": [
+          "FUT's Polymarket Odds Went From 15% to Under 1% After NAVI Ended Their Singapore Major Run - shattered.io",
+          "Can You Build Games on Bitcoin? What the Blockchain Actually Does - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,776.10 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $35,000.00: -25.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.7d (1-sigma move = +/-20.6%, distance = 1.41 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2233,
       "ts": "2026-12-11T10:46:55.665312+00:00",
@@ -4670,7 +4734,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T11:01:03.291264+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt erfordert das Eintreten von mindestens drei präzisen Bedingungen innerhalb von 90 Tagen bis zum 31. Dezember 2026.",
@@ -4956,7 +5020,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T11:01:03.291264+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen erfordern, dass mindestens drei spezifische Kriterien (wie NVDA/SOXX Absturz um 50%/40%, Pleite von OpenAI/Anthropic etc.) innerhalb eines 90-Tage-Fensters vor dem 31.12.2026 eintreten.",
@@ -4991,7 +5055,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T11:01:03.291264+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires exact fulfillment of at least three out of six specific objective conditions (e.g. NVDA down 50% from ATH, SOXX down 40%, bankruptcies, H100 rental price) within a 90-day window ending Jan 1, 2027.",
@@ -5131,7 +5195,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T09:15:41.091714+00:00",
+      "last_checked_ts": "2026-12-11T11:01:03.291264+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The resolution criteria require exactly three out of six specific quantitative and corporate events to occur within the timeframe.",
@@ -5333,72 +5397,6 @@
         "summary_de": "Da der Bitcoin-Kurs nahe bei 46.300 US-Dollar notiert und nur rund 2,9 Prozent von der Marke von 45.000 US-Dollar entfernt ist, erscheint ein kurzfristiger Rücksetzer im Laufe des Dezembers bei der üblichen Krypto-Volatilität sehr wahrscheinlich.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,336.20 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $45,000.00: -2.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.9d (1-sigma move = +/-20.6%, distance = 0.14 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2210,
-      "ts": "2026-12-11T07:46:32.995281+00:00",
-      "market_id": "0xdf534da8c97a6b652a03140e40b621508d409ad95de50249d94a3c410b1b7621",
-      "question": "Trump declassifies new UFO files by December 15?",
-      "category": "politics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.9035",
-      "p_blind": "0.0800",
-      "p_blended": "0.7202",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T09:31:04.519236+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual declassification and implementation before December 15, 11:59 PM ET, not merely an announcement of intent.",
-        "base_rate": 0.15,
-        "bull_case": "Trump has previously expressed interest in transparency regarding UAPs and executive authority allows rapid declassification if prioritized.",
-        "bear_case": "Bureaucratic inertia, national security classification hurdles, and the short remaining timeline make formal implementation unlikely.",
-        "summary_de": "Ohne konkrete Berichte über bevorstehende Aktenfreigaben ist eine tatsächliche Entlassung von UFO-Dokumenten bis zum Fristende unwahrscheinlich.",
-        "news_used": [
-          "President Trump is now an FBI Special Agent. What does that mean?",
-          "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course"
-        ]
-      }
-    },
-    {
-      "id": 2209,
-      "ts": "2026-12-11T06:32:04.045054+00:00",
-      "market_id": "0x685ccb1b69d19c23edc048fb463c3edb31b3e93e6547a2994b192056a89dd84f",
-      "question": "Government shutdown by December 31?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1200",
-      "p_blind": "0.2500",
-      "p_blended": "0.1603",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0403",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:45:44.153317+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual lapse in appropriations resulting in suspension of non-excepted operations by Dec 31, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "House and Senate Republicans are divided on funding strategies with a looming deadline, raising the risk of a temporary lapse.",
-        "bear_case": "The House already passed a stopgap plan to keep the government open, and Congress typically avoids shutdowns at the eleventh hour.",
-        "summary_de": "Trotz anhaltender Meinungsverschiedenheiten im Kongress bezüglich der Haushaltsfinanzierung wird traditionell in letzter Sekunde eine Einigung oder ein Übergangsgesetz erzielt, um einen echten Regierungsstillstand zu verhindern.",
-        "news_used": [
-          "What can Germany's far-right AfD do with its new power in east?",
-          "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "Will there be a government shutdown this weekend? See odds here - Seacoastonline.com",
-          "Government shutdown looms: Deadline, odds, Mississippi impacts - The Clarion-Ledger",
-          "Will a government shutdown affect Social Security checks? - The Clarion-Ledger",
-          "Republicans are on divergent paths as they try to avoid another government shutdown"
-        ]
       }
     }
   ],
@@ -6556,6 +6554,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2350,
+      "ts": "2026-12-11T11:02:21.031911+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1131,
+      "candidates_found": 49,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 79.8,
+      "errors": []
+    },
+    {
       "id": 2349,
       "ts": "2026-12-11T10:46:55.682446+00:00",
       "dry_run": 0,
@@ -6783,18 +6793,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.41,
-      "errors": []
-    },
-    {
-      "id": 2330,
-      "ts": "2026-12-11T05:16:56.153721+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1139,
-      "candidates_found": 58,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 79.85,
       "errors": []
     }
   ]
