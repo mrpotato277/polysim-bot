@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:16:54.103061+00:00",
+  "generated_at": "2026-12-11T11:31:46.446901+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10124.45,
-    "reconciled_equity_usd": 10124.45,
+    "equity_usd": 10119.96,
+    "reconciled_equity_usd": 10119.96,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 227.39,
-    "deployed_pct": 2.25,
-    "total_pnl_usd": 124.45,
-    "total_pnl_pct": 1.24,
-    "unrealized_pnl_usd": -988.94,
+    "positions_value_usd": 222.9,
+    "deployed_pct": 2.2,
+    "total_pnl_usd": 119.96,
+    "total_pnl_pct": 1.2,
+    "unrealized_pnl_usd": -993.43,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2446,
     "brier_market_score": 0.201,
     "brier_unique_markets": 151,
-    "total_forecasts": 2241,
+    "total_forecasts": 2243,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 124.38,
     "other": 8.0,
-    "economics": 95.01
+    "economics": 90.52
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10708.23,
       "cash": 10708.23,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T01:16:45.411400+00:00",
-      "equity": 10708.23,
-      "cash": 9897.06,
-      "deployed_pct": 7.58,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T01:31:33.794821+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.25,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T11:31:46.185211+00:00",
+      "equity": 10119.96,
+      "cash": 9897.06,
+      "deployed_pct": 2.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.243,
-      "current_value": 95.01,
-      "unrealized_pnl": 16.81,
+      "current_price": 0.2315,
+      "current_value": 90.52,
+      "unrealized_pnl": 12.32,
       "p_yes": 0.2087,
       "p_blended": 0.2087,
       "edge_net": 0.0647,
@@ -4594,6 +4594,71 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2243,
+      "ts": "2026-12-11T11:31:46.178157+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3615",
+      "p_blind": "0.4800",
+      "p_blended": "0.4050",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0490",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules rely strictly on Binance 1-minute candle Low price for BTC/USDT during December 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Recent news indicates Bitcoin has already tested lows near $40,800 amid intense market volatility, leaving only a small gap to reach $40,000 before month-end.",
+        "bear_case": "Bitcoin has shown strong rebound capacity from recent lows near $40,800 and current spot prices remain safely above $46,000 with dwindling days left in December.",
+        "summary_de": "Da Bitcoin kürzlich bereits in die Nähe von 40.800 USD gefallen ist, besteht eine realistische Chance auf einen kurzen Rücksetzer unter 40.000 USD vor Jahresende.",
+        "news_used": [
+          "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge - CNBC",
+          "Bitcoin rebounds from $40,800 to $50,000, slips again: Should crypto investors buy the dip or stay away? - Business Today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,930.80 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -14.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.7d (1-sigma move = +/-20.6%, distance = 0.78 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2242,
+      "ts": "2026-12-11T11:31:45.034747+00:00",
+      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $35,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.1200",
+      "p_blended": "0.1443",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0157",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price candles through the end of the month.",
+        "base_rate": 0.18,
+        "bull_case": "High crypto volatility (~86% annualized) and sudden flash crashes or macro shocks can drive a 25% drop over the remaining ~20 days of December.",
+        "bear_case": "Bitcoin is currently trading near $46,930, requiring a massive and rapid 25.4% correction within three weeks, which exceeds typical expected moves without a severe systemic liquidation event.",
+        "summary_de": "Trotz hoher historischer Volatilität von Bitcoin ist ein Rücksetzer um über 25 % auf 35.000 US-Dollar innerhalb des verbleibenden Monats Dezember bei einem aktuellen Kurs von knapp 47.000 US-Dollar ein eher unwahrscheinliches Ereignis.",
+        "news_used": [
+          "FUT's Polymarket Odds Went From 15% to Under 1% After NAVI Ended Their Singapore Major Run - shattered.io",
+          "Can You Build Games on Bitcoin? What the Blockchain Actually Does - shattered.io",
+          "Bitcoin Retakes $50,000 as Glassnode Flags a Rare Cycle-Bottom Signal - unchainedcrypto.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,930.80 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $35,000.00: -25.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.7d (1-sigma move = +/-20.6%, distance = 1.42 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2241,
       "ts": "2026-12-11T11:16:53.798515+00:00",
@@ -5082,7 +5147,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T11:30:53.341479+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet am 13. Dezember 2026, die Frist ist der 15. Dezember 2026, basierend auf offiziellen HLTV-Ergebnissen.",
@@ -5329,76 +5394,6 @@
           "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld",
           "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
           "G2 Sweep NiP 2-0, Reach PGL Major Singapore 2026 Semifinals - EGamersWorld"
-        ]
-      }
-    },
-    {
-      "id": 2218,
-      "ts": "2026-12-11T08:47:04.584892+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3450",
-      "p_blind": "0.3200",
-      "p_blended": "0.3338",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0162",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T09:45:46.046442+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "HLTV event winner determines resolution; simple and unambiguous criteria.",
-        "base_rate": 0.25,
-        "bull_case": "Vitality is currently in the quarter-finals/playoffs of the PGL Major Singapore 2026, maintaining their status as one of the tournament favorites.",
-        "bear_case": "Other elite contenders like Spirit, NAVI, or FURIA remain in the bracket and pose significant threats to eliminate Vitality before the grand final.",
-        "summary_de": "Vitality hat die Play-offs des PGL Major Singapore 2026 erreicht, steht jedoch im harten Wettbewerb mit anderen Top-Teams wie Spirit und NAVI.",
-        "news_used": [
-          "PGL Major Singapore quarter-finals live: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "PGL Major Singapore triple overtime prediction: Don’t bet - Spilled",
-          "Prediction for Vitality vs 1win at PGL Major Singapore 2026 Playoffs - Skin.Club Community",
-          "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld",
-          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us"
-        ]
-      }
-    },
-    {
-      "id": 2217,
-      "ts": "2026-12-11T08:47:03.024815+00:00",
-      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-      "question": "AI bubble burst in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6710",
-      "p_blind": "0.2200",
-      "p_blended": "0.4374",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2165",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T11:01:03.291264+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The resolution criteria require exactly three out of six specific quantitative and corporate events to occur within the timeframe.",
-        "base_rate": 0.15,
-        "bull_case": "Growing concerns over data center funding, construction halts, and potential hardware financing strain could trigger sharp drawdowns in NVDA and SOXX alongside distress in AI startups.",
-        "bear_case": "Despite recent market volatility and funding warnings, hitting three distinct strict conditions (such as NVDA down 50% from ATH or bankruptcy of OpenAI/Anthropic) before year-end remains a high bar.",
-        "summary_de": "Obwohl zunehmende Sorgen über die Finanzierung von Rechenzentren und Marktkorrekturen zu beobachten sind, bleibt die Eintrittswahrscheinlichkeit für drei gleichzeitig erfüllte Extrembedingungen im Markt bis Jahresende moderat.",
-        "news_used": [
-          "‘I doubled my money on tech stocks. Should I sell now before the AI bubble bursts?’ - The Telegraph",
-          "Is the AI bubble bursting? One construction halt, 675 billion dollars in lost market value – and the case against a big bang - AktienCheck.d",
-          "Deutsche Bank: If the AI bubble bursts, the U.S. dollar will fall more than it did during the dot-com bubble. - 富途牛牛",
-          "Caterpillar shares drop as data center halt raises AI spending concerns - Crypto Briefing",
-          "Goldman warns Nscale may signal Nvidia financing weakness, AI stocks could fall 8-10% - Crypto Briefing",
-          "Elon Musk warns AI data center funding is depleting, impacting Nebius, CoreWeave - Crypto Briefing"
         ]
       }
     }
@@ -6557,6 +6552,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2352,
+      "ts": "2026-12-11T11:31:46.186053+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1223,
+      "candidates_found": 46,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.15,
+      "errors": []
+    },
+    {
       "id": 2351,
       "ts": "2026-12-11T11:16:53.801263+00:00",
       "dry_run": 0,
@@ -6784,18 +6791,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 88.96,
-      "errors": []
-    },
-    {
-      "id": 2332,
-      "ts": "2026-12-11T05:47:09.070165+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1232,
-      "candidates_found": 55,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 84.31,
       "errors": []
     }
   ]
