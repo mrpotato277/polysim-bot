@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:02:21.422669+00:00",
+  "generated_at": "2026-12-11T11:16:54.103061+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10137.25,
-    "reconciled_equity_usd": 10137.25,
+    "equity_usd": 10124.45,
+    "reconciled_equity_usd": 10124.45,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 240.19,
-    "deployed_pct": 2.37,
-    "total_pnl_usd": 137.25,
-    "total_pnl_pct": 1.37,
-    "unrealized_pnl_usd": -976.14,
+    "positions_value_usd": 227.39,
+    "deployed_pct": 2.25,
+    "total_pnl_usd": 124.45,
+    "total_pnl_pct": 1.24,
+    "unrealized_pnl_usd": -988.94,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2446,
     "brier_market_score": 0.201,
     "brier_unique_markets": 151,
-    "total_forecasts": 2235,
+    "total_forecasts": 2241,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 124.38,
-    "other": 7.11,
-    "economics": 108.7
+    "other": 8.0,
+    "economics": 95.01
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10708.23,
       "cash": 10708.23,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T01:02:18.513891+00:00",
-      "equity": 10708.23,
-      "cash": 9897.06,
-      "deployed_pct": 7.58,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T01:16:45.411400+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.37,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T11:16:53.800618+00:00",
+      "equity": 10124.45,
+      "cash": 9897.06,
+      "deployed_pct": 2.25,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.0045,
+      "current_value": 8.0,
+      "unrealized_pnl": -212.44,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.278,
-      "current_value": 108.7,
-      "unrealized_pnl": 30.5,
+      "current_price": 0.243,
+      "current_value": 95.01,
+      "unrealized_pnl": 16.81,
       "p_yes": 0.2087,
       "p_blended": 0.2087,
       "edge_net": 0.0647,
@@ -4594,6 +4594,195 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2241,
+      "ts": "2026-12-11T11:16:53.798515+00:00",
+      "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1200",
+      "p_blind": "0.1400",
+      "p_blended": "0.1253",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0053",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based strictly on Binance ETH/USDT 1-minute candle lows during Dec 7-13.",
+        "base_rate": 0.12,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility, meaning an 11.1% drop to $1,300 over several days is well within the realm of possible flash crashes or liquidations.",
+        "bear_case": "ETH is currently trading safely above $1,460 with limited downward momentum or macro shocks in the last 48 hours, making a move down to $1,300 within a few days statistically unlikely.",
+        "summary_de": "Ethereum handelt derzeit bei rund 1460 USD, wodurch ein Rücksetzer auf 1300 USD innerhalb der verbleibenden Tage zwar durch Krypto-Volatilität möglich, aber angesichts des Abstands und der aktuellen Marktlage eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,461.61 (24h range: $1,427.04 - $1,492.57, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,300.00: -11.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-6.9%, distance = 1.70 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2240,
+      "ts": "2026-12-11T11:16:52.484198+00:00",
+      "market_id": "0x6205ecee5da83382be096d7264b9dc45d9702a76856eea6b668cc50576929744",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1700",
+      "p_blind": "0.3800",
+      "p_blended": "0.2137",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0437",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Based on the official Ornn OCPI-B200 index daily settled values for December 2026, relying on data.ornn.com.",
+        "base_rate": 0.45,
+        "bull_case": "High persistent enterprise demand for NVIDIA B200 accelerators could keep December 2026 spot rental prices elevated above $9.00/hr.",
+        "bear_case": "Rapid supply scaling of B200 hardware throughout 2026 and increasing market competition likely drive down compute rental rates below $9.00 by December.",
+        "summary_de": "Der Mietpreis für B200-Compute-Kapazitäten sinkt aufgrund des wachsenden Angebots im Jahr 2026 voraussichtlich unter die Marke von 9,00 USD im Dezember.",
+        "news_used": [
+          "A trader just placed a $16K bet on the average Ornn B200 rental price in January 2027 being above $8.50 - Quiver Quantitative"
+        ]
+      }
+    },
+    {
+      "id": 2239,
+      "ts": "2026-12-11T11:16:51.456543+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2600",
+      "p_blind": "0.4800",
+      "p_blended": "0.3393",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0793",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any 1-minute Binance BTC/USDT high candle hits or exceeds $55,000 before the deadline.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin has high intraday volatility (~86% annualized), and a 17.3% upward move from current spot (~$46,870) is entirely feasible within a couple of weeks given crypto fat tails and heavy options open interest around the $55k strike.",
+        "bear_case": "Current market weakness persists, with recent resistance near $49,000 and macro headwinds preventing a rapid push toward $55,000 before the end of December.",
+        "summary_de": "Bitcoin liegt derzeit rund 17 Prozent unter der Zielmarke von 55.000 US-Dollar, wobei die hohe Volatilität und starke Optionsaktivität ein Erreichen im Laufe des Monats durchaus wahrscheinlich machen.",
+        "news_used": [
+          "ChatGPT Estimates Strategy Stock Will End Q1 2027 at $65 - www.tokenpost.com",
+          "Rekt Capital: If Bitcoin Can’t Break Through $49,000, Market Weakness Persists - Cryptonews.net",
+          "Bitcoin Price Prediction: Could BTC Fall Below $45K After the Fed Rate Hike? - Coinpaper",
+          "Bitcoin options daily: Open interest reaches $31.38 billion as $55,000 call leads volume - TOKENPOST",
+          "Bitcoin Price Prediction: Can BTC Recover to $55,000 Before Christmas? - CryptoRank",
+          "Bitcoin options open interest reaches $30.82 billion as $55,000 call leads volume - TOKENPOST"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,878.80 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $55,000.00: +17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.7d (1-sigma move = +/-20.6%, distance = 0.78 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2238,
+      "ts": "2026-12-11T11:16:47.249379+00:00",
+      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1275",
+      "p_blind": "0.0600",
+      "p_blended": "0.0932",
+      "confidence": "0.8500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0358",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear rules based specifically on Binance ETH/USDT 1-minute candlestick low prices.",
+        "base_rate": 0.08,
+        "bull_case": "Macro headwinds, regulatory pressure, or sudden liquidity crunches could trigger a sharp flash crash down to $1,000 before the end of the year.",
+        "bear_case": "ETH is currently trading near $1,460 and would require a drop of over 31% in a very short window with limited time remaining until December 31.",
+        "summary_de": "Ethereum notiert aktuell bei rund 1460 US-Dollar und ein Sturz um über 31 Prozent bis Jahresende ist angesichts der verbleibenden Zeit statistisch weniger wahrscheinlich, wenngleich Krypto-Volatilität ein solches Szenario nicht völlig ausschließt.",
+        "news_used": [
+          "Ethereum Price Prediction: ETH Risks Drop to $1,000 on Upcoming Economic Data - FXEmpire"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,461.61 (24h range: $1,427.04 - $1,492.57, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,000.00: -31.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.7d (1-sigma move = +/-18.9%, distance = 2.01 sigma): Gaussian one-touch ('dip/reach/hit'"
+      }
+    },
+    {
+      "id": 2237,
+      "ts": "2026-12-11T11:16:45.146599+00:00",
+      "market_id": "0x65eb03a8fffbcc270f072c3f8638cf9708b0db22cdee415b54da0c06f63b262d",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1750",
+      "p_blind": "0.5000",
+      "p_blended": "0.2353",
+      "confidence": "0.5000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0653",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Abrechnung basierend auf dem offiziellen Ornn OCPI-B300 Index für den Dezember 2026.",
+        "base_rate": 0.5,
+        "bull_case": "Anhaltend hohe Nachfrage nach spezialisierten Compute-Ressourcen könnte den B300-Mietpreisindex über $11.50 treiben.",
+        "bear_case": "Technologische Effizienzsteigerungen und steigendes Angebot an alternativen GPUs könnten die Mietpreise unter $11.50 drücken.",
+        "summary_de": "Mangels aktueller Echtzeitdaten und spezifischer Preisprognosen für Dezember 2026 wird eine ausgeglichene Wahrscheinlichkeit angesetzt.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2236,
+      "ts": "2026-12-11T11:16:41.586478+00:00",
+      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+      "question": "AI bubble burst in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6170",
+      "p_blind": "0.1200",
+      "p_blended": "0.3382",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2599",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The resolution criteria are clearly defined based on at least three specific quantitative or corporate events occurring within the specified timeframe.",
+        "base_rate": 0.15,
+        "bull_case": "Growing concerns about return on investment in generative AI and recent market volatility could trigger severe corrections in chipmaker stocks and financial distress for foundational model providers before the year ends.",
+        "bear_case": "Despite rising commentary on bubble risks, major tech giants continue to pour massive capital into AI infrastructure, and key metrics like chip demand and valuations remain resilient enough to prevent three concurrent threshold events.",
+        "summary_de": "Trotz zunehmender Spekulationen über eine Blase ist die Wahrscheinlichkeit gering, dass bis Jahresende mindestens drei der extremen Kriterien wie ein bankrotter KI-Riese oder ein Kurseinbruch bei NVDA von 50 Prozent gleichzeitig eintreten.",
+        "news_used": [
+          "The AI bubble will pop. What happens then? - Financial News London",
+          "AOC and Schiff say Taxpayers Should Not Bail Out AI Industry If Bubble Bursts - Yahoo",
+          "[Marketing Week] Bob Koigi: AI bubble fears mount - https://marketingreport.one/",
+          "Is the AI Bubble Bursting? - Robert Reich | Substack",
+          "‘I doubled my money on tech stocks. Should I sell now before the AI bubble bursts?’ - The Telegraph",
+          "Is the AI bubble bursting? One construction halt, 675 billion dollars in lost market value – and the case against a big bang - AktienCheck.d"
+        ]
+      }
+    },
     {
       "id": 2235,
       "ts": "2026-12-11T11:02:21.016826+00:00",
@@ -4835,7 +5024,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T11:15:45.020014+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly depends on Binance 1-minute BTC/USDT low candles between Dec 7 and Dec 13, 2026.",
@@ -4928,7 +5117,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T09:45:44.234406+00:00",
+      "last_checked_ts": "2026-12-11T11:15:44.778836+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Es wird geprüft, ob der durchschnittliche Ornn OCPI-H100 Indexwert im Dezember 2026 über 3,00 USD liegt, basierend auf den offiziellen täglichen Abrechnungswerten von data.ornn.com.",
@@ -4990,7 +5179,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T11:15:44.121198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag löst basierend auf der offiziellen Zinsentscheidung der Zentralbank von Chile im Dezember 2026 aus (Veränderung der Basispunkte gegenüber dem Vorniveau).",
@@ -5211,192 +5400,6 @@
           "Goldman warns Nscale may signal Nvidia financing weakness, AI stocks could fall 8-10% - Crypto Briefing",
           "Elon Musk warns AI data center funding is depleting, impacting Nebius, CoreWeave - Crypto Briefing"
         ]
-      }
-    },
-    {
-      "id": 2216,
-      "ts": "2026-12-11T08:32:25.566209+00:00",
-      "market_id": "0x0143c753991ab11973246d7e4b5d9dc5c2000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $46,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.7875",
-      "p_blind": "0.8500",
-      "p_blended": "0.8071",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0251",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:45:45.260124+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln sind präzise auf Binance 1-Minuten-Kerzen für BTC/USDT im Zeitraum vom 7. bis 13. Dezember fixiert.",
-        "base_rate": 0.82,
-        "bull_case": "Der aktuelle Bitcoin-Spotpreis liegt bei rund $46.630, also nur etwa 1,4% über der Schwelle von $46.000, und die Volatilität ist hoch genug, um diesen geringen Abstand in den verbleibenden Tagen zu durchbrechen.",
-        "bear_case": "Bitcoin hält sich bisher stabil über $46.160 im 24-Stunden-Tief und könnte vor Erreichen der Marke nach oben abprallen, insbesondere da die verbleibende Zeit bis zum 14. Dezember sehr kurz ist.",
-        "summary_de": "Da der aktuelle Kurs nur knapp über der Zielmarke von 46.000 US-Dollar liegt und Bitcoin historisch hohe Volatilität aufweist, ist ein kurzer Dip in diesem engen Zeitfenster sehr wahrscheinlich.",
-        "news_used": [
-          "Polymarket Odds Today: Predict.fun FDV, TIME POY And TNF - RG.org"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,629.80 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $46,000.00: -1.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.9d (1-sigma move = +/-7.6%, distance = 0.18 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2215,
-      "ts": "2026-12-11T08:32:23.676729+00:00",
-      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4150",
-      "p_blind": "0.5800",
-      "p_blended": "0.4769",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0669",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:30:56.442636+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Binance 1-minute candle high for BTC/USDT through the end of the month.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin trades near $46,630 with high volatility (~86% annualized), requiring only a ~12.6% upward spike over the remaining ~20 days of December to hit the $52,500 threshold on Binance.",
-        "bear_case": "Current momentum has cooled below $49,000 following recent macro events, and a move of over 12% without a fresh bullish catalyst may not materialize before the end of the month.",
-        "summary_de": "Angesichts der hohen Volatilität von Bitcoin ist ein Anstieg um rund 12,6 % auf 52.500 US-Dollar innerhalb der verbleibenden Tage im Dezember gut möglich.",
-        "news_used": [
-          "Why is Bitcoin price rising today? BTC reclaims $48,500 after nine losing weeks as Fed rate decision and K - The Economic Times"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,629.80 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $52,500.00: +12.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.9d (1-sigma move = +/-20.6%, distance = 0.57 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2214,
-      "ts": "2026-12-11T08:32:22.002695+00:00",
-      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7750",
-      "p_blind": "0.4000",
-      "p_blended": "0.6896",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0804",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:30:55.338911+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the arithmetic mean of finalized daily settled values of the Ornn OCPI-H200 index for December 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Persistent high enterprise demand for high-end AI hardware like the H200 could keep rental prices elevated above $6.00/hr.",
-        "bear_case": "Rapid deployment of newer GPU architectures (like Blackwell or subsequent generations) by late 2026 naturally depresses older H200 rental pricing.",
-        "summary_de": "Da im Dezember 2026 neuere GPU-Generationen auf dem Markt sind, ist ein Preisverfall bei H200-Mietpreisen unter 6 US-Dollar wahrscheinlich.",
-        "news_used": [
-          "Intel says AI demand depletes CPU inventory, plans to double Granite Rapids output - Crypto Briefing"
-        ]
-      }
-    },
-    {
-      "id": 2213,
-      "ts": "2026-12-11T08:16:34.759162+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.1800",
-      "p_blended": "0.1773",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0073",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T09:31:05.038945+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier endet laut Zeitplan um den 13. Dezember 2026, was vor der Frist am 15. Dezember liegt; HLTV dient als verlässliche Hauptquelle.",
-        "base_rate": 0.25,
-        "bull_case": "FURIA hat das Viertelfinale des PGL Major Singapore 2026 erreicht und zeigt starke Turnierleistungen.",
-        "bear_case": "Im Viertelfinale trifft FURIA auf Spirit, einen extrem starken Gegner, und muss danach im Halbfinale sowie Finale gegen weitere Top-Teams bestehen.",
-        "summary_de": "FURIA steht im Viertelfinale des PGL Major Singapore 2026, trifft dort jedoch auf Spirit und hat angesichts der verbleibenden Weltelite einen schweren Weg bis zum Turniersieg.",
-        "news_used": [
-          "PGL Major Singapore quarter-finals live: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "Prediction for FURIA vs Spirit at PGL Major Singapore 2026 - Skin.Club Community",
-          "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld",
-          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "“Whatever price he names, it’s paid”: Legacy tried to buy KSCERATO - Pley.gg",
-          "G2 Sweep NiP 2-0, Reach PGL Major Singapore 2026 Semifinals - EGamersWorld"
-        ]
-      }
-    },
-    {
-      "id": 2212,
-      "ts": "2026-12-11T08:02:33.763148+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.1510",
-      "p_blind": "0.4500",
-      "p_blended": "0.2087",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0647",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:30:57.053677+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Economic growth slowing or stabilizing at target levels could prompt the MPC to hold rates steady at the December meeting.",
-        "bear_case": "Persistent inflation risks or wage pressures may force the Bank of England to either hike or cut rates, preventing a no-change outcome.",
-        "summary_de": "Da die Dezember-Sitzung der Bank of England im Jahr 2026 in der Zukunft liegt, bleibt eine Zinsänderung aufgrund möglicher Inflationsentwicklungen eine offene Wahrscheinlichkeit.",
-        "news_used": [
-          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
-        ]
-      }
-    },
-    {
-      "id": 2211,
-      "ts": "2026-12-11T08:02:30.383512+00:00",
-      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $45,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.8550",
-      "p_blind": "0.8500",
-      "p_blended": "0.8535",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0035",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:01:02.637936+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price candles through the end of the month.",
-        "base_rate": 0.88,
-        "bull_case": "Bitcoin is only ~2.9% above the $45,000 threshold with over 20 days remaining in December, and crypto markets frequently experience intraday flash dips exceeding 3% given high volatility.",
-        "bear_case": "Bitcoin is currently holding above $46,000 and bullish momentum or lack of macro shocks could prevent a retest of the $45,000 level before the end of the month.",
-        "summary_de": "Da der Bitcoin-Kurs nahe bei 46.300 US-Dollar notiert und nur rund 2,9 Prozent von der Marke von 45.000 US-Dollar entfernt ist, erscheint ein kurzfristiger Rücksetzer im Laufe des Dezembers bei der üblichen Krypto-Volatilität sehr wahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,336.20 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $45,000.00: -2.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.9d (1-sigma move = +/-20.6%, distance = 0.14 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6554,6 +6557,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2351,
+      "ts": "2026-12-11T11:16:53.801263+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1229,
+      "candidates_found": 36,
+      "llm_calls": 7,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.07,
+      "errors": []
+    },
+    {
       "id": 2350,
       "ts": "2026-12-11T11:02:21.031911+00:00",
       "dry_run": 0,
@@ -6781,18 +6796,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 84.31,
-      "errors": []
-    },
-    {
-      "id": 2331,
-      "ts": "2026-12-11T05:31:50.545121+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1139,
-      "candidates_found": 60,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.41,
       "errors": []
     }
   ]
