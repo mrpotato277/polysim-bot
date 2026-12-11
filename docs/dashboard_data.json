@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:31:43.809133+00:00",
+  "generated_at": "2026-12-11T03:02:11.906769+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10139.72,
-    "reconciled_equity_usd": 10139.72,
+    "equity_usd": 10141.07,
+    "reconciled_equity_usd": 10141.07,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 242.66,
-    "deployed_pct": 2.39,
-    "total_pnl_usd": 139.72,
-    "total_pnl_pct": 1.4,
-    "unrealized_pnl_usd": -973.67,
+    "positions_value_usd": 244.01,
+    "deployed_pct": 2.41,
+    "total_pnl_usd": 141.07,
+    "total_pnl_pct": 1.41,
+    "unrealized_pnl_usd": -972.32,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2469,
     "brier_market_score": 0.2029,
     "brier_unique_markets": 147,
-    "total_forecasts": 2171,
+    "total_forecasts": 2172,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 167.91,
+    "geopolitics": 171.02,
     "other": 7.11,
-    "economics": 67.64
+    "economics": 65.88
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-04T03:00:00+00:00",
-      "equity": 10640.17,
-      "cash": 10640.17,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-04T04:00:00+00:00",
       "equity": 10642.13,
@@ -120,13 +114,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T16:16:46.218671+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T16:31:43.158383+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.39,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T03:00:00+00:00",
+      "equity": 10141.08,
+      "cash": 10141.08,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-11T03:02:11.368995+00:00",
+      "equity": 10141.07,
+      "cash": 9897.06,
+      "deployed_pct": 2.41,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.027,
-      "current_value": 167.91,
-      "unrealized_pnl": -749.78,
+      "current_price": 0.0275,
+      "current_value": 171.02,
+      "unrealized_pnl": -746.67,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.173,
-      "current_value": 67.64,
-      "unrealized_pnl": -10.56,
+      "current_price": 0.1685,
+      "current_value": 65.88,
+      "unrealized_pnl": -12.32,
       "p_yes": 0.2813,
       "p_blended": 0.2813,
       "edge_net": 0.0983,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2172,
+      "ts": "2026-12-11T03:02:11.349860+00:00",
+      "market_id": "0x01b51f6c56895aed3c891c3402eb67aa58000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0945",
+      "p_blind": "0.0700",
+      "p_blended": "0.0866",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0134",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.08,
+        "bull_case": "High crypto volatility and fat tails mean a sudden 14% flash crash or cascading liquidations could briefly push Binance BTC/USDT down to $40,000 before the end of the period.",
+        "bear_case": "Bitcoin is currently trading safely above $46,400 with no major macro shocks or negative catalysts in the last 48 hours, making a 14% drop within the remaining timeframe statistically unlikely.",
+        "summary_de": "Bitcoin handelt mit rund 46.430 US-Dollar komfortabel über der Marke von 40.000 US-Dollar, und ein plötzlicher, drastischer Flash-Crash um fast 14 Prozent innerhalb der verbleibenden Frist ist statistisch unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,430.80 (24h range: $46,368.70 - $49,166.10, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -13.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.1d (1-sigma move = +/-7.9%, distance = 1.88 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 2171,
       "ts": "2026-12-11T02:31:43.520329+00:00",
@@ -4639,7 +4668,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T03:01:10.141846+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by qualifying military actions (air strikes, missile/drone strikes) directly impacting the other country through December 21, 11:59 PM IRST.",
@@ -4930,7 +4959,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T01:01:08.634229+00:00",
+      "last_checked_ts": "2026-12-11T03:01:12.754195+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026. Explicit and unambiguous resolution source.",
@@ -5350,34 +5379,6 @@
           "G2 and NAVI pick up 2-0 wins to kick off the PGL Major Singapore playoffs - Dust2.us",
           "Natus Vincere Defeats FUT 2-0 to Reach PGL Singapore Major 2026 Semifinals - Wisevoter"
         ]
-      }
-    },
-    {
-      "id": 2147,
-      "ts": "2026-12-10T20:17:03.316220+00:00",
-      "market_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
-      "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-15T20:29:00+00:00",
-      "market_price": "0.6900",
-      "p_blind": "0.8200",
-      "p_blended": "0.7306",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0406",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T02:30:53.815965+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Definition schließt Bodenoperationen, Cyberangriffe und abgefangene Geschosse aus; ausschlaggebend sind direkte Luft- oder Boden-Boden-Raketenangriffe der USA.",
-        "base_rate": 0.85,
-        "bull_case": "Es gibt aktuell keine Anzeichen für eine kurzfristige Eskalation, und die diplomatischen Kanäle sowie die Deeskalationsbemühungen halten an.",
-        "bear_case": "Ein unvorhergesehener Zwischenfall in der Region könnte die USA innerhalb weniger Tage zu Vergeltungsschlägen in Form von Luft- oder Raketenangriffen zwingen.",
-        "summary_de": "Da keine aktuellen Hinweise auf eine bevorstehende US-Militäraktion gegen den Iran vorliegen, ist ein Fortbestehen des Waffenstillstands bis zum Fristende am 15. Dezember 2026 am wahrscheinlichsten.",
-        "news_used": []
       }
     }
   ],
@@ -6535,6 +6536,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2321,
+      "ts": "2026-12-11T03:02:11.369841+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1285,
+      "candidates_found": 23,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.13,
+      "errors": []
+    },
+    {
       "id": 2320,
       "ts": "2026-12-11T02:31:43.527700+00:00",
       "dry_run": 0,
@@ -6760,18 +6773,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.76,
-      "errors": []
-    },
-    {
-      "id": 2301,
-      "ts": "2026-12-10T20:32:24.007283+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1141,
-      "candidates_found": 22,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 84.34,
       "errors": []
     }
   ]
