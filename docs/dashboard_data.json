@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:16:46.613240+00:00",
+  "generated_at": "2026-12-11T21:31:59.489600+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10123.19,
-    "reconciled_equity_usd": 10123.38,
-    "equity_discrepancy_usd": -0.19,
+    "equity_usd": 10122.19,
+    "reconciled_equity_usd": 10122.19,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 226.32,
-    "deployed_pct": 2.24,
-    "total_pnl_usd": 123.19,
-    "total_pnl_pct": 1.23,
-    "unrealized_pnl_usd": -990.01,
+    "positions_value_usd": 225.13,
+    "deployed_pct": 2.22,
+    "total_pnl_usd": 122.19,
+    "total_pnl_pct": 1.22,
+    "unrealized_pnl_usd": -991.2,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2329,
     "brier_market_score": 0.1913,
     "brier_unique_markets": 160,
-    "total_forecasts": 2327,
+    "total_forecasts": 2329,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 155.48,
+    "geopolitics": 158.59,
     "other": 7.11,
-    "economics": 63.73
+    "economics": 59.43
   },
   "equity_curve": [
     {
@@ -138,13 +138,6 @@
       "equity": 10773.08,
       "cash": 10773.08,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T14:16:22.642130+00:00",
-      "equity": 10773.09,
-      "cash": 9897.06,
-      "deployed_pct": 8.13,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T14:31:46.683241+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.24,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T21:31:59.131186+00:00",
+      "equity": 10122.19,
+      "cash": 9897.06,
+      "deployed_pct": 2.22,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.025,
-      "current_value": 155.48,
-      "unrealized_pnl": -762.21,
+      "current_price": 0.0255,
+      "current_value": 158.59,
+      "unrealized_pnl": -759.1,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.163,
-      "current_value": 63.73,
-      "unrealized_pnl": -14.47,
+      "current_price": 0.152,
+      "current_value": 59.43,
+      "unrealized_pnl": -18.77,
       "p_yes": 0.3191,
       "p_blended": 0.3191,
       "edge_net": 0.1081,
@@ -4594,6 +4594,74 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2329,
+      "ts": "2026-12-11T21:31:59.112334+00:00",
+      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.8050",
+      "p_blind": "0.9100",
+      "p_blended": "0.8679",
+      "confidence": "0.8200",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0679",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Binance 1-minute BTC/USDT low reaches or drops below $45,000 before end of December.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin recently dipped to $45,620 and high volatility with macroeconomic pressures could easily push it another 1.4% down to $45,000 over the remaining weeks of December.",
+        "bear_case": "Bitcoin has already found strong support above $45,500 and macro sentiment could stabilize, preventing any further drop to the $45,000 mark.",
+        "summary_de": "Da Bitcoin kürzlich bereits auf knapp 45.620 US-Dollar gefallen ist und die verbleibende Volatilität im Dezember hoch ist, erscheint ein weiterer Rücksetzer um rund 1,4 % auf die Marke von 45.000 US-Dollar sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin Dips to $45,620 Before Recovering Most of Its Losses on December 11 - Wisevoter",
+          "Bitcoin dips to $45,620 as oil falls and tech stocks rebound - PrimeXBT",
+          "Bitcoin eyes $45K as oil tumbles, tech stocks rebound - TradingView"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,677.90 (24h range: $45,623.80 - $47,523.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $45,000.00: -3.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.3d (1-sigma move = +/-20.4%, distance = 0.18 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2328,
+      "ts": "2026-12-11T21:31:57.531144+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.5350",
+      "p_blind": "0.3500",
+      "p_blended": "0.4512",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0888",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt schließt am 15. Dezember 2026 und orientiert sich klar an den offiziellen HLTV-Ergebnissen des PGL Major Singapore 2026.",
+        "base_rate": 0.25,
+        "bull_case": "FURIA hat Team Spirit im Viertelfinale mit 2:1 besiegt und steht stark im Halbfinale des PGL Major Singapore 2026.",
+        "bear_case": "Im Halbfinale und dem potenziellen Finale warten hochkarätige Gegner wie THE ONE oder andere verbliebene Top-Teams, wodurch der Turniersieg weiterhin hart umkämpft ist.",
+        "summary_de": "Nach dem überraschenden Sieg gegen Spirit steht FURIA im Halbfinale des PGL Major Singapore 2026, muss sich jedoch gegen die verbleibende Weltspitze durchsetzen, um den Titel zu holen.",
+        "news_used": [
+          "FURIA Slay Spirit And Reach PGL Major Singapore 2026 Semi-Finals - Hotspawn",
+          "FalleN on beating Spirit and facing THE ONE in Singapore - Skin.Club Community",
+          "FURIA, The One reach PGL Major Singapore semifinals - Big News Network.com",
+          "FURIA Take Down Spirit to Secure PGL Singapore Major Semifinals Spot - TalkEsport",
+          "FURIA Beat Spirit 2:1 to Reach PGL Major Singapore 2026 Semifinals - EGamersWorld",
+          "The One and FURIA round out the Top 4 at the CS2 Singapore Major - GosuGamers"
+        ]
+      }
+    },
     {
       "id": 2327,
       "ts": "2026-12-11T21:16:46.280685+00:00",
@@ -4639,7 +4707,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T21:30:52.838592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of the Tehran FIR affecting all commercial flights, not solely due to weather, by Dec 31, 2026, 11:59 PM ET.",
@@ -4669,7 +4737,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T21:30:52.981622+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules rely on official HLTV tournament winner, resolving clearly before the deadline.",
@@ -4739,7 +4807,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T21:30:53.937573+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official token launch by Jumper by December 31, 2026, 11:59 PM ET, with clear rules excluding stablecoins/memecoins and third-party tokens unless endorsed.",
@@ -5026,7 +5094,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T19:45:43.163858+00:00",
+      "last_checked_ts": "2026-12-11T21:30:53.308223+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome dependent strictly on Binance 1-minute candle Low hitting or breaching $45,000 before the end of the year.",
@@ -5322,76 +5390,6 @@
         "bear_case": "Geopolitical tensions in the Middle East are volatile, and an unexpected escalation or proxy flare-up could prompt a direct US kinetic strike before the deadline.",
         "summary_de": "Da keine aktuellen Konfliktausbrüche oder US-Luftangriffe verzeichnet wurden, bleibt der effektive Waffenstillstand voraussichtlich bis zum Fristende bestehen.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2304,
-      "ts": "2026-12-11T19:02:29.919812+00:00",
-      "market_id": "0x442c7ca3f0334d3c35cb763af137ad777278262b9d446adc9b451e25aaf72fb2",
-      "question": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-31T21:59:00+00:00",
-      "market_price": "0.8250",
-      "p_blind": "0.4000",
-      "p_blended": "0.6746",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1454",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T21:01:08.407432+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a mutually agreed arrangement suspending strikes on energy infrastructure by December 31, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Recent breaking news indicates that U.S. President Donald Trump announced holiday ceasefires agreed to by Vladimir Putin around late December/early January, which could pave the way for an energy-specific agreement.",
-        "bear_case": "Holiday ceasefires are often short-term, temporary, and frequently violate or lack formal written agreements specifically targeting energy infrastructure, while heavy fighting and deadly attacks continue.",
-        "summary_de": "Trotz aktueller Berichte über angekündigte Feiertagsstillstände von Trump und Putin bleibt unklar, ob ein formelles, dauerhaftes Energie-Abkommen bis Jahresende zustande kommt.",
-        "news_used": [
-          "Deadly attacks on Ukraine kill at least 25 including senior military figures",
-          "U.S. President Donald Trump announces holiday ceasefires in Ukraine after a call with Russian President Vladimir Putin - Meduza",
-          "Is there a Christmas ceasefire in Ukraine? Not yet: Trump says Putin agreed to New Year and January truces - Nacionale",
-          "Trump says that putin agreed to holiday ceasefire from December 31 through January 2 and from January 6 through January 8 - Ukranews",
-          "Trump says Putin agreed to two short ceasefires with Ukraine - DW.com",
-          "Putin agrees to 'holiday ceasefire' with Ukraine, Trump says - RBC-Ukraine"
-        ]
-      }
-    },
-    {
-      "id": 2303,
-      "ts": "2026-12-11T19:02:27.775505+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2880",
-      "p_blind": "0.2500",
-      "p_blended": "0.2708",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0222",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T20:45:49.789487+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt entscheidet sich eindeutig anhand des offiziellen HLTV-Ergebnisses des PGL Major Singapore 2026 Turniersiegers.",
-        "base_rate": 0.2,
-        "bull_case": "Natus Vincere ist eines der Top-Teams im Counter-Strike-2-E-Sport und hat sich für die entscheidenden Phasen qualifiziert.",
-        "bear_case": "Konkurrenten wie FURIA und überraschende Playoff-Teilnehmer machen den Turniersieg extrem umkämpft.",
-        "summary_de": "Natus Vincere gehört zu den Favoriten beim PGL Major Singapore 2026, muss sich aber im hart umkämpften Teilnehmerfeld gegen starke Konkurrenz durchsetzen.",
-        "news_used": [
-          "FURIA, The One reach PGL Major Singapore semifinals - Field Level Media",
-          "Heartbreaks and Homecomings: Day One of the PGL Singapore Major - DANAMIC",
-          "THE ONE knock Vitality out of PGL Major Singapore - destroy all fanboys!",
-          "1win Beats Team Vitality 2-0 to Reach PGL Singapore Major 2026 Semi-Finals - Wisevoter",
-          "G2 vs. Natus Vincere at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "PGL Major Singapore 2026: CS2 Playoffs Schedule, Teams and Pick’Em - Happy Gamer"
-        ]
       }
     }
   ],
@@ -6549,6 +6547,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2390,
+      "ts": "2026-12-11T21:31:59.132021+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1189,
+      "candidates_found": 46,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.95,
+      "errors": []
+    },
+    {
       "id": 2389,
       "ts": "2026-12-11T21:16:46.295090+00:00",
       "dry_run": 0,
@@ -6777,20 +6787,6 @@
       "trades_executed": 0,
       "duration_sec": 116.67,
       "errors": []
-    },
-    {
-      "id": 2370,
-      "ts": "2026-12-11T16:31:59.920994+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1227,
-      "candidates_found": 35,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.65,
-      "errors": [
-        "Forecaster error for 0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
