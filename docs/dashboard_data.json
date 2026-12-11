@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:02:31.559397+00:00",
+  "generated_at": "2026-12-11T21:16:46.613240+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10115.14,
-    "reconciled_equity_usd": 10115.14,
-    "equity_discrepancy_usd": 0.0,
+    "equity_usd": 10123.19,
+    "reconciled_equity_usd": 10123.38,
+    "equity_discrepancy_usd": -0.19,
     "cash_usd": 9897.06,
-    "positions_value_usd": 218.08,
-    "deployed_pct": 2.16,
-    "total_pnl_usd": 115.14,
-    "total_pnl_pct": 1.15,
-    "unrealized_pnl_usd": -998.25,
+    "positions_value_usd": 226.32,
+    "deployed_pct": 2.24,
+    "total_pnl_usd": 123.19,
+    "total_pnl_pct": 1.23,
+    "unrealized_pnl_usd": -990.01,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2329,
     "brier_market_score": 0.1913,
     "brier_unique_markets": 160,
-    "total_forecasts": 2325,
+    "total_forecasts": 2327,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 146.15,
-    "other": 8.0,
-    "economics": 63.93
+    "geopolitics": 155.48,
+    "other": 7.11,
+    "economics": 63.73
   },
   "equity_curve": [
     {
@@ -138,13 +138,6 @@
       "equity": 10773.08,
       "cash": 10773.08,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T14:01:59.680006+00:00",
-      "equity": 10773.09,
-      "cash": 9897.06,
-      "deployed_pct": 8.13,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T14:16:22.642130+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.16,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T21:16:46.294188+00:00",
+      "equity": 10123.19,
+      "cash": 9897.06,
+      "deployed_pct": 2.24,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0235,
-      "current_value": 146.15,
-      "unrealized_pnl": -771.54,
+      "current_price": 0.025,
+      "current_value": 155.48,
+      "unrealized_pnl": -762.21,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0045,
-      "current_value": 8.0,
-      "unrealized_pnl": -212.44,
+      "current_price": 0.004,
+      "current_value": 7.11,
+      "unrealized_pnl": -213.33,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1635,
-      "current_value": 63.93,
-      "unrealized_pnl": -14.27,
+      "current_price": 0.163,
+      "current_value": 63.73,
+      "unrealized_pnl": -14.47,
       "p_yes": 0.3191,
       "p_blended": 0.3191,
       "edge_net": 0.1081,
@@ -4594,6 +4594,64 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2327,
+      "ts": "2026-12-11T21:16:46.280685+00:00",
+      "market_id": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.6165",
+      "p_blind": "0.0300",
+      "p_blended": "0.3347",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.3333",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a general closure of the Tehran FIR not solely due to weather, affecting all commercial flights broadly, by Dec 15, 2026, 11:59 PM ET.",
+        "base_rate": 0.05,
+        "bull_case": "Severe geopolitical escalation or military conflict involving Iran could prompt authorities to close national airspace for security.",
+        "bear_case": "Full airspace closures are extreme measures rarely enacted outside of active total war or imminent massive strikes; current baseline conditions show no such imminent closure.",
+        "summary_de": "Eine vollständige Schließung des iranischen Luftraums ist ein extremes Ereignis, das ohne akuten und massiven militärischen Konflikt unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2326,
+      "ts": "2026-12-11T21:16:43.163674+00:00",
+      "market_id": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
+      "question": "Iran full airspace closure by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6350",
+      "p_blind": "0.0200",
+      "p_blended": "0.3201",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.3399",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a general closure of the Tehran FIR affecting all commercial flights, not solely due to weather, by Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.05,
+        "bull_case": "Escalating regional conflict could lead Iranian authorities to completely shut down national airspace for military security.",
+        "bear_case": "A total general airspace closure is an extreme economic and logistical measure rarely enacted outside of active total war or immediate massive incoming strikes, and current detours suffice for security.",
+        "summary_de": "Eine vollständige und generelle Schließung des gesamten iranischen Luftraums für den zivilen Flugverkehr ist ein historisch seltenes Extremereignis, das trotz anhaltender regionaler Spannungen unwahrscheinlich bleibt.",
+        "news_used": [
+          "Middle East Airspace Detours Persist as IATA Counts 73.3 Million Extra Kilometres; Record El Nino Raises Asia-Pacific Weather Risk - Avi-Go"
+        ]
+      }
+    },
     {
       "id": 2325,
       "ts": "2026-12-11T21:02:31.094484+00:00",
@@ -4771,7 +4829,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T21:15:42.834375+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the final gift counter figure on the NORAD Tracks Santa website for Christmas 2026.",
@@ -4834,7 +4892,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T21:15:43.230844+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official announcement or credible consensus of a mutually agreed suspension of direct military engagement effective by Dec 31, 2026.",
@@ -4933,7 +4991,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T21:15:43.230844+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official announcement or credible consensus of a mutually agreed suspension of direct military engagement effective by Dec 31, 2026.",
@@ -5334,69 +5392,6 @@
           "G2 vs. Natus Vincere at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
           "PGL Major Singapore 2026: CS2 Playoffs Schedule, Teams and Pick’Em - Happy Gamer"
         ]
-      }
-    },
-    {
-      "id": 2302,
-      "ts": "2026-12-11T19:02:23.678623+00:00",
-      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
-      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8350",
-      "p_blind": "0.4500",
-      "p_blended": "0.6844",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1456",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T19:30:53.181661+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "A mutually-agreed suspension of direct military engagement effective by Dec 31, 2026, fulfills the criteria.",
-        "base_rate": 0.2,
-        "bull_case": "Recent breaking reports indicate Donald Trump claims Putin agreed to a holiday ceasefire starting December 31, fitting the precise window.",
-        "bear_case": "Temporary holiday truces often collapse quickly, require formal bilateral confirmation, and Ukraine has not yet officially confirmed acceptance.",
-        "summary_de": "Aktuelle Berichte über eine von Trump vermittelte, kurzfristige Feiertagsfeuerpause ab dem 31. Dezember erhöhen die Wahrscheinlichkeit einer Einigung, auch wenn die offizielle Bestätigung und Stabilität noch unsicher sind.",
-        "news_used": [
-          "Deadly attacks on Ukraine kill at least 25 including senior military figures",
-          "Is there a Christmas ceasefire in Ukraine? Not yet: Trump says Putin agreed to New Year and January truces - Nacionale",
-          "Trump says that putin agreed to holiday ceasefire from December 31 through January 2 and from January 6 through January 8 - Ukranews",
-          "Putin agrees to 'holiday ceasefire' with Ukraine, Trump says - RBC-Ukraine",
-          "Putin, Trump agree on temporary ceasefire in Ukraine - Trend News Agency",
-          "Trump Says Putin Agreed To 2 Holiday Ceasefires In Ukraine During New Year, Orthodox Christmas - ABP Live English"
-        ]
-      }
-    },
-    {
-      "id": 2301,
-      "ts": "2026-12-11T18:46:48.526980+00:00",
-      "market_id": "0xbed0e64ffa45a47f8c11e84fa4b265943dfb702064c0874f8de6026f7857033d",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.4500",
-      "p_blended": "0.1983",
-      "confidence": "0.5000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0583",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T19:15:49.029937+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on finalized daily settled values of the Ornn OCPI-H200 index for December 2026 published on data.ornn.com.",
-        "base_rate": 0.5,
-        "bull_case": "High enterprise demand for H200 compute capacity and scarcity of leading-edge AI hardware could keep rental prices elevated above $6.75 through December 2026.",
-        "bear_case": "Rapid deployment of newer GPU architectures (like Blackwell or subsequent generations) and increasing supply could drive down H200 rental prices below $6.75 by late 2026.",
-        "summary_de": "Der Mietpreis für H200-GPUs im Dezember 2026 hängt stark von der Entwicklung von Hardware-Angebot und -Nachfrage ab, wobei technologische Fortschritte zu Preisrückgängen führen könnten.",
-        "news_used": []
       }
     }
   ],
@@ -6554,6 +6549,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2389,
+      "ts": "2026-12-11T21:16:46.295090+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1126,
+      "candidates_found": 39,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 65.01,
+      "errors": []
+    },
+    {
       "id": 2388,
       "ts": "2026-12-11T21:02:31.104406+00:00",
       "dry_run": 0,
@@ -6784,18 +6791,6 @@
       "errors": [
         "Forecaster error for 0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2369,
-      "ts": "2026-12-11T16:17:38.736478+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1110,
-      "candidates_found": 32,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 112.23,
-      "errors": []
     }
   ]
 }
