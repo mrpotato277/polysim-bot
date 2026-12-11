@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:46:23.507093+00:00",
+  "generated_at": "2026-12-11T00:02:12.782832+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,38 +11,32 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10161.55,
-    "reconciled_equity_usd": 10161.55,
+    "equity_usd": 10158.05,
+    "reconciled_equity_usd": 10158.05,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 264.49,
-    "deployed_pct": 2.6,
-    "total_pnl_usd": 161.55,
-    "total_pnl_pct": 1.62,
-    "unrealized_pnl_usd": -951.84,
+    "positions_value_usd": 260.99,
+    "deployed_pct": 2.57,
+    "total_pnl_usd": 158.05,
+    "total_pnl_pct": 1.58,
+    "unrealized_pnl_usd": -955.34,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
-    "brier_score": 0.2134,
-    "brier_resolved_count": 1217,
-    "brier_blind_score": 0.2533,
-    "brier_market_score": 0.2054,
-    "brier_unique_markets": 143,
-    "total_forecasts": 2164,
+    "brier_score": 0.2124,
+    "brier_resolved_count": 1229,
+    "brier_blind_score": 0.2517,
+    "brier_market_score": 0.2055,
+    "brier_unique_markets": 144,
+    "total_forecasts": 2165,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 180.35,
+    "geopolitics": 177.24,
     "other": 7.11,
-    "economics": 77.03
+    "economics": 76.64
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-04T00:00:00+00:00",
-      "equity": 10642.13,
-      "cash": 10642.13,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-04T01:00:00+00:00",
       "equity": 10644.08,
@@ -126,13 +120,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T14:32:38.567760+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T14:46:40.154160+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.6,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T00:00:00+00:00",
+      "equity": 10158.05,
+      "cash": 10158.05,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-11T00:02:12.393339+00:00",
+      "equity": 10158.05,
+      "cash": 9897.06,
+      "deployed_pct": 2.57,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.029,
-      "current_value": 180.35,
-      "unrealized_pnl": -737.34,
+      "current_price": 0.0285,
+      "current_value": 177.24,
+      "unrealized_pnl": -740.45,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.197,
-      "current_value": 77.03,
-      "unrealized_pnl": -1.17,
+      "current_price": 0.196,
+      "current_value": 76.64,
+      "unrealized_pnl": -1.56,
       "p_yes": 0.1759,
       "p_blended": 0.1759,
       "edge_net": 0.0,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2165,
+      "ts": "2026-12-11T00:02:12.377562+00:00",
+      "market_id": "0x01f7fb17407f8088344bf1c65ef50ec678000000000000000000000000000000",
+      "question": "Will Ethereum reach $1,600 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1100",
+      "p_blind": "0.2200",
+      "p_blended": "0.1344",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance ETH/USDT 1-minute candle high price during Dec 7-13, 2026.",
+        "base_rate": 0.22,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~79% annualized), meaning a sudden 10.4% spike over the remaining days of the window is well within historical intraday ranges.",
+        "bear_case": "ETH is currently trading around $1,449 with a recent 24-hour high of $1,508, requiring a substantial upward push that current lack of strong bullish catalysts makes unlikely.",
+        "summary_de": "Ethereum notiert derzeit rund 10,4 Prozent unter dem Zielwert von 1.600 USD, und angesichts der verbleibenden Zeit im Beobachtungsfenster ist ein solcher Anstieg zwar durch hohe Krypto-Volatilität möglich, aber eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,449.37 (24h range: $1,435.70 - $1,508.82, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,600.00: +10.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.2d (1-sigma move = +/-7.4%, distance = 1.33 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
     {
       "id": 2164,
       "ts": "2026-12-10T23:32:00.850677+00:00",
@@ -4611,7 +4640,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T00:01:13.942124+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves according to the official tournament winner on HLTV for PGL Major Singapore 2026.",
@@ -4646,7 +4675,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T00:01:13.406916+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner as per HLTV or consensus reporting.",
@@ -4743,7 +4772,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T00:01:13.942124+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresolutionskriterium ist klar über HLTV oder konsensuelle Berichterstattung definiert und läuft nach dem Turnierfinale ab.",
@@ -4778,7 +4807,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T00:01:12.137243+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome dependent strictly on Binance BTC/USDT 1-minute candle lows during the specified UTC/ET timeframe.",
@@ -4963,7 +4992,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T22:31:05.343259+00:00",
+      "last_checked_ts": "2026-12-11T00:01:13.406916+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt entscheidet sich klar nach dem offiziellen Sieger des PGL Major Singapore 2026 laut HLTV oder übereinstimmender Berichterstattung.",
@@ -4998,7 +5027,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T22:31:04.372811+00:00",
+      "last_checked_ts": "2026-12-11T00:01:12.647798+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based on Binance BTC/USDT 1-minute candle Low price between Dec 7 and Dec 13, 2026.",
@@ -5278,7 +5307,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T22:31:03.232372+00:00",
+      "last_checked_ts": "2026-12-11T00:01:11.597776+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers or Box Office Mojo final domestic opening weekend figures for December 18-20, 2026.",
@@ -5348,7 +5377,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T22:15:49.950885+00:00",
+      "last_checked_ts": "2026-12-11T00:01:11.399782+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktgeschehen hängt direkt vom offiziellen Statement der Zentralbank von Chile zum geldpolitischen Zinssatz im Dezember ab.",
@@ -5359,34 +5388,6 @@
         "news_used": [
           "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again"
         ]
-      }
-    },
-    {
-      "id": 2140,
-      "ts": "2026-12-10T17:46:58.888916+00:00",
-      "market_id": "0x3528a4c3273f224b7e72bd57a3dd13fecb1d718fa218c9db096ce2a05095f077",
-      "question": "Israel x Iran ceasefire continues through December 18?",
-      "category": "geopolitics",
-      "end_date": "2026-12-19T04:59:00+00:00",
-      "market_price": "0.9440",
-      "p_blind": "0.7500",
-      "p_blended": "0.9152",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T22:45:57.342061+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires that no qualifying air strikes or surface-to-surface missile strikes occur between Israel and Iran through December 18, 2026, 11:59 PM IRST.",
-        "base_rate": 0.7,
-        "bull_case": "An existing ceasefire framework remains respected with no recent escalations or reported cross-border missile/air strikes.",
-        "bear_case": "Geopolitical tensions remain high, and a sudden escalation or retaliation could trigger a qualifying military strike before the December 18 deadline.",
-        "summary_de": "Da keine aktuellen Berichte über militärische Eskalationen vorliegen und ein bestehender Waffenstillstand hält, ist ein Fortbestehen bis zum Fristende wahrscheinlicher.",
-        "news_used": []
       }
     }
   ],
@@ -6544,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2314,
+      "ts": "2026-12-11T00:02:12.394721+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1278,
+      "candidates_found": 21,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 63.01,
+      "errors": []
+    },
+    {
       "id": 2313,
       "ts": "2026-12-10T23:46:23.161631+00:00",
       "dry_run": 0,
@@ -6769,18 +6782,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.8,
-      "errors": []
-    },
-    {
-      "id": 2294,
-      "ts": "2026-12-10T18:16:38.973593+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1137,
-      "candidates_found": 22,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.31,
       "errors": []
     }
   ]
