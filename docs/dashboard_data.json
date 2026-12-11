@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:16:58.150233+00:00",
+  "generated_at": "2026-12-11T03:32:02.903254+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10144.18,
-    "reconciled_equity_usd": 10144.18,
+    "equity_usd": 10143.99,
+    "reconciled_equity_usd": 10143.99,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 247.12,
-    "deployed_pct": 2.44,
-    "total_pnl_usd": 144.18,
+    "positions_value_usd": 246.93,
+    "deployed_pct": 2.43,
+    "total_pnl_usd": 143.99,
     "total_pnl_pct": 1.44,
-    "unrealized_pnl_usd": -969.21,
+    "unrealized_pnl_usd": -969.4,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2469,
     "brier_market_score": 0.2029,
     "brier_unique_markets": 147,
-    "total_forecasts": 2175,
+    "total_forecasts": 2177,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 174.13,
     "other": 7.11,
-    "economics": 65.88
+    "economics": 65.69
   },
   "equity_curve": [
     {
@@ -114,13 +114,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T16:47:11.482171+00:00",
-      "equity": 10583.85,
-      "cash": 9897.06,
-      "deployed_pct": 6.49,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T17:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.44,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T03:32:02.483442+00:00",
+      "equity": 10143.99,
+      "cash": 9897.06,
+      "deployed_pct": 2.43,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1685,
-      "current_value": 65.88,
-      "unrealized_pnl": -12.32,
+      "current_price": 0.168,
+      "current_value": 65.69,
+      "unrealized_pnl": -12.51,
       "p_yes": 0.2813,
       "p_blended": 0.2813,
       "edge_net": 0.0983,
@@ -4594,6 +4594,65 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2177,
+      "ts": "2026-12-11T03:32:02.475886+00:00",
+      "market_id": "0x0115db43f7fc7c09e3629170d64790a366000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1700",
+      "p_blind": "0.2200",
+      "p_blended": "0.1837",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0137",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle Low during the specified date range.",
+        "base_rate": 0.18,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~86% annualized), making a 10.2% drop entirely plausible within a 7-day window via sudden liquidations.",
+        "bear_case": "Current spot is around $46,750, requiring a significant 10.2% downward spike within the remaining window, and most hourly/daily trends have held support above $45,000.",
+        "summary_de": "Bitcoin handelt aktuell rund zehn Prozent über der Zielmarke von 42.000 US-Dollar, weshalb ein Rücksetzer angesichts der historischen Volatilität zwar möglich, aber statistisch unwahrscheinlich bleibt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,750.00 (24h range: $46,352.60 - $49,156.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $42,000.00: -10.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.1d (1-sigma move = +/-7.9%, distance = 1.35 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 2176,
+      "ts": "2026-12-11T03:31:58.797819+00:00",
+      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.8350",
+      "p_blind": "0.1200",
+      "p_blended": "0.6585",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1815",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official MPC meeting outcome on Dec 17, 2026 regarding a 25 bps rate increase.",
+        "base_rate": 0.15,
+        "bull_case": "Persistent inflation surprises in the UK could force the Bank of England to hike rates by 25 bps at the December meeting.",
+        "bear_case": "Economic growth slowing or easing inflation trends make rate cuts or a hold far more likely than a 25 bps hike.",
+        "summary_de": "Die Wahrscheinlichkeit einer Zinserhöhung um 25 Basispunkte durch die Bank of England im Dezember 2026 ist angesichts des aktuellen konjunkturellen Umfelds gering.",
+        "news_used": [
+          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
+        ]
+      }
+    },
     {
       "id": 2175,
       "ts": "2026-12-11T03:16:57.759843+00:00",
@@ -4611,7 +4670,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T03:30:56.181556+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official announcement of resignation or removal of any NVIDIA board member other than Jensen Huang by December 15, 2026.",
@@ -4852,7 +4911,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T01:45:42.984763+00:00",
+      "last_checked_ts": "2026-12-11T03:30:55.830896+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
@@ -5171,7 +5230,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T01:45:42.104075+00:00",
+      "last_checked_ts": "2026-12-11T03:30:54.943539+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance BTC/USDT 1-minute candles 'High' price from Dec 7 to Dec 13. Current time is Dec 10, meaning part of the period has already passed and part remains.",
@@ -5235,7 +5294,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T01:45:42.246774+00:00",
+      "last_checked_ts": "2026-12-11T03:30:55.109199+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via HLTV or consensus based on the tournament winner.",
@@ -5313,69 +5372,6 @@
           "December 12, 2026: Natus Vincere vs. G2 Esports Prediction Market - Robinhood",
           "December 10, 2026: Natus Vincere vs. FUT Esports Esports Prediction Market - Robinhood",
           "G2, NAVI advance to PGL Major Singapore semifinals - www.malaysiasun.com"
-        ]
-      }
-    },
-    {
-      "id": 2152,
-      "ts": "2026-12-10T21:17:00.189257+00:00",
-      "market_id": "0x0115db43f7fc7c09e3629170d64790a366000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $42,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.1500",
-      "p_blind": "0.1200",
-      "p_blended": "0.1406",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0094",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T02:30:52.495124+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear rules based on Binance BTC/USDT 1-minute candle Low price between Dec 7 and Dec 13, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, meaning an 11.3% drop within the remaining timeframe is plausible.",
-        "bear_case": "Bitcoin is currently trading near $47,300, and a drop to $42,000 requires a substantial correction with only a few days left in the window.",
-        "summary_de": "Da Bitcoin aktuell bei rund 47.300 USD handelt, ist ein Rücksetzer auf 42.000 USD innerhalb der verbleibenden Frist aufgrund des Abstands und der verbleibenden Zeit eher unwahrscheinlich, wenngleich Krypto-Märkte zu plötzlichen Kursschwankungen neigen.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,329.40 (24h range: $47,137.90 - $50,629.70, 30d realized annualized vol: ~86%).\nDistance from live spot to $42,000.00: -11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-8.2%, distance = 1.46 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2151,
-      "ts": "2026-12-10T21:16:57.441202+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.8000",
-      "p_blind": "0.1200",
-      "p_blended": "0.5970",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.2030",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T02:01:01.630299+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag entscheidet sich klar anhand der offiziellen Bank of England MPC-Sitzung am 17. Dezember 2026 bezüglich einer Zinserhöhung von exakt 25 bps.",
-        "base_rate": 0.15,
-        "bull_case": "Anhaltender Inflationsdruck im Vereinigten Königreich könnte die Bank of England zu einer unerwarteten Zinserhöhung im Dezember 2026 zwingen.",
-        "bear_case": "Die globale Zinstendenz zeigt zu diesem Zeitpunkt eher in Richtung Zinssenkungen oder stabiler Raten, und die Mehrheit der Marktteilnehmer preist keine Straffung ein.",
-        "summary_de": "Angesichts der langfristigen geldpolitischen Erwartungen und historischer Basissätze ist eine Zinserhöhung der Bank of England im Dezember 2026 unwahrscheinlich.",
-        "news_used": [
-          "Major central banks keep hiking rates, but next year could see some cuts - WTVB",
-          "Below 1.3050: British Pound slips as Fed lifts rates, with US CPI inflation data due - www.tmgm.com",
-          "British Pound weakens below 1.3050 following Fed rate hike, with US CPI inflation data due - www.tmgm.com",
-          "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms - www.tmgm.com",
-          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
         ]
       }
     }
@@ -6534,6 +6530,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2323,
+      "ts": "2026-12-11T03:32:02.484306+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1153,
+      "candidates_found": 23,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.82,
+      "errors": []
+    },
+    {
       "id": 2322,
       "ts": "2026-12-11T03:16:57.771574+00:00",
       "dry_run": 0,
@@ -6759,18 +6767,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 73.21,
-      "errors": []
-    },
-    {
-      "id": 2303,
-      "ts": "2026-12-10T21:02:04.147158+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1223,
-      "candidates_found": 22,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.24,
       "errors": []
     }
   ]
