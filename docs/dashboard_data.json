@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:31:55.790246+00:00",
+  "generated_at": "2026-12-11T01:02:14.092579+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10147.13,
-    "reconciled_equity_usd": 10147.13,
+    "equity_usd": 10141.51,
+    "reconciled_equity_usd": 10141.51,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 250.07,
-    "deployed_pct": 2.46,
-    "total_pnl_usd": 147.13,
-    "total_pnl_pct": 1.47,
-    "unrealized_pnl_usd": -966.26,
+    "positions_value_usd": 244.45,
+    "deployed_pct": 2.41,
+    "total_pnl_usd": 141.51,
+    "total_pnl_pct": 1.42,
+    "unrealized_pnl_usd": -971.88,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2517,
     "brier_market_score": 0.2055,
     "brier_unique_markets": 144,
-    "total_forecasts": 2166,
+    "total_forecasts": 2167,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 171.02,
+    "geopolitics": 164.81,
     "other": 7.11,
-    "economics": 71.94
+    "economics": 72.53
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-04T01:00:00+00:00",
-      "equity": 10644.08,
-      "cash": 10644.08,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-04T02:00:00+00:00",
       "equity": 10640.17,
@@ -126,13 +120,6 @@
       "equity": 10646.04,
       "cash": 10646.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T15:03:37.630200+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T15:16:49.770354+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.46,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T01:00:00+00:00",
+      "equity": 10141.51,
+      "cash": 10141.51,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-11T01:02:13.623787+00:00",
+      "equity": 10141.51,
+      "cash": 9897.06,
+      "deployed_pct": 2.41,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0275,
-      "current_value": 171.02,
-      "unrealized_pnl": -746.67,
+      "current_price": 0.0265,
+      "current_value": 164.81,
+      "unrealized_pnl": -752.88,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,16 +4584,46 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.184,
-      "current_value": 71.94,
-      "unrealized_pnl": -6.26,
-      "p_yes": 0.1759,
-      "p_blended": 0.1759,
-      "edge_net": 0.0,
-      "rationale": "Da die Zinssitzung der Bank of England im Dezember 2026 erst noch bevorsteht, bleibt eine Zinspause angesichts der ungewissen Konjunkturlage eine plausible, wenn auch nicht dominante Option."
+      "current_price": 0.1855,
+      "current_value": 72.53,
+      "unrealized_pnl": -5.67,
+      "p_yes": 0.2813,
+      "p_blended": 0.2813,
+      "edge_net": 0.0983,
+      "rationale": "Da Zinssatzänderungen im Dezember oft ausgesetzt werden, um Marktbewegungen zum Jahresende zu minimieren, ist ein unverändertes Zinsniveau der Bank of England wahrscheinlich."
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2167,
+      "ts": "2026-12-11T01:02:13.620329+00:00",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.1855",
+      "p_blind": "0.6500",
+      "p_blended": "0.2813",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0983",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
+        "base_rate": 0.65,
+        "bull_case": "Central banks often pause in December to maintain market stability through the year-end liquidity crunch, keeping rates unchanged.",
+        "bear_case": "Persistent inflation or unexpected economic shocks could force the MPC to adjust rates during the December meeting.",
+        "summary_de": "Da Zinssatzänderungen im Dezember oft ausgesetzt werden, um Marktbewegungen zum Jahresende zu minimieren, ist ein unverändertes Zinsniveau der Bank of England wahrscheinlich.",
+        "news_used": [
+          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
+        ]
+      }
+    },
     {
       "id": 2166,
       "ts": "2026-12-11T00:31:55.442676+00:00",
@@ -4778,7 +4808,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T01:01:08.634229+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute BTC/USDT low price between Dec 7 and Dec 13, 2026. Explicit and unambiguous resolution source.",
@@ -4871,7 +4901,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-10T23:15:47.788564+00:00",
+      "last_checked_ts": "2026-12-11T01:01:10.646150+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle Low price for ETH/USDT between Dec 7 and Dec 13, 2026.",
@@ -5357,41 +5387,6 @@
           "\"Doomsday\" could break the box-office record for a single weekend — what this \"battle of the titans\" is about - Українські Національні Новин",
           "Avengers: Doomsday Advance Booking Surpasses Ranbir Kapoor’s Ramayana Opening-Day Collection, Eyes Rs 70 Crore - NewsX",
           "Avengers: Doomsday China Box Office: Marvel’s Multiverse Epic Surpasses Avatar 2 As The 3rd Biggest Pre-Sales For Hollywood Post-COVID - Koi"
-        ]
-      }
-    },
-    {
-      "id": 2142,
-      "ts": "2026-12-10T18:16:36.186752+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.7900",
-      "p_blind": "0.1200",
-      "p_blended": "0.6009",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.1891",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-10T23:30:58.521785+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Bank of England MPC decision statement on December 17, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Persistent inflation or unexpected economic resilience in the UK forces the Bank of England to resume tightening with a 25 bps hike at the December meeting.",
-        "bear_case": "Global and domestic economic softening, alongside peers pivoting towards monetary easing, makes a rate hike unlikely, with rates more likely held steady or cut.",
-        "summary_de": "Die Wahrscheinlichkeit einer Zinserhöhung um 25 Basispunkte durch die Bank of England im Dezember 2026 ist angesichts des globalen Trends zu geldpolitischer Lockerung und moderater Inflation gering.",
-        "news_used": [
-          "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-          "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-          "Major central banks keep hiking rates, but next year could see some cuts - KELO-AM",
-          "Federal Reserve Raises Interest Rates by 25 Basis Points in Unanimous Decision - Wisevoter",
-          "Below 1.3050: British Pound slips as Fed lifts rates, with US CPI inflation data due - www.tmgm.com",
-          "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms - FXStreet"
         ]
       }
     }
@@ -6550,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2316,
+      "ts": "2026-12-11T01:02:13.624177+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1273,
+      "candidates_found": 21,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.5,
+      "errors": []
+    },
+    {
       "id": 2315,
       "ts": "2026-12-11T00:31:55.478214+00:00",
       "dry_run": 0,
@@ -6775,18 +6782,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.83,
-      "errors": []
-    },
-    {
-      "id": 2296,
-      "ts": "2026-12-10T18:46:24.758458+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1239,
-      "candidates_found": 20,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 41.81,
       "errors": []
     }
   ]
