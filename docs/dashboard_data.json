@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:31:44.893274+00:00",
+  "generated_at": "2026-12-11T04:46:49.530511+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10141.07,
-    "reconciled_equity_usd": 10141.07,
+    "equity_usd": 10141.46,
+    "reconciled_equity_usd": 10141.46,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 244.01,
+    "positions_value_usd": 244.4,
     "deployed_pct": 2.41,
-    "total_pnl_usd": 141.07,
+    "total_pnl_usd": 141.46,
     "total_pnl_pct": 1.41,
-    "unrealized_pnl_usd": -972.32,
+    "unrealized_pnl_usd": -971.93,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.72,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2471,
     "brier_market_score": 0.2033,
     "brier_unique_markets": 149,
-    "total_forecasts": 2184,
+    "total_forecasts": 2185,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 171.02,
     "other": 7.11,
-    "economics": 65.88
+    "economics": 66.27
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10583.85,
       "cash": 10583.85,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-04T18:16:39.095896+00:00",
-      "equity": 10583.85,
-      "cash": 9897.06,
-      "deployed_pct": 6.49,
-      "source": "bot"
     },
     {
       "ts": "2026-12-04T18:31:36.079161+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.41,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T04:46:49.105301+00:00",
+      "equity": 10141.46,
+      "cash": 9897.06,
+      "deployed_pct": 2.41,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1685,
-      "current_value": 65.88,
-      "unrealized_pnl": -12.32,
+      "current_price": 0.1695,
+      "current_value": 66.27,
+      "unrealized_pnl": -11.93,
       "p_yes": 0.2813,
       "p_blended": 0.2813,
       "edge_net": 0.0983,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2185,
+      "ts": "2026-12-11T04:46:49.097371+00:00",
+      "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1400",
+      "p_blind": "0.1800",
+      "p_blended": "0.1502",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0102",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance 1-minute ETH/USDT candle Low prices between Dec 7 and Dec 13 ET.",
+        "base_rate": 0.15,
+        "bull_case": "High crypto volatility (~79% annualized) makes a 10.5% downward spike plausible within a multi-day window if broad market liquidations occur.",
+        "bear_case": "ETH is currently trading safely above $1,450, requiring a significant flash crash or sustained sell-off to breach $1,300 within the remaining hours of the date range.",
+        "summary_de": "Ethereum notiert aktuell bei rund 1.450 USD, womit ein Rücksetzer auf 1.300 USD eine Abwärtsbewegung von etwa 10,5% erfordert. Trotz hoher Krypto-Volatilität ist die Wahrscheinlichkeit eines solchen Einbruchs im verbleibenden Zeitraum moderat, aber nicht unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,452.53 (24h range: $1,435.70 - $1,492.57, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,300.00: -10.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.0d (1-sigma move = +/-7.2%, distance = 1.54 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
     {
       "id": 2184,
       "ts": "2026-12-11T04:31:44.498183+00:00",
@@ -4640,7 +4669,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T04:45:48.011362+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor der Frist, die offizielle HLTV-Quelle bestimmt den Gewinner.",
@@ -4954,7 +4983,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T04:45:46.706909+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office (Dec 18-20) via The Numbers or Box Office Mojo.",
@@ -5344,41 +5373,6 @@
         "summary_de": "Der Bitcoin-Kurs liegt aktuell zu weit vom Zielpreis von 38.000 USD entfernt, als dass ein Rücksetzer in diesem engen Zeitfenster wahrscheinlich wäre.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,794.40 (24h range: $46,646.40 - $50,629.70, 30d realized annualized vol: ~87%).\nDistance from live spot to $38,000.00: -18.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.2d (1-sigma move = +/-8.2%, distance = 2.55 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2160,
-      "ts": "2026-12-10T22:46:58.762465+00:00",
-      "market_id": "0x6eb4685734291c74452c98ac42c7662cf38be83eaa3d7d523f31f0a95b383115",
-      "question": "Will Vitality Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3450",
-      "p_blind": "0.3200",
-      "p_blended": "0.3359",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0141",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T04:15:41.604019+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresolutionskriterium ist klar über HLTV oder konsensuelle Berichterstattung definiert und läuft nach dem Turnierfinale ab.",
-        "base_rate": 0.25,
-        "bull_case": "Team Vitality gehört zu den dominierenden Teams im CS-Ökosystem und hat sich souverän in die Playoffs des PGL Major Singapore 2026 vorgekämpft.",
-        "bear_case": "Die Konkurrenz bei einem Major ist extrem dicht, und in den späteren Playoff-Runden können Tagesform, Einzelkarten-Upsets oder andere Top-Teams (wie Spirit oder G2) den Turniersieg gefährden.",
-        "summary_de": "Team Vitality zeigt sich stark in den Playoffs des PGL Major Singapore, bleibt jedoch angesichts der harten Konkurrenz im Turnierverlauf ein unsicherer Favorit.",
-        "news_used": [
-          "PGL Major Singapore triple overtime prediction: Don’t bet - Spilled",
-          "Prediction for Vitality vs 1win at PGL Major Singapore 2026 Playoffs - Skin.Club Community",
-          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "Vitality vs. 1win at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "G2 Sweep NiP 2-0, Reach PGL Major Singapore 2026 Semifinals - EGamersWorld",
-          "The One vs Team Vitality Betting Prediction – Team Vitality to Breeze past The One in PGL Major Singapore - Freetips.com"
-        ]
       }
     }
   ],
@@ -6536,6 +6530,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2328,
+      "ts": "2026-12-11T04:46:49.106228+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1258,
+      "candidates_found": 25,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.67,
+      "errors": []
+    },
+    {
       "id": 2327,
       "ts": "2026-12-11T04:31:44.514241+00:00",
       "dry_run": 0,
@@ -6761,18 +6767,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.31,
-      "errors": []
-    },
-    {
-      "id": 2308,
-      "ts": "2026-12-10T22:32:08.398696+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1132,
-      "candidates_found": 22,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 66.84,
       "errors": []
     }
   ]
