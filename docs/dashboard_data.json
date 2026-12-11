@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:47:36.012203+00:00",
+  "generated_at": "2026-12-11T17:02:13.170753+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10104.53,
-    "reconciled_equity_usd": 10104.53,
+    "equity_usd": 10110.0,
+    "reconciled_equity_usd": 10110.0,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 207.47,
-    "deployed_pct": 2.05,
-    "total_pnl_usd": 104.53,
-    "total_pnl_pct": 1.05,
-    "unrealized_pnl_usd": -1008.86,
+    "positions_value_usd": 212.94,
+    "deployed_pct": 2.11,
+    "total_pnl_usd": 110.0,
+    "total_pnl_pct": 1.1,
+    "unrealized_pnl_usd": -1003.39,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2405,
     "brier_market_score": 0.198,
     "brier_unique_markets": 154,
-    "total_forecasts": 2280,
+    "total_forecasts": 2281,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 121.27,
     "other": 8.0,
-    "economics": 78.2
+    "economics": 83.67
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-04T17:00:00+00:00",
-      "equity": 10583.85,
-      "cash": 10583.85,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-04T18:00:00+00:00",
       "equity": 10583.85,
@@ -132,13 +126,6 @@
       "equity": 10710.89,
       "cash": 10710.89,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T08:32:01.190636+00:00",
-      "equity": 10710.9,
-      "cash": 9897.06,
-      "deployed_pct": 7.6,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T08:46:38.780307+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T17:00:00+00:00",
+      "equity": 10110.01,
+      "cash": 10110.01,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-11T17:02:12.576360+00:00",
+      "equity": 10110.0,
+      "cash": 9897.06,
+      "deployed_pct": 2.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2,
-      "current_value": 78.2,
-      "unrealized_pnl": 0.0,
+      "current_price": 0.214,
+      "current_value": 83.67,
+      "unrealized_pnl": 5.47,
       "p_yes": 0.2918,
       "p_blended": 0.2918,
       "edge_net": 0.0928,
@@ -4594,6 +4594,40 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2281,
+      "ts": "2026-12-11T17:02:12.568889+00:00",
+      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.7700",
+      "p_blind": "0.3000",
+      "p_blended": "0.6068",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1632",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official Bank of England MPC decision statement on December 17, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Standard Chartered and other institutions forecast a potential rate hike following recent persistent domestic inflation pressures.",
+        "bear_case": "Most major central banks are nearing the end of hiking cycles or pivoting toward cuts, making a 25 bps hike statistically less likely than a hold.",
+        "summary_de": "Trotz vereinzelter Prognosen für Zinserhöhungen bleibt ein unveränderter Zinssatz im Dezember das wahrscheinlichere Szenario im aktuellen geldpolitischen Zyklus.",
+        "news_used": [
+          "Standard Chartered expects Bank of England rate hike next week, advances forecast - The Economic Times",
+          "Major central banks keep hiking rates, but next year could see some cuts - WTVB",
+          "British Pound weakens below 1.3050 following Fed rate hike, with US CPI inflation data due - www.tmgm.com",
+          "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms - FXStreet",
+          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
+        ]
+      }
+    },
     {
       "id": 2280,
       "ts": "2026-12-11T16:47:35.488667+00:00",
@@ -4669,7 +4703,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:07.985908+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln definieren klar den 3-Tage-Eröffnungswochenendumsatz (18.-20. Dezember) basierend auf The Numbers oder Box Office Mojo.",
@@ -4770,7 +4804,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:08.345432+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner according to HLTV or credible consensus.",
@@ -4833,7 +4867,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:09.406322+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index average for December 2026, using finalized daily settled values.",
@@ -4953,7 +4987,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:08.484525+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official Central Bank of Chile December 2026 monetary policy meeting statement regarding rate changes in basis points.",
@@ -4983,7 +5017,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:09.669670+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based strictly on Binance BTC/USDT 1-minute candle lows during the specified date range.",
@@ -5047,7 +5081,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:08.345432+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet am 13. Dezember 2026, die Frist ist der 15. Dezember 2026. HLTV dient als primäre Auflösungsquelle.",
@@ -5141,7 +5175,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:01:08.345432+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on official tournament winner declared on HLTV for PGL Major Singapore 2026.",
@@ -5346,35 +5380,6 @@
           "AOC and Schiff say Taxpayers Should Not Bail Out AI Industry If Bubble Bursts - Yahoo",
           "[Marketing Week] Bob Koigi: AI bubble fears mount - https://marketingreport.one/"
         ]
-      }
-    },
-    {
-      "id": 2256,
-      "ts": "2026-12-11T13:31:58.352579+00:00",
-      "market_id": "0x0107917c952bc2e99e2a8a0281942c7c3d000000000000000000000000000000",
-      "question": "Will Bitcoin reach $57,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.2800",
-      "p_blended": "0.1768",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0368",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T15:30:55.527608+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1-minute high price during December. Clear and unambiguous.",
-        "base_rate": 0.35,
-        "bull_case": "High volatility in crypto markets allows for rapid upward spikes that can cover a 23% gap within a few weeks.",
-        "bear_case": "Bitcoin is currently trading around $46,750, requiring a significant +23% rally in less than three weeks without any immediate bullish catalysts.",
-        "summary_de": "Bitcoin liegt derzeit deutlich unter dem Zielwert von 57.500 US-Dollar, sodass für einen Erfolg bis Monatsende ein massiver Preisanstieg von über 23 Prozent in kurzer Zeit nötig wäre.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,753.00 (24h range: $46,160.00 - $48,682.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $57,500.00: +23.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.6d (1-sigma move = +/-20.6%, distance = 1.01 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6532,6 +6537,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2372,
+      "ts": "2026-12-11T17:02:12.577105+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1111,
+      "candidates_found": 47,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 65.9,
+      "errors": []
+    },
+    {
       "id": 2371,
       "ts": "2026-12-11T16:47:35.508219+00:00",
       "dry_run": 0,
@@ -6768,18 +6785,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 55.43,
-      "errors": []
-    },
-    {
-      "id": 2352,
-      "ts": "2026-12-11T11:31:46.186053+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1223,
-      "candidates_found": 46,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 55.15,
       "errors": []
     }
   ]
