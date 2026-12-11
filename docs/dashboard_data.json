@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:32:32.084034+00:00",
+  "generated_at": "2026-12-11T12:46:46.850235+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10120.88,
-    "reconciled_equity_usd": 10127.1,
-    "equity_discrepancy_usd": -6.22,
+    "equity_usd": 10123.03,
+    "reconciled_equity_usd": 10123.03,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 230.04,
-    "deployed_pct": 2.27,
-    "total_pnl_usd": 120.88,
-    "total_pnl_pct": 1.21,
-    "unrealized_pnl_usd": -986.29,
+    "positions_value_usd": 225.97,
+    "deployed_pct": 2.23,
+    "total_pnl_usd": 123.03,
+    "total_pnl_pct": 1.23,
+    "unrealized_pnl_usd": -990.36,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2432,
     "brier_market_score": 0.1998,
     "brier_unique_markets": 152,
-    "total_forecasts": 2253,
+    "total_forecasts": 2255,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 139.93,
+    "geopolitics": 133.71,
     "other": 8.0,
-    "economics": 82.11
+    "economics": 84.26
   },
   "equity_curve": [
     {
@@ -120,13 +120,6 @@
       "equity": 10646.92,
       "cash": 10646.92,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T02:46:28.713190+00:00",
-      "equity": 10646.93,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T03:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.27,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T12:46:46.592272+00:00",
+      "equity": 10123.03,
+      "cash": 9897.06,
+      "deployed_pct": 2.23,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0225,
-      "current_value": 139.93,
-      "unrealized_pnl": -777.76,
+      "current_price": 0.0215,
+      "current_value": 133.71,
+      "unrealized_pnl": -783.98,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.21,
-      "current_value": 82.11,
-      "unrealized_pnl": 3.91,
+      "current_price": 0.2155,
+      "current_value": 84.26,
+      "unrealized_pnl": 6.06,
       "p_yes": 0.2918,
       "p_blended": 0.2918,
       "edge_net": 0.0928,
@@ -4594,6 +4594,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2255,
+      "ts": "2026-12-11T12:46:46.588311+00:00",
+      "market_id": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.3350",
+      "p_blind": "0.3800",
+      "p_blended": "0.3472",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0172",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low price during Dec 7-13.",
+        "base_rate": 0.4,
+        "bull_case": "Mit einer Distanz von nur ~5.6% zum aktuellen Spotpreis von ~$46.6k und historisch hoher Volatilität (~86% annualisiert) kann ein Intraday-Flash-Crash oder normaler Pullback das Level von $44,000 innerhalb der verbleibenden Tage noch erreichen.",
+        "bear_case": "Der Bitcoin-Kurs hält sich stabil über $46k, weshalb ein Rücksetzer um fast 6% in den verbleibenden Stunden bis zum Fristende (14. Dezember) unwahrscheinlicher wird, sofern kein makroökonomischer Schock eintritt.",
+        "summary_de": "Bitcoin handelt derzeit bei etwa 46.600 USD, was einen Rücksetzer auf 44.000 USD um knapp 5,6% erfordert. Angesichts der verbleibenden Zeit bis zum Fristende und der aktuellen Marktstabilität ist ein Unterschreiten dieses Levels zwar möglich, aber weniger wahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,634.80 (24h range: $46,160.00 - $48,800.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $44,000.00: -5.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.4%, distance = 0.79 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 2254,
+      "ts": "2026-12-11T12:46:44.107796+00:00",
+      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+      "question": "AI bubble burst in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6390",
+      "p_blind": "0.1200",
+      "p_blended": "0.3366",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2828",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The conditions require specific threshold triggers across multiple criteria (NVDA down 50% ATH, SOXX down 40% ATH, bankruptcies, acquisitions, H100 pricing, or hardware supplier collapse) within 90 days of year-end 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Rising market concerns and sentiment shifts regarding AI overinvestment could trigger rapid multiple contraction in semiconductor stocks and liquidity stress for startups.",
+        "bear_case": "Despite growing commentary about an AI bubble, major hardware suppliers and foundational labs like OpenAI and Anthropic remain well-capitalized, and tech stocks have not breached the severe 40-50% drawdown thresholds required.",
+        "summary_de": "Obwohl die Debatte über eine mögliche KI-Blase zunimmt, ist die Wahrscheinlichkeit gering, dass bis zum Jahresende 2026 die extremen vertraglichen Schwellenwerte für einen Marktabsturz erreicht werden.",
+        "news_used": [
+          "Dell Technologies stock is nearing a death cross as AI bubble fears rise - Invezz",
+          "The AI bubble will pop. What happens then? - Financial News London",
+          "Deutsche Bank Warns: If the AI Bubble Bursts, the US Dollar… - Longbridge",
+          "AOC and Schiff say Taxpayers Should Not Bail Out AI Industry If Bubble Bursts - Yahoo",
+          "[Marketing Week] Bob Koigi: AI bubble fears mount - https://marketingreport.one/",
+          "Is the AI Bubble Bursting? - Robert Reich | Substack"
+        ]
+      }
+    },
     {
       "id": 2253,
       "ts": "2026-12-11T12:32:31.677168+00:00",
@@ -4611,7 +4675,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:45:39.180287+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official arithmetic mean of finalized daily settled values of the Ornn OCPI-H200 index for December 2026.",
@@ -4674,7 +4738,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:45:38.863735+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -4927,7 +4991,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:45:40.372399+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules rely strictly on Binance 1-minute candle Low price for BTC/USDT during December 2026.",
@@ -4959,7 +5023,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:45:39.478225+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price candles through the end of the month.",
@@ -5118,7 +5182,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:45:39.333226+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Abrechnung basierend auf dem offiziellen Ornn OCPI-B300 Index für den Dezember 2026.",
@@ -5319,72 +5383,6 @@
           "‘I doubled my money on tech stocks. Should I sell now before the AI bubble bursts?’ - The Telegraph",
           "Is the AI bubble bursting? One construction halt, 675 billion dollars in lost market value – and the case against a big bang - AktienCheck.d",
           "What happens to US dollar if AI bubble bursts? 3 reasons Deutsche Bank is worried - Livemint"
-        ]
-      }
-    },
-    {
-      "id": 2230,
-      "ts": "2026-12-11T10:17:07.251036+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.7950",
-      "p_blind": "0.3500",
-      "p_blended": "0.6286",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1396",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T12:31:03.598596+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official MPC meeting statement on December 17, 2026, regarding any 25 bps rate hike.",
-        "base_rate": 0.25,
-        "bull_case": "Recent institutional forecasts, such as from Standard Chartered, anticipate a Bank of England rate hike at the upcoming December meeting due to persistent inflationary pressures.",
-        "bear_case": "Historically, central banks frequently pause or hold rates steady unless inflation surprises significantly to the upside, and market consensus generally leans toward caution.",
-        "summary_de": "Obwohl einige Analysten wie Standard Chartered eine Zinserhöhung der Bank of England im Dezember erwarten, bleibt das Gesamtszenario für eine Zinserhöhung um 25 Basispunkte unsicher.",
-        "news_used": [
-          "Standard Chartered expects Bank of England rate hike next week, advances forecast - The Economic Times",
-          "Major central banks keep hiking rates, but next year could see some cuts - WTVB",
-          "Below 1.3050: British Pound slips as Fed lifts rates, with US CPI inflation data due - www.tmgm.com",
-          "British Pound weakens below 1.3050 following Fed rate hike, with US CPI inflation data due - www.tmgm.com",
-          "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms - FXStreet",
-          "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors"
-        ]
-      }
-    },
-    {
-      "id": 2229,
-      "ts": "2026-12-11T10:02:13.253603+00:00",
-      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8250",
-      "p_blind": "0.4500",
-      "p_blended": "0.7559",
-      "confidence": "0.5000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0741",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T12:01:10.044009+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the arithmetic mean of daily settled values of the Ornn OCPI-H200 index in December 2026.",
-        "base_rate": 0.5,
-        "bull_case": "Continued high enterprise demand for H200 chips and constrained cloud supply could keep rental prices elevated above $6.00.",
-        "bear_case": "Rapid advancements in newer GPU architectures (like Blackwell or subsequent generations) could accelerate depreciation and drive H200 rental prices below $6.00 by late 2026.",
-        "summary_de": "Da es sich um einen langfristigen Vertrag bis Dezember 2026 handelt, ist die Preisentwicklung ungewiss, wobei technologische Veralterung tendenziell eher zu sinkenden Mietpreisen führt.",
-        "news_used": [
-          "Intel says AI demand depletes CPU inventory, plans to double Granite Rapids output - Crypto Briefing",
-          "Intel Runs Out of Finished CPUs as AI Demand Surges, Plans to Double Granite Rapids Output - PrimeXBT"
         ]
       }
     }
@@ -6543,6 +6541,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2357,
+      "ts": "2026-12-11T12:46:46.593010+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1097,
+      "candidates_found": 49,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 68.83,
+      "errors": []
+    },
+    {
       "id": 2356,
       "ts": "2026-12-11T12:32:31.680548+00:00",
       "dry_run": 0,
@@ -6770,18 +6780,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.24,
-      "errors": []
-    },
-    {
-      "id": 2337,
-      "ts": "2026-12-11T07:16:48.502419+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1149,
-      "candidates_found": 61,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.48,
       "errors": []
     }
   ]
