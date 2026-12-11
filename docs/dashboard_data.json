@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:17:16.306520+00:00",
+  "generated_at": "2026-12-11T17:32:05.984715+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10124.2,
-    "reconciled_equity_usd": 10124.2,
+    "equity_usd": 10123.03,
+    "reconciled_equity_usd": 10123.03,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 227.14,
-    "deployed_pct": 2.24,
-    "total_pnl_usd": 124.2,
-    "total_pnl_pct": 1.24,
-    "unrealized_pnl_usd": -989.19,
+    "positions_value_usd": 225.97,
+    "deployed_pct": 2.23,
+    "total_pnl_usd": 123.03,
+    "total_pnl_pct": 1.23,
+    "unrealized_pnl_usd": -990.36,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2405,
     "brier_market_score": 0.198,
     "brier_unique_markets": 154,
-    "total_forecasts": 2285,
+    "total_forecasts": 2287,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 133.71,
     "other": 8.0,
-    "economics": 85.43
+    "economics": 84.26
   },
   "equity_curve": [
     {
@@ -132,13 +132,6 @@
       "equity": 10711.78,
       "cash": 10711.78,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T09:01:46.727165+00:00",
-      "equity": 10711.79,
-      "cash": 9897.06,
-      "deployed_pct": 7.61,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T09:16:54.926060+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.24,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T17:32:05.716455+00:00",
+      "equity": 10123.03,
+      "cash": 9897.06,
+      "deployed_pct": 2.23,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2185,
-      "current_value": 85.43,
-      "unrealized_pnl": 7.23,
+      "current_price": 0.2155,
+      "current_value": 84.26,
+      "unrealized_pnl": 6.06,
       "p_yes": 0.2918,
       "p_blended": 0.2918,
       "edge_net": 0.0928,
@@ -4594,6 +4594,66 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2287,
+      "ts": "2026-12-11T17:32:05.704553+00:00",
+      "market_id": "0x01df9ece3e6b35ca09c0b3eb6ac9cb3625000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.1100",
+      "p_blind": "0.1500",
+      "p_blended": "0.1203",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance ETH/USDT 1-minute candle Low price during the exact UTC equivalent of the specified Eastern Time date range.",
+        "base_rate": 0.12,
+        "bull_case": "Mit ~9.7% Abstand und hoher Krypto-Volatilität (~79% annualisiert) kann ein plötzlicher Flash-Crash oder Liquidation-Cascades den Preis kurzzeitig auf oder unter $1,300 drücken.",
+        "bear_case": "Der aktuelle Spot-Preis liegt stabil um $1,440, und ein Rücksetzer um fast 10% innerhalb der verbleibenden Zeit erfordert ein signifikantes negatives Momentum, das bisher nicht vorhanden ist.",
+        "summary_de": "Ethereum ist etwa 9,7 Prozent von der Marke von 1.300 US-Dollar entfernt, womit ein kurzzeitiger Rücksetzer angesichts der hohen Krypto-Volatilität zwar möglich, aber statistisch weniger wahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,439.81 (24h range: $1,411.00 - $1,478.37, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,300.00: -9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.5d (1-sigma move = +/-6.5%, distance = 1.57 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 2286,
+      "ts": "2026-12-11T17:32:02.286397+00:00",
+      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
+      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.7650",
+      "p_blind": "0.0800",
+      "p_blended": "0.3391",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.4309",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official announcement or consensus confirmation of a mutually agreed suspension of direct military engagement by December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "International pressure, economic exhaustion, or a sudden diplomatic breakthrough could force an unexpected temporary or formal ceasefire before the end of 2026.",
+        "bear_case": "Deep-seated territorial disputes, maximalist war aims by both Putin and Zelenskyy, and ongoing active fighting make a formal negotiated ceasefire highly unlikely in the near term.",
+        "summary_de": "Trotz anhaltender internationaler Diplomatie signalisieren die Kriegsparteien keine Bereitschaft zu einem sofortigen Waffenstillstand, weshalb eine Einigung bis Jahresende sehr unwahrscheinlich ist.",
+        "news_used": [
+          "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
+          "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+        ]
+      }
+    },
     {
       "id": 2285,
       "ts": "2026-12-11T17:17:15.916300+00:00",
@@ -4863,7 +4923,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T17:30:55.270599+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle High price strictly governs resolution through December 13, 11:59 PM ET.",
@@ -5271,7 +5331,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T15:45:45.680083+00:00",
+      "last_checked_ts": "2026-12-11T17:30:55.270599+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle High prices for BTC/USDT through Dec 13, 2021/2026.",
@@ -5318,70 +5378,6 @@
           "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld",
           "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg"
         ]
-      }
-    },
-    {
-      "id": 2262,
-      "ts": "2026-12-11T15:17:36.336514+00:00",
-      "market_id": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
-      "question": "Will Spirit Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2500",
-      "p_blind": "0.2800",
-      "p_blended": "0.2637",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0137",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T16:15:48.242111+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "HLTV or consensus reporting will clearly define the winner before the deadline of Dec 15, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Team Spirit is currently playing in the quarter-finals against FURIA at PGL Major Singapore 2026 and remains one of the top elite CS2 contenders with strong tournament pedigree.",
-        "bear_case": "Spirit faces tough competition in the bracket from remaining heavyweights like Vitality, G2, and NAVI, making a clean sweep to the title statistically challenging.",
-        "summary_de": "Team Spirit hat das Viertelfinale des PGL Major Singapore 2026 erreicht, steht jedoch vor starker Konkurrenz im verbleibenden Teilnehmerfeld.",
-        "news_used": [
-          "1win vs. FURIA/Spirit winner at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "PGL Major Singapore quarter-finals live: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg",
-          "Prediction for FURIA vs Spirit at PGL Major Singapore 2026 - Skin.Club Community",
-          "G2, NAVI advance to PGL Major Singapore semifinals - Big News Network.com",
-          "NAVI vs FUT Recap: Natus Vincere Into PGL Major Singapore 2026 Semis - EGamersWorld",
-          "Singapore Major quarter-finals day two: Vitality vs THE ONE and FURIA vs Spirit - Pley.gg"
-        ]
-      }
-    },
-    {
-      "id": 2261,
-      "ts": "2026-12-11T14:46:51.681480+00:00",
-      "market_id": "0x012eb39f9f25571de1be714144a69c31f6000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $32,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1250",
-      "p_blind": "0.1400",
-      "p_blended": "0.1291",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0091",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T16:45:42.354470+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard Binance 1-minute low price condition, clear and unambiguous rules.",
-        "base_rate": 0.12,
-        "bull_case": "Bitcoin experiences high volatility and severe liquidations typical of crypto markets, and a flash crash could cover the remaining 29.2% distance before the end of the month.",
-        "bear_case": "Current spot is at $45,899, requiring a massive ~29.2% drop in less than three weeks without any major immediate macro catalyst driving such an extreme move.",
-        "summary_de": "Trotz der hohen Volatilität von Kryptowährungen ist ein Rücksetzer um fast 30 % auf 32.500 US-Dollar innerhalb von knapp drei Wochen angesichts des aktuellen Kurses statistisch eher unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $45,899.90 (24h range: $45,840.20 - $48,282.50, 30d realized annualized vol: ~86%).\nDistance from live spot to $32,500.00: -29.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.6d (1-sigma move = +/-20.5%, distance = 1.68 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6539,6 +6535,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2374,
+      "ts": "2026-12-11T17:32:05.717229+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1240,
+      "candidates_found": 49,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.12,
+      "errors": []
+    },
+    {
       "id": 2373,
       "ts": "2026-12-11T17:17:15.929559+00:00",
       "dry_run": 0,
@@ -6775,18 +6783,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 71.99,
-      "errors": []
-    },
-    {
-      "id": 2354,
-      "ts": "2026-12-11T12:02:25.589454+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1151,
-      "candidates_found": 51,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.24,
       "errors": []
     }
   ]
