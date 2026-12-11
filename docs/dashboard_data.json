@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:46:33.856094+00:00",
+  "generated_at": "2026-12-11T12:02:25.976669+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10135.9,
-    "reconciled_equity_usd": 10135.9,
+    "equity_usd": 10125.77,
+    "reconciled_equity_usd": 10125.77,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 238.84,
-    "deployed_pct": 2.36,
-    "total_pnl_usd": 135.9,
-    "total_pnl_pct": 1.36,
-    "unrealized_pnl_usd": -977.49,
+    "positions_value_usd": 228.71,
+    "deployed_pct": 2.26,
+    "total_pnl_usd": 125.77,
+    "total_pnl_pct": 1.26,
+    "unrealized_pnl_usd": -987.62,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2446,
     "brier_market_score": 0.201,
     "brier_unique_markets": 151,
-    "total_forecasts": 2244,
+    "total_forecasts": 2245,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 139.93,
+    "geopolitics": 133.71,
     "other": 8.0,
-    "economics": 90.91
+    "economics": 87.0
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-04T12:00:00+00:00",
-      "equity": 10646.04,
-      "cash": 10646.04,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-04T13:00:00+00:00",
       "equity": 10646.04,
@@ -120,13 +114,6 @@
       "equity": 10708.23,
       "cash": 10708.23,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T01:46:51.045237+00:00",
-      "equity": 10646.04,
-      "cash": 9897.06,
-      "deployed_pct": 7.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T02:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.36,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T12:00:00+00:00",
+      "equity": 10125.96,
+      "cash": 10125.96,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-11T12:02:25.588702+00:00",
+      "equity": 10125.77,
+      "cash": 9897.06,
+      "deployed_pct": 2.26,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0225,
-      "current_value": 139.93,
-      "unrealized_pnl": -777.76,
+      "current_price": 0.0215,
+      "current_value": 133.71,
+      "unrealized_pnl": -783.98,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2325,
-      "current_value": 90.91,
-      "unrealized_pnl": 12.71,
+      "current_price": 0.2225,
+      "current_value": 87.0,
+      "unrealized_pnl": 8.8,
       "p_yes": 0.2087,
       "p_blended": 0.2087,
       "edge_net": 0.0647,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2245,
+      "ts": "2026-12-11T12:02:25.582575+00:00",
+      "market_id": "0x01f7fb17407f8088344bf1c65ef50ec678000000000000000000000000000000",
+      "question": "Will Ethereum reach $1,600 December 7-13?",
+      "category": "crypto",
+      "end_date": "2026-12-14T05:00:00+00:00",
+      "market_price": "0.0700",
+      "p_blind": "0.2200",
+      "p_blended": "0.0978",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on Binance 1-minute candle high prices for ETH/USDT between Dec 7 and Dec 13, 2026. Clear and unambiguous rules.",
+        "base_rate": 0.2,
+        "bull_case": "High crypto volatility (~79% annualized) and heavy fat tails mean an intraday spike of ~9.9% over the remaining timeframe is well within historical crypto behavior.",
+        "bear_case": "ETH is currently trading around $1,456 with limited bullish momentum or immediate catalysts, requiring a nearly 10% move within a short window, making failure more probable.",
+        "summary_de": "Ethereum notiert aktuell bei rund 1456 USD und müsste für ein Erreichen der Marke von 1600 USD bis zum 13. Dezember um knapp 10 Prozent steigen, was angesichts der Volatilität zwar möglich, aber unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,456.46 (24h range: $1,427.04 - $1,492.57, 30d realized annualized vol: ~79%).\nDistance from live spot to $1,600.00: +9.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-6.8%, distance = 1.38 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 2244,
       "ts": "2026-12-11T11:46:33.559348+00:00",
@@ -4711,7 +4740,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:01:07.671573+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based strictly on Binance ETH/USDT 1-minute candle lows during Dec 7-13.",
@@ -4964,7 +4993,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T12:01:06.673027+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "HLTV event outcome determines the winner cleanly according to standard tournament rules.",
@@ -5093,7 +5122,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:30:55.338911+00:00",
+      "last_checked_ts": "2026-12-11T12:01:10.044009+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the arithmetic mean of daily settled values of the Ornn OCPI-H200 index in December 2026.",
@@ -5359,41 +5388,6 @@
           "Deutsche Bank: If the AI bubble bursts, the U.S. dollar will fall more than it did during the dot-com bubble. - 富途牛牛",
           "Goldman warns Nscale may signal Nvidia financing weakness, AI stocks could fall 8-10% - Crypto Briefing",
           "Article - New Report Highlights the Lurking Economic Fallout from the AI Bubble Burst - Consumer Federation of America"
-        ]
-      }
-    },
-    {
-      "id": 2220,
-      "ts": "2026-12-11T08:47:06.964007+00:00",
-      "market_id": "0x1a2d553deb4eaa939d1c4fdccd6b2d09ac98cf94fd0f7ad9397821051a4b92eb",
-      "question": "Will G2 Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.0875",
-      "p_blind": "0.3500",
-      "p_blended": "0.1480",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T10:30:55.016278+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV geregelt; Gewinner ist klar definiert.",
-        "base_rate": 0.25,
-        "bull_case": "G2 hat NIP im Viertelfinale souverän mit 2-0 geschlagen und steht stark im Halbfinale des PGL Major Singapore 2026.",
-        "bear_case": "Starke Konkurrenten wie NAVI und Vitality sind ebenfalls im Turnier und stellen eine enorme Hürde dar.",
-        "summary_de": "G2 hat sich stark ins Halbfinale des PGL Major Singapore 2026 gespielt, muss sich aber gegen verbleibende Top-Favoriten durchsetzen.",
-        "news_used": [
-          "NertZ Explains G2’s Run to the Singapore Major Semi-Final - Skin.Club Community",
-          "G2 Smash NIP To Progress To PGL Major Singapore 2026 Semi-Finals - Hotspawn",
-          "G2 and NAVI Reach PGL Major Singapore Semi-Finals With 2-0 Quarter-Final Wins - RG.org",
-          "G2 and NAVI pick up 2-0 wins to kick off the PGL Major Singapore playoffs - Dust2.us",
-          "makazze on beating FUT and facing G2 at Singapore Major - Skin.Club Community",
-          "Prediction for Vitality vs 1win at PGL Major Singapore 2026 Playoffs - Skin.Club Community"
         ]
       }
     }
@@ -6552,6 +6546,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2354,
+      "ts": "2026-12-11T12:02:25.589454+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1151,
+      "candidates_found": 51,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 81.24,
+      "errors": []
+    },
+    {
       "id": 2353,
       "ts": "2026-12-11T11:46:33.576852+00:00",
       "dry_run": 0,
@@ -6779,18 +6785,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 71.94,
-      "errors": []
-    },
-    {
-      "id": 2334,
-      "ts": "2026-12-11T06:16:44.649038+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1138,
-      "candidates_found": 44,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 65.09,
       "errors": []
     }
   ]
