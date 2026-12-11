@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:17:11.381395+00:00",
+  "generated_at": "2026-12-11T18:32:20.630038+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10108.07,
-    "reconciled_equity_usd": 10108.07,
+    "equity_usd": 10117.4,
+    "reconciled_equity_usd": 10117.4,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 211.01,
-    "deployed_pct": 2.09,
-    "total_pnl_usd": 108.07,
-    "total_pnl_pct": 1.08,
-    "unrealized_pnl_usd": -1005.32,
+    "positions_value_usd": 220.34,
+    "deployed_pct": 2.18,
+    "total_pnl_usd": 117.4,
+    "total_pnl_pct": 1.17,
+    "unrealized_pnl_usd": -995.99,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2391,
     "brier_market_score": 0.1968,
     "brier_unique_markets": 155,
-    "total_forecasts": 2297,
+    "total_forecasts": 2299,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 118.16,
+    "geopolitics": 127.49,
     "other": 8.0,
     "economics": 84.85
   },
@@ -132,13 +132,6 @@
       "equity": 10834.39,
       "cash": 10834.39,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T10:01:47.549317+00:00",
-      "equity": 10834.39,
-      "cash": 9897.06,
-      "deployed_pct": 8.65,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T10:16:29.784634+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.09,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-11T18:32:20.219875+00:00",
+      "equity": 10117.4,
+      "cash": 9897.06,
+      "deployed_pct": 2.18,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.019,
-      "current_value": 118.16,
-      "unrealized_pnl": -799.53,
+      "current_price": 0.0205,
+      "current_value": 127.49,
+      "unrealized_pnl": -790.2,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4594,6 +4594,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2299,
+      "ts": "2026-12-11T18:32:20.217876+00:00",
+      "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5550",
+      "p_blind": "0.3500",
+      "p_blended": "0.4992",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0608",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Index values are strictly defined by Ornn daily settlements for December 2026, rounded to the nearest cent.",
+        "base_rate": 0.4,
+        "bull_case": "Persistent high demand for AI compute and constrained supply of H100 SXM GPUs could keep hourly rental rates elevated above $2.90 throughout December 2026.",
+        "bear_case": "Rapid adoption of newer hardware generations (like H200 and B200 Blackwell chips) and expanding cloud capacity are driving long-term deflationary pressure on legacy H100 rental prices.",
+        "summary_de": "Der Durchschnittspreis für H100-Mietpreise dürfte bis Dezember 2026 aufgrund technologischer Veralterung und steigender Konkurrenz durch neuere Chipgenerationen voraussichtlich unter 2,90 US-Dollar fallen.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2298,
+      "ts": "2026-12-11T18:32:18.251143+00:00",
+      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
+      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8600",
+      "p_blind": "0.7200",
+      "p_blended": "0.8069",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0531",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "A mutually agreed suspension of direct military engagement effective by Dec 31, 2026, satisfies the contract rules.",
+        "base_rate": 0.15,
+        "bull_case": "Recent breaking news reports that Donald Trump stated Vladimir Putin agreed to a holiday ceasefire starting December 31, which would meet the criteria if confirmed and implemented.",
+        "bear_case": "Ukraine has not yet confirmed the agreement, and Russian or Ukrainian denials or implementation failures could prevent the ceasefire from officially taking effect before the deadline.",
+        "summary_de": "Aktuelle Berichte über eine von Putin und Trump vereinbarte Weihnachtsrunde ab dem 31. Dezember erhöhen die Wahrscheinlichkeit eines Waffenstillstands vor Jahresende erheblich, sofern Kijev zustimmt.",
+        "news_used": [
+          "Is there a Christmas ceasefire in Ukraine? Not yet: Trump says Putin agreed to New Year and January truces - Nacionale",
+          "Trump says that putin agreed to holiday ceasefire from December 31 through January 2 and from January 6 through January 8 - Ukranews",
+          "Putin agrees to 'holiday ceasefire' with Ukraine, Trump says - RBC-Ukraine",
+          "Putin, Trump agree on temporary ceasefire in Ukraine - trend.az",
+          "Trump Says Putin Agreed To 2 Holiday Ceasefires In Ukraine During New Year, Orthodox Christmas - ABP Live English",
+          "Putin agreed to a holiday ceasefire with Ukraine, Trump said - Корабелов.ІНФО"
+        ]
+      }
+    },
     {
       "id": 2297,
       "ts": "2026-12-11T18:17:10.923506+00:00",
@@ -4873,7 +4936,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T18:31:05.713446+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low candles through December 31, 2026, 11:59 PM ET.",
@@ -5000,7 +5063,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-11T18:31:05.504665+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based on the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B300 index published for December 2026.",
@@ -5336,62 +5399,6 @@
           "1win vs. FURIA at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
           "The One and FURIA round out the Top 4 at the CS2 Singapore Major - GosuGamers"
         ]
-      }
-    },
-    {
-      "id": 2274,
-      "ts": "2026-12-11T16:17:38.731362+00:00",
-      "market_id": "0x32018ac6e226dbcf3154e78f6f834e381077a23bb412dc9d28f480613e34b21e",
-      "question": "AI lab announces Riemann Hypothesis solution in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2200",
-      "p_blind": "0.0300",
-      "p_blended": "0.1284",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0916",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T18:15:44.165270+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official announcement by an eligible AI lab of a solution to the Riemann Hypothesis by the end of 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Rapid advancements in automated reasoning and mathematical theorem provers like Lean could lead to a breakthrough on a Millennium Prize Problem by a major lab before the end of 2026.",
-        "bear_case": "The Riemann Hypothesis remains one of the most notoriously difficult unsolved problems in mathematics, and current AI systems are still far from generating a complete, novel proof without human-led breakthroughs.",
-        "summary_de": "Obwohl KI-gestützte Beweisassistenten Fortschritte machen, bleibt ein vollständiger Beweis der Riemann-Hypothese durch ein KI-Labor bis Ende 2026 äußerst unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2273,
-      "ts": "2026-12-11T16:17:34.292719+00:00",
-      "market_id": "0x096961377d74a7014436580668d38d25fcba754bff1f75b61f25abe91e4a54f8",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2250",
-      "p_blind": "0.3500",
-      "p_blended": "0.2540",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0340",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T17:01:09.406322+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index average for December 2026, using finalized daily settled values.",
-        "base_rate": 0.4,
-        "bull_case": "Continued high demand for AI compute and specialized cloud instances could keep H100 rental prices elevated above $3.00 throughout December 2026.",
-        "bear_case": "Rapid hardware depreciation, newer GPU generations (like Blackwell), and increasing cloud supply typically drive down hourly H100 rental rates below $3.00 over time.",
-        "summary_de": "Aufgrund des kontinuierlichen Preisverfalls bei älterer GPU-Hardware und wachsender Konkurridenz durch neuere Architekturen liegt die Wahrscheinlichkeit für einen durchschnittlichen H100-Mietpreis über 3 US-Dollar im Dezember 2026 unter 50 Prozent.",
-        "news_used": []
       }
     }
   ],
@@ -6549,6 +6556,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2378,
+      "ts": "2026-12-11T18:32:20.220313+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1235,
+      "candidates_found": 46,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 77.29,
+      "errors": []
+    },
+    {
       "id": 2377,
       "ts": "2026-12-11T18:17:10.953025+00:00",
       "dry_run": 0,
@@ -6787,18 +6806,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.11,
-      "errors": []
-    },
-    {
-      "id": 2358,
-      "ts": "2026-12-11T13:16:47.340308+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1130,
-      "candidates_found": 44,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.78,
       "errors": []
     }
   ]
