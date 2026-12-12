@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:46:34.976521+00:00",
+  "generated_at": "2026-12-12T03:16:44.192099+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10107.39,
-    "reconciled_equity_usd": 10107.39,
+    "equity_usd": 10106.04,
+    "reconciled_equity_usd": 10106.04,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 210.33,
-    "deployed_pct": 2.08,
-    "total_pnl_usd": 107.39,
-    "total_pnl_pct": 1.07,
-    "unrealized_pnl_usd": -1006.0,
+    "positions_value_usd": 208.98,
+    "deployed_pct": 2.07,
+    "total_pnl_usd": 106.04,
+    "total_pnl_pct": 1.06,
+    "unrealized_pnl_usd": -1007.35,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2362,
     "brier_market_score": 0.192,
     "brier_unique_markets": 163,
-    "total_forecasts": 2358,
+    "total_forecasts": 2359,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 149.26,
+    "geopolitics": 146.15,
     "other": 7.11,
-    "economics": 53.96
+    "economics": 55.72
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T03:00:00+00:00",
-      "equity": 10648.7,
-      "cash": 10648.7,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-05T04:00:00+00:00",
       "equity": 10741.99,
@@ -138,13 +132,6 @@
       "equity": 10892.67,
       "cash": 10892.67,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T19:46:15.721686+00:00",
-      "equity": 10892.67,
-      "cash": 9897.06,
-      "deployed_pct": 9.14,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T20:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.08,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T03:00:00+00:00",
+      "equity": 10104.28,
+      "cash": 10104.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T03:16:43.855342+00:00",
+      "equity": 10106.04,
+      "cash": 9897.06,
+      "deployed_pct": 2.07,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.024,
-      "current_value": 149.26,
-      "unrealized_pnl": -768.43,
+      "current_price": 0.0235,
+      "current_value": 146.15,
+      "unrealized_pnl": -771.54,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.138,
-      "current_value": 53.96,
-      "unrealized_pnl": -24.24,
+      "current_price": 0.1425,
+      "current_value": 55.72,
+      "unrealized_pnl": -22.48,
       "p_yes": 0.2353,
       "p_blended": 0.2353,
       "edge_net": 0.1013,
@@ -4594,6 +4594,40 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2359,
+      "ts": "2026-12-12T03:16:43.837359+00:00",
+      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.7150",
+      "p_blind": "0.8500",
+      "p_blended": "0.7779",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0679",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if any Binance 1-minute BTC/USDT low candle is <= $45,000 before end of December 2026.",
+        "base_rate": 0.75,
+        "bull_case": "Bitcoin has already dipped to $45,620 recently amid market volatility, and remaining distance to $45,000 is only about 5.1%, easily reachable given current 87% annualized volatility.",
+        "bear_case": "Macro conditions or technical supports might hold above $45,000 for the rest of December, preventing further downside.",
+        "summary_de": "Bitcoin ist im Dezember bereits in die Nähe von 45.600 USD gefallen, und bei anhaltend hoher Volatilität ist ein weiterer Rücksetzer um rund 5% auf 45.000 USD sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin Dips to $45,620 Before Recovering Most of Its Losses on December 11 - Wisevoter",
+          "Bitcoin dips to $45,620 as oil falls and tech stocks rebound - PrimeXBT",
+          "Bitcoin eyes $45K as oil tumbles, tech stocks rebound - TradingView",
+          "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - The Coin Republic"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,408.40 (24h range: $45,623.80 - $47,619.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -5.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.1d (1-sigma move = +/-20.3%, distance = 0.26 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 2358,
       "ts": "2026-12-12T02:46:34.670305+00:00",
@@ -4757,7 +4791,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T03:15:45.967569+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner as per HLTV or credible consensus by December 15, 2026.",
@@ -4792,7 +4826,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T03:15:46.614138+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as US-initiated air or surface-to-surface missile strikes impacting Iran by Dec 15 2026, 11:59 PM IRST. Intercepted munitions or other actions do not count.",
@@ -4941,7 +4975,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T00:45:39.521541+00:00",
+      "last_checked_ts": "2026-12-12T03:15:45.139588+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the Binance BTC/USDT 1-minute candle at 12:00 ET on December 15, 2026, which is standard and unambiguous.",
@@ -5126,7 +5160,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T00:30:53.780646+00:00",
+      "last_checked_ts": "2026-12-12T03:15:44.666165+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome depends strictly on Binance BTC/USDT 1-minute candle lows touching or dropping below $44,000 between Dec 7 and Dec 13, 2026.",
@@ -5317,41 +5351,6 @@
         "bear_case": "A specific 20-tweet range out of a broad distribution is narrow, making deviations above or below much more likely.",
         "summary_de": "Da ein Zielbereich von nur 20 Tweets relativ schmal ist, ist die Wahrscheinlichkeit für dieses exakte Intervall historisch gesehen eher gering.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2334,
-      "ts": "2026-12-11T22:46:47.193225+00:00",
-      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-      "question": "AI bubble burst in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5105",
-      "p_blind": "0.4200",
-      "p_blended": "0.4681",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0429",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T02:30:50.654868+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Bedingungen für das Eintreten von mindestens drei Ereignissen innerhalb von 90 Tagen sind präzise definiert, wobei Nvidia (aktuell 48% unter Allzeithoch) extrem nahe am Schwellenwert von 50% notiert.",
-        "base_rate": 0.25,
-        "bull_case": "Nvidia ist nur noch 3% von seinem -50%-Schwellenwert entfernt, und eine breite Marktkorrektur im Dezember 2026 könnte das Abgleiten von Nvidia und SOXX beschleunigen und damit die erforderlichen drei Kriterien erfüllen.",
-        "bear_case": "Obwohl Nvidia stark gefallen ist, müssen drei unabhängige harte Kriterien (wie Pleite von OpenAI/Anthropic oder drastischer GPU-Preisverfall) innerhalb des engen 90-Tage-Fensters gleichzeitig erfüllt werden, was historisch selten ist.",
-        "summary_de": "Da Nvidia bereits 48 Prozent unter seinem Höchststand notiert und globale Marktkorrekturen im Gange sind, steigt die Wahrscheinlichkeit für das Erreichen der marktdefinierten Kriterien bis Jahresende spürbar an.",
-        "news_used": [
-          "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - The Motley Fool",
-          "FTSE 100 sinks as global stock market rout dashes hopes of Santa rally - This is Money",
-          "Nvidia Shares Drop 5.5%, Triggering AI Bubble Bet on Polymarket - KuCoin",
-          "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet - Benzinga",
-          "Opinion: The AI Bubble Is “Not Really Going to Burst,” per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com",
-          "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing"
-        ]
       }
     }
   ],
@@ -6509,6 +6508,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2408,
+      "ts": "2026-12-12T03:16:43.856084+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1180,
+      "candidates_found": 52,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.2,
+      "errors": []
+    },
+    {
       "id": 2407,
       "ts": "2026-12-12T02:46:34.690419+00:00",
       "dry_run": 0,
@@ -6734,18 +6745,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.01,
-      "errors": []
-    },
-    {
-      "id": 2388,
-      "ts": "2026-12-11T21:02:31.104406+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1122,
-      "candidates_found": 48,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 85.18,
       "errors": []
     }
   ]
