@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:32:05.708193+00:00",
+  "generated_at": "2026-12-12T06:46:42.395002+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10126.57,
-    "reconciled_equity_usd": 10126.57,
+    "equity_usd": 10123.06,
+    "reconciled_equity_usd": 10123.06,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 229.51,
-    "deployed_pct": 2.27,
-    "total_pnl_usd": 126.57,
-    "total_pnl_pct": 1.27,
-    "unrealized_pnl_usd": -986.82,
+    "positions_value_usd": 226.0,
+    "deployed_pct": 2.23,
+    "total_pnl_usd": 123.06,
+    "total_pnl_pct": 1.23,
+    "unrealized_pnl_usd": -990.33,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2385,
     "brier_market_score": 0.195,
     "brier_unique_markets": 164,
-    "total_forecasts": 2386,
+    "total_forecasts": 2389,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 164.81,
+    "geopolitics": 161.7,
     "other": 8.0,
-    "economics": 56.7
+    "economics": 56.3
   },
   "equity_curve": [
     {
@@ -138,13 +138,6 @@
       "equity": 10706.09,
       "cash": 10706.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T23:16:29.393783+00:00",
-      "equity": 10706.1,
-      "cash": 9897.06,
-      "deployed_pct": 7.56,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T23:31:39.351510+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.27,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T06:46:42.014439+00:00",
+      "equity": 10123.06,
+      "cash": 9897.06,
+      "deployed_pct": 2.23,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0265,
-      "current_value": 164.81,
-      "unrealized_pnl": -752.88,
+      "current_price": 0.026,
+      "current_value": 161.7,
+      "unrealized_pnl": -755.99,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.145,
-      "current_value": 56.7,
-      "unrealized_pnl": -21.5,
+      "current_price": 0.144,
+      "current_value": 56.3,
+      "unrealized_pnl": -21.9,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,107 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2389,
+      "ts": "2026-12-12T06:46:42.012530+00:00",
+      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2650",
+      "p_blind": "0.5200",
+      "p_blended": "0.3260",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0660",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules clearly specify Binance 1-minute candle high/low for BTC/USDT through Dec 31, 2026.",
+        "base_rate": 0.47,
+        "bull_case": "Bitcoin requires only a ~15.8% gain from current spot (~$47.5k) to reach $55k over the next roughly 2.5 weeks, which is well within historical crypto volatility and fat-tail behavior.",
+        "bear_case": "With less than 20 days remaining until the deadline and current prices hovering well below $50k, momentum may be insufficient to close the 15.8% gap without a major sudden rally.",
+        "summary_de": "Bitcoin benötigt einen Anstieg von rund 15,8% innerhalb von knapp drei Wochen, was angesichts der hohen Krypto-Volatilität durchaus erreichbar ist, aber von kurzfristigen Markttrends abhängt.",
+        "news_used": [
+          "ChatGPT Estimates Strategy Stock Will End Q1 2027 at $65 - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,497.90 (24h range: $45,623.80 - $47,723.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $55,000.00: +15.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.9d (1-sigma move = +/-20.3%, distance = 0.72 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2388,
+      "ts": "2026-12-12T06:46:40.321716+00:00",
+      "market_id": "0xfc68cfe2c42141d5bfcd17e8bc096562b1b63f60d33b4692cfb98e45f3a23716",
+      "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.5450",
+      "p_blind": "0.8800",
+      "p_blended": "0.7511",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2011",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires confirmed major prisoner exchange (>1,000 individuals) by Dec 15, 2026, 11:59 PM ET.",
+        "base_rate": 0.2,
+        "bull_case": "Trump announced a major prisoner swap of 3,404 prisoners backed by Putin and Zelensky for the holidays.",
+        "bear_case": "Implementation delays or last-minute breakdown of the agreed framework before the December 15 deadline.",
+        "summary_de": "Da Trump, Putin und Selenskyj sich auf einen großen Weihnachtsaustausch von über 3.000 Gefangenen geeinigt haben, ist die Wahrscheinlichkeit eines erfolgreichen Austauschs vor Fristablauf stark gestiegen.",
+        "news_used": [
+          "Trump announces two holiday ceasefires in Ukraine and major prisoner swap with Putin - Daily Times",
+          "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "Russia, Ukraine back proposed Christmas and New Year ceasefire - Bol News",
+          "Trump and Putin agree to a truce in Ukraine during the holidays: 3,404 prisoners to be exchanged - Zamin.uz",
+          "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+          "A significant \"breakthrough\" in resolving the Russia-Ukraine conflict: Proposal for a ceasefire and prisoner exchange. - Vietnam.vn"
+        ]
+      }
+    },
+    {
+      "id": 2387,
+      "ts": "2026-12-12T06:46:38.878504+00:00",
+      "market_id": "0xcb9c2e0c83ff1f14f9fb9a21195008c37a46dad712a5b61ea370a8a64d605c76",
+      "question": "Will Jeremiah Smith win the 2026 Heisman Trophy?",
+      "category": "sports",
+      "end_date": "2026-12-27T04:59:00+00:00",
+      "market_price": "0.9555",
+      "p_blind": "0.9200",
+      "p_blended": "0.9382",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The market resolves based on the official winner announced at the Heisman ceremony on December 12, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Jeremiah Smith has swept major precursor awards like the Maxwell and Biletnikoff and is heavily favored entering the ceremony tonight.",
+        "bear_case": "Wide receivers historically face an uphill battle against quarterbacks in Heisman voting, and an upset by a standout QB remains possible.",
+        "summary_de": "Jeremiah Smith gilt nach dem Gewinn zahlreicher Vorab-Auszeichnungen als klarer Favorit auf den Heisman Trophy 2026.",
+        "news_used": [
+          "Ohio State’s Jeremiah Smith headlines college football award winners - SRN News",
+          "Jeremiah Smith trolls Michigan during Heisman Trophy press conference - The Big Lead",
+          "Ohio State’s Jeremiah Smith Wins Maxwell And Biletnikoff Awards Before Heisman Ceremony - Dallas Hoops Journal",
+          "Heisman Trophy we will see who wins tonight - Sports Talk Florida",
+          "Ohio State's Jeremiah Smith wins Maxwell and Biletnikoff awards a day before Heisman ceremony - Columbia Missourian",
+          "Unanimous All-American Tracker: Jeremiah Smith Named Walter Camp First-Team All-American - Eleven Warriors"
+        ]
+      }
+    },
     {
       "id": 2386,
       "ts": "2026-12-12T06:32:05.274116+00:00",
@@ -4611,7 +4712,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T06:45:38.677700+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official Bank of England MPC decision statement released on December 17, 2026.",
@@ -4639,7 +4740,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T06:45:36.960806+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Kriterien definieren genau, welche militärischen Aktionen (z.B. Luft- oder Raketenangriffe mit direktem Impact) zählen und welche ausgeschlossen sind.",
@@ -4823,7 +4924,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T06:45:39.027505+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln beziehen sich klar auf den veröffentlichten Ornn OCPI-H200 Index für Dezember 2026.",
@@ -4851,7 +4952,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T06:45:37.347539+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Index tracks finalized daily settled values from Ornn OCPI-H200 for December 2026, resolving strictly based on arithmetic mean.",
@@ -5224,7 +5325,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T04:01:07.717540+00:00",
+      "last_checked_ts": "2026-12-12T06:45:37.999978+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen erfordern einen offiziellen Token-Launch von Jumper selbst oder einen durch Jumper offiziell bestätigten Token bis zum Stichtag 31. Dezember 2026.",
@@ -5261,104 +5362,6 @@
         "bear_case": "Historically, U.S. measles cases rarely exceed a few thousand per year (e.g., peak recent years around 1,200), making 10,000 cases an extremely high threshold.",
         "summary_de": "Historisch gesehen verzeichnet die USA selten mehr als einige tausend Masernfälle pro Jahr, weshalb die Schwelle von 10.000 Fällen extrem hoch und unwahrscheinlich ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2364,
-      "ts": "2026-12-12T03:46:43.823375+00:00",
-      "market_id": "0x012aad939aa80372f5be0d73390d07eb51000000000000000000000000000000",
-      "question": "Will Bitcoin reach $48,000 December 7-13?",
-      "category": "crypto",
-      "end_date": "2026-12-14T05:00:00+00:00",
-      "market_price": "0.7650",
-      "p_blind": "0.9500",
-      "p_blended": "0.8765",
-      "confidence": "0.9000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.1165",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T06:30:53.845849+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Bedingungen beziehen sich klar auf Binance BTC/USDT 1-Minuten-Kerzen bis zum Fristende.",
-        "base_rate": 0.5,
-        "bull_case": "Bitcoin hat laut Berichten die $48.000-Marke auf Binance bereits am 10. Dezember bei $48.194 berührt, was das Kriterium vor Fristende erfüllt.",
-        "bear_case": "Falls die bisherigen Berichte über das Überschreiten der $48.000 ungenau sind oder der Kurs bis zum 13. Dezember nicht mehr dorthin zurückkehrt.",
-        "summary_de": "Da Berichte bestätigen, dass Bitcoin auf Binance am 10. Dezember bereits über 48.000 USD gestiegen ist, steht ein Ja-Ergebnis extrem kurz vor der Bestätigung.",
-        "news_used": [
-          "Bitcoin Price Has 53% Odds of Hitting $48K by December 13: Polymarket - The Crypto Times",
-          "Bitcoin Price Slips Below $48,000 as US CPI Reaches 3.7% in November - The Coin Republic",
-          "Bitcoin rose above $48,000, reaching $48,194 on Binance’s spot market on Dec. 10. - Pluang",
-          "Bitcoin Breaks Above $48,000, Reaching $48,194 on Binance - TOKENPOST"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,506.20 (24h range: $45,623.80 - $47,619.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $48,000.00: +1.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.1d (1-sigma move = +/-6.5%, distance = 0.16 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2363,
-      "ts": "2026-12-12T03:46:42.400337+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.3025",
-      "p_blind": "0.4800",
-      "p_blended": "0.3657",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0707",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T05:01:02.171155+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance 1-minute candle Low for BTC/USDT during December 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Bitcoin is currently trading near $47,500 after a sharp 36% monthly drop, with news reporting a recent dip touching $40,800. High volatility (~87% annualized) makes another 15.8% drop to $40,000 entirely plausible before month-end.",
-        "bear_case": "Bitcoin recently bounced from $40,800 to $50,000, and with less than three weeks remaining in December, a retest of the absolute $40k floor might be avoided if macro stabilization holds.",
-        "summary_de": "Angesichts der hohen Volatilität und der kürzlichen Marktturbulenzen ist ein Rücksetzer auf 40.000 US-Dollar vor Jahresende gut möglich, wenngleich Bitcoin sich zuletzt etwas stabilisieren konnte.",
-        "news_used": [
-          "Bitcoin Falls 36% in a Month, So Where Is Its Floor? - Altcoin Buzz",
-          "Bitcoin's 4-Year Cycle Faces Crucial Test: $40,000 Bottom or 2027 Recovery? - Benzinga",
-          "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge - CNBC",
-          "Bitcoin rebounds from $40,800 to $50,000, slips again: Should crypto investors buy the dip or stay away? - Business Today"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,506.20 (24h range: $45,623.80 - $47,619.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $40,000.00: -15.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.1d (1-sigma move = +/-20.3%, distance = 0.85 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2362,
-      "ts": "2026-12-12T03:32:10.411870+00:00",
-      "market_id": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
-      "question": "Iran full airspace closure by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6800",
-      "p_blind": "0.0200",
-      "p_blended": "0.3421",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.3379",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T06:30:55.355027+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a general closure of the Tehran FIR not solely due to weather, applicable to all commercial flights before December 31, 2026, 23:59 ET.",
-        "base_rate": 0.05,
-        "bull_case": "A sudden major military escalation involving Iran and regional adversaries could force a total, pre-emptive closure of Iranian airspace for national security.",
-        "bear_case": "Iran generally prefers to keep corridors open or rely on localized NOTAMs and carrier-specific detours rather than a blanket national commercial airspace shutdown, making a full closure rare.",
-        "summary_de": "Ein vollständiger, genereller Luftraumverschluss über dem Iran ohne Wettergründe ist ein historisch extrem seltenes Ereignis, weshalb ein Ausgang mit Nein am wahrscheinlichsten bleibt.",
-        "news_used": [
-          "Middle East Airspace Detours Persist as IATA Counts 73.3 Million Extra Kilometres; Record El Nino Raises Asia-Pacific Weather Risk - Avi-Go"
-        ]
       }
     }
   ],
@@ -6516,6 +6519,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2419,
+      "ts": "2026-12-12T06:46:42.015446+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1197,
+      "candidates_found": 29,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.67,
+      "errors": []
+    },
+    {
       "id": 2418,
       "ts": "2026-12-12T06:32:05.285244+00:00",
       "dry_run": 0,
@@ -6741,18 +6756,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.62,
-      "errors": []
-    },
-    {
-      "id": 2399,
-      "ts": "2026-12-12T00:16:37.179915+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1122,
-      "candidates_found": 38,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.37,
       "errors": []
     }
   ]
