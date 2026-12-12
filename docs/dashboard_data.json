@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:46:39.318569+00:00",
+  "generated_at": "2026-12-12T08:02:16.964055+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,38 +11,32 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10107.91,
-    "reconciled_equity_usd": 10107.91,
+    "equity_usd": 10083.03,
+    "reconciled_equity_usd": 10083.03,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 210.85,
-    "deployed_pct": 2.09,
-    "total_pnl_usd": 107.91,
-    "total_pnl_pct": 1.08,
-    "unrealized_pnl_usd": -1005.48,
+    "positions_value_usd": 185.97,
+    "deployed_pct": 1.84,
+    "total_pnl_usd": 83.03,
+    "total_pnl_pct": 0.83,
+    "unrealized_pnl_usd": -1030.36,
     "total_trades": 674,
     "win_rate_pct": 63.6,
-    "max_drawdown_pct": -23.85,
+    "max_drawdown_pct": -23.93,
     "brier_score": 0.2023,
     "brier_resolved_count": 1457,
     "brier_blind_score": 0.2385,
     "brier_market_score": 0.195,
     "brier_unique_markets": 164,
-    "total_forecasts": 2394,
+    "total_forecasts": 2396,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 146.15,
+    "geopolitics": 121.27,
     "other": 8.0,
     "economics": 56.7
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T08:00:00+00:00",
-      "equity": 10710.89,
-      "cash": 10710.89,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-05T09:00:00+00:00",
       "equity": 10711.78,
@@ -144,13 +138,6 @@
       "equity": 10706.09,
       "cash": 10706.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T01:02:10.852990+00:00",
-      "equity": 10706.1,
-      "cash": 9897.06,
-      "deployed_pct": 7.56,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T01:16:25.199126+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.09,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T08:00:00+00:00",
+      "equity": 10083.03,
+      "cash": 10083.03,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T08:02:16.580663+00:00",
+      "equity": 10083.03,
+      "cash": 9897.06,
+      "deployed_pct": 1.84,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0235,
-      "current_value": 146.15,
-      "unrealized_pnl": -771.54,
+      "current_price": 0.0195,
+      "current_value": 121.27,
+      "unrealized_pnl": -796.42,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4594,6 +4594,64 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2396,
+      "ts": "2026-12-12T08:02:16.576246+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4505",
+      "p_blind": "0.5200",
+      "p_blended": "0.4690",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0210",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low price through the end of the month.",
+        "base_rate": 0.58,
+        "bull_case": "Bitcoin volatility remains elevated (~87% annualized), meaning a 10.4% drop over the remaining ~20 days of December is well within normal high-frequency fat-tail fluctuations.",
+        "bear_case": "Bitcoin is currently trading safely above $45,600 with strong support, requiring a sizable macro shock or liquidation cascade to reach $42,500 before month-end.",
+        "summary_de": "Bei einer impliziten Volatilität von rund 87 Prozent ist ein Rücksetzer um etwa zehn Prozent bis zum Monatsende im Kryptomarkt durchaus wahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,458.50 (24h range: $45,623.80 - $47,753.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $42,500.00: -10.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.9d (1-sigma move = +/-20.2%, distance = 0.55 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2395,
+      "ts": "2026-12-12T08:02:15.269744+00:00",
+      "market_id": "0x0107917c952bc2e99e2a8a0281942c7c3d000000000000000000000000000000",
+      "question": "Will Bitcoin reach $57,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.3800",
+      "p_blended": "0.2038",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0538",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any Binance 1-minute BTC/USDT high reaches or exceeds $57,500 before the end of December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin volatility is exceptionally high (~87% annualized), meaning a ~21.2% upward spike over the remaining ~19 days of December is well within statistical reach during a sharp squeeze or momentum breakout.",
+        "bear_case": "Bitcoin currently trades near $47,458, requiring a swift double-digit rally under bearish or range-bound macro conditions with no immediate bullish catalysts in the past 48 hours.",
+        "summary_de": "Trotz der hohen Volatilität von Bitcoin ist für das Erreichen der Marke von 57.500 US-Dollar im Dezember ein schneller Anstieg um über 21 Prozent erforderlich, was angesichts der aktuellen Kursbasis und fehlender kurzfristiger Katalysatoren unwahrscheinlich, aber durch Krypto-Fettnäpfchen nicht ausgeschlossen ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,458.50 (24h range: $45,623.80 - $47,753.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $57,500.00: +21.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.9d (1-sigma move = +/-20.2%, distance = 0.95 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2394,
       "ts": "2026-12-12T07:46:38.954524+00:00",
@@ -4646,7 +4704,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T08:01:04.495378+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as a US air strike or surface-to-surface missile strike directly impacting Iran before Dec 15, 2026, 23:59 IST.",
@@ -5019,7 +5077,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T05:30:55.140807+00:00",
+      "last_checked_ts": "2026-12-12T08:01:04.020648+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official Polymarket Post Counter tracker for @elonmusk between Dec 8 and Dec 15, 2026.",
@@ -5304,72 +5362,6 @@
           "Can ‘Avengers: Doomsday’ Salvage Marvel’s Multiverse Saga? - The Ringer",
           "Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy - Polygon.com",
           "Dune Part Three Opens to the Lowest Rotten Tomatoes Score of the Trilogy but Eyes a Record Box Office Debut Despite Avengers Doomsday Clash "
-        ]
-      }
-    },
-    {
-      "id": 2371,
-      "ts": "2026-12-12T04:31:53.576912+00:00",
-      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
-      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.7150",
-      "p_blind": "0.8200",
-      "p_blended": "0.7603",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0503",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T06:30:55.875091+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Marktregeln definieren klar die Binance BTC/USDT 1-Minuten-Kerzen für den Zeitraum bis zum Jahresende.",
-        "base_rate": 0.8,
-        "bull_case": "Mit einer aktuellen Volatilität von fast 90% und einem Spotpreis von etwa $47.519 ist der Abstand von rund 5.3% zu $45.000 gering, und kürzliche Dips zeigen, dass die Marke in Reichweite ist.",
-        "bear_case": "Der Kurs hat sich nach kürzlichen Rücksetzern rasch erholt, und es verbleiben nur noch wenige Tage bis zum Jahresende, weshalb ein weiterer signifikanter Drop möglicherweise ausbleibt.",
-        "summary_de": "Angesichts der hohen Kryptovolatilität und des geringen Abstands zum aktuellen Spotpreis ist die Wahrscheinlichkeit sehr hoch, dass Bitcoin vor Jahresende noch die Marke von 45.000 US-Dollar berührt.",
-        "news_used": [
-          "Bitcoin Dips to $45,620 Before Recovering Most of Its Losses on December 11 - Wisevoter"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,519.50 (24h range: $45,623.80 - $47,619.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -5.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.0d (1-sigma move = +/-20.3%, distance = 0.27 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2370,
-      "ts": "2026-12-12T04:31:51.999012+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.2880",
-      "p_blind": "0.3500",
-      "p_blended": "0.3160",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0300",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T05:15:42.884840+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official tournament winner as per HLTV or credible consensus by December 15, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "NAVI has advanced deep into the tournament stage, currently playing in high-stakes matches near the finals.",
-        "bear_case": "Remaining top-tier teams like FURIA, G2, and others present formidable competition in the playoffs.",
-        "summary_de": "Natus Vincere ist tief im Turnier des PGL Major Singapore 2026 vertreten, muss sich aber im Halbfinale oder Finale gegen starke verbleibende Konkurrenten durchsetzen.",
-        "news_used": [
-          "Prediction for G2 vs NAVI at PGL Major Singapore 2026 - Skin.Club Community",
-          "PGL Major Singapore Semis: 4 Teams Chase $500,000 - shattered.io",
-          "FURIA, The One reach PGL Major Singapore semifinals - Field Level Media",
-          "Heartbreaks and Homecomings: Day One of the PGL Singapore Major - DANAMIC",
-          "THE ONE knock Vitality out of PGL Major Singapore - destroy all fanboys!",
-          "1win vs. FURIA at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us"
         ]
       }
     }
@@ -6528,6 +6520,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2423,
+      "ts": "2026-12-12T08:02:16.581601+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1233,
+      "candidates_found": 30,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 76.08,
+      "errors": []
+    },
+    {
       "id": 2422,
       "ts": "2026-12-12T07:46:38.979652+00:00",
       "dry_run": 0,
@@ -6753,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.76,
-      "errors": []
-    },
-    {
-      "id": 2403,
-      "ts": "2026-12-12T01:31:47.200376+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1107,
-      "candidates_found": 53,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 52.06,
       "errors": []
     }
   ]
