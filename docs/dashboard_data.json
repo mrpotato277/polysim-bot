@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:46:52.414610+00:00",
+  "generated_at": "2026-12-12T10:01:52.543761+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10095.93,
-    "reconciled_equity_usd": 10095.93,
+    "equity_usd": 10096.51,
+    "reconciled_equity_usd": 10096.51,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 198.87,
-    "deployed_pct": 1.97,
-    "total_pnl_usd": 95.93,
-    "total_pnl_pct": 0.96,
-    "unrealized_pnl_usd": -1017.46,
+    "positions_value_usd": 199.45,
+    "deployed_pct": 1.98,
+    "total_pnl_usd": 96.51,
+    "total_pnl_pct": 0.97,
+    "unrealized_pnl_usd": -1016.88,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.93,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2415,
     "brier_market_score": 0.1971,
     "brier_unique_markets": 167,
-    "total_forecasts": 2408,
+    "total_forecasts": 2411,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 136.82,
     "other": 7.11,
-    "economics": 54.94
+    "economics": 55.52
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T10:00:00+00:00",
-      "equity": 10834.39,
-      "cash": 10834.39,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-05T11:00:00+00:00",
       "equity": 10803.29,
@@ -144,13 +138,6 @@
       "equity": 10643.9,
       "cash": 10643.9,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T03:17:04.475159+00:00",
-      "equity": 10643.91,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T03:46:28.280710+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.97,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T10:00:00+00:00",
+      "equity": 10096.51,
+      "cash": 10096.51,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T10:01:52.250793+00:00",
+      "equity": 10096.51,
+      "cash": 9897.06,
+      "deployed_pct": 1.98,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1405,
-      "current_value": 54.94,
-      "unrealized_pnl": -23.26,
+      "current_price": 0.142,
+      "current_value": 55.52,
+      "unrealized_pnl": -22.68,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,103 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2411,
+      "ts": "2026-12-12T10:01:52.236451+00:00",
+      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6850",
+      "p_blind": "0.8200",
+      "p_blended": "0.7464",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0664",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle low prices before the deadline.",
+        "base_rate": 0.7,
+        "bull_case": "Bitcoin recently traded down to $45,620 amidst broader macroeconomic sell-offs and remains only ~5.5% away from the $45,000 threshold with nearly three weeks left in December, giving high probability of touching the level during high-volatility spikes.",
+        "bear_case": "BTC has already bounced back above $47,600 and bullish momentum could hold the price above $45,000 for the remainder of the month if macro conditions stabilize.",
+        "summary_de": "Bitcoin testete kürzlich bereits die Region um 45.600 US-Dollar, wodurch ein weiterer Rücksetzer auf 45.000 US-Dollar im Laufe des Monats bei hoher Volatilität sehr wahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin Dips to $45,620 Before Recovering Most of Its Losses on December 11 - Wisevoter",
+          "Bitcoin dips to $45,620 as oil falls and tech stocks rebound - PrimeXBT",
+          "Bitcoin eyes $45K as oil tumbles, tech stocks rebound - TradingView",
+          "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - The Coin Republic"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,641.80 (24h range: $45,623.80 - $47,820.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -5.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.8d (1-sigma move = +/-20.2%, distance = 0.28 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2410,
+      "ts": "2026-12-12T10:01:48.978682+00:00",
+      "market_id": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.5950",
+      "p_blind": "0.0200",
+      "p_blended": "0.2947",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.3493",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag verlangt eine vollständige allgemeine Schließung des iranischen Luftraums (Tehran FIR), die nicht ausschließlich auf das Wetter zurückzuführen ist, vor dem Fristende.",
+        "base_rate": 0.05,
+        "bull_case": "Eine plötzliche Eskalation geopolitischer Spannungen oder ein unmittelbar bevorstehender militärischer Konflikt könnte das Regime zu einer präventiven vollständigen Sperrung des Luftraums für den zivilen Flugverkehr zwingen.",
+        "bear_case": "Vollständige Luftraumschließungen über den gesamten Tehran FIR sind extrem selten, da sie wirtschaftlich und logistisch drastisch sind; ohne akuten Kriegsausbruch oder unmittelbare Bombardierung ist dies unwahrscheinlich.",
+        "summary_de": "Da eine vollständige Luftraumschließung im Iran ein extrem seltener Ausnahmezustand ist und aktuell keine Anzeichen für eine solche Eskalation vorliegen, ist ein Eintreten bis zum Fristende sehr unwahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2409,
+      "ts": "2026-12-12T10:01:47.436427+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.5400",
+      "p_blind": "0.3500",
+      "p_blended": "0.4497",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0903",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus reporting.",
+        "base_rate": 0.25,
+        "bull_case": "FURIA has advanced to the semi-finals of the PGL Major Singapore 2026 after defeating Team Spirit, leaving only four teams remaining in contention.",
+        "bear_case": "FURIA still needs to win two tough matches (semi-finals and potential grand final) against elite tier-1 opposition like G2, NAVI, or THE ONE.",
+        "summary_de": "FURIA steht nach einem Sieg gegen Team Spirit im Halbfinale des PGL Major Singapore 2026, muss sich jedoch gegen die verbleibende Weltklassekonkurrenz durchsetzen.",
+        "news_used": [
+          "Four teams left chasing the PGL Major Singapore 2026 trophy - Dot Esports",
+          "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts",
+          "PGL Major Singapore 2026 live: semi-finals, G2 vs NAVI and THE ONE vs FURIA - Pley.gg",
+          "PGL Major Singapore Playoffs: Bracket, Times & Predictions - Everything Edinburgh",
+          "Prediction for 1win vs FURIA at PGL Major Singapore 2026 - Skin.Club Community",
+          "Prediction for G2 vs NAVI at PGL Major Singapore 2026 - Skin.Club Community"
+        ]
+      }
+    },
     {
       "id": 2408,
       "ts": "2026-12-12T09:46:52.002472+00:00",
@@ -4641,7 +4738,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T10:00:56.152642+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor der Frist im Dezember 2026; HLTV dient als primäre Auflösungsquelle.",
@@ -4711,7 +4808,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T10:00:54.570279+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor dem Fristdatum; die Quelle (HLTV) ist eindeutig definiert.",
@@ -4746,7 +4843,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T10:00:54.570279+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves clearly based on the official tournament winner of the PGL Major Singapore 2026 according to HLTV or consensus reporting.",
@@ -4941,7 +5038,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T10:00:54.570279+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus reporting.",
@@ -5062,7 +5159,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T10:00:54.570279+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official tournament winner via HLTV or consensus reporting.",
@@ -5300,93 +5397,6 @@
           "Ohio State's Jeremiah Smith wins Maxwell and Biletnikoff awards a day before Heisman ceremony - Columbia Missourian",
           "Unanimous All-American Tracker: Jeremiah Smith Named Walter Camp First-Team All-American - Eleven Warriors"
         ]
-      }
-    },
-    {
-      "id": 2386,
-      "ts": "2026-12-12T06:32:05.274116+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.1440",
-      "p_blind": "0.4800",
-      "p_blended": "0.2070",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0760",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T09:00:57.579217+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Bank of England MPC decision statement released on December 17, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Economic growth stabilization and persistent underlying service inflation could prompt the MPC to hold rates steady at the December meeting.",
-        "bear_case": "Accelerating disinflation or slowing growth might force the Bank of England to cut rates further during the December meeting, leading to a change.",
-        "summary_de": "Da die Dezember-Sitzung der Bank of England erst noch bevorsteht, bleibt eine Zinsänderung aufgrund der aktuellen makroökonomischen Unsicherheiten eine offene Wahrscheinlichkeit.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2385,
-      "ts": "2026-12-12T06:32:04.047778+00:00",
-      "market_id": "0x8c3dd41a3f80c0f6970d99110053e086327327b665c98fb31a575d5d8e58df85",
-      "question": "Israel military action against Syria by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5150",
-      "p_blind": "0.9000",
-      "p_blended": "0.7180",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.2080",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T08:45:41.985491+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Kriterien definieren genau, welche militärischen Aktionen (z.B. Luft- oder Raketenangriffe mit direktem Impact) zählen und welche ausgeschlossen sind.",
-        "base_rate": 0.85,
-        "bull_case": "Israel führt seit Jahren regelmäßig Angriffe (Luft- und Raketenschläge) gegen Ziele in Syrien durch, und die neue Regierung unter Eisenkot könnte bei fortbestehenden iranischen Aktivitäten und Waffenlieferungen an Verbündete im Land diese Schläge beibehalten oder intensivieren.",
-        "bear_case": "Der politische Machtwechsel in Israel (Gadi Eisenkot als neuer Premierminister) könnte zu einer vorübergehenden strategischen Neuausrichtung oder Zurückhaltung führen, um die innenpolitische Lage zu konsolidieren.",
-        "summary_de": "Aufgrund der historischen Häufigkeit israelischer Militärschläge in Syrien und der anhaltenden regionalen Spannungen ist ein qualifizierter Angriff bis Jahresende hochgradig wahrscheinlich, trotz des kürzlichen Regierungswechsels in Israel.",
-        "news_used": [
-          "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-          "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
-        ]
-      }
-    },
-    {
-      "id": 2384,
-      "ts": "2026-12-12T05:32:06.856523+00:00",
-      "market_id": "0x65eb03a8fffbcc270f072c3f8638cf9708b0db22cdee415b54da0c06f63b262d",
-      "question": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.5000",
-      "p_blended": "0.2013",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0713",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T09:15:47.183478+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln basieren klar auf den veröffentlichten täglichen Abwicklungsdaten des Ornn OCPI-B300 Index im Dezember 2026, abgerundet auf den Cent.",
-        "base_rate": 0.5,
-        "bull_case": "Steigende Nachfrage nach Compute-Ressourcen und GPU/ASIC-Äquivalenten (B300) könnte den Mietpreisindex im Dezember 2026 über 11,50 USD treiben.",
-        "bear_case": "Technologische Effizienzsteigerungen und erhöhendes Angebot an Compute-Knoten könnten den B300-Indexpreis unter 11,50 USD drücken.",
-        "summary_de": "Der durchschnittliche Ornn B300 Mietpreisindex für Dezember 2026 hängt von der Marktbalance zwischen Angebot und Nachfrage für Compute-Leistung ab, weshalb eine neutrale Einschätzung gerechtfertigt ist.",
-        "news_used": []
       }
     }
   ],
@@ -6544,6 +6554,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2430,
+      "ts": "2026-12-12T10:01:52.251838+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1187,
+      "candidates_found": 47,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.1,
+      "errors": []
+    },
+    {
       "id": 2429,
       "ts": "2026-12-12T09:46:52.028966+00:00",
       "dry_run": 0,
@@ -6769,18 +6791,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 173.95,
-      "errors": []
-    },
-    {
-      "id": 2410,
-      "ts": "2026-12-12T03:46:50.461583+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1130,
-      "candidates_found": 38,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 68.99,
       "errors": []
     }
   ]
