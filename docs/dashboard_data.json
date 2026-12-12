@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:31:53.193311+00:00",
+  "generated_at": "2026-12-12T08:47:03.444528+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10092.75,
-    "reconciled_equity_usd": 10092.75,
+    "equity_usd": 10094.11,
+    "reconciled_equity_usd": 10094.11,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 195.69,
-    "deployed_pct": 1.94,
-    "total_pnl_usd": 92.75,
-    "total_pnl_pct": 0.93,
-    "unrealized_pnl_usd": -1020.64,
+    "positions_value_usd": 197.05,
+    "deployed_pct": 1.95,
+    "total_pnl_usd": 94.11,
+    "total_pnl_pct": 0.94,
+    "unrealized_pnl_usd": -1019.28,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.93,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2392,
     "brier_market_score": 0.194,
     "brier_unique_markets": 165,
-    "total_forecasts": 2399,
+    "total_forecasts": 2403,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 130.6,
     "other": 8.0,
-    "economics": 57.09
+    "economics": 58.45
   },
   "equity_curve": [
     {
@@ -138,13 +138,6 @@
       "equity": 10706.09,
       "cash": 10706.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T01:46:38.471864+00:00",
-      "equity": 10643.91,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T02:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.94,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T08:47:03.055484+00:00",
+      "equity": 10094.11,
+      "cash": 9897.06,
+      "deployed_pct": 1.95,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.146,
-      "current_value": 57.09,
-      "unrealized_pnl": -21.11,
+      "current_price": 0.1495,
+      "current_value": 58.45,
+      "unrealized_pnl": -19.75,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,136 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2403,
+      "ts": "2026-12-12T08:47:03.049719+00:00",
+      "market_id": "0x5562553cf5717b530d3af948a1b1333d6cbd728f8db6ed83dcb3dba907f8eeac",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1240",
+      "p_blind": "0.1500",
+      "p_blended": "0.1305",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0165",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on the official Ornn OCPI-H100 index arithmetic mean for December 2026, using finalized daily settled values published on data.ornn.com.",
+        "base_rate": 0.2,
+        "bull_case": "Persistent high demand for enterprise AI compute and unexpected supply chain bottlenecks could keep H100 rental prices elevated above $3.10 per hour.",
+        "bear_case": "Rapid adoption of newer GPU architectures (like Blackwell/B200) and increased efficiency in cloud supply generally drive older H100 rental prices down well below $3.10.",
+        "summary_de": "Aufgrund des technologischen Fortschritts und der Einführung neuerer GPU-Generationen fallen die Mietpreise für ältere H100-Chips kontinuierlich, weshalb ein Durchschnittspreis von über 3,10 USD im Dezember 2026 unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2402,
+      "ts": "2026-12-12T08:47:01.411418+00:00",
+      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.8500",
+      "p_blind": "0.1800",
+      "p_blended": "0.6370",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2130",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official MPC meeting rate decision announced on December 17, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Standard Chartered and other forecasts suggest unexpected persistent inflation could force the BoE into a 25 bps hike in December 2026.",
+        "bear_case": "Central banks globally are mostly pausing or cutting rates, and a rate hike by the Bank of England remains an outlier expectation relative to market consensus.",
+        "summary_de": "Trotz neuer Prognosen von Standard Chartered über eine mögliche Zinserhöhung bleibt eine Zinserhöhung der Bank of England im Dezember 2026 ein eher unwahrscheinliches Szenario im Vergleich zu Markterwartungen.",
+        "news_used": [
+          "Standard Chartered says Bank of England to raise interest rates next week - Forex Factory",
+          "Standard Chartered expects Bank of England rate hike next week, advances forecast - The Economic Times",
+          "Major central banks keep hiking rates, but next year could see some cuts - WTVB"
+        ]
+      }
+    },
+    {
+      "id": 2401,
+      "ts": "2026-12-12T08:46:54.917723+00:00",
+      "market_id": "0xfc68cfe2c42141d5bfcd17e8bc096562b1b63f60d33b4692cfb98e45f3a23716",
+      "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.5400",
+      "p_blind": "0.8800",
+      "p_blended": "0.7493",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1993",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag verlangt eine tatsächliche Durchführung (Freilassung und Rückgabe) von mindestens 1000 Personen vor dem 16. Dezember 2026, 04:59 UTC.",
+        "base_rate": 0.35,
+        "bull_case": "Trump hat kürzlich (unter anderem von Medien und Zelenskyj bestätigt) einen großen Gefangenenaustausch von über 3.000 Personen und Weihnachtswaffenruhen angekündigt, was unmittelbar vor der Frist stattfinden soll.",
+        "bear_case": "Obwohl Einigung und Ankündigung vorliegen, könnten logistische Hürden oder kurzfristige politische Spannungen die tatsächliche Durchführung der physischen Übergabe vor dem strengen Fristende verzögern.",
+        "summary_de": "Aktuelle Berichte bestätigen eine kurzfristige Vereinbarung und Ankündigung eines massiven Gefangenenaustauschs zwischen Russland und der Ukraine im Rahmen von Trump-Vermittlungen vor dem Fristende.",
+        "news_used": [
+          "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - Yahoo",
+          "Zelenskyy backs Trump holiday ceasefires in Ukraine as prisoner swap nears - Daily Times",
+          "Trump announces two holiday ceasefires in Ukraine and major prisoner swap with Putin - Daily Times",
+          "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "Russia, Ukraine back proposed Christmas and New Year ceasefire - Bol News",
+          "Trump and Putin agree to a truce in Ukraine during the holidays: 3,404 prisoners to be exchanged - Zamin.uz"
+        ]
+      }
+    },
+    {
+      "id": 2400,
+      "ts": "2026-12-12T08:46:53.369669+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1445",
+      "p_blind": "0.0100",
+      "p_blended": "0.0640",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0840",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires verified US-initiated strike on Cuban soil before year-end; definitions of strikes and territory are explicit.",
+        "base_rate": 0.01,
+        "bull_case": "Sudden escalation in US-Cuba tensions leading to an unprecedented kinetic operation.",
+        "bear_case": "No diplomatic or military precedent for direct US airstrikes on Cuba in modern history; extremely low probability in a matter of weeks without severe prior escalation.",
+        "summary_de": "Ein US-Militärschlag gegen Kuba bis zum Jahresende ist historisch beispiellos und extrem unwahrscheinlich, da es keinerlei Anzeichen für eine derartige Eskalation gibt.",
+        "news_used": [
+          "Joe Ageyo to leave Nation Media Group at year-end - 5050 Markets Kenya",
+          "Nairobi Expressway diversions set for Jamhuri Day - 5050 Markets Kenya",
+          "Grade 9 families have until December 15 to revise school choices - 5050 Markets Kenya",
+          "Kuwait limits domestic worker recruitment to 10 countries - 5050 Markets Kenya",
+          "Tribunal extends order blocking NTSA licence revocations - 5050 Markets Kenya",
+          "Safaricom eSIM list covers Apple and Samsung phones, reports differ on scope - 5050 Markets Kenya"
+        ]
+      }
+    },
     {
       "id": 2399,
       "ts": "2026-12-12T08:31:52.769774+00:00",
@@ -5047,7 +5177,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T06:45:36.960806+00:00",
+      "last_checked_ts": "2026-12-12T08:45:41.985491+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Kriterien definieren genau, welche militärischen Aktionen (z.B. Luft- oder Raketenangriffe mit direktem Impact) zählen und welche ausgeschlossen sind.",
@@ -5239,124 +5369,6 @@
         "bull_case": "Anhaltend hohe Nachfrage nach H200-GPUs und knappes Angebot könnten die Mietpreise im Dezember 2026 über 6,25 USD halten.",
         "bear_case": "Fortschreitende Hardware-Effizienz, Nachfrageabkühlung und das Aufkommen neuer Chip-Generationen (wie Blackwell) drücken die H200-Preise unter 6,25 USD.",
         "summary_de": "Der durchschnittliche Mietpreis für H200-GPUs im Dezember 2026 hängt von der langfristigen Nachfrage und dem technologischen Wandel ab, wobei deflationäre Hardware-Trends leicht überwiegen.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2378,
-      "ts": "2026-12-12T05:16:51.438679+00:00",
-      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6350",
-      "p_blind": "0.5500",
-      "p_blended": "0.6136",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0264",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T06:45:37.347539+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Index tracks finalized daily settled values from Ornn OCPI-H200 for December 2026, resolving strictly based on arithmetic mean.",
-        "base_rate": 0.5,
-        "bull_case": "High demand for advanced AI compute and H200 chips keeps rental prices elevated above $6.00 throughout December 2026.",
-        "bear_case": "Rapid hardware depreciation, increased supply of newer architectures (like Blackwell), and market oversupply push H200 rental rates below $6.00.",
-        "summary_de": "Der durchschnittliche Mietpreis für H200-Chips im Dezember 2026 wird maßgeblich durch die Marktnachfrage und die Verfügbarkeit neuerer Hardware-Generationen bestimmt, wobei eine moderate Wahrscheinlichkeit für Werte über sechs Dollar besteht.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2377,
-      "ts": "2026-12-12T05:02:05.712150+00:00",
-      "market_id": "0x096961377d74a7014436580668d38d25fcba754bff1f75b61f25abe91e4a54f8",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.2000",
-      "p_blended": "0.1458",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0158",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T07:45:43.452181+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index daily settled values averaged across December 2026.",
-        "base_rate": 0.3,
-        "bull_case": "High persistent demand for enterprise AI compute and slower-than-expected hardware depreciation could keep H100 rental prices above $3.00/hr.",
-        "bear_case": "Rapid adoption of newer generations like H200 and Blackwell, combined with increasing supply, continues the structural downward trend of H100 rental prices well below $3.00.",
-        "summary_de": "Da neuere GPU-Generationen wie Blackwell und H200 auf den Markt drängen, sinken die durchschnittlichen Mietpreise für H100-Kompaktinstanzen kontinuierlich unter die Marke von 3,00 US-Dollar.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2376,
-      "ts": "2026-12-12T04:46:46.746662+00:00",
-      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
-      "question": "Will Bitcoin reach $55,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2650",
-      "p_blind": "0.5200",
-      "p_blended": "0.3531",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0931",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T07:30:52.008252+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1-minute high candles for the entire month of December 2026. Deadlines and exchange sources are unambiguous.",
-        "base_rate": 0.48,
-        "bull_case": "Bitcoin is currently trading around $47,600 with high volatility (~87% annualized), requiring a +15.5% move to reach $55,000, which is well within normal monthly volatility ranges for crypto during a bull market or squeeze.",
-        "bear_case": "Recent resistance and market weakness noted by analysts suggest BTC may struggle to break key levels, and macro pressures or Federal Reserve policies could keep prices suppressed below $49k-$55k for the remainder of December.",
-        "summary_de": "Mit einem aktuellen Kurs von rund 47.600 US-Dollar und einer hohen impliziten Volatilität ist ein Anstieg um 15,5 Prozent auf 55.000 US-Dollar im Laufe des Monats Dezember statistisch durchaus erreichbar.",
-        "news_used": [
-          "ChatGPT Estimates Strategy Stock Will End Q1 2027 at $65 - www.tokenpost.com",
-          "Rekt Capital: If Bitcoin Can’t Break Through $49,000, Market Weakness Persists - Cryptonews.net",
-          "Bitcoin Price Prediction: Could BTC Fall Below $45K After the Fed Rate Hike? - Coinpaper",
-          "Bitcoin options daily: Open interest reaches $31.38 billion as $55,000 call leads volume - TOKENPOST"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,603.70 (24h range: $45,623.80 - $47,723.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $55,000.00: +15.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.0d (1-sigma move = +/-20.3%, distance = 0.71 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2375,
-      "ts": "2026-12-12T04:46:45.118603+00:00",
-      "market_id": "0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000001300",
-      "question": "Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.0760",
-      "p_blind": "0.1800",
-      "p_blended": "0.0966",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T07:30:53.740085+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the official Polymarket X tracker tool data for the specified timeframe.",
-        "base_rate": 0.2,
-        "bull_case": "Musk has historical weekly volume spikes that can fall within the 380-399 range during active periods.",
-        "bear_case": "His average weekly post volume often falls outside this specific 20-tweet band, making exact targeting unlikely.",
-        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk genau zwischen 380 und 399 Beiträge in diesem Zeitraum verfasst, ist gering, da seine Tweet-Zahlen stark schwanken.",
         "news_used": []
       }
     }
@@ -6515,6 +6527,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2426,
+      "ts": "2026-12-12T08:47:03.056305+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1136,
+      "candidates_found": 33,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 84.42,
+      "errors": []
+    },
+    {
       "id": 2425,
       "ts": "2026-12-12T08:31:52.790131+00:00",
       "dry_run": 0,
@@ -6740,18 +6764,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.97,
-      "errors": []
-    },
-    {
-      "id": 2406,
-      "ts": "2026-12-12T02:31:43.339143+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1178,
-      "candidates_found": 52,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 54.07,
       "errors": []
     }
   ]
