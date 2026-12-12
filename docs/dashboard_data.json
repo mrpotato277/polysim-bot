@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:46:35.451354+00:00",
+  "generated_at": "2026-12-12T15:16:42.774373+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10031.23,
-    "reconciled_equity_usd": 10031.23,
+    "equity_usd": 10036.49,
+    "reconciled_equity_usd": 10036.49,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 134.17,
-    "deployed_pct": 1.34,
-    "total_pnl_usd": 31.23,
-    "total_pnl_pct": 0.31,
-    "unrealized_pnl_usd": -1082.16,
+    "positions_value_usd": 139.43,
+    "deployed_pct": 1.39,
+    "total_pnl_usd": 36.49,
+    "total_pnl_pct": 0.36,
+    "unrealized_pnl_usd": -1076.9,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2434,
     "brier_market_score": 0.2001,
     "brier_unique_markets": 174,
-    "total_forecasts": 2459,
+    "total_forecasts": 2462,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 68.41,
+    "geopolitics": 71.52,
     "other": 7.11,
-    "economics": 58.65
+    "economics": 60.8
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T15:00:00+00:00",
-      "equity": 10769.17,
-      "cash": 10769.17,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-05T16:00:00+00:00",
       "equity": 10769.17,
@@ -150,13 +144,6 @@
       "equity": 10536.04,
       "cash": 10536.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T09:31:43.899608+00:00",
-      "equity": 10442.76,
-      "cash": 9897.06,
-      "deployed_pct": 5.23,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T09:46:48.535295+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.34,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T15:00:00+00:00",
+      "equity": 10036.49,
+      "cash": 10036.49,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T15:16:42.501477+00:00",
+      "equity": 10036.49,
+      "cash": 9897.06,
+      "deployed_pct": 1.39,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.011,
-      "current_value": 68.41,
-      "unrealized_pnl": -849.28,
+      "current_price": 0.0115,
+      "current_value": 71.52,
+      "unrealized_pnl": -846.17,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.15,
-      "current_value": 58.65,
-      "unrealized_pnl": -19.55,
+      "current_price": 0.1555,
+      "current_value": 60.8,
+      "unrealized_pnl": -17.4,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,111 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2462,
+      "ts": "2026-12-12T15:16:42.480930+00:00",
+      "market_id": "0x2338c9e6a04e4d9cbdd1324d787feffe47c93c5e1bf52cc51fca916ed789c5e4",
+      "question": "Russia x Ukraine prisoner exchange by December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.5300",
+      "p_blind": "0.9500",
+      "p_blended": "0.8439",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2939",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if any confirmed exchange takes place by Dec 15, 2026, 11:59 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Trump, Putin, and Zelensky have all publicly confirmed an imminent large-scale prisoner exchange (1,702 prisoners each) tied to a holiday ceasefire arrangement.",
+        "bear_case": "Ceasefires and prisoner exchange logistics can collapse or face last-minute delays before the December 15 deadline.",
+        "summary_de": "Da Putin und Selenskyj nach US-Vermittlung einen großen Gefangenenaustausch für die Feiertage bestätigt haben, ist ein erfolgreicher Vollzug vor Fristablauf höchstwahrscheinlich.",
+        "news_used": [
+          "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
+          "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "Zelensky Backs 9-Day Holiday Truce, Confirms Largest POW Exchange - Kyiv Post",
+          "Russia, Ukraine to Free 1,702 Prisoners Each in Finalized Swap, Trump Says - Kyiv Post",
+          "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war - The Kyiv Independent",
+          "Putin proposes dates for largest-ever Ukraine-Russia POW swap - RBC-Ukraine"
+        ]
+      }
+    },
+    {
+      "id": 2461,
+      "ts": "2026-12-12T15:16:39.161504+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1360",
+      "p_blind": "0.0100",
+      "p_blended": "0.0612",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0858",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires verified US military air/drone/missile strike on Cuban soil by Dec 31, 2026.",
+        "base_rate": 0.01,
+        "bull_case": "Sudden escalation in US-Cuba geopolitical tensions or unexpected military intervention.",
+        "bear_case": "No diplomatic or military precedent for direct US airstrikes on Cuba in modern times; completely outside current foreign policy trajectory.",
+        "summary_de": "Ein US-Militärschlag gegen Kuba ist historisch beispiellos und angesichts der aktuellen diplomatischen und sicherheitspolitischen Lage extrem unwahrscheinlich.",
+        "news_used": [
+          "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+          "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "Nairobi Expressway diversions set for Jamhuri Day - 5050 Markets Kenya",
+          "Grade 9 families have until December 15 to revise school choices - 5050 Markets Kenya",
+          "Kuwait limits domestic worker recruitment to 10 countries - 5050 Markets Kenya",
+          "Tribunal extends order blocking NTSA licence revocations - 5050 Markets Kenya"
+        ]
+      }
+    },
+    {
+      "id": 2460,
+      "ts": "2026-12-12T15:16:37.932846+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.6250",
+      "p_blind": "0.5000",
+      "p_blended": "0.5707",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0493",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV.",
+        "base_rate": 0.5,
+        "bull_case": "FURIA defeated 1win 2-0 and advanced to the Grand Final against NAVI, showing strong form under FalleN's leadership.",
+        "bear_case": "NAVI is a formidable opponent in the Grand Final, making the championship match a coin flip or slightly favoring NAVI depending on map pool and vetoes.",
+        "summary_de": "FURIA hat das Halominat gegen 1win gewonnen und steht im Finale des PGL Major Singapore gegen NAVI, wodurch das Turnierergebnis völlig offen ist.",
+        "news_used": [
+          "FURIA Dominate 1win 2-0 in PGL Singapore Major Semifinal to Secure Grand Final Spot - TalkEsport",
+          "FalleN on YEKINDAR and molodoy: “If they had left, I certainly wouldn’t be playing” - Pley.gg",
+          "NAVI and FURIA advance to the CS2 Singapore Major grand finals - GosuGamers",
+          "Told to retire, FalleN takes FURIA to another Major final - Pley.gg",
+          "Natus Vincere vs. FURIA at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "NAVI and FURIA reach the Singapore Major final: how the semi-finals went - Pley.gg"
+        ]
+      }
+    },
     {
       "id": 2459,
       "ts": "2026-12-12T14:46:34.916626+00:00",
@@ -4710,7 +4815,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T15:15:39.663090+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires at least 3 of 6 specific objective market or corporate distress criteria to occur within the timeframe.",
@@ -4780,7 +4885,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T15:15:39.279494+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly rely on Binance BTC/USDT 1-minute candle Low price through the end of the month.",
@@ -4840,7 +4945,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T15:15:40.723987+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution via Ornn OCPI-H200 index daily settled values for December 2026.",
@@ -4994,7 +5099,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T15:15:40.379394+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves strictly based on the Chatbot Arena Leaderboard rank on December 31, 2026, at 12:00 PM ET with style control off.",
@@ -5050,7 +5155,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T15:15:39.663090+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag erfordert das Eintreten von mindestens drei präzisen Bedingungen innerhalb eines 90-Tage-Fensters, einschließlich klarer Schwellenwerte für NVDA, SOXX, Insolvenzen oder Hardwarepreise.",
@@ -5186,7 +5291,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T15:15:39.502353+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag löst sich eindeutig basierend auf den 1-Minuten-Kerzen von Binance BTC/USDT bis zum 31. Dezember 2026 aus.",
@@ -5288,102 +5393,6 @@
         "news_used": [
           "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
         ]
-      }
-    },
-    {
-      "id": 2437,
-      "ts": "2026-12-12T12:46:51.394801+00:00",
-      "market_id": "0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781",
-      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1580",
-      "p_blind": "0.0500",
-      "p_blended": "0.1144",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0546",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T14:45:41.048943+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves YES if Díaz-Canel ceases to be President or is officially removed/announces resignation by December 31, 2026.",
-        "base_rate": 0.08,
-        "bull_case": "Economic crisis, mounting social unrest, or sudden health issues could force a sudden leadership change or resignation.",
-        "bear_case": "Díaz-Canel maintains firm control over the ruling apparatus with regime backing, and no immediate succession trigger is apparent with only weeks left in the year.",
-        "summary_de": "Trotz schwerer wirtschaftlicher Krisen in Kuba ist ein überraschender Abgang von Miguel Díaz-Canel in den verbleibenden Wochen des Jahres 2026 historisch unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2436,
-      "ts": "2026-12-12T12:46:49.656185+00:00",
-      "market_id": "0xfc68cfe2c42141d5bfcd17e8bc096562b1b63f60d33b4692cfb98e45f3a23716",
-      "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.2800",
-      "p_blind": "0.9000",
-      "p_blended": "0.6588",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.3688",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:15:43.713824+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves YES if a major prisoner exchange (at least 1,000 individuals total) takes place by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Recent news headlines explicitly mention that a prisoner swap is nearing in conjunction with Trump-announced holiday ceasefires agreed upon by both Russia and Ukraine.",
-        "bear_case": "Logistical delays or last-minute breakdowns in diplomatic arrangements could push the actual execution date past the December 15 deadline.",
-        "summary_de": "Aktuelle Berichte über bevorstehende Gefangenenaustausche im Zuge von Weihnachtsfeuerpausen stützen die Wahrscheinlichkeit eines erfolgreichen Austauschs vor Fristablauf stark.",
-        "news_used": [
-          "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-          "Putin Agrees To Ceasefire For New Year And Orthodox Christmas, Trump Says - REFORM.news",
-          "Russia, Ukraine back proposed Christmas and New Year ceasefire - Bol News",
-          "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - WSPA 7News",
-          "Zelenskyy backs Trump holiday ceasefires in Ukraine as prisoner swap nears - Daily Times",
-          "Trump announces holiday ceasefire between Russia and Ukraine, prisoner swap - Free Press Kashmir"
-        ]
-      }
-    },
-    {
-      "id": 2435,
-      "ts": "2026-12-12T12:46:47.729214+00:00",
-      "market_id": "0x011eaa03d9127ae8a19e9bdbf04bc0ba61000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $44,000 on December 15?",
-      "category": "crypto",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.9100",
-      "p_blind": "0.9000",
-      "p_blended": "0.9062",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:45:39.280451+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely based on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 15, 2026.",
-        "base_rate": 0.85,
-        "bull_case": "Bitcoin is currently trading around $47,600, providing a comfortable ~7.6% buffer above the $44,000 threshold with only about 3 days left until expiration.",
-        "bear_case": "High crypto volatility (~87% annualized vol) means a swift correction could theoretically bridge a 7.6% gap over a 3-day window, especially given recent macro and market shocks.",
-        "summary_de": "Bitcoin liegt derzeit deutlich über der Marke von 44.000 USD, wodurch die Wahrscheinlichkeit eines Absturzes unter diesen Schwellenwert in den verbleibenden Tagen trotz hoher Volatilität gering bleibt.",
-        "news_used": [
-          "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-          "Here’s what happened in crypto today",
-          "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,603.90 (24h range: $45,623.80 - $47,820.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $44,000.00: -7.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.2d (1-sigma move = +/-8.1%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6541,6 +6550,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2450,
+      "ts": "2026-12-12T15:16:42.502281+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1182,
+      "candidates_found": 31,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.89,
+      "errors": []
+    },
+    {
       "id": 2449,
       "ts": "2026-12-12T14:46:34.940613+00:00",
       "dry_run": 0,
@@ -6768,18 +6789,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.51,
-      "errors": []
-    },
-    {
-      "id": 2430,
-      "ts": "2026-12-12T10:01:52.251838+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1187,
-      "candidates_found": 47,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.1,
       "errors": []
     }
   ]
