@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:46:47.119243+00:00",
+  "generated_at": "2026-12-12T05:02:06.432375+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10115.95,
-    "reconciled_equity_usd": 10115.95,
+    "equity_usd": 10113.04,
+    "reconciled_equity_usd": 10113.04,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 218.89,
-    "deployed_pct": 2.16,
-    "total_pnl_usd": 115.95,
-    "total_pnl_pct": 1.16,
-    "unrealized_pnl_usd": -997.44,
+    "positions_value_usd": 215.98,
+    "deployed_pct": 2.14,
+    "total_pnl_usd": 113.04,
+    "total_pnl_pct": 1.13,
+    "unrealized_pnl_usd": -1000.35,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2362,
     "brier_market_score": 0.192,
     "brier_unique_markets": 163,
-    "total_forecasts": 2376,
+    "total_forecasts": 2377,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 155.48,
+    "geopolitics": 152.37,
     "other": 7.11,
-    "economics": 56.3
+    "economics": 56.5
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T05:00:00+00:00",
-      "equity": 10741.99,
-      "cash": 10741.99,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-05T06:00:00+00:00",
       "equity": 10742.88,
@@ -144,13 +138,6 @@
       "equity": 10768.29,
       "cash": 10768.29,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T22:01:39.533741+00:00",
-      "equity": 10768.29,
-      "cash": 9897.06,
-      "deployed_pct": 8.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T22:16:27.381394+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 2.16,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T05:00:00+00:00",
+      "equity": 10113.04,
+      "cash": 10113.04,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T05:02:05.723258+00:00",
+      "equity": 10113.04,
+      "cash": 9897.06,
+      "deployed_pct": 2.14,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.025,
-      "current_value": 155.48,
-      "unrealized_pnl": -762.21,
+      "current_price": 0.0245,
+      "current_value": 152.37,
+      "unrealized_pnl": -765.32,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.144,
-      "current_value": 56.3,
-      "unrealized_pnl": -21.9,
+      "current_price": 0.1445,
+      "current_value": 56.5,
+      "unrealized_pnl": -21.7,
       "p_yes": 0.2353,
       "p_blended": 0.2353,
       "edge_net": 0.1013,
@@ -4594,6 +4594,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2377,
+      "ts": "2026-12-12T05:02:05.712150+00:00",
+      "market_id": "0x096961377d74a7014436580668d38d25fcba754bff1f75b61f25abe91e4a54f8",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1300",
+      "p_blind": "0.2000",
+      "p_blended": "0.1458",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0158",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index daily settled values averaged across December 2026.",
+        "base_rate": 0.3,
+        "bull_case": "High persistent demand for enterprise AI compute and slower-than-expected hardware depreciation could keep H100 rental prices above $3.00/hr.",
+        "bear_case": "Rapid adoption of newer generations like H200 and Blackwell, combined with increasing supply, continues the structural downward trend of H100 rental prices well below $3.00.",
+        "summary_de": "Da neuere GPU-Generationen wie Blackwell und H200 auf den Markt drängen, sinken die durchschnittlichen Mietpreise für H100-Kompaktinstanzen kontinuierlich unter die Marke von 3,00 US-Dollar.",
+        "news_used": []
+      }
+    },
     {
       "id": 2376,
       "ts": "2026-12-12T04:46:46.746662+00:00",
@@ -4645,7 +4673,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T05:01:01.742005+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official Polymarket X tracker tool data for the specified timeframe.",
@@ -4673,7 +4701,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T05:01:01.619577+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official arithmetic mean of finalized daily Ornn OCPI-B200 index values for December 2026.",
@@ -4703,7 +4731,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T05:01:01.266948+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires confirmed major prisoner exchange (>=1,000 individuals total) between market creation and Dec 15, 2026, 11:59 PM ET.",
@@ -5018,7 +5046,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T05:01:02.171155+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance 1-minute candle Low for BTC/USDT during December 2026.",
@@ -5341,34 +5369,6 @@
           "G2 and NAVI pick up 2-0 wins to kick off the PGL Major Singapore playoffs - Dust2.us",
           "Natus Vincere Defeats FUT 2-0 to Reach PGL Singapore Major 2026 Semifinals - Wisevoter"
         ]
-      }
-    },
-    {
-      "id": 2352,
-      "ts": "2026-12-12T01:17:00.566882+00:00",
-      "market_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
-      "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8050",
-      "p_blind": "0.8800",
-      "p_blended": "0.8294",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0294",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T03:15:46.614138+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly as US-initiated air or surface-to-surface missile strikes impacting Iran by Dec 15 2026, 11:59 PM IRST. Intercepted munitions or other actions do not count.",
-        "base_rate": 0.85,
-        "bull_case": "No active major kinetic exchanges have triggered a US strike recently, and diplomatic channels or deterrence have maintained a fragile quiet with only days remaining until the deadline.",
-        "bear_case": "A sudden escalation or proxy provocation could prompt a rapid US air or missile strike against Iranian targets before the December 15 cutoff.",
-        "summary_de": "Da nur wenige Tage bis zum Fristende verbleiben und aktuell keine Anzeichen für US-Luft- oder Raketenangriffe auf den Iran vorliegen, ist ein Fortbestehen des Waffenstillstands am wahrscheinlichsten.",
-        "news_used": []
       }
     }
   ],
@@ -6526,6 +6526,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2414,
+      "ts": "2026-12-12T05:02:05.724370+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1133,
+      "candidates_found": 50,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 65.98,
+      "errors": []
+    },
+    {
       "id": 2413,
       "ts": "2026-12-12T04:46:46.749893+00:00",
       "dry_run": 0,
@@ -6751,18 +6763,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.32,
-      "errors": []
-    },
-    {
-      "id": 2394,
-      "ts": "2026-12-11T22:46:48.803593+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1115,
-      "candidates_found": 55,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.86,
       "errors": []
     }
   ]
