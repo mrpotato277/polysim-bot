@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:01:56.217153+00:00",
+  "generated_at": "2026-12-12T19:16:55.771522+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10100.62,
-    "reconciled_equity_usd": 10100.62,
+    "equity_usd": 10100.23,
+    "reconciled_equity_usd": 10100.23,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 203.56,
-    "deployed_pct": 2.02,
-    "total_pnl_usd": 100.62,
-    "total_pnl_pct": 1.01,
-    "unrealized_pnl_usd": -1012.77,
+    "positions_value_usd": 203.17,
+    "deployed_pct": 2.01,
+    "total_pnl_usd": 100.23,
+    "total_pnl_pct": 1.0,
+    "unrealized_pnl_usd": -1013.16,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2397,
     "brier_market_score": 0.1971,
     "brier_unique_markets": 177,
-    "total_forecasts": 2498,
+    "total_forecasts": 2502,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 136.82,
     "other": 7.11,
-    "economics": 59.63
+    "economics": 59.24
   },
   "equity_curve": [
     {
@@ -150,13 +150,6 @@
       "equity": 10440.8,
       "cash": 10440.8,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T14:16:45.722248+00:00",
-      "equity": 10440.81,
-      "cash": 9897.06,
-      "deployed_pct": 5.21,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T14:31:46.972268+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.02,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T19:16:55.329480+00:00",
+      "equity": 10100.23,
+      "cash": 9897.06,
+      "deployed_pct": 2.01,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1525,
-      "current_value": 59.63,
-      "unrealized_pnl": -18.57,
+      "current_price": 0.1515,
+      "current_value": 59.24,
+      "unrealized_pnl": -18.96,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,134 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2502,
+      "ts": "2026-12-12T19:16:55.315072+00:00",
+      "market_id": "0x02a4b6c682c085880fa7d9b368e6346dfa008000000000000000000000000200",
+      "question": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
+      "category": "culture",
+      "end_date": "2026-12-25T04:59:00+00:00",
+      "market_price": "0.1090",
+      "p_blind": "0.1200",
+      "p_blended": "0.1118",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on TwitchTracker peak viewers for the specific marathon streams.",
+        "base_rate": 0.15,
+        "bull_case": "Kai Cenat's marathon might draw moderate viewership if it falls short of his absolute peak records, landing in this specific bracket.",
+        "bear_case": "Kai Cenat regularly pulls hundreds of thousands of concurrent viewers, making a peak between 110k and 130k less likely than either a much higher peak or a lower tier.",
+        "summary_de": "Kai Cenats Zuschauerzahlen übertreffen bei solchen Großereignissen meist diesen Bereich, wodurch eine Spitze zwischen 110.000 und 129.999 eher unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2501,
+      "ts": "2026-12-12T19:16:51.623056+00:00",
+      "market_id": "0x8c3dd41a3f80c0f6970d99110053e086327327b665c98fb31a575d5d8e58df85",
+      "question": "Israel military action against Syria by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3350",
+      "p_blind": "0.5500",
+      "p_blended": "0.3877",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0577",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Qualifying action requires direct impact inside Syria via airstrike or missile/drone strike, excluding interceptions, artillery, and ground incursions.",
+        "base_rate": 0.4,
+        "bull_case": "Israel frequently conducts proactive air strikes against Iranian and militia targets in Syria, and ongoing regional instability makes continued strikes highly probable within any multi-week window.",
+        "bear_case": "Political shifts in Israel (e.g., Eisenkot as new PM) or tactical de-escalation could temporarily reduce cross-border kinetic operations before the end of the year.",
+        "summary_de": "Angesichts der anhaltenden israelischen Luftangriffe auf Ziele in Syrien und der kurzen verbleibenden Zeit bis Jahresende ist ein militärischer Vorstoß dieser Art wahrscheinlich.",
+        "news_used": [
+          "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
+        ]
+      }
+    },
+    {
+      "id": 2500,
+      "ts": "2026-12-12T19:16:50.261351+00:00",
+      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3735",
+      "p_blind": "0.4800",
+      "p_blended": "0.4174",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0444",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Marktresolving erfolgt klar über HLTV oder konsensfähige Berichterstattung bezüglich des Grand-Final-Gewinners des PGL Major Singapore 2026.",
+        "base_rate": 0.5,
+        "bull_case": "NAVI hat sich souverän mit einem Sweep gegen G2 für das Grand Final qualifiziert und verfügt über enorme Major-Finalerfahrung.",
+        "bear_case": "FURIA ist laut Buchmachereinschätzungen im Finale leicht favorisiert und hat ebenfalls starke Form bewiesen.",
+        "summary_de": "Natus Vincere steht im Grand Final des PGL Major Singapore gegen FURIA, wobei die Gewinnchancen in diesem Duell auf Augenhöhe gesehen werden.",
+        "news_used": [
+          "Counter-Strike 2 - The PGL Singapore Major Grand Finals - Steam News - Howl.Link",
+          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
+          "Natus Vincere vs FURIA Betting Prediction – FURIA Favoured to Defeat NaVi in PGL Major Singapore Grand Final - Freetips.com",
+          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
+          "FURIA Defeat 1win to Reach PGL Major Singapore 2026 Final - Skin.Club Community",
+          "FURIA Beats 1win 2-0 to Reach PGL Singapore Major 2026 Grand Final - Wisevoter"
+        ]
+      }
+    },
+    {
+      "id": 2499,
+      "ts": "2026-12-12T19:16:48.685353+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.6250",
+      "p_blind": "0.5200",
+      "p_blended": "0.5817",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0483",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Marktgeschehen folgt klar dem offiziellen HLTV-Ergebnis des PGL Major Singapore 2026 Grand Finals zwischen NAVI und FURIA.",
+        "base_rate": 0.5,
+        "bull_case": "FURIA hat das Halbfinale souverän gewonnen und steht im Grand Finale gegen NAVI, wobei einige Analysten und Medien sie nach starker Form als leichten Favoriten sehen.",
+        "bear_case": "NAVI ist ein extrem starker und erfahrener Gegner im Finale, weshalb der Ausgang eines BO3-Finales völlig offen ist.",
+        "summary_de": "FURIA steht im Grand Finale des PGL Major Singapore gegen NAVI, wobei die Gewinnchancen in diesem finalen Duell sehr ausgeglichen sind.",
+        "news_used": [
+          "Counter-Strike 2 - The PGL Singapore Major Grand Finals - Steam News - Howl.Link",
+          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
+          "NAVI and FURIA Reach PGL Major Singapore Grand Final With 2-0 Semi-Final Wins - RG.org",
+          "Natus Vincere vs FURIA Betting Prediction – FURIA Favoured to Defeat NaVi in PGL Major Singapore Grand Final - Freetips.com",
+          "sidde: \"FURIA Need a Major Title as the \"Cherry on Top\"\" - Skin.Club Community",
+          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community"
+        ]
+      }
+    },
     {
       "id": 2498,
       "ts": "2026-12-12T19:01:55.848968+00:00",
@@ -4611,7 +4739,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:15:41.126945+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based on the specific tracker on Polymarket (xtracker.polymarket.com) counting posts, quote posts, and reposts between the specified dates.",
@@ -4674,7 +4802,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:15:43.765238+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus reporting.",
@@ -4981,7 +5109,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:15:43.765238+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Event ist klar definiert und wird laut HLTV oder Konsensberichten abgerechnet.",
@@ -5168,7 +5296,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T17:30:51.565533+00:00",
+      "last_checked_ts": "2026-12-12T19:15:42.548949+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if an announcement of departure is made by December 31, 2026, 11:59 PM ET.",
@@ -5239,139 +5367,6 @@
           "Rekt Capital: If Bitcoin Can’t Break Through $49,000, Market Weakness Persists - Cryptonews.net"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,823.90 (24h range: $46,362.30 - $48,259.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $55,000.00: +15.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.5d (1-sigma move = +/-20.1%, distance = 0.70 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2477,
-      "ts": "2026-12-12T17:17:06.492978+00:00",
-      "market_id": "0x2338c9e6a04e4d9cbdd1324d787feffe47c93c5e1bf52cc51fca916ed789c5e4",
-      "question": "Russia x Ukraine prisoner exchange by December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.5500",
-      "p_blind": "0.9200",
-      "p_blended": "0.8013",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2413",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T19:01:02.061642+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves YES if any confirmed prisoner exchange occurs by December 15, 2026, 11:59 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Trump, Putin, and Zelensky have publicly agreed in principle to a holiday ceasefire and a large-scale prisoner swap following US-mediated talks, with dates actively proposed.",
-        "bear_case": "Agreements brokered at the last minute can easily collapse due to tactical disagreements, logistical delays, or renewed fighting before the exchange is fully executed.",
-        "summary_de": "Berichte über eine Vereinbarung zwischen Putin und Selenskyj unter Vermittlung von Trump machen einen bevorstehenden großen Gefangenenaustausch vor Ablauf der Frist hochwahrscheinlich.",
-        "news_used": [
-          "Trump: Putin agrees to holiday cease-fire, prisoner swap with Ukraine - Yahoo",
-          "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-          "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "Zelensky Backs 9-Day Holiday Truce, Confirms Largest POW Exchange - Kyiv Post",
-          "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call - Bloomberg.com",
-          "Putin proposes dates for largest-ever Ukraine-Russia POW swap - RBC-Ukraine"
-        ]
-      }
-    },
-    {
-      "id": 2476,
-      "ts": "2026-12-12T17:17:04.411049+00:00",
-      "market_id": "0xfc68cfe2c42141d5bfcd17e8bc096562b1b63f60d33b4692cfb98e45f3a23716",
-      "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.4700",
-      "p_blind": "0.8500",
-      "p_blended": "0.6955",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2155",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T19:01:02.940558+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt verlangt einen tatsächlichen Gefangenenaustausch (mindestens 1000 Personen) bis zum 15. Dezember 2026, 23:59 Uhr ET.",
-        "base_rate": 0.4,
-        "bull_case": "Aktuelle Nachrichten berichten über bevorstehende und von Trump angekündigte Weihnachts-Waffenruhen sowie einen unmittelbar bevorstehenden großen Gefangenenaustausch im Zuge von Abu-Dhabi-Gesprächen.",
-        "bear_case": "Trotz Ankündigungen können Logistik, Sicherheitsgarantien oder letzte Verhandlungsdetails den tatsächlichen Vollzug über das enge Zeitfenster bis zum 15. Dezember hinauszögern.",
-        "summary_de": "Aktuelle Berichte über einen unmittelbar bevorstehenden großen Gefangenaustausch im Zusammenhang mit den vereinbarten Feiertagsvereinbarungen lassen einen erfolgreichen Vollzug vor Fristablauf sehr wahrscheinlich erscheinen.",
-        "news_used": [
-          "Putin and Trump propose holiday truces in Ukraine - Maliweb",
-          "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-          "Putin Agrees To Ceasefire For New Year And Orthodox Christmas, Trump Says - REFORM.news",
-          "Russia, Ukraine back proposed Christmas and New Year ceasefire - Bol News",
-          "Zelenskyy backs Trump holiday ceasefires in Ukraine as prisoner swap nears - Daily Times",
-          "Trump announces holiday ceasefire between Russia and Ukraine, prisoner swap - Free Press Kashmir"
-        ]
-      }
-    },
-    {
-      "id": 2475,
-      "ts": "2026-12-12T17:17:02.760812+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.6250",
-      "p_blind": "0.4500",
-      "p_blended": "0.5449",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0751",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T17:30:52.913041+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Turnier wird auf HLTV verzeichnet, das Finale findet am 13. Dezember 2026 statt, was vor dem Fristende am 15. Dezember 2026 liegt.",
-        "base_rate": 0.35,
-        "bull_case": "FURIA hat das Finale des PGL Major Singapore 2026 erreicht und starke Leistungen gezeigt.",
-        "bear_case": "Im Finale steht mit NAVI ein äußerst starker und erfahrener Gegner, der ebenfalls dominant im Turnier aufgetreten ist.",
-        "summary_de": "FURIA hat sich erfolgreich für das große Finale des PGL Major Singapore 2026 qualifiziert, wo sie auf NAVI treffen.",
-        "news_used": [
-          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
-          "FURIA Defeat 1win to Reach PGL Major Singapore 2026 Final - Skin.Club Community",
-          "NAVI and FURIA to Contest PGL Singapore Major Grand Final - Insider Gaming",
-          "FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore - Esports Insider",
-          "FURIA Win One-sided Stomp Over The One To Reach PGL Major Singapore 2026 Grand Final - Hotspawn",
-          "FURIA Beats 1win 2-0 to Reach PGL Singapore Major 2026 Grand Final - Wisevoter"
-        ]
-      }
-    },
-    {
-      "id": 2474,
-      "ts": "2026-12-12T17:02:02.150703+00:00",
-      "market_id": "0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000001300",
-      "question": "Will Elon Musk post 380-399 tweets from December 8 to December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.0685",
-      "p_blind": "0.1200",
-      "p_blended": "0.0794",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T19:01:03.266447+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends strictly on the specified Polymarket tracker count between Dec 8 and Dec 15, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Musk's historical posting volume occasionally falls into this specific 380-399 range over a weekly period during high-engagement news cycles.",
-        "bear_case": "A weekly target of 380-399 posts requires an average of ~50-55 posts per day, which is a specific narrow bracket subject to high variance.",
-        "summary_de": "Die Wahrscheinlichkeit liegt in einem engen Bereich, da die genaue Anzahl von 380 bis 399 Tweets pro Woche eine spezifische Aktivitätsschwelle erfordert, die statistisch seltener genau getroffen wird.",
-        "news_used": []
       }
     }
   ],
@@ -6529,6 +6524,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2466,
+      "ts": "2026-12-12T19:16:55.330323+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 39,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.96,
+      "errors": []
+    },
+    {
       "id": 2465,
       "ts": "2026-12-12T19:01:55.867543+00:00",
       "dry_run": 0,
@@ -6757,20 +6764,6 @@
       "trades_executed": 0,
       "duration_sec": 92.16,
       "errors": []
-    },
-    {
-      "id": 2446,
-      "ts": "2026-12-12T14:01:59.116390+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1131,
-      "candidates_found": 41,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 60.92,
-      "errors": [
-        "Forecaster error for 0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
