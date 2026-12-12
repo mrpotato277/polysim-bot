@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:46:58.426604+00:00",
+  "generated_at": "2026-12-12T19:01:56.217153+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10096.73,
-    "reconciled_equity_usd": 10096.73,
+    "equity_usd": 10100.62,
+    "reconciled_equity_usd": 10100.62,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 199.67,
-    "deployed_pct": 1.98,
-    "total_pnl_usd": 96.73,
-    "total_pnl_pct": 0.97,
-    "unrealized_pnl_usd": -1016.66,
+    "positions_value_usd": 203.56,
+    "deployed_pct": 2.02,
+    "total_pnl_usd": 100.62,
+    "total_pnl_pct": 1.01,
+    "unrealized_pnl_usd": -1012.77,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2397,
     "brier_market_score": 0.1971,
     "brier_unique_markets": 177,
-    "total_forecasts": 2497,
+    "total_forecasts": 2498,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 133.71,
+    "geopolitics": 136.82,
     "other": 7.11,
-    "economics": 58.85
+    "economics": 59.63
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T19:00:00+00:00",
-      "equity": 10892.67,
-      "cash": 10892.67,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-05T20:00:00+00:00",
       "equity": 10892.67,
@@ -156,13 +150,6 @@
       "equity": 10440.8,
       "cash": 10440.8,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T14:01:49.486022+00:00",
-      "equity": 10440.81,
-      "cash": 9897.06,
-      "deployed_pct": 5.21,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T14:16:45.722248+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.98,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T19:00:00+00:00",
+      "equity": 10100.62,
+      "cash": 10100.62,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T19:01:55.866758+00:00",
+      "equity": 10100.62,
+      "cash": 9897.06,
+      "deployed_pct": 2.02,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0215,
-      "current_value": 133.71,
-      "unrealized_pnl": -783.98,
+      "current_price": 0.022,
+      "current_value": 136.82,
+      "unrealized_pnl": -780.87,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1505,
-      "current_value": 58.85,
-      "unrealized_pnl": -19.35,
+      "current_price": 0.1525,
+      "current_value": 59.63,
+      "unrealized_pnl": -18.57,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2498,
+      "ts": "2026-12-12T19:01:55.848968+00:00",
+      "market_id": "0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000000e00",
+      "question": "Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-15T17:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.1200",
+      "p_blended": "0.1010",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on the specific tracker on Polymarket (xtracker.polymarket.com) counting posts, quote posts, and reposts between the specified dates.",
+        "base_rate": 0.15,
+        "bull_case": "Elon Musk's historical activity levels sometimes fall within the 280-299 range over a 7-day period if he has a moderately active week.",
+        "bear_case": "Predicting exact narrow bins of tweet counts (280-299) is notoriously difficult as his posting volume fluctuates wildly, making any specific 20-tweet window low probability.",
+        "summary_de": "Die genaue Vorhersage eines engen Tweet-Bereichs von 20 Posts ist extrem schwierig, weshalb die Wahrscheinlichkeit für dieses spezifische Intervall basierend auf historischen Schwankungen gering ist.",
+        "news_used": []
+      }
+    },
     {
       "id": 2497,
       "ts": "2026-12-12T18:46:57.980835+00:00",
@@ -4709,7 +4737,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:01:02.398757+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based strictly on the arithmetic mean of finalized daily settled values of the Ornn OCPI-B300 index for December 2026 as published on data.ornn.com.",
@@ -4737,7 +4765,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:01:02.180497+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance 1-minute ETH/USDT low prices during December 2026.",
@@ -5198,7 +5226,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:01:01.293001+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based on Binance 1-minute candle high price for BTC/USDT.",
@@ -5230,7 +5258,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:01:02.061642+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves YES if any confirmed prisoner exchange occurs by December 15, 2026, 11:59 PM ET.",
@@ -5265,7 +5293,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T19:01:02.940558+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt verlangt einen tatsächlichen Gefangenenaustausch (mindestens 1000 Personen) bis zum 15. Dezember 2026, 23:59 Uhr ET.",
@@ -5335,7 +5363,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T17:15:46.967293+00:00",
+      "last_checked_ts": "2026-12-12T19:01:03.266447+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends strictly on the specified Polymarket tracker count between Dec 8 and Dec 15, 2026.",
@@ -5344,41 +5372,6 @@
         "bear_case": "A weekly target of 380-399 posts requires an average of ~50-55 posts per day, which is a specific narrow bracket subject to high variance.",
         "summary_de": "Die Wahrscheinlichkeit liegt in einem engen Bereich, da die genaue Anzahl von 380 bis 399 Tweets pro Woche eine spezifische Aktivitätsschwelle erfordert, die statistisch seltener genau getroffen wird.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2473,
-      "ts": "2026-12-12T16:46:44.462782+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.6250",
-      "p_blind": "0.5000",
-      "p_blended": "0.5679",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0521",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T17:30:52.913041+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution via HLTV or consensus for the winner of the PGL Major Singapore 2026 grand final.",
-        "base_rate": 0.5,
-        "bull_case": "FURIA has advanced to the grand final after a dominating 2-0 semifinal win, putting them one step away from the title.",
-        "bear_case": "FURIA faces NAVI in the grand final, a formidable opponent that makes the championship match a close coin-flip or slight underdog scenario.",
-        "summary_de": "FURIA steht nach einem dominanten Halbfinalsieg im Grand Final des PGL Major Singapore und trifft dort auf NAVI.",
-        "news_used": [
-          "NAVI and FURIA to Contest PGL Singapore Major Grand Final - Insider Gaming",
-          "FURIA beat THE ONE 2-0 to reach second straight Major final, against NAVI in Singapore - Esports Insider",
-          "FURIA Win One-sided Stomp Over The One To Reach PGL Major Singapore 2026 Grand Final - Hotspawn",
-          "FURIA Beats 1win 2-0 to Reach PGL Singapore Major 2026 Grand Final - Wisevoter",
-          "FURIA, NAVI to clash for PGL Major Singapore title - Field Level Media",
-          "FURIA Dominate 1win 2-0 in PGL Singapore Major Semifinal to Secure Grand Final Spot - TalkEsport"
-        ]
       }
     }
   ],
@@ -6536,6 +6529,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2465,
+      "ts": "2026-12-12T19:01:55.867543+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1149,
+      "candidates_found": 41,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.07,
+      "errors": []
+    },
+    {
       "id": 2464,
       "ts": "2026-12-12T18:46:57.997661+00:00",
       "dry_run": 0,
@@ -6766,18 +6771,6 @@
       "errors": [
         "Forecaster error for 0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2445,
-      "ts": "2026-12-12T13:46:42.840522+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1110,
-      "candidates_found": 43,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 65.15,
-      "errors": []
     }
   ]
 }
