@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:17:01.508063+00:00",
+  "generated_at": "2026-12-12T22:32:04.410598+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10079.43,
-    "reconciled_equity_usd": 10079.43,
+    "equity_usd": 10078.65,
+    "reconciled_equity_usd": 10078.65,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 182.37,
-    "deployed_pct": 1.81,
-    "total_pnl_usd": 79.43,
+    "positions_value_usd": 181.59,
+    "deployed_pct": 1.8,
+    "total_pnl_usd": 78.65,
     "total_pnl_pct": 0.79,
-    "unrealized_pnl_usd": -1033.96,
+    "unrealized_pnl_usd": -1034.74,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2384,
     "brier_market_score": 0.196,
     "brier_unique_markets": 178,
-    "total_forecasts": 2519,
+    "total_forecasts": 2521,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 115.05,
-    "other": 67.32
+    "other": 66.54
   },
   "equity_curve": [
     {
@@ -149,13 +149,6 @@
       "equity": 10437.07,
       "cash": 10437.07,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T17:31:48.882099+00:00",
-      "equity": 10439.03,
-      "cash": 9897.06,
-      "deployed_pct": 5.19,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T17:46:21.652099+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.81,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T22:32:04.010130+00:00",
+      "equity": 10078.65,
+      "cash": 9897.06,
+      "deployed_pct": 1.8,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4583,9 +4583,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.154,
-      "current_value": 60.21,
-      "unrealized_pnl": -17.99,
+      "current_price": 0.152,
+      "current_value": 59.43,
+      "unrealized_pnl": -18.77,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4593,6 +4593,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2521,
+      "ts": "2026-12-12T22:32:04.006427+00:00",
+      "market_id": "0x02854b697d77f0932dda16dc90645197e3008000000000000000000000000400",
+      "question": "Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-26T04:59:00+00:00",
+      "market_price": "0.0415",
+      "p_blind": "0.0100",
+      "p_blended": "0.0274",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0216",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based strictly on the final gift counter figure displayed on noradsanta.org after Christmas 2026 tracking ends.",
+        "base_rate": 0.05,
+        "bull_case": "NORAD's tracked gift count grows each year, and if growth continues at historical rates, it could eventually reach the 8.3 to 8.4 billion range by 2026.",
+        "bear_case": "NORAD traditionally increments its counter into the billions or tens of billions rapidly, meaning historical totals far exceed this specific bracket range, making this bracket extremely unlikely.",
+        "summary_de": "Da NORAD historisch gesehen Geschenkezahlen im Bereich von mehreren Milliarden oder sogar höher ausgibt, liegt die Wahrscheinlichkeit für exakt diesen niedrigen Bereich von 8,3 bis 8,4 Milliarden im Jahr 2026 extrem niedrig.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2520,
+      "ts": "2026-12-12T22:32:02.298647+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1810",
+      "p_blind": "0.0100",
+      "p_blended": "0.0778",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1212",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires physical missile, drone, or bomb impact on Cuban soil by December 31, 2026, officially announced or credibly reported.",
+        "base_rate": 0.01,
+        "bull_case": "The Trump administration is ramping up diplomatic, economic, and rhetorical pressure toward regime change in Cuba, increasing the baseline risk of sudden military escalation.",
+        "bear_case": "Despite increased rhetoric and pressure, a direct military strike on Cuban soil within a two-week window remains an extreme escalation with massive geopolitical fallout, making actual kinetic action highly improbable.",
+        "summary_de": "Trotz verschärfter rhetorischer Druckmittel der US-Regierung auf Kuba bleibt ein direkter militärischer Luft- oder Raketenangriff auf kubanisches Territorium innerhalb der verbleibenden Frist historisch und politisch extrem unwahrscheinlich.",
+        "news_used": [
+          "Universities Fund warns students of TEFA funding impersonators - 5050 Markets Kenya",
+          "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
+          "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "Nairobi Expressway diversions set for Jamhuri Day - 5050 Markets Kenya",
+          "Grade 9 families have until December 15 to revise school choices - 5050 Markets Kenya",
+          "Kuwait limits domestic worker recruitment to 10 countries - 5050 Markets Kenya"
+        ]
+      }
+    },
     {
       "id": 2519,
       "ts": "2026-12-12T22:17:01.047562+00:00",
@@ -4736,7 +4799,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T22:30:53.909011+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of Iranian airspace affecting the Tehran FIR not solely due to weather before December 15, 2026, 11:59 PM ET.",
@@ -5320,69 +5383,6 @@
           "FURIA, NAVI to clash for PGL Major Singapore title - Field Level Media",
           "December 13, 2026: FURIA vs. Natus Vincere: Map 3 Winner Esports Prediction Market - Robinhood"
         ]
-      }
-    },
-    {
-      "id": 2496,
-      "ts": "2026-12-12T18:46:56.640487+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.6250",
-      "p_blind": "0.4500",
-      "p_blended": "0.5449",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0851",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T22:00:56.314754+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus reporting.",
-        "base_rate": 0.5,
-        "bull_case": "FURIA has advanced to the grand final of PGL Major Singapore 2026 after defeating 1win in the semifinals and is one match away from winning the title.",
-        "bear_case": "NAVI is an extremely tough opponent in the grand final, and FURIA still needs to win the upcoming series to claim the championship.",
-        "summary_de": "FURIA steht im Finale des PGL Major Singapore 2026 und trifft dort auf NAVI, womit die Siegchancen in diesem letzten Duell bei knapp unter fünfzig Prozent eingeschätzt werden.",
-        "news_used": [
-          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
-          "NAVI and FURIA Reach PGL Major Singapore Grand Final With 2-0 Semi-Final Wins - RG.org",
-          "sidde: \"FURIA Need a Major Title as the \"Cherry on Top\"\" - Skin.Club Community",
-          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
-          "FURIA Defeat 1win to Reach PGL Major Singapore 2026 Final - Skin.Club Community",
-          "NAVI and FURIA to Contest PGL Singapore Major Grand Final - Insider Gaming"
-        ]
-      }
-    },
-    {
-      "id": 2495,
-      "ts": "2026-12-12T18:32:07.725143+00:00",
-      "market_id": "0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000000f00",
-      "question": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.1800",
-      "p_blended": "0.1983",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0017",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T20:30:59.820716+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based on the specific tracker on Polymarket (xtracker.polymarket.com) counting posts, quote posts, and reposts excluding regular replies.",
-        "base_rate": 0.2,
-        "bull_case": "Elon Musk maintains a steady, high-volume posting schedule on X, frequently reaching 40-50+ posts and reposts per day, which comfortably fits the 300-319 range over a 7-day period (averaging ~43-45 per day).",
-        "bear_case": "Musk's posting volume is notoriously erratic; he could easily fall below 300 if he gets busy or goes on a low-posting streak, or exceed 319 if he engages in heavy replying or posting sprees.",
-        "summary_de": "Elon Musks tägliches Tweet-Volumen schwankt stark, wodurch eine präzise Punktlandung im engen Bereich von 300 bis 319 Tweets über eine Woche statistisch unwahrscheinlich ist.",
-        "news_used": []
       }
     }
   ],
@@ -6540,6 +6540,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2476,
+      "ts": "2026-12-12T22:32:04.011094+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1215,
+      "candidates_found": 44,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.88,
+      "errors": []
+    },
+    {
       "id": 2475,
       "ts": "2026-12-12T22:17:01.059221+00:00",
       "dry_run": 0,
@@ -6767,18 +6779,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.2,
-      "errors": []
-    },
-    {
-      "id": 2456,
-      "ts": "2026-12-12T16:46:44.521258+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1112,
-      "candidates_found": 42,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.24,
       "errors": []
     }
   ]
