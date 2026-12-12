@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:17:14.587800+00:00",
+  "generated_at": "2026-12-12T14:32:29.246119+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,24 +11,24 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10037.84,
+    "equity_usd": 10038.04,
     "reconciled_equity_usd": 10037.84,
-    "equity_discrepancy_usd": 0.0,
+    "equity_discrepancy_usd": 0.2,
     "cash_usd": 9897.06,
     "positions_value_usd": 140.78,
     "deployed_pct": 1.4,
-    "total_pnl_usd": 37.84,
+    "total_pnl_usd": 38.04,
     "total_pnl_pct": 0.38,
     "unrealized_pnl_usd": -1075.55,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.27,
-    "brier_score": 0.2048,
-    "brier_resolved_count": 1506,
-    "brier_blind_score": 0.2422,
-    "brier_market_score": 0.1976,
-    "brier_unique_markets": 172,
-    "total_forecasts": 2454,
+    "brier_score": 0.2069,
+    "brier_resolved_count": 1523,
+    "brier_blind_score": 0.2434,
+    "brier_market_score": 0.2001,
+    "brier_unique_markets": 174,
+    "total_forecasts": 2458,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -150,13 +150,6 @@
       "equity": 10536.04,
       "cash": 10536.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T09:02:03.675651+00:00",
-      "equity": 10536.05,
-      "cash": 9897.06,
-      "deployed_pct": 6.06,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T09:16:29.687732+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.4,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T14:32:28.798237+00:00",
+      "equity": 10038.04,
+      "cash": 9897.06,
+      "deployed_pct": 1.4,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,140 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2458,
+      "ts": "2026-12-12T14:32:28.794704+00:00",
+      "market_id": "0x0107917c952bc2e99e2a8a0281942c7c3d000000000000000000000000000000",
+      "question": "Will Bitcoin reach $57,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1750",
+      "p_blind": "0.4200",
+      "p_blended": "0.2294",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0594",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance BTC/USDT 1-minute candle High prices through 11:59 PM ET on December 31, 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin's high annualized volatility (~87%) combined with approximately 19.5 remaining days leaves sufficient time for a rapid ~19.4% upward price surge to touch $57,500.",
+        "bear_case": "Bitcoin is currently trading near $48,150, requiring a nearly 20% rally in under three weeks against current market momentum, making the target difficult to reach before the month-end deadline.",
+        "summary_de": "Bitcoin handelt aktuell bei rund 48.150 USD und benötigt bis Monatsende einen Anstieg von knapp 20 Prozent, um die Marke von 57.500 USD zu erreichen. Aufgrund der hohen historischen Volatilität ist dieses Szenario trotz der zeitlichen Verknappung durchaus möglich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,148.60 (24h range: $45,623.80 - $48,184.20, 30d realized annualized vol: ~87%).\nDistance from live spot to $57,500.00: +19.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.6d (1-sigma move = +/-20.2%, distance = 0.88 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2457,
+      "ts": "2026-12-12T14:32:27.222745+00:00",
+      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3670",
+      "p_blind": "0.6500",
+      "p_blended": "0.4991",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1361",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt entscheidet sich klar nach dem Turniersieger gemäß offiziellem HLTV-Eintrag für den PGL Major Singapore 2026.",
+        "base_rate": 0.25,
+        "bull_case": "NAVI hat G2 im Halbfinale souverän mit 2:0 geschwächt und steht bereits im großen Finale, womit nur noch ein Gegner im Weg steht.",
+        "bear_case": "Der Gegner im Finale steht noch aus (Sieger aus 1win/FURIA) und im Finale kann in einem Bo3 alles passieren, falls NAVI einen schwachen Tag erwischt.",
+        "summary_de": "Natus Vincere hat das Finale des PGL Major Singapore 2026 durch einen klaren Halbfinalsieg gegen G2 erreicht und gilt als Favorit auf den Turniersieg.",
+        "news_used": [
+          "NAVI sweep G2 to reach first Major final since Copenhagen 2024 at PGL Major Singapore - Esports.net",
+          "NAVI reach PGL Major Singapore final with 2-0 win over G2 - Business Upturn",
+          "Natus Vincere vs. 1win/FURIA winner at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
+          "Four teams left chasing the PGL Major Singapore 2026 trophy - Dot Esports",
+          "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts"
+        ]
+      }
+    },
+    {
+      "id": 2456,
+      "ts": "2026-12-12T14:32:25.689761+00:00",
+      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+      "question": "AI bubble burst in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5410",
+      "p_blind": "0.4200",
+      "p_blended": "0.4932",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0518",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires at least 3 of 6 specific objective market or corporate distress criteria to occur within the timeframe.",
+        "base_rate": 0.15,
+        "bull_case": "Nvidia is already down 48% from its all-time high (just 3% away from the 50% threshold), and broader sector strains could trigger additional criteria before year-end.",
+        "bear_case": "Despite recent market volatility and smaller app shutdowns, major hardware suppliers and foundational labs like OpenAI or Anthropic remain operational without bankruptcy or acquisition.",
+        "summary_de": "Nvidia nähert sich dem Schwellenwert von 50 Prozent Rückgang vom Allzeithoch, während branchenweite Abkühlungserscheinungen das Erreichen der erforderlichen drei Kriterien wahrscheinlicher machen.",
+        "news_used": [
+          "AI app builders Anything, Rocket shut down amid lab competition - Crypto Briefing",
+          "Super Micro reportedly hit by AI downturn, impacting valuation and margins - Crypto Briefing",
+          "Opinion: The AI Bubble Is “Not Really Going to Burst,” per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com",
+          "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - Nasdaq",
+          "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet - Benzinga",
+          "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing"
+        ]
+      }
+    },
+    {
+      "id": 2455,
+      "ts": "2026-12-12T14:32:24.151973+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.6250",
+      "p_blind": "0.4500",
+      "p_blended": "0.5488",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0812",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or consensus reporting.",
+        "base_rate": 0.5,
+        "bull_case": "FURIA has successfully advanced to the grand finals of the PGL Major Singapore 2026, showing strong form under FalleN.",
+        "bear_case": "FURIA faces Natus Vincere (NAVI) in the grand final, a formidable opponent who also dominated their semi-final match.",
+        "summary_de": "FURIA hat das Finale des PGL Major Singapore 2026 erreicht, trifft dort jedoch auf den starken Konkurrenten Natus Vincere (NAVI).",
+        "news_used": [
+          "Told to retire, FalleN takes FURIA to another Major final - Pley.gg",
+          "NAVI and FURIA advance to the CS2 Singapore Major grand finals - GosuGamers",
+          "Natus Vincere vs. FURIA at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
+          "NAVI and FURIA reach the Singapore Major final: how the semi-finals went - Pley.gg",
+          "w0nderful on finding his form at PGL Major Singapore 2026 - Skin.Club Community",
+          "NAVI School G2 And Head To The PGL Major Singapore 2026 Grand Final - Hotspawn"
+        ]
+      }
+    },
     {
       "id": 2454,
       "ts": "2026-12-12T14:17:14.179443+00:00",
@@ -4699,7 +4833,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T14:31:02.582425+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Index values are strictly defined via the Ornn OCPI-H100 daily finalized settled values for December 2026.",
@@ -4986,7 +5120,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T14:31:03.848071+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance BTC/USDT 1-minute candlestick data up to the end of December 31, 2026.",
@@ -5049,7 +5183,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T14:31:03.172588+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a general closure of Iranian airspace affecting the Tehran FIR not solely due to weather before December 31, 2026, 11:59 PM ET.",
@@ -5108,7 +5242,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T14:31:04.064523+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Qualifying actions are limited to air strikes or surface-to-surface missile strikes impacting Syria directly by Dec 31, 2026. Interceptions and ground operations do not count.",
@@ -5250,139 +5384,6 @@
           "PGL Major Singapore Semis: 4 Teams Chase $500,000 - shattered.io",
           "Prediction for G2 vs NAVI at PGL Major Singapore 2026 - Skin.Club Community"
         ]
-      }
-    },
-    {
-      "id": 2433,
-      "ts": "2026-12-12T12:16:37.301173+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1215",
-      "p_blind": "0.0100",
-      "p_blended": "0.0563",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0757",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:30:53.113500+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verifiable US-initiated kinetic strike impacting Cuban soil by December 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions could lead to unexpected military intervention.",
-        "bear_case": "There are no ongoing hostilities, diplomatic crises, or military preparations indicating a planned US strike on Cuba within the remaining timeframe.",
-        "summary_de": "Es gibt keine aktuellen Anzeichen oder geopolitischen Spannungen, die einen US-Militärschlag gegen Kuba vor Jahresende wahrscheinlich machen.",
-        "news_used": [
-          "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "Nairobi Expressway diversions set for Jamhuri Day - 5050 Markets Kenya",
-          "Grade 9 families have until December 15 to revise school choices - 5050 Markets Kenya",
-          "Kuwait limits domestic worker recruitment to 10 countries - 5050 Markets Kenya",
-          "Tribunal extends order blocking NTSA licence revocations - 5050 Markets Kenya",
-          "Safaricom eSIM list covers Apple and Samsung phones, reports differ on scope - 5050 Markets Kenya"
-        ]
-      }
-    },
-    {
-      "id": 2432,
-      "ts": "2026-12-12T12:16:36.173048+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.5150",
-      "p_blind": "0.2000",
-      "p_blended": "0.3515",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.1585",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:30:54.068965+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official tournament winner according to HLTV or consensus.",
-        "base_rate": 0.25,
-        "bull_case": "FURIA defeated Team Spirit in the quarterfinals and is currently competing against 1win for a spot to advance toward the finals.",
-        "bear_case": "NAVI has already reached the grand final by beating G2, and FURIA still has to get past 1win and potentially other top teams to win the title.",
-        "summary_de": "FURIA steht im Halbfinale oder späten Turnierverlauf des PGL Major Singapore 2026, hat jedoch gegen starke verbleibende Konkurrenten wie NAVI einen schwierigen Weg vor sich.",
-        "news_used": [
-          "Natus Vincere vs. 1win/FURIA winner at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "w0nderful on finding his form at PGL Major Singapore 2026 - Skin.Club Community",
-          "NAVI School G2 And Head To The PGL Major Singapore 2026 Grand Final - Hotspawn",
-          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
-          "Four teams left chasing the PGL Major Singapore 2026 trophy - Dot Esports",
-          "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts"
-        ]
-      }
-    },
-    {
-      "id": 2431,
-      "ts": "2026-12-12T12:01:55.156403+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.5050",
-      "p_blind": "0.1500",
-      "p_blended": "0.3109",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1766",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:30:54.068965+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules clearly specify HLTV as the primary source for the winner of PGL Major Singapore 2026.",
-        "base_rate": 0.25,
-        "bull_case": "FURIA is still in contention following a notable quarterfinal win over Team Spirit and faces upcoming matches to reach the grand final.",
-        "bear_case": "NAVI has already advanced to the grand final by defeating G2, and FURIA still has to navigate through remaining matches against top-tier competition.",
-        "summary_de": "FURIA ist noch im Turnier vertreten, muss sich jedoch gegen starke verbleibende Konkurrenten durchsetzen, während NAVI bereits im Finale steht.",
-        "news_used": [
-          "w0nderful on finding his form at PGL Major Singapore 2026 - Skin.Club Community",
-          "NAVI School G2 And Head To The PGL Major Singapore 2026 Grand Final - Hotspawn",
-          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
-          "G2 vs. 1win/FURIA loser at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "Four teams left chasing the PGL Major Singapore 2026 trophy - Dot Esports",
-          "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts"
-        ]
-      }
-    },
-    {
-      "id": 2430,
-      "ts": "2026-12-12T11:46:59.879695+00:00",
-      "market_id": "0x096961377d74a7014436580668d38d25fcba754bff1f75b61f25abe91e4a54f8",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.1500",
-      "p_blended": "0.2544",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0556",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:45:39.175544+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Es wird der offizielle Ornn OCPI-H100 Index für Dezember 2026 gemittelt; die Datenbasis ist klar definiert.",
-        "base_rate": 0.2,
-        "bull_case": "Anhalten hoher Nachfrage und Lieferkettenengpässe könnten die H100-Mietpreise über $3,00 pro Stunde halten.",
-        "bear_case": "Kontinuierlicher technologischer Fortschritt, effizientere Nachfolgemodelle (H200, Blackwell) und steigendes Angebot an Compute-Kapazitäten drücken die Preise stark nach unten.",
-        "summary_de": "Da im Dezember 2026 neuere GPU-Generationen wie Blackwell und H200 weit verbreitet sind, sinken die Mietpreise für ältere H100-Instanzen voraussichtlich deutlich unter die Marke von 3,00 US-Dollar.",
-        "news_used": []
       }
     }
   ],
@@ -6540,6 +6541,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2448,
+      "ts": "2026-12-12T14:32:28.798633+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1165,
+      "candidates_found": 44,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 87.77,
+      "errors": []
+    },
+    {
       "id": 2447,
       "ts": "2026-12-12T14:17:14.184937+00:00",
       "dry_run": 0,
@@ -6767,18 +6780,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.66,
-      "errors": []
-    },
-    {
-      "id": 2428,
-      "ts": "2026-12-12T09:16:40.055670+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1154,
-      "candidates_found": 47,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 55.33,
       "errors": []
     }
   ]
