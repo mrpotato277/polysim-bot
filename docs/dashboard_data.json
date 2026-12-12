@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:01:52.543761+00:00",
+  "generated_at": "2026-12-12T10:16:59.266585+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,30 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10096.51,
-    "reconciled_equity_usd": 10096.51,
+    "equity_usd": 10096.32,
+    "reconciled_equity_usd": 10096.32,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 199.45,
-    "deployed_pct": 1.98,
-    "total_pnl_usd": 96.51,
-    "total_pnl_pct": 0.97,
-    "unrealized_pnl_usd": -1016.88,
+    "positions_value_usd": 199.26,
+    "deployed_pct": 1.97,
+    "total_pnl_usd": 96.32,
+    "total_pnl_pct": 0.96,
+    "unrealized_pnl_usd": -1017.07,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.93,
-    "brier_score": 0.2046,
-    "brier_resolved_count": 1482,
-    "brier_blind_score": 0.2415,
-    "brier_market_score": 0.1971,
-    "brier_unique_markets": 167,
-    "total_forecasts": 2411,
+    "brier_score": 0.2036,
+    "brier_resolved_count": 1496,
+    "brier_blind_score": 0.2419,
+    "brier_market_score": 0.196,
+    "brier_unique_markets": 168,
+    "total_forecasts": 2412,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 136.82,
     "other": 7.11,
-    "economics": 55.52
+    "economics": 55.33
   },
   "equity_curve": [
     {
@@ -138,13 +138,6 @@
       "equity": 10643.9,
       "cash": 10643.9,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T03:46:28.280710+00:00",
-      "equity": 10643.91,
-      "cash": 9897.06,
-      "deployed_pct": 7.02,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T04:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.98,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T10:16:58.824885+00:00",
+      "equity": 10096.32,
+      "cash": 9897.06,
+      "deployed_pct": 1.97,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.142,
-      "current_value": 55.52,
-      "unrealized_pnl": -22.68,
+      "current_price": 0.1415,
+      "current_value": 55.33,
+      "unrealized_pnl": -22.87,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,39 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2412,
+      "ts": "2026-12-12T10:16:58.822429+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2750",
+      "p_blind": "0.4800",
+      "p_blended": "0.3465",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0745",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution depends explicitly on Binance 1-minute BTC/USDT low price reaching or falling below $40,000 during December.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin has experienced a severe 36% monthly drop, trading near $47,600 and within ~16% of the $40,000 threshold with high annualized volatility (~87%), meaning panic selling or liquidation cascades could easily trigger a 16% flash dip before month-end.",
+        "bear_case": "A 16% drop is still a significant distance away with only ~19 days remaining in December, and stabilization attempts or strong institutional support near current levels could prevent a deeper flush to $40,000.",
+        "summary_de": "Angesichts der hohen Volatilität und des kürzlichen starken Marktrückgangs besteht eine signifikante Wahrscheinlichkeit, dass Bitcoin im Laufe des Dezembers kurzzeitig die Marke von 40.000 US-Dollar erreicht.",
+        "news_used": [
+          "Bitcoin Falls 36% in a Month, So Where Is Its Floor? - Altcoin Buzz",
+          "Bitcoin's 4-Year Cycle Faces Crucial Test: $40,000 Bottom or 2027 Recovery? - Benzinga",
+          "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge - CNBC"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,618.10 (24h range: $45,623.80 - $47,820.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $40,000.00: -16.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.8d (1-sigma move = +/-20.2%, distance = 0.86 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2411,
       "ts": "2026-12-12T10:01:52.236451+00:00",
@@ -4645,7 +4678,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T10:15:45.853223+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag verlangt eine vollständige allgemeine Schließung des iranischen Luftraums (Tehran FIR), die nicht ausschließlich auf das Wetter zurückzuführen ist, vor dem Fristende.",
@@ -5194,7 +5227,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T08:01:04.495378+00:00",
+      "last_checked_ts": "2026-12-12T10:15:44.057825+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as a US air strike or surface-to-surface missile strike directly impacting Iran before Dec 15, 2026, 23:59 IST.",
@@ -5361,41 +5394,6 @@
           "Trump and Putin agree to a truce in Ukraine during the holidays: 3,404 prisoners to be exchanged - Zamin.uz",
           "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
           "A significant \"breakthrough\" in resolving the Russia-Ukraine conflict: Proposal for a ceasefire and prisoner exchange. - Vietnam.vn"
-        ]
-      }
-    },
-    {
-      "id": 2387,
-      "ts": "2026-12-12T06:46:38.878504+00:00",
-      "market_id": "0xcb9c2e0c83ff1f14f9fb9a21195008c37a46dad712a5b61ea370a8a64d605c76",
-      "question": "Will Jeremiah Smith win the 2026 Heisman Trophy?",
-      "category": "sports",
-      "end_date": "2026-12-27T04:59:00+00:00",
-      "market_price": "0.9555",
-      "p_blind": "0.9200",
-      "p_blended": "0.9382",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T09:00:58.443169+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on the official winner announced at the Heisman ceremony on December 12, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Jeremiah Smith has swept major precursor awards like the Maxwell and Biletnikoff and is heavily favored entering the ceremony tonight.",
-        "bear_case": "Wide receivers historically face an uphill battle against quarterbacks in Heisman voting, and an upset by a standout QB remains possible.",
-        "summary_de": "Jeremiah Smith gilt nach dem Gewinn zahlreicher Vorab-Auszeichnungen als klarer Favorit auf den Heisman Trophy 2026.",
-        "news_used": [
-          "Ohio State’s Jeremiah Smith headlines college football award winners - SRN News",
-          "Jeremiah Smith trolls Michigan during Heisman Trophy press conference - The Big Lead",
-          "Ohio State’s Jeremiah Smith Wins Maxwell And Biletnikoff Awards Before Heisman Ceremony - Dallas Hoops Journal",
-          "Heisman Trophy we will see who wins tonight - Sports Talk Florida",
-          "Ohio State's Jeremiah Smith wins Maxwell and Biletnikoff awards a day before Heisman ceremony - Columbia Missourian",
-          "Unanimous All-American Tracker: Jeremiah Smith Named Walter Camp First-Team All-American - Eleven Warriors"
         ]
       }
     }
@@ -6554,6 +6552,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2431,
+      "ts": "2026-12-12T10:16:58.825828+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1157,
+      "candidates_found": 48,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 77.51,
+      "errors": []
+    },
+    {
       "id": 2430,
       "ts": "2026-12-12T10:01:52.251838+00:00",
       "dry_run": 0,
@@ -6779,18 +6789,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.81,
-      "errors": []
-    },
-    {
-      "id": 2411,
-      "ts": "2026-12-12T04:03:59.208376+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1126,
-      "candidates_found": 55,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 173.95,
       "errors": []
     }
   ]
