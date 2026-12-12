@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:16:37.523731+00:00",
+  "generated_at": "2026-12-12T00:31:53.108884+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10113.24,
-    "reconciled_equity_usd": 10113.24,
+    "equity_usd": 10110.13,
+    "reconciled_equity_usd": 10110.13,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 216.18,
-    "deployed_pct": 2.14,
-    "total_pnl_usd": 113.24,
-    "total_pnl_pct": 1.13,
-    "unrealized_pnl_usd": -1000.15,
+    "positions_value_usd": 213.07,
+    "deployed_pct": 2.11,
+    "total_pnl_usd": 110.13,
+    "total_pnl_pct": 1.1,
+    "unrealized_pnl_usd": -1003.26,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -23.85,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2353,
     "brier_market_score": 0.1893,
     "brier_unique_markets": 162,
-    "total_forecasts": 2346,
+    "total_forecasts": 2348,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 152.37,
+    "geopolitics": 149.26,
     "other": 7.11,
     "economics": 56.7
   },
@@ -138,13 +138,6 @@
       "equity": 10769.17,
       "cash": 10769.17,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-05T17:16:21.884692+00:00",
-      "equity": 10769.18,
-      "cash": 9897.06,
-      "deployed_pct": 8.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-05T17:31:57.928444+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 2.14,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T00:31:52.811350+00:00",
+      "equity": 10110.13,
+      "cash": 9897.06,
+      "deployed_pct": 2.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0245,
-      "current_value": 152.37,
-      "unrealized_pnl": -765.32,
+      "current_price": 0.024,
+      "current_value": 149.26,
+      "unrealized_pnl": -768.43,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4587,13 +4587,74 @@
       "current_price": 0.145,
       "current_value": 56.7,
       "unrealized_pnl": -21.5,
-      "p_yes": 0.3191,
-      "p_blended": 0.3191,
-      "edge_net": 0.1081,
-      "rationale": "Da Notenbanken im Dezember häufig eine Zinspause einlegen, ist ein unveränderter Leitzins der Bank of England das wahrscheinlichste Szenario."
+      "p_yes": 0.2353,
+      "p_blended": 0.2353,
+      "edge_net": 0.1013,
+      "rationale": "Da keine akuten Zinsschocks vorliegen, ist eine Zinspause der Bank of England im Dezember 2026 das wahrscheinlichste Szenario."
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2348,
+      "ts": "2026-12-12T00:31:52.807134+00:00",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.1450",
+      "p_blind": "0.6500",
+      "p_blended": "0.2353",
+      "confidence": "0.5500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1013",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official Bank of England MPC decision statement on December 17, 2026, comparing the rate to its pre-meeting level.",
+        "base_rate": 0.65,
+        "bull_case": "Central banks often pause or hold rates steady during December meetings unless major economic shocks dictate otherwise, and baseline macroeconomic trajectories suggest stable rates.",
+        "bear_case": "Persistent inflation surprises or unexpected economic deterioration could force the Bank of England to either hike or cut rates, leading to a change.",
+        "summary_de": "Da keine akuten Zinsschocks vorliegen, ist eine Zinspause der Bank of England im Dezember 2026 das wahrscheinlichste Szenario.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2347,
+      "ts": "2026-12-12T00:31:51.629528+00:00",
+      "market_id": "0x011eaa03d9127ae8a19e9bdbf04bc0ba61000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $44,000 on December 15?",
+      "category": "crypto",
+      "end_date": "2026-12-15T17:00:00+00:00",
+      "market_price": "0.8850",
+      "p_blind": "0.8400",
+      "p_blended": "0.8688",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on the Binance BTC/USDT 1-minute candle at 12:00 ET on December 15, 2026, which is standard and unambiguous.",
+        "base_rate": 0.82,
+        "bull_case": "Bitcoin currently trades safely above $47,200, giving a robust buffer of nearly 7% above the $44,000 threshold with only about 3 days left until expiration.",
+        "bear_case": "High crypto volatility (~86% annualized) and hawkish macro conditions could spark sudden liquidation cascades or flash crashes exceeding 7% in 72 hours.",
+        "summary_de": "Bitcoin handelt derzeit mit rund sieben Prozent Puffer über der Marke von 44.000 US-Dollar, wodurch ein Halten über dem Schwellenwert bis zum Stichtag am wahrscheinlichen ist.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,225.00 (24h range: $45,623.80 - $47,424.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $44,000.00: -6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.7d (1-sigma move = +/-8.7%, distance = 0.81 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 2346,
       "ts": "2026-12-12T00:16:37.170802+00:00",
@@ -4611,7 +4672,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T00:30:51.788444+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle High prices for ETH/USDT through Dec 13, 2026, 11:59 PM ET.",
@@ -4763,7 +4824,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T00:30:53.780646+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome depends strictly on Binance BTC/USDT 1-minute candle lows touching or dropping below $44,000 between Dec 7 and Dec 13, 2026.",
@@ -5008,7 +5069,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T00:30:54.123584+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based on the Ornn OCPI-H100 index for December 2026, resolving strictly via official data.ornn.com values.",
@@ -5067,7 +5128,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T22:30:55.054172+00:00",
+      "last_checked_ts": "2026-12-12T00:30:52.018983+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear definitions for US-initiated drone, missile, or air strikes physically impacting Cuban ground territory.",
@@ -5102,7 +5163,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T22:30:55.867228+00:00",
+      "last_checked_ts": "2026-12-12T00:30:53.176979+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor der Deadline; HLTV dient als verlässliche Auflösungsquelle.",
@@ -5170,7 +5231,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-11T22:30:55.867228+00:00",
+      "last_checked_ts": "2026-12-12T00:30:53.176979+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt schließt am 15. Dezember 2026 und orientiert sich klar an den offiziellen HLTV-Ergebnissen des PGL Major Singapore 2026.",
@@ -5314,67 +5375,6 @@
           "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing",
           "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027. - Nasdaq"
         ]
-      }
-    },
-    {
-      "id": 2323,
-      "ts": "2026-12-11T20:46:43.171080+00:00",
-      "market_id": "0x4a42ced96ad1f3b72064a9ff60a2fd5ad5e5ed603dd2e8eadffc674e8c235feb",
-      "question": "Will Jumper launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2250",
-      "p_blind": "0.0500",
-      "p_blended": "0.1456",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0844",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-11T23:30:50.804071+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official token launch by Jumper by December 31, 2026, 11:59 PM ET, with clear rules excluding stablecoins/memecoins and third-party tokens unless endorsed.",
-        "base_rate": 0.45,
-        "bull_case": "Jumper (powered by LI.FI) has seen substantial growth and strong community expectations for a governance or utility token launch to decentralize or incentivize usage.",
-        "bear_case": "No official announcement or token launch has occurred by December 2026, and project leadership may have opted against issuing a native token due to regulatory headwinds or lack of necessity.",
-        "summary_de": "Da bis zum Fristende kein offizieller Token-Launch von Jumper stattgefunden hat, ist ein Ausgang als Ja äußerst unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2322,
-      "ts": "2026-12-11T20:46:41.660280+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.3790",
-      "p_blind": "0.4800",
-      "p_blended": "0.4163",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0403",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T00:15:42.371011+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly based on Binance 1-minute BTC/USDT low price candles during December 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Bitcoin is already under heavy downward pressure trading near $46,500, with recent news mentioning dips to $40,800. High market volatility (~86% annualized) and active macro liquidations make a further 14.1% downward wick entirely plausible before month-end.",
-        "bear_case": "Bitcoin has already shown strong defense and rebound buying around the low $40,000s ($40,800), suggesting significant structural support that may prevent a full breach of $40,000.",
-        "summary_de": "Angesichts der hohen Volatilität und des aktuellen Kurses um 46.500 USD ist ein erneuter Rücksetzer auf 40.000 USD im Dezember durchaus wahrscheinlich.",
-        "news_used": [
-          "Bitcoin's 4-Year Cycle Faces Crucial Test: $40,000 Bottom or 2027 Recovery? - Benzinga",
-          "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge - CNBC",
-          "Bitcoin rebounds from $40,800 to $50,000, slips again: Should crypto investors buy the dip or stay away? - Business Today"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,561.90 (24h range: $45,623.80 - $47,523.80, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -14.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 20.3d (1-sigma move = +/-20.4%, distance = 0.75 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6532,6 +6532,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2400,
+      "ts": "2026-12-12T00:31:52.812047+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1128,
+      "candidates_found": 52,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 62.62,
+      "errors": []
+    },
+    {
       "id": 2399,
       "ts": "2026-12-12T00:16:37.179915+00:00",
       "dry_run": 0,
@@ -6757,18 +6769,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 87.71,
-      "errors": []
-    },
-    {
-      "id": 2380,
-      "ts": "2026-12-11T19:02:36.886621+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1096,
-      "candidates_found": 40,
-      "llm_calls": 8,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 88.54,
       "errors": []
     }
   ]
