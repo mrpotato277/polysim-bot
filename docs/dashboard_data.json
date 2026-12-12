@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:02:19.555530+00:00",
+  "generated_at": "2026-12-12T16:16:42.039962+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10039.6,
-    "reconciled_equity_usd": 10039.6,
+    "equity_usd": 10045.82,
+    "reconciled_equity_usd": 10045.82,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 142.54,
-    "deployed_pct": 1.42,
-    "total_pnl_usd": 39.6,
-    "total_pnl_pct": 0.4,
-    "unrealized_pnl_usd": -1073.79,
+    "positions_value_usd": 148.76,
+    "deployed_pct": 1.48,
+    "total_pnl_usd": 45.82,
+    "total_pnl_pct": 0.46,
+    "unrealized_pnl_usd": -1067.57,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2434,
     "brier_market_score": 0.2001,
     "brier_unique_markets": 174,
-    "total_forecasts": 2468,
+    "total_forecasts": 2470,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 74.63,
+    "geopolitics": 80.85,
     "other": 7.11,
     "economics": 60.8
   },
@@ -144,13 +144,6 @@
       "equity": 10442.76,
       "cash": 10442.76,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T10:46:22.746293+00:00",
-      "equity": 10439.74,
-      "cash": 9897.06,
-      "deployed_pct": 5.2,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T11:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.42,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T16:16:41.752037+00:00",
+      "equity": 10045.82,
+      "cash": 9897.06,
+      "deployed_pct": 1.48,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.012,
-      "current_value": 74.63,
-      "unrealized_pnl": -843.06,
+      "current_price": 0.013,
+      "current_value": 80.85,
+      "unrealized_pnl": -836.84,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4594,6 +4594,65 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2470,
+      "ts": "2026-12-12T16:16:41.747375+00:00",
+      "market_id": "0x02854b697d77f0932dda16dc90645197e3008000000000000000000000000400",
+      "question": "Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-26T04:59:00+00:00",
+      "market_price": "0.0430",
+      "p_blind": "0.0200",
+      "p_blended": "0.0344",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0166",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The market resolves based on the final gift counter figure on the official NORAD Tracks Santa website for Christmas 2026.",
+        "base_rate": 0.05,
+        "bull_case": "NORAD's gift counter scales upward year after year, potentially reaching into the 8.3 to 8.4 billion range due to growing global population and traditional tracking inflation.",
+        "bear_case": "NORAD typically reports totals well above 9 billion or even 10 billion gifts in recent years, making the 8.3-8.4 billion bracket far too low compared to standard historical figures.",
+        "summary_de": "Das NORAD-Geschenkeschiff plaziert sich historisch meist deutlich über 9 Milliarden Geschenken, weshalb die Zielspanne von 8,3 bis 8,4 Milliarden sehr unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2469,
+      "ts": "2026-12-12T16:16:40.232963+00:00",
+      "market_id": "0x7978663d03b5c053dcea87b39e06fad5bcdd036b0c7febfa4309502c02f70c2c",
+      "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1200",
+      "p_blind": "0.0800",
+      "p_blended": "0.1075",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0125",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Lutnick ceases to be Secretary of Commerce or an announcement is made by Dec 31, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "High-profile Cabinet members in early administrations face pressure, controversies, or policy friction that can lead to sudden departures.",
+        "bear_case": "Lutnick is a key ally early in his term, and cabinet turnover within the first year without major scandal is historically relatively low.",
+        "summary_de": "Da Howard Lutnick erst kürzlich sein Amt angetreten hat und keine akuten Rücktrittssignale vorliegen, ist ein Ausscheiden bis Jahresende unwahrscheinlich.",
+        "news_used": [
+          "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
+          "Did Howard Lutnick Rig the Patent Office to Harvest Junk Patents? - The New Republic"
+        ]
+      }
+    },
     {
       "id": 2468,
       "ts": "2026-12-12T16:02:19.087002+00:00",
@@ -4716,7 +4775,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T16:15:48.514817+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the final gift counter number reported on the official NORAD Tracks Santa website for Christmas 2026.",
@@ -5339,76 +5398,6 @@
         "bear_case": "Sudden geopolitical flashpoints or miscalculations could provoke a rapid, unexpected US retaliatory air or missile strike against Iran within the final days.",
         "summary_de": "Da keine aktuellen Berichte über US-Militärschläge gegen den Iran vorliegen und die Frist in wenigen Tagen endet, ist ein Fortbestehen des Waffenstillstands am wahrscheinlichsten.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2445,
-      "ts": "2026-12-12T13:46:39.768094+00:00",
-      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-      "question": "AI bubble burst in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5480",
-      "p_blind": "0.3200",
-      "p_blended": "0.4553",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0967",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T15:15:39.663090+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag erfordert das Eintreten von mindestens drei präzisen Bedingungen innerhalb eines 90-Tage-Fensters, einschließlich klarer Schwellenwerte für NVDA, SOXX, Insolvenzen oder Hardwarepreise.",
-        "base_rate": 0.25,
-        "bull_case": "Nvidia ist laut aktuellen Berichten bereits 48 % von seinem Allzeithoch gefallen und nähert sich der 40-50%-Schwelle; anhaltender Marktdruck könnte weitere Bedingungen wie einen Rückgang des SOXX-ETFs oder sinkende H100-Mietpreise auslösen.",
-        "bear_case": "Obwohl Nvidia stark korrigiert hat, ist die Wahrscheinlichkeit gering, dass gleichzeitig drei unabhängige harte Kriterien (wie eine Insolvenz von OpenAI oder ein Einbruch der H100-Preise auf unter 1 Dollar) vor Jahresende eintreten.",
-        "summary_de": "Da Nvidia bereits nahe am geforderten Kursrückgang von 50 Prozent handelt, steigt die Wahrscheinlichkeit eines Platzens der Blase, jedoch bleibt das gleichzeitige Erfüllen von drei harten Kriterien bis Jahresende eine hohe Hürde.",
-        "news_used": [
-          "Super Micro reportedly hit by AI downturn, impacting valuation and margins - Crypto Briefing",
-          "Opinion: The AI Bubble Is “Not Really Going to Burst,” per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com",
-          "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - Nasdaq",
-          "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet - Benzinga",
-          "AI financing fears, Nvidia scrutiny contribute to market selloff: Reuters - Crypto Briefing",
-          "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027. - Yahoo Finance"
-        ]
-      }
-    },
-    {
-      "id": 2444,
-      "ts": "2026-12-12T13:46:38.052000+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3820",
-      "p_blind": "0.7200",
-      "p_blended": "0.5612",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1532",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T15:45:40.977902+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official tournament winner as reported by HLTV or consensus.",
-        "base_rate": 0.25,
-        "bull_case": "NAVI have advanced directly to the grand final of PGL Major Singapore 2026 after a 2-0 sweep over G2, making them the heavy favorites for the final match.",
-        "bear_case": "NAVI still has to face the winner of the remaining bracket (1win/FURIA), and single-elimination grand finals in CS2 carry inherent variance and upset potential.",
-        "summary_de": "NAVI hat sich durch einen 2:0-Sieg gegen G2 souverän für das große Finale des PGL Major Singapore 2026 qualifiziert und geht als klarer Favorit in das Endspiel.",
-        "news_used": [
-          "NAVI reach PGL Major Singapore final with 2-0 win over G2 - Business Upturn",
-          "Natus Vincere vs. 1win/FURIA winner at PGL Major Singapore 2026 | See time, streams, etc. - Dust2.us",
-          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
-          "Four teams left chasing the PGL Major Singapore 2026 trophy - Dot Esports",
-          "FURIA's quarterfinal win over Team Spirit sees PGL Major Singapore cross 1.6M Peak Viewers - Esports Charts",
-          "PGL Major Singapore Semis: 4 Teams Chase $500,000 - shattered.io"
-        ]
       }
     }
   ],
@@ -6566,6 +6555,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2454,
+      "ts": "2026-12-12T16:16:41.752594+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1167,
+      "candidates_found": 27,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.76,
+      "errors": []
+    },
+    {
       "id": 2453,
       "ts": "2026-12-12T16:02:19.109610+00:00",
       "dry_run": 0,
@@ -6793,18 +6794,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.53,
-      "errors": []
-    },
-    {
-      "id": 2434,
-      "ts": "2026-12-12T11:02:00.173353+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1206,
-      "candidates_found": 45,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.56,
       "errors": []
     }
   ]
