@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:46:36.309751+00:00",
+  "generated_at": "2026-12-12T23:02:58.288080+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10078.46,
-    "reconciled_equity_usd": 10078.46,
+    "equity_usd": 10078.65,
+    "reconciled_equity_usd": 10078.65,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 181.4,
+    "positions_value_usd": 181.59,
     "deployed_pct": 1.8,
-    "total_pnl_usd": 78.46,
-    "total_pnl_pct": 0.78,
-    "unrealized_pnl_usd": -1034.93,
+    "total_pnl_usd": 78.65,
+    "total_pnl_pct": 0.79,
+    "unrealized_pnl_usd": -1034.74,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.2384,
     "brier_market_score": 0.196,
     "brier_unique_markets": 178,
-    "total_forecasts": 2524,
+    "total_forecasts": 2527,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 115.05,
-    "other": 66.35
+    "other": 66.54
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-05T23:00:00+00:00",
-      "equity": 10706.09,
-      "cash": 10706.09,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-06T00:00:00+00:00",
       "equity": 10706.09,
@@ -155,13 +149,6 @@
       "equity": 10439.03,
       "cash": 10439.03,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T18:01:54.206718+00:00",
-      "equity": 10439.03,
-      "cash": 9897.06,
-      "deployed_pct": 5.19,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T18:16:53.325609+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.8,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T23:00:00+00:00",
+      "equity": 10078.66,
+      "cash": 10078.66,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-12T23:02:57.801737+00:00",
+      "equity": 10078.65,
+      "cash": 9897.06,
+      "deployed_pct": 1.8,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4583,9 +4583,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1515,
-      "current_value": 59.24,
-      "unrealized_pnl": -18.96,
+      "current_price": 0.152,
+      "current_value": 59.43,
+      "unrealized_pnl": -18.77,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4593,6 +4593,102 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2527,
+      "ts": "2026-12-12T23:02:57.800029+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4205",
+      "p_blind": "0.5800",
+      "p_blended": "0.4628",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0428",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low price through the end of the month.",
+        "base_rate": 0.55,
+        "bull_case": "Bitcoin volatility remains exceptionally high with ~87% annualized vol, and an 11.2% drop from current levels requires less than a 0.6 sigma move over the remaining ~19 days of December, leaving ample room for flash crashes or macro shocks.",
+        "bear_case": "BTC is currently trading comfortably above $47,800, and macro conditions or market momentum may prevent a severe ~11% drawdown before the end of the month.",
+        "summary_de": "Mit einer hohen historischen Volatilität und einer Distanz von rund 11,2 % ist ein Rücksetzer auf 42.500 USD im Laufe des Monats durchaus wahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,839.00 (24h range: $46,710.50 - $48,259.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $42,500.00: -11.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.2d (1-sigma move = +/-20.0%, distance = 0.59 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2526,
+      "ts": "2026-12-12T23:02:56.191453+00:00",
+      "market_id": "0x7978663d03b5c053dcea87b39e06fad5bcdd036b0c7febfa4309502c02f70c2c",
+      "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1250",
+      "p_blind": "0.0800",
+      "p_blended": "0.1008",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0292",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify official information or consensus credible reporting of departure or announced resignation before Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "Internal administration friction (such as reported clashes with Scott Bessent) or policy controversies could lead to early departure.",
+        "bear_case": "Cabinet members rarely leave within their first couple of years unless severe scandals occur, and Lutnick is a close ally of the administration.",
+        "summary_de": "Trotz gelegentlicher administrativer Spannungen gibt es keine konkreten Anzeichen für einen bevorstehenden Rücktritt von Howard Lutnick als Handelsminister vor Jahresende.",
+        "news_used": [
+          "Howard Lutnick reportedly blames Scott Bessent for Nvidia chips diverted to China - Crypto Briefing",
+          "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? - MarketWatch",
+          "Did Howard Lutnick Rig the Patent Office to Harvest Junk Patents? - The New Republic"
+        ]
+      }
+    },
+    {
+      "id": 2525,
+      "ts": "2026-12-12T23:02:54.371538+00:00",
+      "market_id": "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
+      "question": "Taylor Swift pregnant before 2027?",
+      "category": "culture",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.2100",
+      "p_blind": "0.0200",
+      "p_blended": "0.0601",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1383",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires an official, credible announcement by Taylor Swift or her representatives between Dec 28, 2025 and Dec 31, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Recent tabloid and social media rumors regarding Travis Kelce's comments indicate high public speculation, though none constitute an official announcement yet.",
+        "bear_case": "Internet rumors and cryptic comments frequently amount to nothing, and no credible official announcement from Taylor Swift or her team has been made.",
+        "summary_de": "Trotz aktueller Internetspekulationen und kryptischer Kommentare gibt es bisher keine offizielle und glaubwürdige Bestätigung einer Schwangerschaft.",
+        "news_used": [
+          "Kelce Comment Intensifies Swift Pregnancy Speculation - Demokratis.co.id",
+          "Is Taylor Swift pregnant? Travis Kelce’s Instagram comment explained - PinkNews",
+          "Travis Kelce Fuels Taylor Swift Pregnancy Speculation - Limapagi",
+          "Travis Kelce comments on Instagram post about Taylor Swift pregnancy rumors - The Derrick",
+          "Travis Kelce’s cryptic response to video discussing Taylor Swift’s pregnancy rumors - Yahoo",
+          "Taylor Swift Lights Up Chiefs WAGs Christmas Party With Pregnant Brittany Mahomes - Yahoo"
+        ]
+      }
+    },
     {
       "id": 2524,
       "ts": "2026-12-12T22:46:36.035807+00:00",
@@ -4639,7 +4735,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T23:01:37.101766+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance BTC/USDT 1m candle close at 12:00 ET on Dec 17, 2026.",
@@ -5289,99 +5385,6 @@
           "sidde: \"FURIA Need a Major Title as the \"Cherry on Top\"\" - Skin.Club Community",
           "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
           "FURIA Defeat 1win to Reach PGL Major Singapore 2026 Final - Skin.Club Community"
-        ]
-      }
-    },
-    {
-      "id": 2502,
-      "ts": "2026-12-12T19:16:55.315072+00:00",
-      "market_id": "0x02a4b6c682c085880fa7d9b368e6346dfa008000000000000000000000000200",
-      "question": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
-      "category": "culture",
-      "end_date": "2026-12-25T04:59:00+00:00",
-      "market_price": "0.1090",
-      "p_blind": "0.1200",
-      "p_blended": "0.1118",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T22:00:56.452647+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on TwitchTracker peak viewers for the specific marathon streams.",
-        "base_rate": 0.15,
-        "bull_case": "Kai Cenat's marathon might draw moderate viewership if it falls short of his absolute peak records, landing in this specific bracket.",
-        "bear_case": "Kai Cenat regularly pulls hundreds of thousands of concurrent viewers, making a peak between 110k and 130k less likely than either a much higher peak or a lower tier.",
-        "summary_de": "Kai Cenats Zuschauerzahlen übertreffen bei solchen Großereignissen meist diesen Bereich, wodurch eine Spitze zwischen 110.000 und 129.999 eher unwahrscheinlich ist.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2501,
-      "ts": "2026-12-12T19:16:51.623056+00:00",
-      "market_id": "0x8c3dd41a3f80c0f6970d99110053e086327327b665c98fb31a575d5d8e58df85",
-      "question": "Israel military action against Syria by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3350",
-      "p_blind": "0.5500",
-      "p_blended": "0.3877",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0577",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T20:15:44.115495+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Qualifying action requires direct impact inside Syria via airstrike or missile/drone strike, excluding interceptions, artillery, and ground incursions.",
-        "base_rate": 0.4,
-        "bull_case": "Israel frequently conducts proactive air strikes against Iranian and militia targets in Syria, and ongoing regional instability makes continued strikes highly probable within any multi-week window.",
-        "bear_case": "Political shifts in Israel (e.g., Eisenkot as new PM) or tactical de-escalation could temporarily reduce cross-border kinetic operations before the end of the year.",
-        "summary_de": "Angesichts der anhaltenden israelischen Luftangriffe auf Ziele in Syrien und der kurzen verbleibenden Zeit bis Jahresende ist ein militärischer Vorstoß dieser Art wahrscheinlich.",
-        "news_used": [
-          "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
-        ]
-      }
-    },
-    {
-      "id": 2500,
-      "ts": "2026-12-12T19:16:50.261351+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3735",
-      "p_blind": "0.4800",
-      "p_blended": "0.4174",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0444",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T22:15:43.338714+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresolving erfolgt klar über HLTV oder konsensfähige Berichterstattung bezüglich des Grand-Final-Gewinners des PGL Major Singapore 2026.",
-        "base_rate": 0.5,
-        "bull_case": "NAVI hat sich souverän mit einem Sweep gegen G2 für das Grand Final qualifiziert und verfügt über enorme Major-Finalerfahrung.",
-        "bear_case": "FURIA ist laut Buchmachereinschätzungen im Finale leicht favorisiert und hat ebenfalls starke Form bewiesen.",
-        "summary_de": "Natus Vincere steht im Grand Final des PGL Major Singapore gegen FURIA, wobei die Gewinnchancen in diesem Duell auf Augenhöhe gesehen werden.",
-        "news_used": [
-          "Counter-Strike 2 - The PGL Singapore Major Grand Finals - Steam News - Howl.Link",
-          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
-          "Natus Vincere vs FURIA Betting Prediction – FURIA Favoured to Defeat NaVi in PGL Major Singapore Grand Final - Freetips.com",
-          "NAVI sweep G2 to reach the grand final at PGL Major Singapore 2026 - Skin.Club Community",
-          "FURIA Defeat 1win to Reach PGL Major Singapore 2026 Final - Skin.Club Community",
-          "FURIA Beats 1win 2-0 to Reach PGL Singapore Major 2026 Grand Final - Wisevoter"
         ]
       }
     }
@@ -6540,6 +6543,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2478,
+      "ts": "2026-12-12T23:02:57.802164+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1103,
+      "candidates_found": 30,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 83.58,
+      "errors": []
+    },
+    {
       "id": 2477,
       "ts": "2026-12-12T22:46:36.051492+00:00",
       "dry_run": 0,
@@ -6767,18 +6782,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 75.6,
-      "errors": []
-    },
-    {
-      "id": 2458,
-      "ts": "2026-12-12T17:17:13.055838+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1164,
-      "candidates_found": 29,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 89.27,
       "errors": []
     }
   ]
