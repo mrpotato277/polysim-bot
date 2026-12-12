@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:16:56.789865+00:00",
+  "generated_at": "2026-12-12T13:32:03.364117+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,28 +11,28 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10056.11,
-    "reconciled_equity_usd": 10056.11,
+    "equity_usd": 10043.67,
+    "reconciled_equity_usd": 10043.67,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 159.05,
-    "deployed_pct": 1.58,
-    "total_pnl_usd": 56.11,
-    "total_pnl_pct": 0.56,
-    "unrealized_pnl_usd": -1057.28,
+    "positions_value_usd": 146.61,
+    "deployed_pct": 1.46,
+    "total_pnl_usd": 43.67,
+    "total_pnl_pct": 0.44,
+    "unrealized_pnl_usd": -1069.72,
     "total_trades": 674,
     "win_rate_pct": 63.6,
-    "max_drawdown_pct": -24.13,
+    "max_drawdown_pct": -24.22,
     "brier_score": 0.2048,
     "brier_resolved_count": 1506,
     "brier_blind_score": 0.2422,
     "brier_market_score": 0.1976,
     "brier_unique_markets": 172,
-    "total_forecasts": 2439,
+    "total_forecasts": 2443,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 93.29,
+    "geopolitics": 80.85,
     "other": 7.11,
     "economics": 58.65
   },
@@ -144,13 +144,6 @@
       "equity": 10627.37,
       "cash": 10627.37,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T07:46:21.075560+00:00",
-      "equity": 10535.16,
-      "cash": 9897.06,
-      "deployed_pct": 6.06,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T08:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.58,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-12T13:32:03.012514+00:00",
+      "equity": 10043.67,
+      "cash": 9897.06,
+      "deployed_pct": 1.46,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.015,
-      "current_value": 93.29,
-      "unrealized_pnl": -824.4,
+      "current_price": 0.013,
+      "current_value": 80.85,
+      "unrealized_pnl": -836.84,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4595,6 +4595,135 @@
   ],
   "recent_forecasts": [
     {
+      "id": 2443,
+      "ts": "2026-12-12T13:32:02.995953+00:00",
+      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6550",
+      "p_blind": "0.7500",
+      "p_blended": "0.6944",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0444",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT through 11:59 PM ET on December 31, 2026. Standard spot resolution.",
+        "base_rate": 0.7,
+        "bull_case": "Bitcoin recently dipped to $45,620 on December 11, coming very close to the $45,000 threshold amid macro volatility and tech stock sell-offs, leaving only a ~1.4% gap to drop further during the remainder of December.",
+        "bear_case": "Current spot is around $47,871, and Bitcoin has bounced off the recent lows with strong buying support, meaning a further ~6% drop is required within the next couple of weeks which may not materialize if macro conditions stabilize.",
+        "summary_de": "Bitcoin testete kürzlich bereits die Marke von rund 45.620 USD, wodurch ein weiterer Rücksetzer auf 45.000 USD bis zum Monatsende angesichts der anhaltenden Volatilität sehr wahrscheinlich erscheint.",
+        "news_used": [
+          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org",
+          "Bitcoin Dips to $45,620 Before Recovering Most of Its Losses on December 11 - Wisevoter",
+          "Bitcoin dips to $45,620 as oil falls and tech stocks rebound - PrimeXBT",
+          "Bitcoin eyes $45K as oil tumbles, tech stocks rebound - TradingView",
+          "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - The Coin Republic"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,871.30 (24h range: $45,623.80 - $47,928.50, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -6.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.6d (1-sigma move = +/-20.2%, distance = 0.31 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2442,
+      "ts": "2026-12-12T13:32:01.329614+00:00",
+      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6650",
+      "p_blind": "0.8200",
+      "p_blended": "0.7155",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0555",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution rules based on Binance BTC/USDT 1-minute candlestick data up to the end of December 31, 2026.",
+        "base_rate": 0.76,
+        "bull_case": "Bitcoin is currently trading near $47,871 and has recently touched $45,623, leaving a very small gap of around 6% to reach the $45,000 threshold with over two weeks remaining in the year. High crypto volatility and fat tails make a minor drawdown to $45k highly probable.",
+        "bear_case": "Macro conditions remain relatively supportive, and Bitcoin could sustain a bounce or trade sideways above $45,000 for the remainder of December, preventing any touch of the strike price before the deadline.",
+        "summary_de": "Angesichts der hohen Kryptovolatilität und des geringen Abstands zum aktuellen Spotpreis ist die Wahrscheinlichkeit eines Rücksetzers auf 45.000 USD bis Jahresende sehr hoch.",
+        "news_used": [
+          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,871.30 (24h range: $45,623.80 - $47,928.50, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -6.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.6d (1-sigma move = +/-20.2%, distance = 0.31 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2441,
+      "ts": "2026-12-12T13:31:59.798185+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2695",
+      "p_blind": "0.3800",
+      "p_blended": "0.2989",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0299",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag löst sich eindeutig basierend auf den 1-Minuten-Kerzen von Binance BTC/USDT bis zum 31. Dezember 2026 aus.",
+        "base_rate": 0.45,
+        "bull_case": "Kryptomärkte zeigen extreme Volatilität mit plötzlichen Flash-Crashes, und ein Rücksetzer um 16 % ist angesichts historischer Drawdowns jederzeit erreichbar.",
+        "bear_case": "Bitcoin handelt stabil nahe 48.000 USD und wird durch makroökonomische Faktoren gestützt, wodurch ein so tiefer Einbruch in der verbleibenden sehr kurzen Zeit unwahrscheinlich ist.",
+        "summary_de": "Da Bitcoin aktuell bei rund 47.800 USD notiert und nur noch wenige Tage verbleiben, ist ein plötzlicher Absturz auf 40.000 USD zwar durch Krypto-Volatilität möglich, aber angesichts des geringen Abstands und der Restzeit eher unwahrscheinlich.",
+        "news_used": [
+          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org",
+          "Bitcoin Tests $50,000 on Google’s Quantum Paper - FinanceFeeds"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,871.30 (24h range: $45,623.80 - $47,928.50, 30d realized annualized vol: ~87%).\nDistance from live spot to $40,000.00: -16.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.6d (1-sigma move = +/-20.2%, distance = 0.89 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2440,
+      "ts": "2026-12-12T13:31:58.096698+00:00",
+      "market_id": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
+      "question": "Iran full airspace closure by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5400",
+      "p_blind": "0.0400",
+      "p_blended": "0.3055",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.2445",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a general closure of Iranian airspace affecting the Tehran FIR not solely due to weather before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.05,
+        "bull_case": "Escalating regional military conflict could prompt Iran to completely close its airspace for national security and defense reasons.",
+        "bear_case": "Airspace closures are economically damaging and rare outside of active, direct large-scale war, and airlines currently continue detours rather than a total shutdown occurring.",
+        "summary_de": "Ein vollständiger Luftraumüberwachungs- oder Schließungsbeschluss im Iran ist historisch selten und trotz regionaler Spannungen unwahrscheinlich, da der kommerzielle Transit oft auf Umleitungen ausweicht.",
+        "news_used": [
+          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org",
+          "Middle East Airspace Detours Persist as IATA Counts 73.3 Million Extra Kilometres; Record El Nino Raises Asia-Pacific Weather Risk - Avi-Go"
+        ]
+      }
+    },
+    {
       "id": 2439,
       "ts": "2026-12-12T13:16:56.292722+00:00",
       "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
@@ -4611,7 +4740,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T13:30:53.551638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index daily settled average for December 2026, comparing it to $2.90.",
@@ -4800,7 +4929,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T13:30:53.113500+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verifiable US-initiated kinetic strike impacting Cuban soil by December 31, 2026.",
@@ -4835,7 +4964,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T13:30:54.068965+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official tournament winner according to HLTV or consensus.",
@@ -4870,7 +4999,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-12T13:30:54.068965+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify HLTV as the primary source for the winner of PGL Major Singapore 2026.",
@@ -5217,7 +5346,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-12T11:45:41.604368+00:00",
+      "last_checked_ts": "2026-12-12T13:30:54.068965+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Turnier endet laut Zeitplan vor dem Fristende und HLTV dient als eindeutige Auflösungsquelle.",
@@ -5262,120 +5391,6 @@
         "summary_de": "Angesichts der hohen Krypto-Volatilität und des Abstands von rund 15.5% zum Zielpreis bei verbleibenden knapp drei Wochen besteht eine moderate Wahrscheinlichkeit, dass die 55.000-Dollar-Marke auf Binance noch erreicht wird.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $47,638.10 (24h range: $45,623.80 - $47,820.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $55,000.00: +15.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.7d (1-sigma move = +/-20.2%, distance = 0.71 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2418,
-      "ts": "2026-12-12T11:01:58.587796+00:00",
-      "market_id": "0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000001200",
-      "question": "Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.1115",
-      "p_blind": "0.1200",
-      "p_blended": "0.1136",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T12:15:40.386619+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the official xtracker.polymarket.com post counter for @elonmusk during the specified window.",
-        "base_rate": 0.15,
-        "bull_case": "Musk has historical weekly output ranges that can occasionally fall into this bin if he has a moderately active posting week.",
-        "bear_case": "His average weekly post count often deviates significantly from this specific 360-379 range, making a precise bin hit statistically unlikely.",
-        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musks Posting-Aktivität exakt im Zielbereich von 360 bis 379 Tweets liegt, ist historisch gesehen eher gering.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2417,
-      "ts": "2026-12-12T10:46:35.782068+00:00",
-      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
-      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.6950",
-      "p_blind": "0.8100",
-      "p_blended": "0.7315",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0415",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T12:45:45.236735+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle Low price on BTC/USDT must touch or go below $45,000 by Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.78,
-        "bull_case": "Bitcoin is currently trading near $47,600, only about 5.5% away from $45,000, with high historical volatility (~87% annualized) leaving ample time over the next 19+ days for a minor flash crash or routine correction to touch the level.",
-        "bear_case": "Macroeconomic conditions remain supportive, downside momentum could stall, and Bitcoin might hold above $45,000 for the remainder of the month without triggering the threshold.",
-        "summary_de": "Da Bitcoin nur rund 5,5 Prozent von der Marke von 45.000 US-Dollar entfernt ist und die Volatilität in diesem Zeitraum hoch bleibt, ist ein kurzer Rücksetzer vor Jahresende sehr wahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,599.00 (24h range: $45,623.80 - $47,820.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -5.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.8d (1-sigma move = +/-20.2%, distance = 0.28 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2416,
-      "ts": "2026-12-12T10:32:08.230139+00:00",
-      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4550",
-      "p_blind": "0.6800",
-      "p_blended": "0.5172",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0672",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T12:45:46.291354+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle High price for BTC/USDT through the end of December 2026.",
-        "base_rate": 0.65,
-        "bull_case": "Bitcoin has high daily volatility and is only about 10% away from $52,500 with nearly three weeks left in December, making a temporary spike statistically very plausible.",
-        "bear_case": "Current macroeconomic conditions or stagnant trading ranges might keep BTC suppressed below $52,500 for the remainder of the month.",
-        "summary_de": "Bitcoin handelt nahe der Marke von 47.700 USD, und angesichts der hohen Krypto-Volatilität ist ein Anstieg um zehn Prozent innerhalb von drei Wochen gut möglich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,719.40 (24h range: $45,623.80 - $47,820.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $52,500.00: +10.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.8d (1-sigma move = +/-20.2%, distance = 0.47 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2415,
-      "ts": "2026-12-12T10:32:06.417177+00:00",
-      "market_id": "0x32018ac6e226dbcf3154e78f6f834e381077a23bb412dc9d28f480613e34b21e",
-      "question": "AI lab announces Riemann Hypothesis solution in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.0300",
-      "p_blended": "0.1086",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0814",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-12T13:01:07.881584+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official announcement by an eligible AI lab of a complete solution to the Riemann Hypothesis by the end of 2026.",
-        "base_rate": 0.02,
-        "bull_case": "Rapid advancements in automated theorem proving and reasoning models (like OpenAI o1 or future iterations) could achieve a breakthrough on a Millenium Prize problem before year-end.",
-        "bear_case": "The Riemann Hypothesis is one of the deepest unsolved problems in mathematics; solving it requires profound conceptual leaps far beyond current LLM capabilities, and no lab has reported such a milestone.",
-        "summary_de": "Die Riemannsche Vermutung ist eines der schwierigsten ungelösten Probleme der Mathematik, und trotz schneller Fortschritte bei KI-basierten Beweissystemen ist ein vollständiger Durchbruch bis Ende 2026 extrem unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6533,6 +6548,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2444,
+      "ts": "2026-12-12T13:32:03.013336+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1163,
+      "candidates_found": 39,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.85,
+      "errors": []
+    },
+    {
       "id": 2443,
       "ts": "2026-12-12T13:16:56.306270+00:00",
       "dry_run": 0,
@@ -6758,18 +6785,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 63.35,
-      "errors": []
-    },
-    {
-      "id": 2424,
-      "ts": "2026-12-12T08:16:33.210173+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1151,
-      "candidates_found": 46,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.47,
       "errors": []
     }
   ]
