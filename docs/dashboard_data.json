@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:31:43.234399+00:00",
+  "generated_at": "2026-12-13T02:46:35.861115+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10070.25,
-    "reconciled_equity_usd": 10070.25,
+    "equity_usd": 10070.44,
+    "reconciled_equity_usd": 10070.44,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 173.19,
+    "positions_value_usd": 173.38,
     "deployed_pct": 1.72,
-    "total_pnl_usd": 70.25,
+    "total_pnl_usd": 70.44,
     "total_pnl_pct": 0.7,
-    "unrealized_pnl_usd": -1043.14,
+    "unrealized_pnl_usd": -1042.95,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2373,
     "brier_market_score": 0.195,
     "brier_unique_markets": 179,
-    "total_forecasts": 2553,
+    "total_forecasts": 2556,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 115.05,
     "other": 7.11,
-    "economics": 51.03
+    "economics": 51.22
   },
   "equity_curve": [
     {
@@ -156,13 +156,6 @@
       "equity": 10377.9,
       "cash": 10377.9,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-06T22:01:59.192320+00:00",
-      "equity": 10377.9,
-      "cash": 9897.06,
-      "deployed_pct": 4.63,
-      "source": "bot"
     },
     {
       "ts": "2026-12-06T22:46:38.688761+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.72,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T02:46:35.553480+00:00",
+      "equity": 10070.44,
+      "cash": 9897.06,
+      "deployed_pct": 1.72,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1305,
-      "current_value": 51.03,
-      "unrealized_pnl": -27.17,
+      "current_price": 0.131,
+      "current_value": 51.22,
+      "unrealized_pnl": -26.98,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,97 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2556,
+      "ts": "2026-12-13T02:46:35.551692+00:00",
+      "market_id": "0x5c275b48d0530e1543d893a10ba14f8d9d1f07fe791f018e1b5fc7c49734f339",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8200",
+      "p_blind": "0.2500",
+      "p_blended": "0.6988",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1312",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index daily settled values averaged over December 2026.",
+        "base_rate": 0.3,
+        "bull_case": "High demand for specialized AI training compute and persistent supply chain bottlenecks could keep H100 rental prices elevated above $2.80/hour through late 2026.",
+        "bear_case": "Rapid adoption of newer hardware architectures like Blackwell (B200) and increased cloud GPU supply should drive continuous deflation in older H100 rental rates well below $2.80.",
+        "summary_de": "Der Mietpreis für H100-GPUs sinkt aufgrund technologischer Fortschritte und neuerer Hardware-Generationen historisch kontinuierlich, weshalb ein Durchschnittspreis von über 2,80 USD im Dezember 2026 eher unwahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2555,
+      "ts": "2026-12-13T02:46:34.158475+00:00",
+      "market_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
+      "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-16T04:59:00+00:00",
+      "market_price": "0.7600",
+      "p_blind": "0.8800",
+      "p_blended": "0.7997",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0497",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions are precise, focusing specifically on US air or surface-to-surface missile strikes directly impacting Iran before the deadline.",
+        "base_rate": 0.85,
+        "bull_case": "No active major military escalations or strikes have been reported recently between the US and Iran, maintaining the current diplomatic or de facto calm.",
+        "bear_case": "Sudden escalations or proxy miscalculations can trigger immediate retaliatory or preemptive US air strikes within a short window.",
+        "summary_de": "Da kurz vor Ablauf der Frist keine Berichte über US-Luft- oder Raketenangriffe auf den Iran vorliegen, ist ein Fortbestehen des Waffenstillstands am wahrscheinlichsten.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2554,
+      "ts": "2026-12-13T02:46:33.034163+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.6050",
+      "p_blind": "0.4500",
+      "p_blended": "0.5336",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0764",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV or consensus reporting.",
+        "base_rate": 0.5,
+        "bull_case": "FURIA has advanced to the Grand Final of the PGL Major Singapore 2026 after strong performances, putting them just one series away from the title.",
+        "bear_case": "They face NAVI in the Grand Final, a historically elite and formidable opponent in CS2 championship matches.",
+        "summary_de": "FURIA steht im Grand Finale des PGL Majors in Singapur gegen NAVI und kämpft direkt um den Turniersieg.",
+        "news_used": [
+          "CS2 Singapore Major Grand Final Predictions & Best Bets - Betting News",
+          "PGL Singapore Major Day Three: NAVI and FURIA into the Grand Final - DANAMIC",
+          "CS2 PGL Singapore Major Grand Final: NAVI vs FURIA Start Time, Prize Money and How to Watch - stupidDOPE",
+          "FURIA reach the Singapore Major final: NAVI next - Everything Edinburgh",
+          "PGL Major Singapore 2026 Grand Final Preview: FalleN's Date With Destiny - Hotspawn",
+          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us"
+        ]
+      }
+    },
     {
       "id": 2553,
       "ts": "2026-12-13T02:31:42.959331+00:00",
@@ -4796,7 +4887,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T02:45:40.029271+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus.",
@@ -4922,7 +5013,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T02:45:39.473500+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on Binance BTC/USDT 1-minute candle close at 12:00 ET on December 15, 2026.",
@@ -5087,7 +5178,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T02:45:39.315370+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based on the official Ornn OCPI-H100 index arithmetic mean for December 2026.",
@@ -5286,99 +5377,6 @@
           "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,541.60 (24h range: $46,881.50 - $48,259.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $45,000.00: -5.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.2d (1-sigma move = +/-19.9%, distance = 0.28 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2531,
-      "ts": "2026-12-12T23:46:43.838145+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.2550",
-      "p_blind": "0.1200",
-      "p_blended": "0.1824",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0776",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T02:01:06.156718+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Massive domestic presales exceeding $100 million point toward a historic opening weekend that could land squarely in the mid-$400m range.",
-        "bear_case": "A $445m–$460m domestic opening weekend would shatter all-time records (surpassing Avengers: Endgame's $357m by a massive margin), making this extreme bracket overly ambitious.",
-        "summary_de": "Trotz extrem starker Vorverkaufszahlen liegt ein inländisches Startwochenende zwischen 445 und 460 Millionen US-Dollar historisch gesehen weit über allen bisherigen Rekorden, weshalb die Wahrscheinlichkeit für dieses spezifische Zielband eher gering bleibt.",
-        "news_used": [
-          "Avengers: Doomsday Presales Top $100 Million as Forecasts Point to a Record Opening - The Main Street Mouse",
-          "December 2026 Movie Releases Beyond 'Avengers: Doomsday' and 'Dune: Part Three': What to Watch - Latin Times",
-          "Brace for Dunesday! ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Could Obliterate Box Office History on Opening Weekend - Popviewers",
-          "Avengers: Doomsday Box Office: Global Pre-Sales Cross A Massive $400M Milestone With Still 5 Days To Go! - Koimoi",
-          "‘Dunesday’ Could Blow Away ‘Barbenheimer’ In Historic Box Office Boom - Forbes",
-          "Avengers Doomsday sets new Indian advance booking record with Rs 167 crore - Indian Television Dot Com"
-        ]
-      }
-    },
-    {
-      "id": 2530,
-      "ts": "2026-12-12T23:31:57.722562+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000800",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1020",
-      "p_blind": "0.0100",
-      "p_blended": "0.0496",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0564",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T02:30:55.399700+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.2,
-        "bull_case": "As a major MCU ensemble event featuring the return of key characters, Avengers: Doomsday has immense pre-release hype, premium format demand, and ticket pre-sale momentum that could realistically push domestic opening weekend past the massive $505M threshold.",
-        "bear_case": "$505M for a domestic 3-day opening weekend is an unprecedented milestone far exceeding the current all-time record (Avengers: Endgame's $357M), making it extremely improbable barring severe ticket price inflation or abnormal accounting definitions.",
-        "summary_de": "Ein inländisches Einspielergebnis von über 505 Millionen US-Dollar am Startwochenende würde den bisherigen Rekord aller Zeiten (Avengers: Endgame mit 357 Millionen) weit übertreffen und ist daher äußerst unwahrscheinlich.",
-        "news_used": [
-          "Avengers: Doomsday set for Dec. 18; Disney+ lists Dec. 14 premiere stream - https://streamlinefeed.co.ke/"
-        ]
-      }
-    },
-    {
-      "id": 2529,
-      "ts": "2026-12-12T23:31:56.245429+00:00",
-      "market_id": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
-      "question": "Will David Sacks leave the Trump administration before 2027?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1285",
-      "p_blind": "0.0800",
-      "p_blended": "0.1135",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0055",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T02:30:54.817403+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if an announcement of departure is made by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "High-profile advisory or special envoy roles often see short tenures or friction leading to early departures within the first year.",
-        "bear_case": "David Sacks was recently appointed to a prominent tech/AI role under Trump and is likely committed through at least the initial phase of the administration well into 2027.",
-        "summary_de": "Da David Sacks erst kürzlich ernannt wurde und die Frist bis Ende 2026 läuft, ist ein vorzeitiger Abgang vor Jahresende statistisch unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6536,6 +6534,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2490,
+      "ts": "2026-12-13T02:46:35.554204+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1151,
+      "candidates_found": 43,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 57.88,
+      "errors": []
+    },
+    {
       "id": 2489,
       "ts": "2026-12-13T02:31:42.966943+00:00",
       "dry_run": 0,
@@ -6761,18 +6771,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 85.59,
-      "errors": []
-    },
-    {
-      "id": 2470,
-      "ts": "2026-12-12T20:16:41.254118+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1129,
-      "candidates_found": 43,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.51,
       "errors": []
     }
   ]
