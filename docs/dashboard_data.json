@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:32:17.486977+00:00",
+  "generated_at": "2026-12-13T22:47:26.658344+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10007.27,
-    "reconciled_equity_usd": 10007.27,
+    "equity_usd": 10007.08,
+    "reconciled_equity_usd": 10007.08,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 110.21,
+    "positions_value_usd": 110.02,
     "deployed_pct": 1.1,
-    "total_pnl_usd": 7.27,
+    "total_pnl_usd": 7.08,
     "total_pnl_pct": 0.07,
-    "unrealized_pnl_usd": -1106.12,
+    "unrealized_pnl_usd": -1106.31,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.58,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2389,
     "brier_market_score": 0.1953,
     "brier_unique_markets": 182,
-    "total_forecasts": 2691,
+    "total_forecasts": 2693,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 52.86,
     "politics": 7.11,
-    "economics": 50.24
+    "economics": 50.05
   },
   "equity_curve": [
     {
@@ -162,13 +162,6 @@
       "equity": 10320.33,
       "cash": 10320.33,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T19:46:44.022257+00:00",
-      "equity": 10258.15,
-      "cash": 9897.06,
-      "deployed_pct": 3.52,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T20:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.1,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T22:47:26.177509+00:00",
+      "equity": 10007.08,
+      "cash": 9897.06,
+      "deployed_pct": 1.1,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1285,
-      "current_value": 50.24,
-      "unrealized_pnl": -27.96,
+      "current_price": 0.128,
+      "current_value": 50.05,
+      "unrealized_pnl": -28.15,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2693,
+      "ts": "2026-12-13T22:47:26.175196+00:00",
+      "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
+      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5100",
+      "p_blind": "0.9000",
+      "p_blended": "0.6537",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1437",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by kinetic strikes (air or surface-to-surface missile by US impacting Iran) before Dec 31, 2026, 23:59 IST.",
+        "base_rate": 0.85,
+        "bull_case": "Current tacit deterrence and lack of recent escalatory friction suggest no major kinetic strikes are planned within the remaining brief window of less than three weeks.",
+        "bear_case": "Unpredictable regional escalation or sudden intelligence-driven preemptive strikes by the US remain an ever-present tail risk in US-Iran relations.",
+        "summary_de": "Da nur noch wenige Wochen bis zum Fristende verbleiben und derzeit keine akuten militärischen Eskalationen vorliegen, ist ein effektiver Waffenstillstand am wahrscheinlichsten.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2692,
+      "ts": "2026-12-13T22:47:07.095071+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000700",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 490m and 505m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.0770",
+      "p_blind": "0.1200",
+      "p_blended": "0.0949",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure for December 18-20, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Unprecedented pre-sales and massive hype could push the domestic opening weekend into the rare $490M-$505M bracket.",
+        "bear_case": "A $490M+ domestic opening for a single film would shatter all-time records by a massive margin, making a wider spread or lower total statistically more likely.",
+        "summary_de": "Obwohl Avengers: Doomsday enorme Vorverkaufszahlen erzielt, ist ein einzelnes heimisches Startwochenende von über 490 Millionen US-Dollar historisch beispiellos und extrem unwahrscheinlich.",
+        "news_used": [
+          "'Avengers: Doomsday' and 'Dune: Part Three' clash to rake in over USD 1 BILLION at box office; theatres p - The Times of India",
+          "Dunesday Box-Office: Dune 3 and Avengers: Doomsday Eye Historic $1 Billion Opening Weekend - FandomWire",
+          "‘Avengers: Doomsday’ and ‘Dune 3’ eye $1 billion opening weekend - The Express Tribune",
+          "Avengers: Doomsday Projected to Outperform Entire DCU Trilogy in Opening Weekend - Zoom TV",
+          "Avengers: Doomsday & Dune 3 Break Box Office Pre-Sales Records, On Track For Billion-Dollar Weekend - ScreenRant",
+          "Box Office Global: 'Doomsday', 'Dune 3' Eye Combined $1B+; 'Hunger Games' $554M+ - Deadline"
+        ]
+      }
+    },
     {
       "id": 2691,
       "ts": "2026-12-13T22:32:17.077236+00:00",
@@ -4639,7 +4702,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T22:45:48.170182+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by US air or surface-to-surface missile strikes directly impacting Iran before Dec 15, 23:59 IRST.",
@@ -4772,7 +4835,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T22:45:50.605257+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official announcement by Anthropic of a complete solution to a qualifying Millennium Prize problem by December 31, 2026. Navier-Stokes is explicitly excluded.",
@@ -4863,7 +4926,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T22:45:49.211219+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based strictly on Binance 1-minute BTC/USDT low price reaching or falling below $37,500 during December.",
@@ -4892,7 +4955,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T22:45:49.405239+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the official CDC measles counter for US cases in 2026.",
@@ -5314,69 +5377,6 @@
           "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - CryptoRank"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,884.10 (24h range: $47,376.40 - $48,700.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $50,000.00: +4.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.9d (1-sigma move = +/-8.9%, distance = 0.49 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2668,
-      "ts": "2026-12-13T20:01:59.622243+00:00",
-      "market_id": "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
-      "question": "Taylor Swift pregnant before 2027?",
-      "category": "culture",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1400",
-      "p_blind": "0.0200",
-      "p_blended": "0.0511",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0889",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T21:30:47.485028+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a credible announcement by Taylor Swift or her representatives before the end of 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Recent tabloid speculation and cryptic comments from Travis Kelce have heightened rumors, leaving a non-zero probability that an official announcement could be imminent before the deadline.",
-        "bear_case": "Despite tabloid rumors and social media speculation, no official or credible confirmation has been made by Taylor Swift or her representatives, and such rumors are frequently unfounded.",
-        "summary_de": "Trotz aktueller Gerüchte und Spekulationen in den Medien gibt es keine offizielle Bestätigung oder glaubwürdige Ankündigung, weshalb ein Ausgang mit 'Ja' sehr unwahrscheinlich bleibt.",
-        "news_used": [
-          "'The Realest!' Travis Kelce Fuels Taylor Swift Pregnancy Speculation With Cryptic Comment on Viral Podcast Clip - International Business Tim",
-          "Taylor Swift’s Pregnancy ‘Confirmation’ Comes as Major Career Plans for 2027 Emerge - Yahoo",
-          "Brittany Mahomes avoids Taylor Swift in her latest video amid pregnancy rumors - MARCA",
-          "Taylor Swift Fans Call Out 'Horrendous' Baby Speculation as Her 2024 Lady Gaga Defence Resurfaces - International Business Times UK",
-          "Travis Kelce Reacts to Podcast Clip Amid Taylor Swift Pregnancy Rumors - Power 106",
-          "Is Taylor Swift pregnant? Travis Kelce’s Instagram comment explained - PinkNews"
-        ]
-      }
-    },
-    {
-      "id": 2667,
-      "ts": "2026-12-13T19:46:54.311874+00:00",
-      "market_id": "0x83ecdc2ce5a602322a3b569efe314dacf45c304016ce084741fea1aadefe9306",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5150",
-      "p_blind": "0.5000",
-      "p_blended": "0.5119",
-      "confidence": "0.3000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0081",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T22:01:04.053856+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Abrechnung erfolgt klar basierend auf dem von Ornn veröffentlichten OCPI-B200 Index für Dezember 2026.",
-        "base_rate": 0.5,
-        "bull_case": "Anhaltend hohe Nachfrage nach fortgeschrittener KI-Rechenleistung und knappe GPU-Kapazitäten könnten die Mietpreise für Blackwell B200 Chips über 8,60 USD halten.",
-        "bear_case": "Rascher technologischer Fortschritt, steigendes Angebot an alternativen Beschleunigern und Effizienzgewinne könnten die durchschnittlichen Mietpreise im Dezember 2026 unter 8,60 USD drücken.",
-        "summary_de": "Da der prognostizierte Zeitraum noch in der Zukunft liegt und keine eindeutigen Markttrends vorliegen, wird eine neutrale Einschätzung von 50 Prozent gewählt.",
-        "news_used": []
       }
     }
   ],
@@ -6534,6 +6534,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2555,
+      "ts": "2026-12-13T22:47:26.178071+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 32,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 100.21,
+      "errors": []
+    },
+    {
       "id": 2554,
       "ts": "2026-12-13T22:32:17.079833+00:00",
       "dry_run": 0,
@@ -6763,18 +6775,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.73,
-      "errors": []
-    },
-    {
-      "id": 2535,
-      "ts": "2026-12-13T17:02:09.739587+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1146,
-      "candidates_found": 31,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.33,
       "errors": []
     }
   ]
