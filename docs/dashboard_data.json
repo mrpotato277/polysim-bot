@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:16:59.669176+00:00",
+  "generated_at": "2026-12-13T04:32:09.673277+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10060.92,
-    "reconciled_equity_usd": 10060.92,
+    "equity_usd": 10060.72,
+    "reconciled_equity_usd": 10060.72,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 163.86,
+    "positions_value_usd": 163.66,
     "deployed_pct": 1.63,
-    "total_pnl_usd": 60.92,
+    "total_pnl_usd": 60.72,
     "total_pnl_pct": 0.61,
-    "unrealized_pnl_usd": -1052.47,
+    "unrealized_pnl_usd": -1052.67,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2361,
     "brier_market_score": 0.1939,
     "brier_unique_markets": 180,
-    "total_forecasts": 2564,
+    "total_forecasts": 2568,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 105.72,
     "other": 7.11,
-    "economics": 51.03
+    "economics": 50.83
   },
   "equity_curve": [
     {
@@ -156,13 +156,6 @@
       "equity": 10377.9,
       "cash": 10377.9,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T00:16:44.136604+00:00",
-      "equity": 10377.9,
-      "cash": 9897.06,
-      "deployed_pct": 4.63,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T01:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.63,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T04:32:09.250638+00:00",
+      "equity": 10060.72,
+      "cash": 9897.06,
+      "deployed_pct": 1.63,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1305,
-      "current_value": 51.03,
-      "unrealized_pnl": -27.17,
+      "current_price": 0.13,
+      "current_value": 50.83,
+      "unrealized_pnl": -27.37,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,139 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2568,
+      "ts": "2026-12-13T04:32:09.248386+00:00",
+      "market_id": "0x03aaf0743fea4b3399b3b1f15734186b427e3ed3dbfb06b68aff49f19c8f2de5",
+      "question": "Syrian troops enter Yemen by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.0100",
+      "p_blended": "0.0771",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.1029",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official regular armed forces of Syria to physically enter Yemeni territory before the deadline.",
+        "base_rate": 0.01,
+        "bull_case": "Unforeseen drastic shifts in regional alliances could hypothetically lead to symbolic or actual military deployments.",
+        "bear_case": "The Syrian military is domestically occupied, lacks expeditionary logistics and projection capabilities, and has no strategic interest or ties to Yemen warranting a troop deployment.",
+        "summary_de": "Syrische Streitkräfte verfügen weder über die logistischen Fähigkeiten noch über einen strategischen Anlass, bis Ende 2026 Truppen nach Jemen zu entsenden.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2567,
+      "ts": "2026-12-13T04:32:07.665611+00:00",
+      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+      "question": "AI bubble burst in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4905",
+      "p_blind": "0.1800",
+      "p_blended": "0.3555",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1395",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Bedingungen erfordern, dass mindestens 3 von 6 spezifischen harten Ereignissen innerhalb des Zeitfensters eintreten.",
+        "base_rate": 0.15,
+        "bull_case": "Steigende Finanzierungsprobleme und sinkende Margen bei Hardware-Zulieferern und Start-ups könnten zu drastischen Korrekturen bei Aktienkursen und Mietpreisen führen.",
+        "bear_case": "Trotz Marktspekulationen halten sich die großen Tech-Konzerne und OpenAI/Anthropic finanziell stabil, ohne dass die extremen Schwellenwerte (z.B. -50% bei NVDA ATH oder Insolvenzen) erreicht werden.",
+        "summary_de": "Obwohl es Anzeichen für eine Marktabkühlung und Finanzierungsengpässe gibt, ist die Wahrscheinlichkeit, dass drei der extremen vertraglichen Bedingungen bis Ende 2026 gleichzeitig eintreten, gering.",
+        "news_used": [
+          "Nvidia warns AI data center partners face funding, land, power challenges - Crypto Briefing",
+          "AI app builders Anything, Rocket shut down amid lab competition - Crypto Briefing",
+          "Traders set date when AI bubble burst will be confirmed - Finbold",
+          "Super Micro reportedly hit by AI downturn, impacting valuation and margins - Crypto Briefing",
+          "Opinion: The AI Bubble Is “Not Really Going to Burst,” per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com",
+          "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - Nasdaq"
+        ]
+      }
+    },
+    {
+      "id": 2566,
+      "ts": "2026-12-13T04:32:05.947081+00:00",
+      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.3950",
+      "p_blind": "0.5200",
+      "p_blended": "0.4468",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0528",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official HLTV winner of the PGL Major Singapore 2026 grand final between NAVI and FURIA.",
+        "base_rate": 0.5,
+        "bull_case": "Natus Vincere (NAVI) reached the grand final of the PGL Major Singapore 2026 and possesses world-class championship experience.",
+        "bear_case": "FURIA advanced to the grand final alongside NAVI and some betting predictions favor FURIA in the matchup.",
+        "summary_de": "Natus Vincere steht im Finale des PGL Major Singapore 2026 gegen FURIA und hat intakte Chancen auf den Turniersieg.",
+        "news_used": [
+          "FURIA, Natus Vincere set for PGL Singapore Major grand final showdown - A 90s Kid",
+          "PGL Singapore Major Day Three: NAVI and FURIA into the Grand Final - DANAMIC",
+          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
+          "Counter-Strike 2 - The PGL Singapore Major Grand Finals - Steam News - Howl.Link",
+          "Prediction for NAVI vs FURIA — PGL Major Singapore 2026 Final - Skin.Club Community",
+          "Natus Vincere vs FURIA Betting Prediction – FURIA Favoured to Defeat NaVi in PGL Major Singapore Grand Final - Freetips.com"
+        ]
+      }
+    },
+    {
+      "id": 2565,
+      "ts": "2026-12-13T04:32:04.630534+00:00",
+      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "sports",
+      "end_date": "2026-12-15T04:59:00+00:00",
+      "market_price": "0.6050",
+      "p_blind": "0.4800",
+      "p_blended": "0.5419",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0581",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official winner of the PGL Major Singapore 2026 according to HLTV.",
+        "base_rate": 0.5,
+        "bull_case": "FURIA has advanced to the grand final of the PGL Singapore Major and is playing against NAVI for the championship title.",
+        "bear_case": "NAVI is a formidable opponent in the grand final showdown, making it a tightly contested match where FURIA could fall short.",
+        "summary_de": "FURIA hat das Finale des PGL Major Singapore 2026 erreicht und kämpft gegen Natus Vincere um den Titel, wobei die Siegchancen in diesem letzten Match ausgeglichen sind.",
+        "news_used": [
+          "FURIA, Natus Vincere set for PGL Singapore Major grand final showdown - A 90s Kid",
+          "CS2 Singapore Major Grand Final Predictions & Best Bets - Betting News",
+          "PGL Singapore Major Day Three: NAVI and FURIA into the Grand Final - DANAMIC",
+          "CS2 PGL Singapore Major Grand Final: NAVI vs FURIA Start Time, Prize Money and How to Watch - stupidDOPE",
+          "FURIA reach the Singapore Major final: NAVI next - Everything Edinburgh",
+          "PGL Major Singapore 2026 Grand Final Preview: FalleN's Date With Destiny - Hotspawn"
+        ]
+      }
+    },
     {
       "id": 2564,
       "ts": "2026-12-13T04:16:59.210343+00:00",
@@ -4611,7 +4744,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T04:30:50.197686+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
@@ -4646,7 +4779,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T04:30:52.407559+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Es gibt keine bekannten Unklarheiten; die Auflösung basiert auf dem offiziellen Ornn OCPI-B300 Index für Dezember 2026.",
@@ -4795,7 +4928,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T04:30:50.197686+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic weekend figure for Dec 18-20, falling back to Box Office Mojo.",
@@ -5248,143 +5381,6 @@
         "bear_case": "Tweet counts fluctuate wildly depending on his schedule, traveling, or shifts between high-volume reposting and relative quiet, making exact bin targeting prone to variance.",
         "summary_de": "Die Wahrscheinlichkeit basiert auf Elon Musks historischem Durchschnitt von täglichen Beiträgen, wobei das genaue Intervall von 300 bis 319 Tweets aufgrund der üblichen Volatilität seiner Aktivität scharf eingegrenzt ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2543,
-      "ts": "2026-12-13T01:02:17.929646+00:00",
-      "market_id": "0x011eaa03d9127ae8a19e9bdbf04bc0ba61000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $44,000 on December 15?",
-      "category": "crypto",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.9200",
-      "p_blind": "0.9100",
-      "p_blended": "0.9172",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0028",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T02:45:39.473500+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on Binance BTC/USDT 1-minute candle close at 12:00 ET on December 15, 2026.",
-        "base_rate": 0.88,
-        "bull_case": "Bitcoin is currently trading near $47,700, giving a comfortable buffer of about 7.8% above the $44,000 threshold with only two days left until resolution.",
-        "bear_case": "Cryptocurrency markets exhibit high volatility (~86% annualized vol), and a sharp macroeconomic shock or sudden flash crash could push BTC down over 8% within 48 hours.",
-        "summary_de": "Bitcoin handelt derzeit deutlich über der Marke von 44.000 USD, was angesichts der verbleibenden zwei Tage eine hohe Wahrscheinlichkeit für einen positiven Ausgang bietet.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,703.30 (24h range: $47,158.40 - $48,259.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $44,000.00: -7.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.4%, distance = 1.10 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 2542,
-      "ts": "2026-12-13T01:02:16.228071+00:00",
-      "market_id": "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
-      "question": "Taylor Swift pregnant before 2027?",
-      "category": "culture",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.0300",
-      "p_blended": "0.0749",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1251",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T04:01:00.961214+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires an official, credible announcement by Taylor Swift or her representatives between Dec 28, 2025 and Dec 31, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Recent tabloid and social media speculation intensified by cryptic comments from Travis Kelce increases public focus, raising the prior slightly.",
-        "bear_case": "Tabloid rumors and cryptic Instagram comments are frequent and almost never constitute an official, credible pregnancy announcement.",
-        "summary_de": "Trotz aktueller Spekulationen und kryptischer Kommentare in den sozialen Medien gibt es keine offizielle und glaubwürdige Ankündigung einer Schwangerschaft.",
-        "news_used": [
-          "Taylor Swift Steals the Show at Brittany Mahomes' Christmas Party Amid Pregnancy Rumors - Sports Illustrated",
-          "Kelce Comment Intensifies Swift Pregnancy Speculation - Demokratis.co.id",
-          "Is Taylor Swift pregnant? Travis Kelce’s Instagram comment explained - PinkNews",
-          "Travis Kelce Fuels Taylor Swift Pregnancy Speculation Online - Demokratis.co.id",
-          "Travis Kelce comments on Instagram post about Taylor Swift pregnancy rumors - The Derrick",
-          "Travis Kelce’s cryptic response to video discussing Taylor Swift’s pregnancy rumors - New York Post"
-        ]
-      }
-    },
-    {
-      "id": 2541,
-      "ts": "2026-12-13T00:32:14.716163+00:00",
-      "market_id": "0xcb9c2e0c83ff1f14f9fb9a21195008c37a46dad712a5b61ea370a8a64d605c76",
-      "question": "Will Jeremiah Smith win the 2026 Heisman Trophy?",
-      "category": "sports",
-      "end_date": "2026-12-27T04:59:00+00:00",
-      "market_price": "0.9525",
-      "p_blind": "0.4500",
-      "p_blended": "0.8192",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.1278",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": "Yes",
-      "brier_score": "0.032689",
-      "last_checked_ts": "2026-12-13T01:15:42.251687+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on the official Heisman Trophy Trust winner announcement.",
-        "base_rate": 0.25,
-        "bull_case": "Jeremiah Smith is named as a finalist and standout player entering the Heisman ceremony, carrying strong momentum from his college season.",
-        "bear_case": "Other finalists like Darian Mensah or competing quarterbacks may have secured more votes from voters favoring traditional positional value.",
-        "summary_de": "Jeremiah Smith ist als Finalist für die Heisman Trophy im Gespräch, wobei die Konkurrenz unter den Kandidaten jedoch traditionell stark ist.",
-        "news_used": [
-          "Jeremiah Smith’s Cousin is NFL Starting Quarterback - Men's Journal",
-          "Jeremiah Smith can place Ohio State in elite company alongside USC with Heisman Trophy win - Yahoo Sports",
-          "Darian Mensah's bow tie leads Heisman Trophy finalist fashion - ESPN",
-          "Ohio State’s Jeremiah Smith expects Heisman ceremony to get really tearful - AOL.com",
-          "Jeremiah Smith seeks Ohio State’s first Heisman Trophy since 2006: Live updates - Cleveland.com",
-          "Heisman Trophy finalists can't help but rave about the Jets as a draft destination - The Jet Press"
-        ]
-      }
-    },
-    {
-      "id": 2540,
-      "ts": "2026-12-13T00:32:12.923822+00:00",
-      "market_id": "0x02b60274f57f865d7d52418c93e71415ba008000000000000000000000000300",
-      "question": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the top US Netflix show this week?",
-      "category": "culture",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8925",
-      "p_blind": "0.6500",
-      "p_blended": "0.8157",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T03:01:03.874354+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official Netflix top10.netflix.com US TV show ranking update on Tuesday, December 15, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "The limited series about JonBenét Ramsey is currently generating massive media coverage, trending heavily across entertainment news outlets right before the viewership window closes.",
-        "bear_case": "Other competing high-profile series on Netflix might outpace it in total weekly viewing hours during the same period.",
-        "summary_de": "Aufgrund starker medialer Präsenz und aktueller Berichterstattung kurz vor Ablauf der Erfassungsfrist hat die Serie gute Chancen auf den Spitzenplatz in den US-Netflix-Charts.",
-        "news_used": [
-          "'Murder of JonBenét Ramsey' Creator on Editing Out Burke Ramsey Theory - Variety",
-          "New Releases on Netflix This Week and Top 10 Movies & Series: December 12, 2026 - What's on Netflix",
-          "The Murder of JonBenét Ramsey creator shares thoughts about the theories surrounding the case - The Tab",
-          "How Accurate Is Netflix’s ‘The Murder of JonBenét Ramsey’? What’s Fact and Fiction - Yahoo",
-          "Everything Netflix’s JonBenét Ramsey show gets WRONG revealed by insider - The Sun",
-          "Key spots where Netflix's JonBenét Ramsey series was filmed in Alberta - Daily Hive"
-        ]
       }
     }
   ],
@@ -6542,6 +6538,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2496,
+      "ts": "2026-12-13T04:32:09.251999+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1223,
+      "candidates_found": 30,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 81.45,
+      "errors": []
+    },
+    {
       "id": 2495,
       "ts": "2026-12-13T04:16:59.236920+00:00",
       "dry_run": 0,
@@ -6767,18 +6775,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 57.03,
-      "errors": []
-    },
-    {
-      "id": 2476,
-      "ts": "2026-12-12T22:32:04.011094+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1215,
-      "candidates_found": 44,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 72.88,
       "errors": []
     }
   ]
