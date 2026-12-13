@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:46:44.547676+00:00",
+  "generated_at": "2026-12-13T12:02:33.061788+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2389,
     "brier_market_score": 0.1953,
     "brier_unique_markets": 182,
-    "total_forecasts": 2615,
+    "total_forecasts": 2618,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -37,12 +37,6 @@
     "economics": 54.94
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-06T12:00:00+00:00",
-      "equity": 10444.54,
-      "cash": 10444.54,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-06T13:00:00+00:00",
       "equity": 10444.54,
@@ -168,13 +162,6 @@
       "equity": 10322.29,
       "cash": 10322.29,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T09:46:19.662385+00:00",
-      "equity": 10320.34,
-      "cash": 9897.06,
-      "deployed_pct": 4.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T10:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.24,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T12:00:00+00:00",
+      "equity": 10021.3,
+      "cash": 10021.3,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-13T12:02:32.322203+00:00",
+      "equity": 10021.3,
+      "cash": 9897.06,
+      "deployed_pct": 1.24,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,101 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2618,
+      "ts": "2026-12-13T12:02:32.317303+00:00",
+      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6950",
+      "p_blind": "0.7500",
+      "p_blended": "0.7165",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0265",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance BTC/USDT 1-minute candles will be used to determine if the low price touches or drops below $45,000 before the deadline.",
+        "base_rate": 0.7,
+        "bull_case": "Bitcoin is currently trading near $47,600, just 5.5% away from the $45,000 threshold. With high 30-day volatility (~86%), a minor flash crash or macro correction over the next 18 days makes reaching this level highly probable.",
+        "bear_case": "Bitcoin has shown strong support above $47,000 recently, and if macro conditions remain stable or bullish into year-end, the price might avoid touching $45,000 before the cutoff.",
+        "summary_de": "Da Bitcoin nahe bei 47.600 USD gehandelt wird und eine hohe Volatilität aufweist, ist ein Rücksetzer um 5,5 % auf 45.000 USD vor Jahresende sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin $45,000 Dip Odds Hit 64% on Polymarket After a Near Miss and a Cryptography Scare - shattered.io",
+          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,609.50 (24h range: $47,383.40 - $48,700.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $45,000.00: -5.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.7d (1-sigma move = +/-19.5%, distance = 0.29 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2617,
+      "ts": "2026-12-13T12:02:30.804791+00:00",
+      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4850",
+      "p_blind": "0.5000",
+      "p_blended": "0.4886",
+      "confidence": "0.5000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0086",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Based on daily settled values of the Ornn OCPI-H200 index for December 2026, finalized according to official data rules.",
+        "base_rate": 0.5,
+        "bull_case": "Persistent high enterprise demand for H200 compute could keep daily rental index values above $6.00 throughout December 2026.",
+        "bear_case": "Accelerating hardware supply, efficiency gains, and depreciation of older GPU generations could push average rental prices below the $6.00 threshold.",
+        "summary_de": "Da der Dezember 2026 zum aktuellen Zeitpunkt im Gange ist und genaue Durchschnittsdaten der täglichen Ornn OCPI-H200-Indizes noch nicht vollständig vorliegen, bleibt die Wahrscheinlichkeit nahe der Grundannahme.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2616,
+      "ts": "2026-12-13T12:02:28.914452+00:00",
+      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+      "question": "AI bubble burst in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4955",
+      "p_blind": "0.4500",
+      "p_blended": "0.4790",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0180",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The criteria are quantitative and clearly defined via specific stock drops, bankruptcies, acquisitions, or hardware pricing thresholds.",
+        "base_rate": 0.25,
+        "bull_case": "Nvidia is already down 48% from its peak, just 3% away from hitting the 50% threshold, and macroeconomic pressures or power/funding constraints on data centers could trigger multiple conditions rapidly before the end of 2026.",
+        "bear_case": "Hyperscaler capital expenditures remain robust, preventing the required three independent crash conditions from occurring concurrently within the narrow 90-day window.",
+        "summary_de": "Da Nvidia bereits nahe am erforderlichen Rückgang von 50 Prozent vom Allzeithoch notiert und wachsende Infrastrukturprobleme den Sektor belasten, steigt die Wahrscheinlichkeit eines Erfüllens der Kriterien deutlich.",
+        "news_used": [
+          "The AI Stock Bubble Is Entering A Dangerous New Phase - Forbes",
+          "Nvidia warns AI data center partners face funding, land, power challenges - Crypto Briefing",
+          "Opinion: The AI Bubble Is “Not Really Going to Burst,” per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com",
+          "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - Nasdaq",
+          "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet - Benzinga",
+          "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027. - Yahoo Finance"
+        ]
+      }
+    },
     {
       "id": 2615,
       "ts": "2026-12-13T11:46:44.127273+00:00",
@@ -4976,7 +5071,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:00:57.831870+00:00",
+      "last_checked_ts": "2026-12-13T12:01:07.360545+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Definitions are specific to US-initiated air or surface-to-surface missile strikes directly impacting Iran, excluding interceptions or other military branches.",
@@ -5231,7 +5326,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:00:58.593565+00:00",
+      "last_checked_ts": "2026-12-13T12:01:08.579388+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves strictly based on the official CDC measles case counter for the 2026 calendar year.",
@@ -5259,7 +5354,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:00:57.609868+00:00",
+      "last_checked_ts": "2026-12-13T12:01:06.978287+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the specific post counter on xtracker.polymarket.com for the defined window (Dec 8 to Dec 15, 2026).",
@@ -5267,91 +5362,6 @@
         "bull_case": "Musk often has high-activity weeks where his posting frequency falls into the 260-279 range (approx. 35-40 posts per day).",
         "bear_case": "260-279 tweets over 7.5 days is an extremely specific narrow band; any deviation below ~35 or above ~40 posts/day causes a miss.",
         "summary_de": "Die Wahrscheinlichkeit für exakt 260 bis 279 Tweets in diesem spezifischen Zeitraum ist gering, da dieses Intervall sehr schmal ist und von Musks täglicher Aktivität abhängt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2593,
-      "ts": "2026-12-13T07:31:51.055315+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7525",
-      "p_blind": "0.1500",
-      "p_blended": "0.5683",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.2007",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:15:42.264088+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Token must be actively and publicly transferable and tradable by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Derivatives protocols frequently issue governance tokens to incentivize volume and decentralize, and Variational has been scaling its platform.",
-        "bear_case": "No official token launch date or active trading has been announced yet, and the remaining timeframe until year-end 2026 is extremely short.",
-        "summary_de": "Da bis kurz vor Jahresende 2026 keine offiziellen Ankündigungen oder konkrete Hinweise auf einen aktiven Token-Launch von Variational vorliegen, ist ein Launch extrem unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2592,
-      "ts": "2026-12-13T07:31:49.529266+00:00",
-      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $37,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1345",
-      "p_blind": "0.2400",
-      "p_blended": "0.1598",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0258",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:00:58.483010+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT during December.",
-        "base_rate": 0.22,
-        "bull_case": "Mit ~23% Distanz zum aktuellen Spotpreis von $48,520 und historischer Krypto-Volatilität (87% annualisiert) kann ein plötzlicher Flash-Crash oder starker Liquidation-Abverkauf vor Monatsende das $37,500-Level auf Binance erreichen.",
-        "bear_case": "Der Bitcoin-Kurs handelt stabil oberhalb von $47,300, und um auf $37,500 zu fallen, wäre ein drastischer Rückgang von über 22% in wenigen Wochen nötig, was angesichts der aktuellen Marktdynamik unwahrscheinlich ist.",
-        "summary_de": "Da Bitcoin derzeit bei rund 48.500 US-Dollar gehandelt wird, ist ein Rücksetzer auf 37.500 US-Dollar im Dezember zwar durch die hohe Krypto-Volatilität nicht ausgeschlossen, aber angesichts der verbleibenden Zeit und des Abstands eher unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $48,520.00 (24h range: $47,358.80 - $48,700.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $37,500.00: -22.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.9d (1-sigma move = +/-19.7%, distance = 1.31 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2591,
-      "ts": "2026-12-13T07:31:48.099947+00:00",
-      "market_id": "0x66827dbcfea1b78556b234313f9b8dea19ef6ecaf45b82541dd90d624b3d122e",
-      "question": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1840",
-      "p_blind": "0.0200",
-      "p_blended": "0.0982",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0888",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:15:42.105937+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal announcement by Anthropic of a complete solution to a qualifying Millennium Prize problem by December 31, 2026 (Navier-Stokes is excluded).",
-        "base_rate": 0.05,
-        "bull_case": "Rapid advancements in AI reasoning and automated theorem proving could allow Anthropic's models to achieve a breakthrough on a major mathematical problem before the end of 2026.",
-        "bear_case": "The Millennium Prize problems are among the hardest unsolved problems in mathematics, requiring deep conceptual leaps and rigorous peer-reviewed proof that AI systems are unlikely to fully solve autonomously in the near term.",
-        "summary_de": "Die Millennium-Probleme gehören zu den schwierigsten ungelösten Fragen der Mathematik, und es ist äußerst unwahrscheinlich, dass Anthropic bis Ende 2026 einen vollständigen, offiziellen Beweis vorlegt.",
         "news_used": []
       }
     }
@@ -6510,6 +6520,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2522,
+      "ts": "2026-12-13T12:02:32.322608+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1115,
+      "candidates_found": 41,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 87.63,
+      "errors": []
+    },
+    {
       "id": 2521,
       "ts": "2026-12-13T11:46:44.131659+00:00",
       "dry_run": 0,
@@ -6739,18 +6761,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 80.94,
-      "errors": []
-    },
-    {
-      "id": 2502,
-      "ts": "2026-12-13T06:16:57.146792+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1156,
-      "candidates_found": 45,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 76.13,
       "errors": []
     }
   ]
