@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:01:57.562053+00:00",
+  "generated_at": "2026-12-13T14:16:32.921103+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2389,
     "brier_market_score": 0.1953,
     "brier_unique_markets": 182,
-    "total_forecasts": 2627,
+    "total_forecasts": 2629,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -162,13 +162,6 @@
       "equity": 10319.44,
       "cash": 10319.44,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T11:16:52.855153+00:00",
-      "equity": 10319.45,
-      "cash": 9897.06,
-      "deployed_pct": 4.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T11:32:11.192762+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.09,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T14:16:32.613007+00:00",
+      "equity": 10005.75,
+      "cash": 9897.06,
+      "deployed_pct": 1.09,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,66 @@
   ],
   "recent_forecasts": [
     {
+      "id": 2629,
+      "ts": "2026-12-13T14:16:32.607007+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2630",
+      "p_blind": "0.4200",
+      "p_blended": "0.3178",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0568",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by Binance 1-minute candle Low price for BTC/USDT during December.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin has dropped significantly recently (-36% in a month according to recent reports) and ongoing market volatility could easily trigger a 16.4% flush to $40,000 before the end of December.",
+        "bear_case": "Current spot is around $47,823 and with only about 18 days left in December, a 16.4% drop requires a sharp capitulation event which may not materialize if strong buyer support holds above $45,000.",
+        "summary_de": "Bitcoin liegt aktuell bei rund 47.823 USD, womit ein Rücksetzer auf 40.000 USD im restlichen Dezember einen Rückgang von etwa 16,4 Prozent erfordert. Angesichts hoher historischer Volatilität und jüngster Marktkorrekturen besteht eine merkliche Wahrscheinlichkeit für einen solchen Rücksetzer.",
+        "news_used": [
+          "How could AI threaten the future of Bitcoin? - Vietnam.vn",
+          "Bitcoin Falls 36% in a Month, So Where Is Its Floor? - Altcoin Buzz"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,823.00 (24h range: $47,383.40 - $48,700.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -16.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.6d (1-sigma move = +/-19.5%, distance = 0.92 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2628,
+      "ts": "2026-12-13T14:16:30.888124+00:00",
+      "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6750",
+      "p_blind": "0.3500",
+      "p_blended": "0.5945",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0855",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on finalized daily settled values of the Ornn OCPI-H100 index for December 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Continued high demand for AI compute and enterprise workloads could keep H100 rental prices elevated above $2.90 throughout December 2026.",
+        "bear_case": "Aggressive hardware depreciation, efficiency gains, and newer GPU architectures (like Blackwell or later) entering the market strongly drive down H100 rental costs below $2.90.",
+        "summary_de": "Da neuere GPU-Generationen und technologische Effizienzsteigerungen die Preise für ältere Hardware im Laufe der Zeit kontinuierlich senken, ist ein Durchschnittspreis von über 2,90 Dollar für H100-Mietservices im Dezember 2026 weniger wahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
       "id": 2627,
       "ts": "2026-12-13T14:01:57.243494+00:00",
       "market_id": "0x6205ecee5da83382be096d7264b9dc45d9702a76856eea6b668cc50576929744",
@@ -4611,7 +4671,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T14:15:35.649644+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Index-based resolution using Ornn OCPI-B200 daily settled values for December 2026, standard arithmetic mean rounded to the nearest cent.",
@@ -4669,7 +4729,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T14:15:34.841517+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based on the official Ornn OCPI-B200 index daily settled values for December 2026.",
@@ -4727,7 +4787,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T14:15:35.947709+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresultat hängt eindeutig vom Chatbot Arena LLM Leaderboard am 31. Dezember 2026 ab.",
@@ -5290,64 +5350,6 @@
         "bull_case": "Anhaltend hohe Nachfrage nach spezialisierter Compute-Infrastruktur könnte die Mietpreise für B300-Einheiten stabil über 11 USD halten.",
         "bear_case": "Technologische Fortschritte und steigende Effizienz oder sinkende Auslastung könnten die Preise im Dezember 2026 unter 11 USD drücken.",
         "summary_de": "Da keine aktuellen Marktdaten oder spezifischen Nachrichten vorliegen, wird eine neutrale Wahrscheinlichkeit für einen durchschnittlichen Mietpreis über 11 USD im Dezember 2026 angesetzt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2604,
-      "ts": "2026-12-13T10:01:55.519324+00:00",
-      "market_id": "0x02a4b6c682c085880fa7d9b368e6346dfa008000000000000000000000000400",
-      "question": "Will Kai Cenat's Marvel marathon peak viewers be between 150,000 and 169,999?",
-      "category": "culture",
-      "end_date": "2026-12-25T04:59:00+00:00",
-      "market_price": "0.1420",
-      "p_blind": "0.0500",
-      "p_blended": "0.0885",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0595",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T12:30:54.868357+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on max peak concurrent viewers on TwitchTracker during the marathon streams.",
-        "base_rate": 0.15,
-        "bull_case": "Kai Cenat's marathon might draw slightly lower or moderate engagement if some streams happen off-peak or split across multiple shorter broadcasts.",
-        "bear_case": "Kai Cenat regularly pulls hundreds of thousands or millions of concurrent viewers for major events, making peak viewers between 150k and 170k statistically unlikely compared to much higher figures.",
-        "summary_de": "Kai Cenats Zuschauerzahlen bei großen Events liegen üblicherweise deutlich über 170.000, weshalb ein Spitzenwert in diesem niedrigeren Bereich unwahrscheinlich ist.",
-        "news_used": [
-          "Viral video shows Robert Downey Jr crashing Kai Cenat’s ‘Avengers: Doomsday’ livestream - MEAWW News"
-        ]
-      }
-    },
-    {
-      "id": 2603,
-      "ts": "2026-12-13T09:46:54.197763+00:00",
-      "market_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
-      "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8650",
-      "p_blind": "0.9000",
-      "p_blended": "0.8762",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0162",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T12:01:07.360545+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Definitions are specific to US-initiated air or surface-to-surface missile strikes directly impacting Iran, excluding interceptions or other military branches.",
-        "base_rate": 0.85,
-        "bull_case": "With the deadline only two days away and no recent escalations or breaking news reported, the ceasefire is highly likely to hold through December 15.",
-        "bear_case": "Unpredictable geopolitical flashpoints could trigger sudden US kinetic strikes against Iranian targets before the expiration window closes.",
-        "summary_de": "Da der Fristablauf in wenigen Tagen liegt und keine aktuellen Berichte über US-Militärschläge gegen den Iran vorliegen, wird ein Fortbestehen des Waffenstillstands erwartet.",
         "news_used": []
       }
     }
@@ -6506,6 +6508,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2527,
+      "ts": "2026-12-13T14:16:32.613699+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1143,
+      "candidates_found": 38,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.81,
+      "errors": []
+    },
+    {
       "id": 2526,
       "ts": "2026-12-13T14:01:57.248380+00:00",
       "dry_run": 0,
@@ -6735,18 +6749,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 81.43,
-      "errors": []
-    },
-    {
-      "id": 2507,
-      "ts": "2026-12-13T07:46:29.168555+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1099,
-      "candidates_found": 42,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 53.51,
       "errors": []
     }
   ]
