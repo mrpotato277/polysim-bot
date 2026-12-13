@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:46:30.018505+00:00",
+  "generated_at": "2026-12-13T05:01:51.794523+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10060.72,
-    "reconciled_equity_usd": 10060.72,
+    "equity_usd": 10060.92,
+    "reconciled_equity_usd": 10060.92,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 163.66,
+    "positions_value_usd": 163.86,
     "deployed_pct": 1.63,
-    "total_pnl_usd": 60.72,
+    "total_pnl_usd": 60.92,
     "total_pnl_pct": 0.61,
-    "unrealized_pnl_usd": -1052.67,
+    "unrealized_pnl_usd": -1052.47,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2361,
     "brier_market_score": 0.1939,
     "brier_unique_markets": 180,
-    "total_forecasts": 2569,
+    "total_forecasts": 2570,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 105.72,
     "other": 7.11,
-    "economics": 50.83
+    "economics": 51.03
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-06T05:00:00+00:00",
-      "equity": 10643.9,
-      "cash": 10643.9,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-06T06:00:00+00:00",
       "equity": 10643.9,
@@ -162,13 +156,6 @@
       "equity": 10377.9,
       "cash": 10377.9,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T01:46:19.900890+00:00",
-      "equity": 10377.9,
-      "cash": 9897.06,
-      "deployed_pct": 4.63,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T02:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.63,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T05:00:00+00:00",
+      "equity": 10060.92,
+      "cash": 10060.92,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-13T05:01:51.507616+00:00",
+      "equity": 10060.92,
+      "cash": 9897.06,
+      "deployed_pct": 1.63,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.13,
-      "current_value": 50.83,
-      "unrealized_pnl": -27.37,
+      "current_price": 0.1305,
+      "current_value": 51.03,
+      "unrealized_pnl": -27.17,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2570,
+      "ts": "2026-12-13T05:01:51.499638+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2230",
+      "p_blind": "0.4200",
+      "p_blended": "0.2891",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0661",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute candle Low prices for BTC/USDT during December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin has already experienced severe downward pressure, falling roughly 36% recently, and with high volatility (~87% annualized), a quick 17.5% drop to test the $40,000 support level is well within normal crypto fat-tail behavior over the remaining half of December.",
+        "bear_case": "BTC is currently holding above $48,000, and despite recent drops, testing $40,000 requires a substantial further leg down without obvious immediate catalysts breaking major psychological support.",
+        "summary_de": "Bitcoin handelt bei rund 48.470 US-Dollar und benötigt einen Rückgang von etwa 17,5 Prozent, um die Marke von 40.000 US-Dollar zu erreichen, was angesichts der hohen historischen Volatilität im verbleibenden Dezember durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin Falls 36% in a Month, So Where Is Its Floor? - Altcoin Buzz",
+          "Bitcoin's 4-Year Cycle Faces Crucial Test: $40,000 Bottom or 2027 Recovery? - Benzinga"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,472.90 (24h range: $47,358.80 - $48,700.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $40,000.00: -17.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.0d (1-sigma move = +/-19.8%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2569,
       "ts": "2026-12-13T04:46:29.585343+00:00",
@@ -4702,7 +4734,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T05:00:57.681307+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official HLTV winner of the PGL Major Singapore 2026 grand final between NAVI and FURIA.",
@@ -5054,7 +5086,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T05:00:58.426681+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Definitions are precise, focusing specifically on US air or surface-to-surface missile strikes directly impacting Iran before the deadline.",
@@ -5302,7 +5334,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-13T02:45:40.029271+00:00",
+      "last_checked_ts": "2026-12-13T05:00:57.681307+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus.",
@@ -5353,34 +5385,6 @@
           "PGL Major Singapore 2026 Semifinals: NAVI and FURIA Set Up the Grand Final - EGamersWorld",
           "Prediction for NAVI vs FURIA — PGL Major Singapore 2026 Final - Skin.Club Community"
         ]
-      }
-    },
-    {
-      "id": 2545,
-      "ts": "2026-12-13T01:02:20.688906+00:00",
-      "market_id": "0x65eb03a8fffbcc270f072c3f8638cf9708b0db22cdee415b54da0c06f63b262d",
-      "question": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1250",
-      "p_blind": "0.5000",
-      "p_blended": "0.1702",
-      "confidence": "0.2000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0502",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T04:15:48.667762+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Based on the official Ornn OCPI-B300 index daily settled values for December 2026, averaging to a value above $11.50.",
-        "base_rate": 0.5,
-        "bull_case": "High compute demand and hardware scarcity continue to drive cloud and bare-metal B300 rental prices above $11.50 through December.",
-        "bear_case": "Rapid supply influx, improved efficiency, or softening macroeconomic demand pushes B300 rental pricing below $11.50 on average.",
-        "summary_de": "Da keine aktuellen Daten oder Nachrichten zum Dezember-Durchschnittspreis des Ornn B300 vorliegen, bleibt die Wahrscheinlichkeit nahe der Ausgangserwartung.",
-        "news_used": []
       }
     }
   ],
@@ -6538,6 +6542,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2498,
+      "ts": "2026-12-13T05:01:51.508281+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1136,
+      "candidates_found": 44,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.05,
+      "errors": []
+    },
+    {
       "id": 2497,
       "ts": "2026-12-13T04:46:29.597670+00:00",
       "dry_run": 0,
@@ -6763,18 +6779,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 66.19,
-      "errors": []
-    },
-    {
-      "id": 2478,
-      "ts": "2026-12-12T23:02:57.802164+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1103,
-      "candidates_found": 30,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 83.58,
       "errors": []
     }
   ]
