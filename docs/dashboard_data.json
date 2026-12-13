@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:31:46.590718+00:00",
+  "generated_at": "2026-12-13T11:46:44.547676+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10011.97,
-    "reconciled_equity_usd": 10011.97,
+    "equity_usd": 10021.3,
+    "reconciled_equity_usd": 10021.3,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 114.91,
-    "deployed_pct": 1.15,
-    "total_pnl_usd": 11.97,
-    "total_pnl_pct": 0.12,
-    "unrealized_pnl_usd": -1101.42,
+    "positions_value_usd": 124.24,
+    "deployed_pct": 1.24,
+    "total_pnl_usd": 21.3,
+    "total_pnl_pct": 0.21,
+    "unrealized_pnl_usd": -1092.09,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.46,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2389,
     "brier_market_score": 0.1953,
     "brier_unique_markets": 182,
-    "total_forecasts": 2614,
+    "total_forecasts": 2615,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 52.86,
+    "geopolitics": 62.19,
     "politics": 7.11,
     "economics": 54.94
   },
@@ -168,13 +168,6 @@
       "equity": 10322.29,
       "cash": 10322.29,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T09:31:49.948349+00:00",
-      "equity": 10320.34,
-      "cash": 9897.06,
-      "deployed_pct": 4.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T09:46:19.662385+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.15,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T11:46:44.130924+00:00",
+      "equity": 10021.3,
+      "cash": 9897.06,
+      "deployed_pct": 1.24,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0085,
-      "current_value": 52.86,
-      "unrealized_pnl": -864.83,
+      "current_price": 0.01,
+      "current_value": 62.19,
+      "unrealized_pnl": -855.5,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2615,
+      "ts": "2026-12-13T11:46:44.127273+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4315",
+      "p_blind": "0.5200",
+      "p_blended": "0.4549",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0249",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on Binance 1-minute candle Low prices for BTC/USDT through 11:59 PM ET on December 31, 2026.",
+        "base_rate": 0.55,
+        "bull_case": "With high volatility (approx 86% annualized), a 10.7% drawdown from current levels of $47,600 down to $42,500 within ~19 days is well within historical intra-month tail risk for Bitcoin.",
+        "bear_case": "Bitcoin is currently trading comfortably above $47,500 with no major macro panic or liquidation cascades active, making a ~11% drop purely contingent on unpredictable sudden market dips.",
+        "summary_de": "Angesichts der hohen impliziten Krypto-Volatilität und der verbleibenden Tage bis Monatsende besteht eine moderate Wahrscheinlichkeit für einen Rücksetzer um 10,7 % auf 42.500 US-Dollar.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,600.50 (24h range: $47,383.40 - $48,700.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $42,500.00: -10.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.7d (1-sigma move = +/-19.5%, distance = 0.58 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2614,
       "ts": "2026-12-13T11:31:46.282806+00:00",
@@ -4711,7 +4740,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T11:45:38.678896+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the highest Max Viewers figure on TwitchTracker for streams including the Marvel marathon.",
@@ -5323,34 +5352,6 @@
         "bull_case": "Rapid advancements in AI reasoning and automated theorem proving could allow Anthropic's models to achieve a breakthrough on a major mathematical problem before the end of 2026.",
         "bear_case": "The Millennium Prize problems are among the hardest unsolved problems in mathematics, requiring deep conceptual leaps and rigorous peer-reviewed proof that AI systems are unlikely to fully solve autonomously in the near term.",
         "summary_de": "Die Millennium-Probleme gehören zu den schwierigsten ungelösten Fragen der Mathematik, und es ist äußerst unwahrscheinlich, dass Anthropic bis Ende 2026 einen vollständigen, offiziellen Beweis vorlegt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2590,
-      "ts": "2026-12-13T07:31:46.661341+00:00",
-      "market_id": "0xaa1cd339b9dc1c9c4d5a9ab9a9df9347f958ec03e3e4a4d7434811b83a6eebd2",
-      "question": "US x Iran effective ceasefire continues through December 22, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-23T04:59:00+00:00",
-      "market_price": "0.6250",
-      "p_blind": "0.8200",
-      "p_blended": "0.6875",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0675",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T10:00:59.164584+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by US air strikes or surface-to-surface missile strikes impacting Iran directly before the deadline.",
-        "base_rate": 0.85,
-        "bull_case": "The existing ceasefire has held without direct US airstrikes or missile strikes on Iranian soil up to mid-December, and political appetite for escalation remains low.",
-        "bear_case": "Sudden geopolitical escalation, proxy attacks resulting in US casualties, or a surprise preemptive strike could trigger a qualifying military action within the remaining days.",
-        "summary_de": "Da der Waffenstillstand bisher gehalten hat und keine akuten Anzeichen für einen bevorstehenden US-Luftschlag vorliegen, ist ein Fortbestehen bis zum Fristende am wahrscheinlichen.",
         "news_used": []
       }
     }
@@ -6509,6 +6510,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2521,
+      "ts": "2026-12-13T11:46:44.131659+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1171,
+      "candidates_found": 32,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.59,
+      "errors": []
+    },
+    {
       "id": 2520,
       "ts": "2026-12-13T11:31:46.293945+00:00",
       "dry_run": 0,
@@ -6738,18 +6751,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 76.13,
-      "errors": []
-    },
-    {
-      "id": 2501,
-      "ts": "2026-12-13T05:47:10.746594+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1112,
-      "candidates_found": 43,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 84.48,
       "errors": []
     }
   ]
