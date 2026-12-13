@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:32:12.102248+00:00",
+  "generated_at": "2026-12-13T18:47:19.535528+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10009.21,
-    "reconciled_equity_usd": 10009.21,
+    "equity_usd": 10008.27,
+    "reconciled_equity_usd": 10008.27,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 112.15,
-    "deployed_pct": 1.12,
-    "total_pnl_usd": 9.21,
-    "total_pnl_pct": 0.09,
-    "unrealized_pnl_usd": -1104.18,
+    "positions_value_usd": 111.21,
+    "deployed_pct": 1.11,
+    "total_pnl_usd": 8.27,
+    "total_pnl_pct": 0.08,
+    "unrealized_pnl_usd": -1105.12,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.58,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2389,
     "brier_market_score": 0.1953,
     "brier_unique_markets": 182,
-    "total_forecasts": 2655,
+    "total_forecasts": 2659,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 55.97,
-    "politics": 7.11,
-    "economics": 49.07
+    "geopolitics": 52.86,
+    "politics": 8.89,
+    "economics": 49.46
   },
   "equity_curve": [
     {
@@ -162,13 +162,6 @@
       "equity": 10319.44,
       "cash": 10319.44,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T15:16:52.428374+00:00",
-      "equity": 10319.45,
-      "cash": 9897.06,
-      "deployed_pct": 4.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T16:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.12,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T18:47:19.004512+00:00",
+      "equity": 10008.27,
+      "cash": 9897.06,
+      "deployed_pct": 1.11,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.009,
-      "current_value": 55.97,
-      "unrealized_pnl": -861.72,
+      "current_price": 0.0085,
+      "current_value": 52.86,
+      "unrealized_pnl": -864.83,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.005,
+      "current_value": 8.89,
+      "unrealized_pnl": -211.55,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1255,
-      "current_value": 49.07,
-      "unrealized_pnl": -29.13,
+      "current_price": 0.1265,
+      "current_value": 49.46,
+      "unrealized_pnl": -28.74,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,138 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2659,
+      "ts": "2026-12-13T18:47:18.998319+00:00",
+      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6250",
+      "p_blind": "0.6800",
+      "p_blended": "0.6462",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0262",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly relies on Binance 1-minute candle Low prices for BTC/USDT through Dec 31, 2026.",
+        "base_rate": 0.65,
+        "bull_case": "Bitcoin recently traded near $45,620 and high volatility (~86% annualized) leaves a ~6.3% gap easily covered by crypto fat tails within the remaining ~18 days.",
+        "bear_case": "Current spot is around $48,029, and momentum has stabilized somewhat above the $45k psychological support level.",
+        "summary_de": "Angesichts der hohen Kryptovolatilität und des kürzlichen Tests des Bereichs knapp über 45.000 USD ist ein weiterer Rücksetzer im Dezember durchaus wahrscheinlich.",
+        "news_used": [
+          "Bitcoin $45,000 Dip Odds Hit 64% on Polymarket After a Near Miss and a Cryptography Scare - shattered.io",
+          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org",
+          "Bitcoin Dips to $45,620 Before Recovering Most of Its Losses on December 11 - Wisevoter"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,029.20 (24h range: $47,376.40 - $48,700.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $45,000.00: -6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.4d (1-sigma move = +/-19.4%, distance = 0.34 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2658,
+      "ts": "2026-12-13T18:47:17.427683+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2585",
+      "p_blind": "0.3800",
+      "p_blended": "0.2884",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0304",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle Low price through December 31, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin experiences a severe macro correction or flash crash within the remaining timeframe, easily breaching the 16.7% buffer down to $40,000.",
+        "bear_case": "Current spot price remains well above $40,000 with strong support levels preventing a 16.7% drop before the end of the year.",
+        "summary_de": "Da der aktuelle Bitcoin-Kurs bei etwa 48.000 US-Dollar liegt und der Puffer bis zum Jahresende 2026 noch bei rund 16,7 Prozent liegt, ist ein Rücksetzer auf 40.000 US-Dollar bei moderater Volatilität durchaus möglich, aber insgesamt weniger wahrscheinlich als das Halten des Niveaus.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,029.20 (24h range: $47,376.40 - $48,700.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -16.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.4d (1-sigma move = +/-19.4%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2657,
+      "ts": "2026-12-13T18:47:15.751253+00:00",
+      "market_id": "0x36abeeccf555bebc555c6554d11626905306fe9595ba6ef500a31191c1928ea2",
+      "question": "Will Cruz Azul win the 2026 Liga MX Apertura?",
+      "category": "sports",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6300",
+      "p_blind": "0.6200",
+      "p_blended": "0.6254",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0046",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Directly resolves based on the winner of the Liga MX 2026 Apertura Final, with clear fallback rules.",
+        "base_rate": 0.5,
+        "bull_case": "Cruz Azul holds a strong position heading into the final second leg against Chivas and is heavily favored by market odds.",
+        "bear_case": "Chivas could pull off a historic comeback in the second leg, overturning the aggregate deficit.",
+        "summary_de": "Cruz Azul geht als Favorit in das Rückrundenfinale der Liga MX Apertura 2026 gegen Chivas Guadalajara.",
+        "news_used": [
+          "How to watch Chivas vs Cruz Azul match in the USA: Live stream and TV for 2026 Liga MX Apertura - World Soccer Talk",
+          "Hugo Camberos injury update: Will the Chivas winger play in the Liga MX final second leg vs Cruz Azul? - Diario AS",
+          "Why Omar Govea will miss the Liga MX final second leg against Cruz Azul - https://latination.com/",
+          "Guadalajara vs. Cruz Azul (14 Dec, 2026) Live Score - ESPN India",
+          "Chivas seek to repeat historic Cruz Azul comeback nearly 40 years on - BeSoccer Livescore",
+          "Cruz Azul favored at 62% to beat Chivas in Apertura 2026 final second leg - 懂球帝"
+        ]
+      }
+    },
+    {
+      "id": 2656,
+      "ts": "2026-12-13T18:47:14.150919+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.2200",
+      "p_blind": "0.1200",
+      "p_blended": "0.1675",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0525",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on final domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo by January 20, 2027.",
+        "base_rate": 0.15,
+        "bull_case": "Massive pre-sales and global hype ('Dunesday' event with Dune 3) suggest historical opening numbers, potentially landing in the massive 445m-460m bracket if demand slightly undercuts absolute record highs but outperforms standard expectations.",
+        "bear_case": "An opening weekend between 445m and 460m is an extremely narrow, hyper-specific range; historical mega-openings either fall short (under 420m) or vastly exceed it (over 480m), making the exact bracket statistically unlikely.",
+        "summary_de": "Obwohl Avengers: Doomsday ein historisches Eröffnungswochenende anstrebt, ist die Eintrittswahrscheinlichkeit für dieses exakte Einspielergebnisband von 445 bis 460 Millionen US-Dollar aufgrund der extremen Schwankungsbreite solcher Blockbuster statistisch eher gering.",
+        "news_used": [
+          "Box Office Global: 'Doomsday', 'Dune 3' Eye Combined $1B+; 'Hunger Games' $554M+ - Deadline",
+          "Box Office: Avengers: Doomsday Surpasses Avatar To Become 10th Highest Grossing Hollywood Film Of All Time In India - Weekend Advance Bookin",
+          "Avengers: Doomsday And Dune: Part Three Could Deliver Biggest Box Office Weekend In History - ComicBookMovie.com",
+          "Dunesday Set to Spark Record-Breaking Weekend at Movie Theaters - SSBCrack",
+          "Avengers: Doomsday Box Office Projection: Could Outgross James Gunn's New DCU's Combined Worldwide Haul In Its Opening Weekend - Koimoi",
+          "Avengers: Doomsday hasn’t even opened, and it has ALREADY beaten India’s biggest Hollywood opening day with Rs. 71.13 crores in advance book"
+        ]
+      }
+    },
     {
       "id": 2655,
       "ts": "2026-12-13T18:32:11.601700+00:00",
@@ -4611,7 +4743,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T18:45:52.308029+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln sind eindeutig und hängen vom Ausgang des Bundesliga-Spiels FC Bayern München gegen SV Werder Bremen ab.",
@@ -4646,7 +4778,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T18:45:52.021370+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auflösung erfolgt klar und eindeutig über die 1-Minuten-Kerze der Binance BTC/USDT Börse am 17. Dezember um 12:00 Uhr ET.",
@@ -4717,7 +4849,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T18:45:52.529413+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Eindeutige Binance-1m-Kerzen-Spezifikation für BTC/USDT bis zum Jahresende 2026.",
@@ -4749,7 +4881,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T18:45:53.154730+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln beziehen sich klar auf den Durchschnitt des Ornn OCPI-H200 Index im Dezember 2026, basierend auf den veröffentlichten täglichen Abwicklungsdaten.",
@@ -5136,7 +5268,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T18:45:52.716469+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Marktresolvierung erfolgt eindeutig über den Gewinner des Apertura-Finales 2026 zwischen Cruz Azul und Chivas Guadalajara.",
@@ -5238,125 +5370,6 @@
         "news_used": [
           "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
         ]
-      }
-    },
-    {
-      "id": 2634,
-      "ts": "2026-12-13T16:01:57.006566+00:00",
-      "market_id": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
-      "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-16T04:59:00+00:00",
-      "market_price": "0.8800",
-      "p_blind": "0.9000",
-      "p_blended": "0.8858",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0058",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T17:45:42.954400+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by direct US air or surface-to-surface missile strikes impacting Iran by Dec 15, 23:59 IRST.",
-        "base_rate": 0.85,
-        "bull_case": "The existing ceasefire has held for some time with no recent escalations or breaking news indicating imminent strikes.",
-        "bear_case": "With only a few days remaining until the deadline, sudden geopolitical escalation remains a tail risk.",
-        "summary_de": "Da kurz vor Ablauf der Frist keine Berichte über US-Militärschläge gegen den Iran vorliegen, ist ein Fortbestehen des Waffenstillstands am wahrscheinlichsten.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2633,
-      "ts": "2026-12-13T15:02:06.832793+00:00",
-      "market_id": "0x66827dbcfea1b78556b234313f9b8dea19ef6ecaf45b82541dd90d624b3d122e",
-      "question": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1790",
-      "p_blind": "0.0200",
-      "p_blended": "0.0980",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0890",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T18:15:46.558818+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal announcement by Anthropic that they have solved one of the designated Millennium Prize problems by Dec 31, 2026; partial results do not count and Navier-Stokes is explicitly excluded.",
-        "base_rate": 0.05,
-        "bull_case": "Rapid advancements in AI reasoning and automated theorem proving could enable an AI system developed by Anthropic to crack a major mathematical problem like P vs NP or the Riemann Hypothesis before the end of 2026.",
-        "bear_case": "Millennium Prize problems are among the most difficult open problems in mathematics, requiring profound conceptual leaps that current LLM architectures and automated provers have not yet demonstrated at that scale within a short timeframe.",
-        "summary_de": "Die Lösung eines Millennium-Problems durch Anthropic bis Ende 2026 ist angesichts der extremen intellektuellen Schwierigkeit der mathematischen Fragestellungen und der aktuellen Grenzen von KI-Systemen sehr unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2632,
-      "ts": "2026-12-13T15:02:05.337089+00:00",
-      "market_id": "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
-      "question": "Taylor Swift pregnant before 2027?",
-      "category": "culture",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1400",
-      "p_blind": "0.0800",
-      "p_blended": "0.1084",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0416",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T16:45:46.852103+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt verlangt eine offizielle und glaubwürdige Schwangerschaftsankündigung bis zum 31. Dezember 2026, 23:59 Uhr ET.",
-        "base_rate": 0.15,
-        "bull_case": "Aktuelle virale Gerüchte und kryptische Kommentare von Travis Kelce heizen Spekulationen an, dass eine Ankündigung kurz bevorstehen könnte.",
-        "bear_case": "Prominenten-Gerüchte erweisen sich in den allermeisten Fällen als haltlose Spekulationen von Boulevardmedien ohne offizielle Bestätigung.",
-        "summary_de": "Trotz aktueller Boulevardgerüchte und sozialer Medien gibt es keine offizielle Bestätigung für eine Schwangerschaft, weshalb die Wahrscheinlichkeit einer echten Ankündigung vor Jahresende gering bleibt.",
-        "news_used": [
-          "Brittany Mahomes avoids Taylor Swift in her latest video amid pregnancy rumors - MARCA",
-          "Travis Kelce Reacts to Podcast Clip Amid Taylor Swift Pregnancy Rumors - Power 106",
-          "Travis Kelce comments on viral clip mentioning Taylor Swift pregnancy rumors - USA Today",
-          "What did Travis Kelce say about Taylor Swift's pregnancy rumors? His cryptic Instagram comment adds to the mystery - The Economic Times",
-          "Did Travis Kelce hint at Taylor Swift's pregnancy? NFL star's two-word Instagram comment on a podcast cli - The Times of India",
-          "Taylor Swift Steals the Show at Brittany Mahomes' Christmas Party Amid Pregnancy Rumors - Sports Illustrated"
-        ]
-      }
-    },
-    {
-      "id": 2631,
-      "ts": "2026-12-13T14:32:22.611379+00:00",
-      "market_id": "0x02fe78d67baa3ba0288f333ab8e0efaba6001e00000000000000000000001200",
-      "question": "Will Elon Musk post 360-379 tweets from December 8 to December 15, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-15T17:00:00+00:00",
-      "market_price": "0.0645",
-      "p_blind": "0.2200",
-      "p_blended": "0.0892",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T17:45:44.153741+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the official Polymarket Post Counter tracker for @elonmusk during the specified window.",
-        "base_rate": 0.25,
-        "bull_case": "Elon Musk's posting frequency often falls within a predictable range of 50 posts per day, which over a 7-day period (approx 350-400 posts) could land in the 360-379 bin.",
-        "bear_case": "Tweet counts vary wildly based on his schedule, controversies, and whether he is engaged in heavy platform debates or busy with business operations.",
-        "summary_de": "Die Fallstudie historischer Tweet-Zahlen zeigt, dass eine exakte Eingrenzung auf das Intervall von 360 bis 379 Beiträgen statistisch recht unwahrscheinlich ist, obwohl seine Aktivität hoch bleibt.",
-        "news_used": []
       }
     }
   ],
@@ -6514,6 +6527,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2541,
+      "ts": "2026-12-13T18:47:19.004884+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1147,
+      "candidates_found": 19,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 89.1,
+      "errors": []
+    },
+    {
       "id": 2540,
       "ts": "2026-12-13T18:32:11.622475+00:00",
       "dry_run": 0,
@@ -6739,18 +6764,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 87.63,
-      "errors": []
-    },
-    {
-      "id": 2521,
-      "ts": "2026-12-13T11:46:44.131659+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1171,
-      "candidates_found": 32,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.59,
       "errors": []
     }
   ]
