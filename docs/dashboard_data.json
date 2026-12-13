@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:16:54.783940+00:00",
+  "generated_at": "2026-12-13T05:32:18.580628+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10060.92,
-    "reconciled_equity_usd": 10060.92,
+    "equity_usd": 10058.0,
+    "reconciled_equity_usd": 10058.0,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 163.86,
-    "deployed_pct": 1.63,
-    "total_pnl_usd": 60.92,
-    "total_pnl_pct": 0.61,
-    "unrealized_pnl_usd": -1052.47,
+    "positions_value_usd": 160.94,
+    "deployed_pct": 1.6,
+    "total_pnl_usd": 58.0,
+    "total_pnl_pct": 0.58,
+    "unrealized_pnl_usd": -1055.39,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.32,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2361,
     "brier_market_score": 0.1939,
     "brier_unique_markets": 180,
-    "total_forecasts": 2571,
+    "total_forecasts": 2575,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 105.72,
+    "geopolitics": 102.61,
     "other": 7.11,
-    "economics": 51.03
+    "economics": 51.22
   },
   "equity_curve": [
     {
@@ -162,13 +162,6 @@
       "equity": 10377.9,
       "cash": 10377.9,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-07T02:46:38.926622+00:00",
-      "equity": 10377.9,
-      "cash": 9897.06,
-      "deployed_pct": 4.63,
-      "source": "bot"
     },
     {
       "ts": "2026-12-07T03:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.63,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-13T05:32:18.163489+00:00",
+      "equity": 10058.0,
+      "cash": 9897.06,
+      "deployed_pct": 1.6,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.017,
-      "current_value": 105.72,
-      "unrealized_pnl": -811.97,
+      "current_price": 0.0165,
+      "current_value": 102.61,
+      "unrealized_pnl": -815.08,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1305,
-      "current_value": 51.03,
-      "unrealized_pnl": -27.17,
+      "current_price": 0.131,
+      "current_value": 51.22,
+      "unrealized_pnl": -26.98,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,124 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2575,
+      "ts": "2026-12-13T05:32:18.155048+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3690",
+      "p_blind": "0.4800",
+      "p_blended": "0.3978",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0288",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based strictly on Binance BTC/USDT 1-minute candle low prices through the end of December.",
+        "base_rate": 0.51,
+        "bull_case": "Bitcoin is currently trading around $48,436, requiring a 12.3% drop over the remaining half of December, which is entirely plausible given historical crypto volatility and fat-tailed flash crashes.",
+        "bear_case": "With only about 19 days remaining in December and spot prices comfortably above $48k, a move down to $42,500 requires a significant macro shock or localized liquidation cascade that may not materialize in a holiday-thinned market.",
+        "summary_de": "Bitcoin müsste im verbleibenden Dezember noch um rund 12,3 Prozent auf 42.500 US-Dollar fallen, was angesichts der hohen Krypto-Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,436.10 (24h range: $47,358.80 - $48,700.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $42,500.00: -12.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.0d (1-sigma move = +/-19.8%, distance = 0.66 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2574,
+      "ts": "2026-12-13T05:32:16.583299+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.9200",
+      "p_blind": "0.0200",
+      "p_blended": "0.6145",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Marktregeln definieren eindeutig die Box Office Mojo und The Numbers Quellen für das 3-Tage-Einspielergebnis vom 18. bis 20. Dezember 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Als Marvel-Eventfilm mit potenzieller Rekordbesetzung (Rückkehr bekannter Helden) könnte Avengers: Doomsday die historische 400-Millionen-Dollar-Schallmauer durchbrechen.",
+        "bear_case": "Bisher hat noch kein einziger Film in der US-Kinogeschichte die 300-Millionen-Marke am Startwochenende geknackt, weshalb 400 Millionen extrem unrealistisch sind.",
+        "summary_de": "Ein Einspielergebnis von 400 Millionen US-Dollar am Startwochenende würde alle bisherigen historischen Rekorde bei Weitem sprengen, weshalb die Wahrscheinlichkeit für das Eintreten dieses Szenarios extrem gering ist.",
+        "news_used": [
+          "Avengers: Doomsday set for Dec. 18; Disney+ lists Dec. 14 premiere stream - https://streamlinefeed.co.ke/"
+        ]
+      }
+    },
+    {
+      "id": 2573,
+      "ts": "2026-12-13T05:32:12.631754+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3150",
+      "p_blind": "0.5200",
+      "p_blended": "0.3645",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0545",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules clearly specify Binance 1-minute candle high price for BTC/USDT through the end of the month.",
+        "base_rate": 0.52,
+        "bull_case": "Bitcoin sits around $48.4k with high intraday volatility (~87% annualized), requiring a ~13.6% rally over the remaining 19 days of December, which is well within historical fat-tail capabilities for crypto.",
+        "bear_case": "A 13.6% upside move in a compressed window requires sustained macro catalysts or a sudden squeeze; current spot price and near-term momentum might stall below resistance.",
+        "summary_de": "Mit dem aktuellen Kurs bei rund 48.436 USD und einer hohen historischen Volatilität besteht eine moderate Wahrscheinlichkeit von über 50 Prozent, dass Bitcoin im restlichen Dezember die Marke von 55.000 USD kurzzeitig berührt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,436.10 (24h range: $47,358.80 - $48,700.00, 30d realized annualized vol: ~87%).\nDistance from live spot to $55,000.00: +13.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 19.0d (1-sigma move = +/-19.8%, distance = 0.64 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2572,
+      "ts": "2026-12-13T05:32:10.460173+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000800",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1155",
+      "p_blind": "0.0200",
+      "p_blended": "0.0671",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic opening weekend figure, falling back to Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Avengers: Doomsday is a massive MCU event film bringing back key legacy characters, creating immense hype that could challenge or break all-time opening weekend records.",
+        "bear_case": "An opening weekend of $505 million domestically would shatter the all-time record (currently held by Avengers: Endgame at $357 million) by nearly 45%, making it statistically extremely improbable.",
+        "summary_de": "Ein inländisches Startwochenende von über 505 Millionen US-Dollar würde den bisherigen Allzeitrekord von Avengers: Endgame um fast 45 Prozent übertreffen, weshalb dieses Ergebnis extrem unwahrscheinlich ist.",
+        "news_used": [
+          "Avengers: Doomsday set for Dec. 18; Disney+ lists Dec. 14 premiere stream - https://streamlinefeed.co.ke/"
+        ]
+      }
+    },
     {
       "id": 2571,
       "ts": "2026-12-13T05:16:54.367059+00:00",
@@ -4671,7 +4789,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-13T05:30:55.117842+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the final gift counter figure on the NORAD Tracks Santa website for Christmas 2026.",
@@ -4925,7 +5043,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-13T03:45:39.187012+00:00",
+      "last_checked_ts": "2026-12-13T05:30:55.891590+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official enactment into law (legislature and governor) by December 31, 2026, 11:59 PM ET.",
@@ -5086,7 +5204,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-13T03:45:39.306371+00:00",
+      "last_checked_ts": "2026-12-13T05:30:56.143021+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the official Ornn OCPI-H100 index daily settled values averaged over December 2026.",
@@ -5249,134 +5367,6 @@
           "Is Taylor Swift pregnant? Travis Kelce’s Instagram comment explained - PinkNews",
           "Travis Kelce Fuels Taylor Swift Pregnancy Speculation Online - Demokratis.co.id",
           "Travis Kelce comments on Instagram post about Taylor Swift pregnancy rumors - The Derrick"
-        ]
-      }
-    },
-    {
-      "id": 2550,
-      "ts": "2026-12-13T01:46:56.743110+00:00",
-      "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5900",
-      "p_blind": "0.3000",
-      "p_blended": "0.5129",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0771",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T04:45:39.994957+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Index-based settlement via Ornn OCPI-H100 daily values during December 2026, standard rounding rules apply.",
-        "base_rate": 0.35,
-        "bull_case": "High enterprise demand for AI training and inference keeps GPU cloud rental prices elevated above $2.90/hr through late 2026.",
-        "bear_case": "Continued hardware efficiency gains, depreciating older H100 hardware, and increased supply of newer Blackwell/equivalent chips drive rental rates down below $2.90.",
-        "summary_de": "Der H100-Mietpreisindex zeigt historisch einen deflationären Trend aufgrund technologischen Fortschritts und wachsender Chip-Kapazitäten, weshalb ein Wert über 2,90 US-Dollar im Dezember 2026 weniger wahrscheinlich ist.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2549,
-      "ts": "2026-12-13T01:46:55.408397+00:00",
-      "market_id": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
-      "question": "Iran full airspace closure by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3950",
-      "p_blind": "0.0300",
-      "p_blended": "0.2103",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1897",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T03:45:39.909487+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a general closure of Iranian airspace (Tehran FIR) for commercial flights not solely due to weather before December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.05,
-        "bull_case": "Escalation of regional conflict with Israel or the US could prompt Iran to shut its airspace preemptively for defense reasons.",
-        "bear_case": "Total airspace closures are rare, highly disruptive economically and logistically, and typically avoided unless under direct, imminent large-scale military attack.",
-        "summary_de": "Eine vollständige und generelle Schließung des iranischen Luftraums ist ein extremes Ereignis, das trotz geopolitischer Spannungen historisch selten ohne unmittelbar bevorstehenden Krieg eintritt.",
-        "news_used": [
-          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
-        ]
-      }
-    },
-    {
-      "id": 2548,
-      "ts": "2026-12-13T01:46:53.912558+00:00",
-      "market_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.6050",
-      "p_blind": "0.4500",
-      "p_blended": "0.5372",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0728",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T04:45:40.276432+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official winner of the PGL Major Singapore 2026 Grand Final between NAVI and FURIA according to HLTV.",
-        "base_rate": 0.5,
-        "bull_case": "FURIA has advanced to the Grand Final of the PGL Major Singapore 2026, putting them one series win away from the title with FalleN leading the charge.",
-        "bear_case": "NAVI is a formidable opponent with extensive Major final experience (reaching a record seventh Major final), posing a massive challenge for FURIA.",
-        "summary_de": "FURIA steht im Grand Finale des PGL Major Singapore 2026 gegen NAVI und kämpft um den Turniersieg.",
-        "news_used": [
-          "CS2 Singapore Major Grand Final Predictions & Best Bets - Betting News",
-          "PGL Singapore Major Day Three: NAVI and FURIA into the Grand Final - DANAMIC",
-          "CS2 PGL Singapore Major Grand Final: NAVI vs FURIA Start Time, Prize Money and How to Watch - stupidDOPE",
-          "PGL Major Singapore 2026 Grand Final Preview: FalleN's Date With Destiny - Hotspawn",
-          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
-          "NAVI reach a record seventh Major final in Singapore - Skin.Club Community"
-        ]
-      }
-    },
-    {
-      "id": 2547,
-      "ts": "2026-12-13T01:16:57.065324+00:00",
-      "market_id": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
-      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-      "category": "sports",
-      "end_date": "2026-12-15T04:59:00+00:00",
-      "market_price": "0.3965",
-      "p_blind": "0.5200",
-      "p_blended": "0.4505",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0545",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-13T05:00:57.681307+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official winner of PGL Major Singapore 2026 according to HLTV or consensus.",
-        "base_rate": 0.5,
-        "bull_case": "NAVI has advanced to the grand final of the PGL Major Singapore 2026, putting them just one win away from the title.",
-        "bear_case": "FURIA is also in the grand final and some analysts or betting markets consider them strong contenders or slight favorites against NAVI.",
-        "summary_de": "Natus Vincere steht im Finale des PGL Major Singapore 2026 und kämpft gegen FURIA um den Turniersieg.",
-        "news_used": [
-          "PGL Singapore Major Day Three: NAVI and FURIA into the Grand Final - DANAMIC",
-          "NAVI and FURIA will face off in the grand final of PGL Major Singapore - Dust2.us",
-          "Counter-Strike 2 - The PGL Singapore Major Grand Finals - Steam News - Howl.Link",
-          "Prediction for NAVI vs FURIA — PGL Major Singapore 2026 Final - Skin.Club Community",
-          "Natus Vincere vs FURIA Betting Prediction – FURIA Favoured to Defeat NaVi in PGL Major Singapore Grand Final - Freetips.com",
-          "FURIA, The One reach PGL Major Singapore semifinals - Field Level Media"
         ]
       }
     }
@@ -6535,6 +6525,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2500,
+      "ts": "2026-12-13T05:32:18.166737+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1212,
+      "candidates_found": 30,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 86.45,
+      "errors": []
+    },
+    {
       "id": 2499,
       "ts": "2026-12-13T05:16:54.380354+00:00",
       "dry_run": 0,
@@ -6760,18 +6762,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 87.41,
-      "errors": []
-    },
-    {
-      "id": 2480,
-      "ts": "2026-12-12T23:46:47.161744+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1144,
-      "candidates_found": 37,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.62,
       "errors": []
     }
   ]
