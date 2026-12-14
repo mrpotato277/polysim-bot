@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:32:01.325797+00:00",
+  "generated_at": "2026-12-14T15:46:55.262529+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2259,
     "brier_market_score": 0.1812,
     "brier_unique_markets": 208,
-    "total_forecasts": 2831,
+    "total_forecasts": 2832,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -174,13 +174,6 @@
       "equity": 10247.65,
       "cash": 10247.65,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T14:32:11.684642+00:00",
-      "equity": 10247.66,
-      "cash": 9897.06,
-      "deployed_pct": 3.42,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T14:46:49.364889+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.2,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T15:46:54.906124+00:00",
+      "equity": 10017.38,
+      "cash": 9897.06,
+      "deployed_pct": 1.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2832,
+      "ts": "2026-12-14T15:46:54.895227+00:00",
+      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6950",
+      "p_blind": "0.7400",
+      "p_blended": "0.7175",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0275",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle high/low for BTC/USDT through Dec 31, 2026.",
+        "base_rate": 0.7,
+        "bull_case": "Bitcoin is only ~4.5% away from $45,000, and high annualized volatility (~84%) over the remaining half-month makes a 4.5% dip statistically very probable.",
+        "bear_case": "Macro conditions remain resilient and buyers continue to defend current support levels above $46,500, avoiding a touch of $45,000 before the year ends.",
+        "summary_de": "Angesichts der hohen Volatilität und der geringen Distanz von rund viereinhalb Prozent zum Zielkurs ist ein Rücksetzer auf 45.000 US-Dollar vor Jahresende statistisch sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin at $45,000: Polymarket Puts the Odds at 72% After a Quantum Scare and a Hawkish Fed - shattered.io",
+          "Bitcoin $45,000 Dip Odds Hit 64% on Polymarket After a Near Miss and a Cryptography Scare - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,114.80 (24h range: $46,571.70 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $45,000.00: -4.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.6d (1-sigma move = +/-18.5%, distance = 0.25 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 2831,
       "ts": "2026-12-14T15:32:01.010071+00:00",
@@ -5179,7 +5211,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:56.099334+00:00",
+      "last_checked_ts": "2026-12-14T15:45:40.796095+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves on domestic 3-day opening weekend box office according to The Numbers or Box Office Mojo.",
@@ -5355,41 +5387,6 @@
           "Korea, Taiwan to Suffer Most if AI Bubble Bursts: $1.7 Trillion Loss - Seoul Economic Daily",
           "\"AI Bubble Burst Could Cost $1.7 Trillion... South Korea and Taiwan Face Greatest Damage\" - news.sbs.co.kr",
           "“If AI Bubble Bursts, South Korea and Taiwan to Be Hit Hardest... Global GDP to Shrink by 2,500 Trillion Won” - 매일경제"
-        ]
-      }
-    },
-    {
-      "id": 2807,
-      "ts": "2026-12-14T12:02:06.746027+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000500",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 460m and 475m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1800",
-      "p_blended": "0.1597",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0197",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:56.099334+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.25,
-        "bull_case": "Massive pre-sales and massive hype ('Dunesday' event with Dune 3) point toward historic domestic opening weekend potential pushing toward or exceeding $450m-$500m.",
-        "bear_case": "A $460m-$475m domestic opening weekend would shatter all-time domestic opening records (Avengers: Endgame holds the record at $357m), making this target extremely ambitious despite massive hype.",
-        "summary_de": "Obwohl enorme Vorverkaufszahlen und der 'Dunesday'-Hype im Raum stehen, erscheint eine inländische Eröffnung von 460 bis 475 Millionen US-Dollar angesichts des aktuellen Rekords von Avengers: Endgame (357 Mio.) extrem hoch gegriffen.",
-        "news_used": [
-          "‘DunesDay’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres - شبكة تواصل الإخبارية",
-          "'Avengers: Doomsday,' 'Dune 3' Sold $100 Million in AMC Presale Tickets - IndieWire",
-          "Dunesday Targets $1.07 Billion Global Start - Dark Horizons",
-          "Avengers Doomsday Advance Booking: Robert Downey Jr Starrer Sells More Than 40 Lakh Tickets, Grosses Over - Free Press Journal",
-          "Dunesday North America Box Office: A Historic $500M Weekend On The Cards With Avengers: Doomsday & Dune 3 - Koimoi",
-          "Avengers: Doomsday has Rs 200 crore in advance bookings. How does Endgame compare? - India Today"
         ]
       }
     }
@@ -6548,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2617,
+      "ts": "2026-12-14T15:46:54.906808+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1134,
+      "candidates_found": 37,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 76.0,
+      "errors": []
+    },
+    {
       "id": 2616,
       "ts": "2026-12-14T15:32:01.023774+00:00",
       "dry_run": 0,
@@ -6785,18 +6794,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 75.35,
-      "errors": []
-    },
-    {
-      "id": 2597,
-      "ts": "2026-12-14T10:31:53.582687+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1104,
-      "candidates_found": 37,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.95,
       "errors": []
     }
   ]
