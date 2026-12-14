@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:02:05.325418+00:00",
+  "generated_at": "2026-12-14T05:17:03.991730+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9997.14,
-    "reconciled_equity_usd": 9997.14,
+    "equity_usd": 9993.43,
+    "reconciled_equity_usd": 9993.43,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 100.08,
-    "deployed_pct": 1.0,
-    "total_pnl_usd": -2.86,
-    "total_pnl_pct": -0.03,
-    "unrealized_pnl_usd": -1116.25,
+    "positions_value_usd": 96.37,
+    "deployed_pct": 0.96,
+    "total_pnl_usd": -6.57,
+    "total_pnl_pct": -0.07,
+    "unrealized_pnl_usd": -1119.96,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.62,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2354,
     "brier_market_score": 0.1931,
     "brier_unique_markets": 185,
-    "total_forecasts": 2749,
+    "total_forecasts": 2751,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 46.64,
     "politics": 7.11,
-    "economics": 46.33
+    "economics": 42.62
   },
   "equity_curve": [
     {
@@ -162,13 +162,6 @@
       "equity": 10369.01,
       "cash": 10369.01,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T02:31:48.680901+00:00",
-      "equity": 10369.02,
-      "cash": 9897.06,
-      "deployed_pct": 4.55,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T02:46:23.737129+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.0,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T05:17:03.052216+00:00",
+      "equity": 9993.43,
+      "cash": 9897.06,
+      "deployed_pct": 0.96,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1185,
-      "current_value": 46.33,
-      "unrealized_pnl": -31.87,
+      "current_price": 0.109,
+      "current_value": 42.62,
+      "unrealized_pnl": -35.58,
       "p_yes": 0.1925,
       "p_blended": 0.1925,
       "edge_net": 0.0,
@@ -4594,6 +4594,62 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2751,
+      "ts": "2026-12-14T05:17:03.047841+00:00",
+      "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
+      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4150",
+      "p_blind": "0.8800",
+      "p_blended": "0.5799",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1699",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly as US-initiated air strikes or surface-to-surface missile strikes impacting Iran by Dec 31, 2026, 11:59 PM Iran Standard Time.",
+        "base_rate": 0.85,
+        "bull_case": "Geopolitical deterrence and diplomatic channels continue to prevent direct kinetic strikes by the US on Iranian soil through the end of December 2026.",
+        "bear_case": "Sudden escalation in regional proxy conflicts or a miscalculation leading to a direct US air or missile strike against Iran before the deadline.",
+        "summary_de": "Trotz anhaltender geopolitischer Spannungen bleibt ein direkter US-Luft- oder Raketenangriff auf iranisches Gebiet bis Jahresende unwahrscheinlich, weshalb ein Fortbestehen des Waffenstillstands basierend auf historischen Mustern das basale Szenario ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2750,
+      "ts": "2026-12-14T05:17:01.393241+00:00",
+      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.8950",
+      "p_blind": "0.1200",
+      "p_blended": "0.7314",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official MPC meeting outcome on December 17, 2026, regarding a 25 bps rate hike.",
+        "base_rate": 0.15,
+        "bull_case": "Persistent inflation surprises or wage growth in the UK could force the Bank of England to hike rates unexpectedly by 25 bps.",
+        "bear_case": "Macroeconomic consensus and current easing cycles point toward steady or lower rates rather than unexpected tightening.",
+        "summary_de": "Da die Zinsen im globalen Trend eher stabil gehalten oder gesenkt werden, ist eine unerwartete Zinserhöhung der Bank of England im Dezember 2026 eher unwahrscheinlich.",
+        "news_used": []
+      }
+    },
     {
       "id": 2749,
       "ts": "2026-12-14T05:02:05.001626+00:00",
@@ -4611,7 +4667,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T05:15:43.620137+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Präzise Definition von qualifizierten militärischen Aktionen (Luft- oder Boden-zu-Boden-Angriffe) bis zum Fristende.",
@@ -4765,7 +4821,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T05:15:45.698923+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based on Binance 1-minute candle high price for BTC/USDT up to the end of December.",
@@ -4924,7 +4980,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T05:15:44.089125+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The resolution criteria require at least three out of six specific quantitative/corporate events to occur within 90 days of the timeframe (by end of 2026).",
@@ -5179,7 +5235,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T05:15:44.089125+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen für einen Branchenabschwung erfordern den Eintritt von mindestens drei spezifischen, klar messbaren Ereignissen (z. B. Kursrückgänge bei NVDA/SOXX, Pleiten von OpenAI/Anthropic oder Kollaps der H100-Mietpreise).",
@@ -5242,7 +5298,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T05:15:45.045071+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Marktauflösung basiert klar auf dem monatlichen Durchschnitt des Ornn OCPI-B200 Index für Dezember 2026 gemäß offizieller Datenquelle.",
@@ -5301,7 +5357,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T05:15:44.432845+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln basieren klar auf dem arithmetischen Mittel des Ornn OCPI-B200 Index für Dezember 2026 gemäß data.ornn.com.",
@@ -5309,69 +5365,6 @@
         "bull_case": "Eine anhaltend starke Nachfrage nach KI-Infrastruktur und Compute-Kapazitäten treibt die B200-Mietpreise über den Schwellenwert von $8.80.",
         "bear_case": "Technologische Effizienzsteigerungen und ein größeres Angebot an Blackwell-GPUs führen zu sinkenden Spot-Mietpreisen unter $8.80 im Dezember 2026.",
         "summary_de": "Da der Dezember 2026 noch weit in der Zukunft liegt, bleibt die Preisentwicklung der B200-Mietindizes hochgradig unsicher, wobei technologische Effizienzgewinne eher für einen moderaten Preisrückgang sprechen.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2726,
-      "ts": "2026-12-14T02:02:26.526778+00:00",
-      "market_id": "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
-      "question": "Taylor Swift pregnant before 2027?",
-      "category": "culture",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.0800",
-      "p_blended": "0.1018",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0282",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T05:01:03.219418+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag verlangt eine offizielle Ankündigung von Taylor Swift oder ihren Vertretern bzw. einen starken Medienkonsens zwischen dem 28. Dezember 2025 und dem 31. Dezember 2026. Aktuell befinden wir uns im Dezember 2026, und es gibt anhaltende Gerüchte, aber noch keine offizielle Bestätigung.",
-        "base_rate": 0.05,
-        "bull_case": "Aktuelle virale Gerüchte, Spekulationen in Boulevardmedien und Äußerungen rund um Travis Kelce erzeugen starken Druck und Spekulationen über eine mögliche kurz bevorstehende Ankündigung.",
-        "bear_case": "Prominenten-Schwangerschaftsgerüchte sind extrem häufig und erweisen sich fast immer als unbegründete Spekulationen von Boulevardmedien; ohne offizielle Bestätigung bleibt die Wahrscheinlichkeit für eine Verifikation gering.",
-        "summary_de": "Trotz aktueller viraler Gerüchte und anhaltender Spekulationen in den Medien gibt es bis zum Fristende keine offizielle und glaubwürdige Bestätigung einer Schwangerschaft.",
-        "news_used": [
-          "Chiefs give Taylor Swift nod after Travis Kelce makes career milestone - Yahoo Sports",
-          "Taylor Swift Sparks Frenzy With Her Reaction At Brittany Mahomes’ Christmas Party Amid Pregnancy Rumors [VIDEO] - NewsBreak: Local News & Al",
-          "Pregnancy rumors swirling around Taylor Swift & Travis Kelce from a comment he made on a podcast clip - Headline Surfer",
-          "Travis Kelce scores crucial touchdown on Taylor Swift's birthday while pregnancy rumors persist - AOL.com",
-          "Travis Kelce Reacts to Podcast Clip Amid Taylor Swift Pregnancy Rumors - Decatur Radio",
-          "Taylor Swift’s Pregnancy ‘Confirmation’ Comes as Major Career Plans for 2027 Emerge - Yahoo"
-        ]
-      }
-    },
-    {
-      "id": 2725,
-      "ts": "2026-12-14T01:46:49.128570+00:00",
-      "market_id": "0x9efa3ded1559ac74bc3083145861cd7a8c9093b8cb28fc2013694c41bc1feb65",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1250",
-      "p_blind": "0.2800",
-      "p_blended": "0.1561",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0361",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T02:15:51.962046+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the arithmetic mean of finalized daily Ornn OCPI-H200 index values for December 2026.",
-        "base_rate": 0.35,
-        "bull_case": "High ongoing demand for advanced H200 AI compute and supply chain tightness could keep rental prices elevated above $6.50 throughout December 2026.",
-        "bear_case": "Rapid hardware depreciation, increased competition from newer GPU architectures (like Blackwell or later), and improving supply generally drive cloud compute rental prices downward over time.",
-        "summary_de": "Aufgrund des historischen Preisverfalls bei Compute-Ressourcen und der zunehmenden Konkurrenz durch neuere GPU-Generationen ist ein durchschnittlicher H200-Mietpreis von über 6,50 USD im Dezember 2026 eher unwahrscheinlich.",
         "news_used": []
       }
     }
@@ -6530,6 +6523,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2578,
+      "ts": "2026-12-14T05:17:03.053545+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1136,
+      "candidates_found": 35,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 81.53,
+      "errors": []
+    },
+    {
       "id": 2577,
       "ts": "2026-12-14T05:02:05.009275+00:00",
       "dry_run": 0,
@@ -6755,18 +6760,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 68.04,
-      "errors": []
-    },
-    {
-      "id": 2558,
-      "ts": "2026-12-13T23:32:25.213059+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1148,
-      "candidates_found": 28,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 98.29,
       "errors": []
     }
   ]
