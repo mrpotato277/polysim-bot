@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:02:19.155630+00:00",
+  "generated_at": "2026-12-14T11:17:02.948785+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9983.56,
-    "reconciled_equity_usd": 9983.56,
+    "equity_usd": 9987.68,
+    "reconciled_equity_usd": 9987.68,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 86.5,
-    "deployed_pct": 0.87,
-    "total_pnl_usd": -16.44,
-    "total_pnl_pct": -0.16,
-    "unrealized_pnl_usd": -1129.83,
+    "positions_value_usd": 90.62,
+    "deployed_pct": 0.91,
+    "total_pnl_usd": -12.32,
+    "total_pnl_pct": -0.12,
+    "unrealized_pnl_usd": -1125.71,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2228,
     "brier_market_score": 0.1784,
     "brier_unique_markets": 207,
-    "total_forecasts": 2795,
+    "total_forecasts": 2797,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 31.1,
+    "geopolitics": 27.99,
     "politics": 7.11,
-    "economics": 48.29
+    "economics": 55.52
   },
   "equity_curve": [
     {
@@ -168,13 +168,6 @@
       "equity": 10307.89,
       "cash": 10307.89,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T09:46:36.296716+00:00",
-      "equity": 10309.85,
-      "cash": 9897.06,
-      "deployed_pct": 4.0,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T10:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.87,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T11:17:02.567111+00:00",
+      "equity": 9987.68,
+      "cash": 9897.06,
+      "deployed_pct": 0.91,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.005,
-      "current_value": 31.1,
-      "unrealized_pnl": -886.59,
+      "current_price": 0.0045,
+      "current_value": 27.99,
+      "unrealized_pnl": -889.7,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1235,
-      "current_value": 48.29,
-      "unrealized_pnl": -29.91,
+      "current_price": 0.142,
+      "current_value": 55.52,
+      "unrealized_pnl": -22.68,
       "p_yes": 0.1925,
       "p_blended": 0.1925,
       "edge_net": 0.0,
@@ -4594,6 +4594,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2797,
+      "ts": "2026-12-14T11:17:02.563811+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3800",
+      "p_blended": "0.2315",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0515",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance 1-minute BTC/USDT high price candles determine resolution clearly.",
+        "base_rate": 0.4,
+        "bull_case": "High crypto volatility and potential end-of-month rallies could push Bitcoin up by 17.3% to touch $55,000 before the end of December.",
+        "bear_case": "Current spot price around $46,877 leaves a substantial 17.3% gap to cover in less than three weeks, and momentum may remain subdued.",
+        "summary_de": "Der aktuelle Bitcoin-Kurs liegt noch rund 17 Prozent unter der Zielmarke von 55.000 US-Dollar, was trotz hoher Volatilität einen deutlichen Anstieg in der verbleibenden Zeit erfordert.",
+        "news_used": [
+          "Predict.fun Gives Bitcoin 67% Chance of Reaching $45,000 This Year - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,877.70 (24h range: $46,749.00 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $55,000.00: +17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.7d (1-sigma move = +/-18.6%, distance = 0.86 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2796,
+      "ts": "2026-12-14T11:17:01.214018+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.0200",
+      "p_blended": "0.0563",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1222",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Massive global advance bookings and hype surrounding Robert Downey Jr.'s return as Doctor Doom indicate historic box office demand that could surge domestic totals toward the mid-hundred millions.",
+        "bear_case": "An opening weekend domestic box office between $445M and $460M would break all-time industry records by a massive margin (surpassing Endgame's $357M record), making this specific bracket extremely improbable.",
+        "summary_de": "Ein inländisches Startwochenende von 445 bis 460 Millionen US-Dollar würde den bisherigen Rekord von Avengers: Endgame massiv übertreffen, weshalb diese optimistische Spanne extrem unwahrscheinlich ist.",
+        "news_used": [
+          "Avengers: Doomsday has Rs 200 crore in advance bookings. How does Endgame compare? - India Today",
+          "Avengers: Doomsday Smashes ₹200 Crore in India Advance Bookings Ahead of RDJ's Doctor Doom Release - Newstrack English",
+          "Avengers: Doomsday Eyes Rs 100 Cr Opening In India: Can It Become The First Hollywood Film To Make The Reco - News18",
+          "Avengers: Doomsday to Score Historic Opening Weekend of $876M Vs Dune: Part 3's Franchise Best $195M - MensXP",
+          "Avengers Doomsday box office: Five major records Marvel's superhero movie broke in advance bookings ahead - The Economic Times",
+          "Avengers: Doomsday Advance Booking Crosses Rs 200 Crore in India, Beats Dhurandhar 2 - Dynamite News"
+        ]
+      }
+    },
     {
       "id": 2795,
       "ts": "2026-12-14T11:02:18.830462+00:00",
@@ -4740,7 +4806,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T11:15:44.351528+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute high candle for BTC/USDT must reach or exceed $52,500 by December 31, 2026, 11:59 PM ET.",
@@ -4832,7 +4898,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T11:15:44.013249+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
@@ -5351,62 +5417,6 @@
           "Avengers: Doomsday Eyes Nationwide Midnight Shows in India, Reviving Endgame's 24-Hour Screening Strategy With a Major Advantage - Sacnilk",
           "Avengers: Doomsday eyes Rs 100 crore-plus opening in India; Dune 3 may take a hit, say trade pundits - IWMBuzz"
         ]
-      }
-    },
-    {
-      "id": 2772,
-      "ts": "2026-12-14T08:32:26.365205+00:00",
-      "market_id": "0x02854b697d77f0932dda16dc90645197e3008000000000000000000000000400",
-      "question": "Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-26T04:59:00+00:00",
-      "market_price": "0.0460",
-      "p_blind": "0.0100",
-      "p_blended": "0.0296",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T11:01:01.274153+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Auflösung erfolgt klar über den offiziellen Geschenkszähler der NORAD Tracks Santa Website bis zum 31. Dezember 2026.",
-        "base_rate": 0.05,
-        "bull_case": "NORAD erhöht den Zähler jedes Jahr drastisch, und ein extrem hoher Wert könnte hypothetisch in diesen Bereich fallen, falls die jährliche Wachstumsrate massiv beschleunigt wird.",
-        "bear_case": "NORAD verzeichnet traditionell eine bestimmte, weitaus geringere Anzahl an Geschenken (meist in den Milliarden, historisch jedoch weit unter diesem spezifischen Bereich für 2026, sofern nicht extrapoliert).",
-        "summary_de": "Der angegebene Geschenke-Bereich liegt weit über den historischen NORAD-Zahlen für das Jahr 2026, weshalb die Wahrscheinlichkeit für ein Eintreffen dieses spezifischen Szenarios äußerst gering ist.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2771,
-      "ts": "2026-12-14T08:32:24.566325+00:00",
-      "market_id": "0x6205ecee5da83382be096d7264b9dc45d9702a76856eea6b668cc50576929744",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.5000",
-      "p_blended": "0.1856",
-      "confidence": "0.4000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0556",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T09:31:13.208680+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln beziehen sich eindeutig auf den durchschnittlichen Ornn OCPI-B200 Indexwert im Dezember 2026 basierend auf data.ornn.com.",
-        "base_rate": 0.5,
-        "bull_case": "Eine anhaltend hohe Nachfrage nach KI-Infrastruktur und rechenintensiven LLM-Workloads könnte die Mietpreise für NVIDIA B200-GPUs stabil über $9.00 halten.",
-        "bear_case": "Fortschritte bei der Hardware-Effizienz, Überkapazitäten im Cloud-Markt oder der Markteintritt neuer Konkurrenzchips könnten die Preise für B200-Instanzen unter $9.00 drücken.",
-        "summary_de": "Da der Dezember 2026 in der Zukunft liegt und keine aktuellen Marktdaten vorliegen, gleicht die Wahrscheinlichkeit eines Durchschnittspreises über 9,00 USD einer ausgeglichenen Einschätzung.",
-        "news_used": []
       }
     }
   ],
@@ -6564,6 +6574,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2600,
+      "ts": "2026-12-14T11:17:02.567906+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1132,
+      "candidates_found": 20,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 80.33,
+      "errors": []
+    },
+    {
       "id": 2599,
       "ts": "2026-12-14T11:02:18.833188+00:00",
       "dry_run": 0,
@@ -6794,18 +6816,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 73.57,
-      "errors": []
-    },
-    {
-      "id": 2580,
-      "ts": "2026-12-14T05:46:32.202595+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1098,
-      "candidates_found": 38,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 51.74,
       "errors": []
     }
   ]
