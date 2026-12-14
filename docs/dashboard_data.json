@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:31:53.856993+00:00",
+  "generated_at": "2026-12-14T10:46:55.819450+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9980.84,
-    "reconciled_equity_usd": 9980.84,
+    "equity_usd": 9980.45,
+    "reconciled_equity_usd": 9980.45,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 83.78,
+    "positions_value_usd": 83.39,
     "deployed_pct": 0.84,
-    "total_pnl_usd": -19.16,
-    "total_pnl_pct": -0.19,
-    "unrealized_pnl_usd": -1132.55,
+    "total_pnl_usd": -19.55,
+    "total_pnl_pct": -0.2,
+    "unrealized_pnl_usd": -1132.94,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2228,
     "brier_market_score": 0.1784,
     "brier_unique_markets": 207,
-    "total_forecasts": 2787,
+    "total_forecasts": 2791,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 27.99,
     "politics": 7.11,
-    "economics": 48.68
+    "economics": 48.29
   },
   "equity_curve": [
     {
@@ -174,13 +174,6 @@
       "equity": 10307.89,
       "cash": 10307.89,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T09:17:00.535671+00:00",
-      "equity": 10307.89,
-      "cash": 9897.06,
-      "deployed_pct": 3.99,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T09:32:02.997287+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.84,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T10:46:55.203782+00:00",
+      "equity": 9980.45,
+      "cash": 9897.06,
+      "deployed_pct": 0.84,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1245,
-      "current_value": 48.68,
-      "unrealized_pnl": -29.52,
+      "current_price": 0.1235,
+      "current_value": 48.29,
+      "unrealized_pnl": -29.91,
       "p_yes": 0.1925,
       "p_blended": 0.1925,
       "edge_net": 0.0,
@@ -4594,6 +4594,133 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2791,
+      "ts": "2026-12-14T10:46:55.202029+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3550",
+      "p_blind": "0.4800",
+      "p_blended": "0.3872",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0372",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance 1-minute high candle for BTC/USDT must reach or exceed $52,500 by December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.54,
+        "bull_case": "Bitcoin's high annualized volatility (~84%) allows for large 12% swings over a two-week window, especially given historical crypto month-end momentum and fat tails.",
+        "bear_case": "Current spot is around $46,904, requiring a ~12% upward move in less than 18 days, while prevailing market sentiment and recent price action remain subdued below $48,500.",
+        "summary_de": "Mit dem aktuellen Spotkurs von etwa 46.900 USD erfordert das Erreichen von 52.500 USD in der verbleibenden Dezemberzeit einen Anstieg von rund 12 Prozent, was angesichts der hohen Krypto-Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,904.10 (24h range: $46,749.00 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,500.00: +11.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.8d (1-sigma move = +/-18.6%, distance = 0.61 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2790,
+      "ts": "2026-12-14T10:46:53.889611+00:00",
+      "market_id": "0x66827dbcfea1b78556b234313f9b8dea19ef6ecaf45b82541dd90d624b3d122e",
+      "question": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.2670",
+      "p_blind": "0.0200",
+      "p_blended": "0.1320",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.1420",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official announcement by Anthropic that they have solved one of the specified Millennium Prize Problems by Dec 31, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Rapid advancements in AI reasoning and mathematical theorem proving could enable an AI system developed by Anthropic to solve a major mathematical problem before the deadline.",
+        "bear_case": "Millennium Prize Problems are exceptionally difficult, and while AI models are improving, producing a rigorous, peer-reviewed solution to one of these problems within the timeframe remains highly improbable.",
+        "summary_de": "Die Lösung eines Millennium-Problems durch eine KI von Anthropic bis Ende 2026 ist theoretisch denkbar, aber angesichts der enormen Komplexität der mathematischen Herausforderungen extrem unwahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2789,
+      "ts": "2026-12-14T10:46:52.523607+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1750",
+      "p_blind": "0.0200",
+      "p_blended": "0.0547",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1338",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Unprecedented hype, massive global advance ticket sales, and the return of Robert Downey Jr. as Doctor Doom push domestic demand to historic heights.",
+        "bear_case": "An opening weekend domestic box office between $445M and $460M would shatter all-time domestic records (Endgame did $357M), making it extremely improbable barring unprecedented inflation or structural tracking anomalies.",
+        "summary_de": "Ein inländisches Startwochenende von 445 bis 460 Millionen US-Dollar würde den bisherigen Allzeitrekord von Avengers: Endgame (357 Millionen) bei Weitem übertreffen, weshalb die Wahrscheinlichkeit für dieses spezifische Band extrem gering ist.",
+        "news_used": [
+          "Avengers: Doomsday Smashes ₹200 Crore in India Advance Bookings Ahead of RDJ's Doctor Doom Release - Newstrack English",
+          "Avengers: Doomsday Eyes Rs 100 Cr Opening In India: Can It Become The First Hollywood Film To Make The Reco - News18",
+          "Avengers: Doomsday to Score Historic Opening Weekend of $876M Vs Dune: Part 3's Franchise Best $195M - MensXP",
+          "Avengers Doomsday box office: Five major records Marvel's superhero movie broke in advance bookings ahead - The Economic Times",
+          "Avengers: Doomsday Advance Booking Crosses Rs 200 Crore in India, Beats Dhurandhar 2 - Dynamite News",
+          "Avengers: Doomsday Eyes Nationwide Midnight Shows in India, Reviving Endgame's 24-Hour Screening Strategy With a Major Advantage - Sacnilk"
+        ]
+      }
+    },
+    {
+      "id": 2788,
+      "ts": "2026-12-14T10:46:50.476379+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000200",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1100",
+      "p_blind": "0.1200",
+      "p_blended": "0.1146",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Unprecedented global advance bookings and massive hype point towards a historic opening weekend that could land in the ultra-high brackets.",
+        "bear_case": "An opening weekend between 415m and 430m is an extremely narrow and specific domestic bracket, whereas recent buzz suggests either a lower domestic trajectory or a massive blowout well past 430m.",
+        "summary_de": "Da das Einspielergebnis in einem sehr engen Korridor liegen muss, ist die Wahrscheinlichkeit eines exakten Treffens in diesem Bereich trotz starker Vorverkaufszahlen statistisch gering.",
+        "news_used": [
+          "Avengers: Doomsday to Score Historic Opening Weekend of $876M Vs Dune: Part 3's Franchise Best $195M - MensXP",
+          "Avengers Doomsday box office: Five major records Marvel's superhero movie broke in advance bookings ahead - The Economic Times",
+          "EXCLUSIVE: Avengers: Doomsday Box Office Sees PHENOMENAL Rs 120 Crore National Chain Advances; Endgame's Seven-Year-Old Record Under Threat ",
+          "Avengers: Doomsday Opening Weekend Advance Booking Crosses Rs 200 Crore Gross in India With Three Days to Go - Sacnilk",
+          "Avengers Doomsday Advance Booking Crosses Rs 200 Crore in India - Sakshi Post",
+          "Avengers: Doomsday Day 1 Advance Booking Crosses Rs 79 Crore; Marvel Takes Third Shot at Baahubali 2's Nine-Year-Old Record - Sacnilk"
+        ]
+      }
+    },
     {
       "id": 2787,
       "ts": "2026-12-14T10:31:53.564811+00:00",
@@ -5283,131 +5410,6 @@
           "Is the AI Bubble About to Burst? A Project Bigger Than Stargate Tells a Different Story - 天下雜誌",
           "As 2027 nears, fears of an AI bubble burst have waned but not gone - Al Jazeera",
           "Nvidia’s vendor financing reportedly inflates, may burst AI bubble: Bloomberg - Crypto Briefing"
-        ]
-      }
-    },
-    {
-      "id": 2766,
-      "ts": "2026-12-14T07:31:56.692667+00:00",
-      "market_id": "0x096961377d74a7014436580668d38d25fcba754bff1f75b61f25abe91e4a54f8",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2300",
-      "p_blind": "0.0800",
-      "p_blended": "0.1752",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0548",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T10:30:54.798782+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Based on the official Ornn OCPI-H100 daily settled index average for December 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Persistent high demand for AI compute and supply chain constraints could keep H100 rental rates elevated above $3.00/hr.",
-        "bear_case": "Rapid adoption of newer GPU architectures (like Blackwell) and increasing supply continue the strong historical deflationary trend in cloud compute prices, pushing H100 rates well below $3.00.",
-        "summary_de": "Aufgrund des historischen Preisverfalls bei GPU-Cloud-Kapazitäten und der Einführung neuerer Chip-Generationen ist ein durchschnittlicher H100-Mietpreis von über 3,00 US-Dollar im Dezember 2026 eher unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2765,
-      "ts": "2026-12-14T07:31:55.336687+00:00",
-      "market_id": "0xcb2e074d28ebe46a5320b49e0f61f4983e5d95b29cd89a9279d61f0591c1d90d",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3150",
-      "p_blind": "0.3000",
-      "p_blended": "0.3112",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0088",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T09:15:43.551785+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Based on daily settled values of the Ornn OCPI-H200 index for December 2026, standard index methodology applies.",
-        "base_rate": 0.35,
-        "bull_case": "Continued high demand for advanced AI compute and constrained H200 supply could keep rental prices elevated above $6.25 per hour/unit.",
-        "bear_case": "Rapid hardware depreciation, newer GPU generations (like Blackwell or later), and increasing supply availability typically drive cloud rental prices downward over time.",
-        "summary_de": "Der H200-Mietpreisindex zeigt langfristig tendenziell sinkende Werte durch technologischen Fortschritt und steigendes Angebot, weshalb ein Durchschnittspreis von über 6,25 US-Dollar im Dezember 2026 eher unwahrscheinlich ist.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2764,
-      "ts": "2026-12-14T07:31:53.838678+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000800",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1260",
-      "p_blind": "0.4500",
-      "p_blended": "0.2371",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1121",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T10:01:03.758641+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the final domestic opening weekend box office figure from The Numbers or Box Office Mojo, standard metrics.",
-        "base_rate": 0.35,
-        "bull_case": "Pre-sales records have shattered expectations, with domestic tracking and industry projections pointing towards a massive opening weekend that easily clears the $505M threshold.",
-        "bear_case": "While worldwide projections are huge, domestic-only openings above $505M are historically unprecedented (exceeded only by Endgame's $357M), making $505M domestically an extraordinarily high bar despite massive hype.",
-        "summary_de": "Trotz extrem starker Vorverkaufszahlen und Rekordprognosen liegt die Schwelle von 505 Millionen US-Dollar nur für das inländische Startwochenende historisch extrem hoch.",
-        "news_used": [
-          "Doomsday vs Dune 3’s Estimated Opening Weekends Reveal How Much More the Avengers Will Make - ComicBook.com",
-          "Avengers: Doomsday Projected For $876 Million Worldwide Opening - Cosmic Book News",
-          "Disney and Warner Bros. Poised for Historic Box Office Weekend as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Hit Theaters - WDW News Today",
-          "Avengers: Doomsday & Dune 3 Break Box Office Pre-Sales Records, On Track For Billion-Dollar Weekend - ScreenRant",
-          "Box Office Global: 'Doomsday', 'Dune 3' Eye Combined $1B+; 'Hunger Games' $554M+ - Deadline",
-          "Avengers: Doomsday Box Office Projection: Could Outgross James Gunn's New DCU's Combined Worldwide Haul In Its Opening Weekend - Koimoi"
-        ]
-      }
-    },
-    {
-      "id": 2763,
-      "ts": "2026-12-14T07:31:52.443698+00:00",
-      "market_id": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
-      "question": "Iran full airspace closure by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3050",
-      "p_blind": "0.3000",
-      "p_blended": "0.3028",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0072",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T09:01:06.533818+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a general commercial suspension across the Tehran FIR, not solely weather-driven, before the deadline.",
-        "base_rate": 0.15,
-        "bull_case": "Recent escalation and headlines indicating heightened regional tensions, attacks on Gulf states, and corresponding airspace restrictions increase the immediate likelihood of a sweeping Iranian airspace closure.",
-        "bear_case": "Polymarket odds dropped sharply to around 28%, and historical precedent shows Iran usually maintains restricted or selective corridors rather than a complete blanket closure of the Tehran FIR to avoid total economic and operational isolation.",
-        "summary_de": "Trotz jüngster regionaler Eskalationen und Schlagzeilen über Luftraummaßnahmen in der Region bleibt eine vollständige, allgemeine Schließung des iranischen Luftraums historisch unwahrscheinlich, weshalb die Wahrscheinlichkeit moderat eingestuft wird.",
-        "news_used": [
-          "Kuwait Closes Airspace as Iran Announces New Wave of Attacks on Gulf States - Avi-Go",
-          "Polymarket Odds of Full Iranian Airspace Closure by 31 December Fall to 28%, Down About 24 Points in a Day - Avi-Go",
-          "Airspace Status as of 13 December 2026: Ukraine Closed, 16 EASA Bulletins Active, Gulf and Jeddah Notices Extended - Avi-Go",
-          "Polymarket Odds Today: Avengers Doomsday, Tesla-SpaceX, NFL - RG.org",
-          "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
         ]
       }
     }
@@ -6566,6 +6568,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2598,
+      "ts": "2026-12-14T10:46:55.204396+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1132,
+      "candidates_found": 33,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.35,
+      "errors": []
+    },
+    {
       "id": 2597,
       "ts": "2026-12-14T10:31:53.582687+00:00",
       "dry_run": 0,
@@ -6794,18 +6808,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 57.18,
-      "errors": []
-    },
-    {
-      "id": 2578,
-      "ts": "2026-12-14T05:17:03.053545+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1136,
-      "candidates_found": 35,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.53,
       "errors": []
     }
   ]
