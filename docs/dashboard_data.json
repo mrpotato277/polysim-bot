@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:17:17.914153+00:00",
+  "generated_at": "2026-12-14T20:31:53.089811+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9997.1,
-    "reconciled_equity_usd": 9997.1,
+    "equity_usd": 10009.21,
+    "reconciled_equity_usd": 10009.21,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 100.04,
-    "deployed_pct": 1.0,
-    "total_pnl_usd": -2.9,
-    "total_pnl_pct": -0.03,
-    "unrealized_pnl_usd": -1116.29,
+    "positions_value_usd": 112.15,
+    "deployed_pct": 1.12,
+    "total_pnl_usd": 9.21,
+    "total_pnl_pct": 0.09,
+    "unrealized_pnl_usd": -1104.18,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2264,
     "brier_market_score": 0.1811,
     "brier_unique_markets": 209,
-    "total_forecasts": 2873,
+    "total_forecasts": 2874,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 21.77,
+    "geopolitics": 24.88,
     "politics": 7.11,
-    "economics": 71.16
+    "economics": 80.16
   },
   "equity_curve": [
     {
@@ -174,13 +174,6 @@
       "equity": 10274.84,
       "cash": 10274.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T19:02:30.232800+00:00",
-      "equity": 10274.84,
-      "cash": 9897.06,
-      "deployed_pct": 3.68,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T19:17:20.365567+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.0,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T20:31:52.779777+00:00",
+      "equity": 10009.21,
+      "cash": 9897.06,
+      "deployed_pct": 1.12,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0035,
-      "current_value": 21.77,
-      "unrealized_pnl": -895.92,
+      "current_price": 0.004,
+      "current_value": 24.88,
+      "unrealized_pnl": -892.81,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.182,
-      "current_value": 71.16,
-      "unrealized_pnl": -7.04,
+      "current_price": 0.205,
+      "current_value": 80.16,
+      "unrealized_pnl": 1.96,
       "p_yes": 0.1749,
       "p_blended": 0.1749,
       "edge_net": 0.0291,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2874,
+      "ts": "2026-12-14T20:31:52.774555+00:00",
+      "market_id": "0x01fbcce3bb9d784e94d43966ff7347ca0a000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1050",
+      "p_blind": "0.2800",
+      "p_blended": "0.1404",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle high price reaching or exceeding $52,000 during the specified UTC dates.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin experiences a sharp upward volatility spike driven by liquidations or sudden macro news, bridging an 11.7% gap within 7 days under high realized volatility.",
+        "bear_case": "Current spot price sits around $46,552, requiring an 11.7% move in a week; without a major positive catalyst, prices may remain range-bound below $52,000.",
+        "summary_de": "Bitcoin liegt aktuell rund elf Prozent unter der Zielmarke von 52.000 US-Dollar, und trotz hoher Volatilität ist ein so schneller Anstieg innerhalb einer Woche ohne frische Katalysatoren eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,552.70 (24h range: $46,420.00 - $47,990.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,000.00: +11.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.4d (1-sigma move = +/-11.1%, distance = 1.00 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 2873,
       "ts": "2026-12-14T20:17:17.394726+00:00",
@@ -4642,7 +4671,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T20:30:54.755645+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln beziehen sich klar auf den Ornn OCPI-H100 Index für Dezember 2026.",
@@ -5015,7 +5044,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T18:01:01.885382+00:00",
+      "last_checked_ts": "2026-12-14T20:30:53.303610+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official regular armed forces of Syria to enter Yemen physically by Dec 31, 2026. Strict definitions exclude proxies or foreign fighters.",
@@ -5352,35 +5381,6 @@
         "news_used": [
           "Goldman Sachs expects Bank of England to hike rates by 25 bps this week - The Economic Times"
         ]
-      }
-    },
-    {
-      "id": 2849,
-      "ts": "2026-12-14T17:02:57.787645+00:00",
-      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.3350",
-      "p_blind": "0.5800",
-      "p_blended": "0.3974",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0674",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T19:01:09.331826+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute BTC/USDT high candle price strictly evaluated through the end of December.",
-        "base_rate": 0.53,
-        "bull_case": "Mit einer aktuellen Notierung von rund 46.780 USD fehlen etwa 12,2 % bis zur Marke von 52.500 USD, was bei der hohen Volatilität von Bitcoin und dem verbleibenden Zeitraum von zweieinhalb Wochen durch einen starken Impuls erreichbar ist.",
-        "bear_case": "Der Bitcoin-Kurs müsste sich gegen den aktuellen Trend schnell erholen und ein neues Monatshoch markieren; ohne unmittelbare bullische Katalysatoren könnte der Kurs seitwärts tendieren oder weiter korrigieren.",
-        "summary_de": "Der Bitcoin-Kurs liegt derzeit rund 12,2 % unter der Zielmarke von 52.500 USD, was angesichts der hohen historischen Volatilität und der verbleibenden Zeit bis Monatsende eine realistische Erreichbarkeit im Sinne einer One-Touch-Wette darstellt.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,781.80 (24h range: $46,474.90 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,500.00: +12.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.5d (1-sigma move = +/-18.4%, distance = 0.63 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6538,6 +6538,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2634,
+      "ts": "2026-12-14T20:31:52.780613+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 44,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.57,
+      "errors": []
+    },
+    {
       "id": 2633,
       "ts": "2026-12-14T20:17:17.413434+00:00",
       "dry_run": 0,
@@ -6772,20 +6784,6 @@
       "trades_executed": 0,
       "duration_sec": 58.12,
       "errors": []
-    },
-    {
-      "id": 2614,
-      "ts": "2026-12-14T15:02:11.542464+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1149,
-      "candidates_found": 42,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.76,
-      "errors": [
-        "Forecaster error for 0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
