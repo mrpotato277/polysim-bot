@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:02:09.059594+00:00",
+  "generated_at": "2026-12-14T18:17:21.967039+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10006.86,
-    "reconciled_equity_usd": 10006.86,
-    "equity_discrepancy_usd": 0.0,
+    "equity_usd": 10011.36,
+    "reconciled_equity_usd": 10011.75,
+    "equity_discrepancy_usd": -0.39,
     "cash_usd": 9897.06,
-    "positions_value_usd": 109.8,
-    "deployed_pct": 1.1,
-    "total_pnl_usd": 6.86,
-    "total_pnl_pct": 0.07,
-    "unrealized_pnl_usd": -1106.53,
+    "positions_value_usd": 114.69,
+    "deployed_pct": 1.15,
+    "total_pnl_usd": 11.36,
+    "total_pnl_pct": 0.11,
+    "unrealized_pnl_usd": -1101.64,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2264,
     "brier_market_score": 0.1811,
     "brier_unique_markets": 209,
-    "total_forecasts": 2862,
+    "total_forecasts": 2863,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 24.88,
     "politics": 7.11,
-    "economics": 77.81
+    "economics": 82.7
   },
   "equity_curve": [
     {
@@ -174,13 +174,6 @@
       "equity": 10247.65,
       "cash": 10247.65,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T17:17:17.829804+00:00",
-      "equity": 10248.55,
-      "cash": 9897.06,
-      "deployed_pct": 3.43,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T17:32:14.324337+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.1,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T18:17:21.462723+00:00",
+      "equity": 10011.36,
+      "cash": 9897.06,
+      "deployed_pct": 1.15,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.199,
-      "current_value": 77.81,
-      "unrealized_pnl": -0.39,
+      "current_price": 0.2115,
+      "current_value": 82.7,
+      "unrealized_pnl": 4.5,
       "p_yes": 0.1749,
       "p_blended": 0.1749,
       "edge_net": 0.0291,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2863,
+      "ts": "2026-12-14T18:17:21.458874+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.5150",
+      "p_blind": "0.4800",
+      "p_blended": "0.5053",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0087",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any Binance 1-minute BTC/USDT low price is <= $42,500 before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin experiences high volatility (84% annualized vol), and an 8.6% drop to $42,500 over a roughly half-month period is well within normal crypto fat-tail drawdowns.",
+        "bear_case": "Current spot is comfortably above $46,400 with no immediate macro catalysts driving a sudden 8.6% flash crash before the end of December.",
+        "summary_de": "Bitcoin wird bei rund 46.476 US-Dollar gehandelt, sodass ein Rücksetzer um 8,6 Prozent auf 42.500 US-Dollar innerhalb der verbleibenden zwei Wochen bei der hohen Krypto-Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,476.60 (24h range: $46,420.00 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $42,500.00: -8.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.4d (1-sigma move = +/-18.4%, distance = 0.49 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 2862,
       "ts": "2026-12-14T17:47:39.709308+00:00",
@@ -5239,7 +5268,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T18:15:49.502390+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules rely strictly on Binance 1-minute candle Low for BTC/USDT during December 2026.",
@@ -5341,41 +5370,6 @@
           "‘Avengers: Doomsday,’ ‘Dune: Part Three’ Breaks AMC Presale Record to Top $100 Million - Yahoo",
           "Avengers: Doomsday could open to $876 million around the world - Pirates and Princesses",
           "Avengers: Doomsday and Dune: Part Three Set a New Record in Combined Pre-Sales at AMC Theatres - JoBlo"
-        ]
-      }
-    },
-    {
-      "id": 2838,
-      "ts": "2026-12-14T16:32:18.690047+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1900",
-      "p_blind": "0.1200",
-      "p_blended": "0.1526",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0374",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T17:45:45.603287+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.15,
-        "bull_case": "Massive global pre-sales and historic December hype could drive domestic opening weekend right into the unprecedented 445m–460m bracket.",
-        "bear_case": "A domestic opening weekend above $400M is historically unprecedented (Endgame holds the record at $357M), making the 445m–460m bracket extremely ambitious even for an Avengers film.",
-        "summary_de": "Obwohl Avengers: Doomsday enorme Vorverkaufszahlen verzeichnet, liegt die Zielspanne von 445 bis 460 Millionen US-Dollar deutlich über dem bisherigen US-Startrekord von Endgame, was das Risiko einer Überbewertung erhöht.",
-        "news_used": [
-          "\"Dunesday\": Avengers: Doomsday and Dune: Part Three target a billion-dollar worldwide opening weekend - KarloBag.eu",
-          "Avengers: Doomsday and Dune: Part Three Could Make December 18 the Biggest Box Office Weekend Ever - The Main Street Mouse",
-          "Avengers: Doomsday Crosses $500 Million in Global Pre-Sales, Eyes Endgame's Historic Worldwide Opening Record - Sacnilk",
-          "‘Avengers: Doomsday,’ ‘Dune: Part Three’ Breaks AMC Presale Record to Top $100 Million - Yahoo",
-          "Avengers: Doomsday could open to $876 million around the world - Pirates and Princesses",
-          "Avengers: Doomsday Set For $875+ Million Global Debut — With Dune: Part Three A Very Distant Second - ComicBookMovie.com"
         ]
       }
     }
@@ -6534,6 +6528,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2627,
+      "ts": "2026-12-14T18:17:21.463459+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 28,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 96.18,
+      "errors": []
+    },
+    {
       "id": 2626,
       "ts": "2026-12-14T18:02:08.737401+00:00",
       "dry_run": 0,
@@ -6773,20 +6779,6 @@
       "duration_sec": 74.35,
       "errors": [
         "Forecaster error for 0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2607,
-      "ts": "2026-12-14T13:03:01.256758+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1175,
-      "candidates_found": 26,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 116.24,
-      "errors": [
-        "Forecaster error for 0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
