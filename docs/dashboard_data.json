@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:16:39.593117+00:00",
+  "generated_at": "2026-12-14T15:32:01.325797+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10015.44,
-    "reconciled_equity_usd": 10015.44,
+    "equity_usd": 10017.38,
+    "reconciled_equity_usd": 10017.38,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 118.38,
-    "deployed_pct": 1.18,
-    "total_pnl_usd": 15.44,
-    "total_pnl_pct": 0.15,
-    "unrealized_pnl_usd": -1097.95,
+    "positions_value_usd": 120.32,
+    "deployed_pct": 1.2,
+    "total_pnl_usd": 17.38,
+    "total_pnl_pct": 0.17,
+    "unrealized_pnl_usd": -1096.01,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2259,
     "brier_market_score": 0.1812,
     "brier_unique_markets": 208,
-    "total_forecasts": 2829,
+    "total_forecasts": 2831,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 27.99,
+    "geopolitics": 31.1,
     "politics": 7.11,
-    "economics": 83.28
+    "economics": 82.11
   },
   "equity_curve": [
     {
@@ -174,13 +174,6 @@
       "equity": 10247.65,
       "cash": 10247.65,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T14:16:42.412411+00:00",
-      "equity": 10247.66,
-      "cash": 9897.06,
-      "deployed_pct": 3.42,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T14:32:11.684642+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.18,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T15:32:01.023018+00:00",
+      "equity": 10017.38,
+      "cash": 9897.06,
+      "deployed_pct": 1.2,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0045,
-      "current_value": 27.99,
-      "unrealized_pnl": -889.7,
+      "current_price": 0.005,
+      "current_value": 31.1,
+      "unrealized_pnl": -886.59,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.213,
-      "current_value": 83.28,
-      "unrealized_pnl": 5.08,
+      "current_price": 0.21,
+      "current_value": 82.11,
+      "unrealized_pnl": 3.91,
       "p_yes": 0.1925,
       "p_blended": 0.1925,
       "edge_net": 0.0,
@@ -4594,6 +4594,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2831,
+      "ts": "2026-12-14T15:32:01.010071+00:00",
+      "market_id": "0x014e89d9805c77f7f451dfdfbf75428e41000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.7050",
+      "p_blind": "0.7200",
+      "p_blended": "0.7124",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0124",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution using Binance 1-minute low candle for BTC/USDT.",
+        "base_rate": 0.8,
+        "bull_case": "Mit einer Spot-Distanz von nur rund 4.5% und hoher Krypto-Volatilität (~84% annualisiert) reicht eine moderate Korrektur im verbleibenden halben Monat aus, um die Marke von $45,000 zu berühren.",
+        "bear_case": "Der aktuelle Aufwärtstrend und Makrofaktoren könnten den Preis stützen, sodass ein Absinken unter $45,000 in den verbleibenden Wochen ausbleibt.",
+        "summary_de": "Angesichts der geringen Distanz zum aktuellen Spotpreis von rund 4.5% und hoher historischer Volatilität ist ein kurzfristiger Rücksetzer auf 45,000 USD vor Jahresende sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin at $45,000: Polymarket Puts the Odds at 72% After a Quantum Scare and a Hawkish Fed - shattered.io",
+          "Bitcoin $45,000 Dip Odds Hit 64% on Polymarket After a Near Miss and a Cryptography Scare - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,111.60 (24h range: $46,571.70 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $45,000.00: -4.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.6d (1-sigma move = +/-18.5%, distance = 0.25 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2830,
+      "ts": "2026-12-14T15:31:57.097910+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2755",
+      "p_blind": "0.4200",
+      "p_blended": "0.3358",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0608",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution rules based on Binance 1-minute BTC/USDT low price candles.",
+        "base_rate": 0.38,
+        "bull_case": "Crypto markets exhibit heavy fat tails and high volatility (~84% annualized), meaning a ~15.1% drop to $40,000 over the remaining ~17.6 days is entirely plausible given sudden macroeconomic shocks or liquidity cascades.",
+        "bear_case": "Bitcoin is currently trading near $47,111, requiring a significant drawdown in a very short window, and recent downside resistance around the mid-$45k levels has held firm.",
+        "summary_de": "Angesichts der hohen Krypto-Volatilität und der verbleibenden zwei Wochen bis zum Jahresende besteht eine spürbare Wahrscheinlichkeit, dass Bitcoin die Marke von 40.000 USD durch einen kurzzeitigen Kursrücksetzer berührt.",
+        "news_used": [
+          "Bitcoin at $45,000: Polymarket Puts the Odds at 72% After a Quantum Scare and a Hawkish Fed - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,111.60 (24h range: $46,571.70 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -15.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.6d (1-sigma move = +/-18.5%, distance = 0.89 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2829,
       "ts": "2026-12-14T15:16:39.302045+00:00",
@@ -4668,7 +4731,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T15:30:55.011856+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based on Binance 1-minute candle high/low reaching or exceeding $55,000 by the end of 2026.",
@@ -4786,7 +4849,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T15:30:56.650156+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires at least three specific criteria (such as NVDA down 50% from ATH, SOXX down 40%, or bankruptcy/acquisition of OpenAI/Anthropic) within a 90-day window, making it a demanding multi-condition trigger.",
@@ -4888,7 +4951,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:54.950460+00:00",
+      "last_checked_ts": "2026-12-14T15:30:56.345112+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary market resolving based on Binance BTC/USDT 1-minute candle Low price hitting or falling below $40,000 by Dec 31, 2026.",
@@ -4952,7 +5015,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:55.252708+00:00",
+      "last_checked_ts": "2026-12-14T15:30:56.650156+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires exactly 3 of 6 specific objective conditions within 90 days of the timeframe, with clear metrics (e.g. NVDA down 50% from ATH, SOXX down 40%, bankruptcies, acquisitions, H100 pricing, hardware supplier collapse).",
@@ -5179,7 +5242,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:55.428166+00:00",
+      "last_checked_ts": "2026-12-14T15:30:56.834950+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by US air or surface-to-surface missile strikes directly impacting Iran before Dec 18, 11:59 PM IRST.",
@@ -5277,7 +5340,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:55.252708+00:00",
+      "last_checked_ts": "2026-12-14T15:30:56.650156+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires at least three of six specific criteria to occur within 90 days of the deadline, including precise stock drawdowns, bankruptcies, or hardware price thresholds.",
@@ -5328,69 +5391,6 @@
           "Dunesday North America Box Office: A Historic $500M Weekend On The Cards With Avengers: Doomsday & Dune 3 - Koimoi",
           "Avengers: Doomsday has Rs 200 crore in advance bookings. How does Endgame compare? - India Today"
         ]
-      }
-    },
-    {
-      "id": 2806,
-      "ts": "2026-12-14T12:02:05.195608+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000600",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 475m and 490m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0955",
-      "p_blind": "0.2200",
-      "p_blended": "0.1402",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T15:15:43.124817+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag basiert auf den offiziellen Wochenendergebnissen auf The Numbers oder Box Office Mojo für Avengers: Doomsday im angegebenen Zeitraum.",
-        "base_rate": 0.15,
-        "bull_case": "Extrem starke Vorverkaufszahlen und Rekordergebnisse (z.B. bei AMC) deuten auf ein historisch starkes Eröffnungswochenende hin, das sich im Bereich von 475m bis 490m bewegen könnte.",
-        "bear_case": "Ein Eröffnungswochenende von über 475m Mio. USD wäre absolut historisch und würde den bisherigen Rekord von Avengers: Endgame (357m USD) massiv übertreffen, was das Ziel von 475-490m extrem ambitioniert macht.",
-        "summary_de": "Trotz massiver Vorverkaufszahlen und Rekorderwartungen ist ein inländisches Startwochenende im Bereich von 475 bis 490 Millionen US-Dollar historisch beispiellos und extrem hoch gegriffen.",
-        "news_used": [
-          "‘DunesDay’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres - شبكة تواصل الإخبارية",
-          "'Avengers: Doomsday,' 'Dune 3' Sold $100 Million in AMC Presale Tickets - IndieWire",
-          "'Doomsday', 'Dune 3' Drive AMC to Record $100M+ Presales - Deadline",
-          "Dunesday Targets $1.07 Billion Global Start - Dark Horizons",
-          "Avengers: Doomsday has Rs 200 crore in advance bookings. How does Endgame compare? - India Today",
-          "Dunesday North America Box Office: A Historic $500M Weekend On The Cards With Avengers: Doomsday & Dune 3 - Koimoi"
-        ]
-      }
-    },
-    {
-      "id": 2805,
-      "ts": "2026-12-14T11:46:58.733613+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000500",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 460m and 475m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.0600",
-      "p_blended": "0.1147",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0253",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T13:30:56.099334+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.05,
-        "bull_case": "Enormous hype and pent-up demand for the Avengers franchise could push the opening weekend into a very specific, mid-to-high band of $460m–$475m.",
-        "bear_case": "A $460m–$475m opening weekend is an extremely narrow $15m bracket; blockbuster openings typically either fall short (under $400m) or vastly exceed records (above $500m), making this specific slice statistically improbable.",
-        "summary_de": "Ein Einspielergebnis im sehr engen Bereich von 460 bis 475 Millionen US-Dollar ist statistisch unwahrscheinlich, da Blockbuster dieser Größenordnung meist entweder darunter bleiben oder deutlich höhere Rekorde brechen.",
-        "news_used": []
       }
     }
   ],
@@ -6548,6 +6548,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2616,
+      "ts": "2026-12-14T15:32:01.023774+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 35,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.04,
+      "errors": [
+        "Forecaster error for 0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2615,
       "ts": "2026-12-14T15:16:39.310185+00:00",
       "dry_run": 0,
@@ -6783,18 +6797,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 59.95,
-      "errors": []
-    },
-    {
-      "id": 2596,
-      "ts": "2026-12-14T10:02:20.183824+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1199,
-      "candidates_found": 39,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 80.07,
       "errors": []
     }
   ]
