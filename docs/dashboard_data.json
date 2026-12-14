@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:17:29.754090+00:00",
+  "generated_at": "2026-12-14T23:32:26.516263+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10008.54,
-    "reconciled_equity_usd": 10008.54,
-    "equity_discrepancy_usd": 0.0,
+    "equity_usd": 10009.12,
+    "reconciled_equity_usd": 10008.73,
+    "equity_discrepancy_usd": 0.39,
     "cash_usd": 9897.06,
-    "positions_value_usd": 111.48,
-    "deployed_pct": 1.11,
-    "total_pnl_usd": 8.54,
+    "positions_value_usd": 111.67,
+    "deployed_pct": 1.12,
+    "total_pnl_usd": 9.12,
     "total_pnl_pct": 0.09,
-    "unrealized_pnl_usd": -1104.85,
+    "unrealized_pnl_usd": -1104.66,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2254,
     "brier_market_score": 0.1803,
     "brier_unique_markets": 210,
-    "total_forecasts": 2893,
+    "total_forecasts": 2896,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 37.31,
     "politics": 7.11,
-    "economics": 67.06
+    "economics": 67.25
   },
   "equity_curve": [
     {
@@ -168,13 +168,6 @@
       "equity": 10305.94,
       "cash": 10305.94,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T21:46:58.155705+00:00",
-      "equity": 10305.94,
-      "cash": 9897.06,
-      "deployed_pct": 3.97,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T22:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.11,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T23:32:26.098757+00:00",
+      "equity": 10009.12,
+      "cash": 9897.06,
+      "deployed_pct": 1.12,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1715,
-      "current_value": 67.06,
-      "unrealized_pnl": -11.14,
+      "current_price": 0.172,
+      "current_value": 67.25,
+      "unrealized_pnl": -10.95,
       "p_yes": 0.1658,
       "p_blended": 0.1658,
       "edge_net": 0.0152,
@@ -4594,6 +4594,98 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2896,
+      "ts": "2026-12-14T23:32:26.096110+00:00",
+      "market_id": "0x014b9f90d1fc028a23283a374a1aeb640f000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.4200",
+      "p_blended": "0.3645",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0245",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is strictly based on Binance BTC/USDT 1-minute candle 'Low' price hitting or dropping below $42,000 between Dec 14 and Dec 20.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin's high annualized volatility (~85%) combined with a ~7.9% buffer makes a sudden flash crash or sharp liquidation wick entirely plausible within a 7-day window.",
+        "bear_case": "Current spot price sits comfortably above $45,500, requiring a ~7.9% downward move without any prominent macro catalysts driving sudden severe downside momentum right now.",
+        "summary_de": "Bitcoin liegt aktuell rund 7,9 % über der Marke von 42.000 USD, und angesichts der hohen Krypto-Volatilität ist ein kurzfristiger Docht (Flash-Crash) innerhalb der verbleibenden Tage durchaus im Bereich des Möglichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,580.00 (24h range: $45,038.00 - $47,989.60, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,000.00: -7.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-11.1%, distance = 0.74 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 2895,
+      "ts": "2026-12-14T23:32:22.441305+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1200",
+      "p_blind": "0.3200",
+      "p_blended": "0.1610",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0410",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any 1-minute Binance BTC/USDT candle reaches or exceeds $55,000 before the end of December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "High crypto volatility and potential end-of-year momentum could spark a rapid 21% upside spike to hit $55,000 within the remaining weeks of December.",
+        "bear_case": "Bitcoin is currently trading near $45,580, requiring a swift double-digit rally under typical holiday-season liquidity conditions, making a 21% spike unlikely.",
+        "summary_de": "Bitcoin müsste im Dezember ausgehend vom aktuellen Kurs von rund 45.580 US-Dollar noch um über 20 Prozent steigen, was angesichts der verbleibenden Zeit und der Marktbedingungen als eher unwahrscheinlich gilt.",
+        "news_used": [
+          "Predict.fun Gives Bitcoin 67% Chance of Reaching $45,000 This Year - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,580.00 (24h range: $45,038.00 - $47,989.60, 30d realized annualized vol: ~85%).\nDistance from live spot to $55,000.00: +20.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.2d (1-sigma move = +/-18.5%, distance = 1.02 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 2894,
+      "ts": "2026-12-14T23:32:21.055882+00:00",
+      "market_id": "0x01e12104652ad7bc135375ba0fb28d3198000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.2100",
+      "p_blind": "0.4200",
+      "p_blended": "0.2794",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0694",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute high candles reaching or exceeding $50,000 between Dec 14 and Dec 20, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin remains highly volatile with an annualized volatility around 85%, meaning a ~9.7% gap to $50,000 can be closed during intense intraday rallies given crypto's fat tails.",
+        "bear_case": "Current spot is around $45,580 and recent news indicates BTC is stalling below $50,000 amidst market resistance, requiring a substantial upward spike within a short 6-day window.",
+        "summary_de": "Der Bitcoin-Kurs notiert aktuell bei rund 45.580 USD und muss innerhalb der verbleibenden Woche um knapp zehn Prozent steigen, was angesichts der hohen Volatilität und der Fat-Tail-Eigenschaften von Kryptowährungen durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com",
+          "Bitcoin Rebounds Over Weekend but Stalls Below $50,000 - Seoul Economic Daily"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,580.00 (24h range: $45,038.00 - $47,989.60, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.2d (1-sigma move = +/-11.1%, distance = 0.83 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 2893,
       "ts": "2026-12-14T23:17:29.336842+00:00",
@@ -4611,7 +4703,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T23:31:04.657526+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute ETH/USDT low price reaching or dropping below $1,000 between Dec 14 and Dec 20.",
@@ -4640,7 +4732,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T23:31:04.396053+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low prices during the specified UTC range, matching standard spot candle data.",
@@ -4799,7 +4891,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T23:31:07.459050+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on Binance 1-minute candle high price for BTC/USDT through the end of the month.",
@@ -4831,7 +4923,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T23:31:06.894283+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle Low price for BTC/USDT during December 2026.",
@@ -5191,7 +5283,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T21:01:08.497598+00:00",
+      "last_checked_ts": "2026-12-14T23:31:05.327690+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle high price reaching or exceeding $52,000 during the specified UTC dates.",
@@ -5260,109 +5352,6 @@
         "bear_case": "Kontinuierlicher technologischer Fortschritt und Effizienzsteigerungen sowie neue Hardware führen zu stark sinkenden H100-Mietpreisen unter $3.00.",
         "summary_de": "Da GPU-Mietpreise historisch und durch Effizienzgewinne kontinuierlich fallen, ist ein Durchschnittspreis von über $3.00 im Dezember 2026 eher unwahrscheinlich.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2871,
-      "ts": "2026-12-14T20:02:32.446860+00:00",
-      "market_id": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
-      "question": "Iran full airspace closure by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2700",
-      "p_blind": "0.2500",
-      "p_blended": "0.2623",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0077",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T21:30:57.970566+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires general closure of the Tehran FIR not solely due to weather, applicable to all commercial flights by Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Escalating regional conflict and recent announcements of attacks and airspace restrictions suggest high volatility and potential for comprehensive airspace shutdowns.",
-        "bear_case": "Despite tensions and temporary regional closures, a total and sustained general closure of Iranian airspace remains a drastic economic measure rarely enacted unless under absolute existential threat.",
-        "summary_de": "Trotz aktueller Spannungen und regionaler Einschränkungen ist eine vollständige und allgemeine Schließung des iranischen Luftraums bis Jahresende unwahrscheinlich, bleibt aber ein reales Risiko.",
-        "news_used": [
-          "Kuwait Closes Airspace as Iran Announces New Wave of Attacks on Gulf States - Avi-Go",
-          "Polymarket Odds of Full Iranian Airspace Closure by 31 December Fall to 28%, Down About 24 Points in a Day - Avi-Go",
-          "Airspace Status as of 13 December 2026: Ukraine Closed, 16 EASA Bulletins Active, Gulf and Jeddah Notices Extended - Avi-Go",
-          "Polymarket Odds Today: Avengers Doomsday, Tesla-SpaceX, NFL - RG.org"
-        ]
-      }
-    },
-    {
-      "id": 2870,
-      "ts": "2026-12-14T20:02:24.460821+00:00",
-      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-      "question": "AI bubble burst in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5725",
-      "p_blind": "0.4500",
-      "p_blended": "0.5185",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0655",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T22:45:46.139072+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Bedingungen erfordern, dass mindestens drei spezifische Ereignisse innerhalb von 90 Tagen bis zum Jahresende 2026 eintreten (z.B. Kursstürze bei NVDA/SOXX, Pleiten von OpenAI/Anthropic etc.), was klar und messbar definiert ist.",
-        "base_rate": 0.25,
-        "bull_case": "Die Markterwartungen und Polymarket-Quoten für das Platzen der AI-Blase sind auf ca. 60% gestiegen, angetrieben durch Korrekturen bei Halbleiteraktien und wachsende Sorgen über die Tragfähigkeit der Infrastrukturinvestitionen.",
-        "bear_case": "Trotz steigender Skepsis und Warnungen vor Blasenrisiken müssen drei harte Schwellenwerte (wie 50% Kurssturz bei NVIDIA vom ATH, ein drastischer Verfall der H100-Mietpreise oder Insolvenzen von Top-Laboren) gleichzeitig innerhalb des engen Zeitfensters eintreten, was statistisch anspruchsvoll bleibt.",
-        "summary_de": "Die Wahrscheinlichkeit für das Platzen der AI-Blase im Jahr 2026 wird durch zunehmende Marktskepsis und fallende Tech-Aktien gestützt, jedoch müssen drei strenge quantitative Bedingungen gleichzeitig erfüllt werden.",
-        "news_used": [
-          "Polymarket odds of AI bubble bursting in 2026 climb to 60% as AI stocks fall - Crypto Briefing",
-          "BofA warns of 2008-style risks amid AI boom - Crypto Briefing",
-          "2027 Global Economy on Alert: Ten Black Swans Loom, From AI Bubble to U.S. Debt Default and an Oil Price Collapse - BigGo Finance",
-          "Logan planning commissioners address concerns about data centers bubble bursting - Cache Valley Daily",
-          "The S&P 500 Outlook 2027: Recessionary Bear Market With The AI Bubble Burst (SPY) - Seeking Alpha",
-          "Outlook 2027: A year of winners and losers for AI infrastructure? - IPE Real Assets"
-        ]
-      }
-    },
-    {
-      "id": 2869,
-      "ts": "2026-12-14T19:32:29.610968+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.9345",
-      "p_blind": "0.6200",
-      "p_blended": "0.8388",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T21:30:57.496547+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Marktregeln definieren eindeutig die finale Wochenendboxoffice nach The Numbers oder Box Office Mojo bis Januar 2027.",
-        "base_rate": 0.15,
-        "bull_case": "Rekordverdächtige Ticketverkäufe und massive Vorverkaufszahlen (u.a. bei AMC) deuten auf ein historisches Startwochenende hin, das die 400-Millionen-Dollar-Marke durchbrechen könnte.",
-        "bear_case": "Ein Inlandswochenende von 400 Millionen Dollar wäre ein absoluter Rekord in der Kinogeschichte (bisheriger Rekord liegt bei ca. 357 Millionen von Avengers: Endgame), was selbst für Blockbuster dieser Größenordnung extrem schwer zu erreichen ist.",
-        "summary_de": "Aktuelle Berichte und Rekord-Vorverkaufszahlen lassen eine realistische Chance auf ein historisches Einspielergebnis von über 400 Millionen US-Dollar am Startwochenende erkennen.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Opening Box Office Projections Top $400 Million Domestically - Forbes",
-          "‘Dunesday’ is nearly here – ‘Avengers: Doomsday’ and ‘Dune 3’ aim to break box office records - Decider",
-          "‘Avengers: Doomsday’ and ‘Dune: Part Three’ spark unprecedented cinema demand - The Express Tribune",
-          "Avengers: Doomsday and Dune 3 Destined for Biggest Weekend Ever at Box Office - Polygon.com",
-          "‘Dune 3’ and ‘Avengers: Doomsday’ smash AMC ticket sales record after raking in massive sum days before release - Page Six",
-          "Avengers: Doomsday could open to $876 million around the world - IMDb"
-        ]
       }
     }
   ],
@@ -6520,6 +6509,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2643,
+      "ts": "2026-12-14T23:32:26.099235+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1166,
+      "candidates_found": 32,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 84.06,
+      "errors": []
+    },
+    {
       "id": 2642,
       "ts": "2026-12-14T23:17:29.339475+00:00",
       "dry_run": 0,
@@ -6745,18 +6746,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 95.58,
-      "errors": []
-    },
-    {
-      "id": 2623,
-      "ts": "2026-12-14T17:17:43.157252+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1132,
-      "candidates_found": 25,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 116.64,
       "errors": []
     }
   ]
