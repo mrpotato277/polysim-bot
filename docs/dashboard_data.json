@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:02:12.094499+00:00",
+  "generated_at": "2026-12-14T21:17:08.013861+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
-    "brier_score": 0.1885,
-    "brier_resolved_count": 2015,
-    "brier_blind_score": 0.2264,
-    "brier_market_score": 0.1811,
-    "brier_unique_markets": 209,
-    "total_forecasts": 2875,
+    "brier_score": 0.1876,
+    "brier_resolved_count": 2017,
+    "brier_blind_score": 0.2254,
+    "brier_market_score": 0.1803,
+    "brier_unique_markets": 210,
+    "total_forecasts": 2877,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -168,13 +168,6 @@
       "equity": 10274.84,
       "cash": 10274.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T19:31:46.444327+00:00",
-      "equity": 10274.84,
-      "cash": 9897.06,
-      "deployed_pct": 3.68,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T20:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.1,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T21:17:07.562800+00:00",
+      "equity": 10006.84,
+      "cash": 9897.06,
+      "deployed_pct": 1.1,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4594,6 +4594,63 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2877,
+      "ts": "2026-12-14T21:17:07.559316+00:00",
+      "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3900",
+      "p_blind": "0.3500",
+      "p_blended": "0.3795",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0105",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Es gibt keine erkennbaren Unklarheiten bezüglich der Auflösung; die Daten stammen direkt vom Ornn OCPI-H100 Index für den Dezember 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Anhaltend starke Nachfrage nach KI-Infrastruktur und Compute-Kapazitäten könnte die H100-Mietpreise über der Marke von $2.90 halten.",
+        "bear_case": "Kontinuierlicher technologischer Fortschritt, Effizienzsteigerungen und die zunehmende Verfügbarkeit neuerer GPU-Generationen (wie Blackwell) treiben die H100-Preise weiter nach unten.",
+        "summary_de": "Aufgrund des historischen Preisverfalls bei Cloud-Compute und der Einführung neuerer GPU-Generationen ist ein durchschnittlicher H100-Mietpreis von über $2.90 im Dezember 2026 eher unwahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2876,
+      "ts": "2026-12-14T21:17:05.708031+00:00",
+      "market_id": "0x01590a19fda758343be7bafdb7786965c3000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $36,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0425",
+      "p_blind": "0.0300",
+      "p_blended": "0.0383",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0047",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based strictly on Binance BTC/USDT 1-minute candle Low price hitting or falling below $36,000 between Dec 14 and Dec 20.",
+        "base_rate": 0.05,
+        "bull_case": "High crypto volatility and potential sudden flash crashes or macro liquidations could trigger a sharp 22.5% drop over the 7-day observation window.",
+        "bear_case": "Bitcoin is currently trading safely around $46,425, requiring an unusually severe and rapid flash crash of over 22% within a week without any obvious major catalyst currently present.",
+        "summary_de": "Bitcoin müsste innerhalb einer Woche um über 22 Prozent fallen, um die Marke von 36.000 US-Dollar auf Binance zu erreichen, was angesichts des aktuellen Kurses von rund 46.400 US-Dollar und fehlender makroökonomischer Schocks ein eher unwahrscheinliches Szenario darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,425.10 (24h range: $46,093.20 - $47,990.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $36,000.00: -22.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-11.1%, distance = 2.29 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 2875,
       "ts": "2026-12-14T21:02:11.659222+00:00",
@@ -5277,7 +5334,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T18:30:57.949012+00:00",
+      "last_checked_ts": "2026-12-14T21:15:43.575289+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires explicit official announcement by Anthropic of a complete solution to a qualifying Millennium Prize problem by December 31, 2026.",
@@ -5317,69 +5374,6 @@
           "Predict.fun Gives Bitcoin 67% Chance of Reaching $45,000 This Year - www.tokenpost.com"
         ],
         "market_data": "BTC/USD live spot (Kraken): $46,583.10 (24h range: $46,474.90 - $48,232.30, 30d realized annualized vol: ~84%).\nDistance from live spot to $55,000.00: +18.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.5d (1-sigma move = +/-18.4%, distance = 0.90 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2852,
-      "ts": "2026-12-14T17:17:28.224700+00:00",
-      "market_id": "0x02854b697d77f0932dda16dc90645197e3008000000000000000000000000300",
-      "question": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-26T04:59:00+00:00",
-      "market_price": "0.9550",
-      "p_blind": "0.0800",
-      "p_blended": "0.8231",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T18:45:44.504706+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends entirely on the final counter displayed on the official NORAD Tracks Santa website for Christmas 2026.",
-        "base_rate": 0.05,
-        "bull_case": "NORAD's counter algorithm scales upward every year as global population increases, potentially reaching over 8.2 billion.",
-        "bear_case": "Historically, NORAD Tracks Santa final counts usually range between 7.2 billion and 8.0 billion gifts, making 8.2B+ historically unprecedented.",
-        "summary_de": "Der angegebene Bereich liegt höher als das historische Gesamtaufkommen der Geschenke bei NORAD, weshalb die Wahrscheinlichkeit für dieses spezifische Intervall gering ist.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 2851,
-      "ts": "2026-12-14T17:17:24.002500+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000500",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 460m and 475m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1200",
-      "p_blind": "0.2200",
-      "p_blended": "0.1583",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0383",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T20:01:04.497718+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Entscheidend ist das offizielle inländische (USA) 3-Tages-Einspielergebnis vom 18. bis 20. Dezember 2026 laut The Numbers oder Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Extrem hohe Vorverkaufszahlen und beispielloser Hype um Avengers: Doomsday lassen auf einen historischen Box-Office-Rekord im Dezember hoffen.",
-        "bear_case": "Ein Einspielergebnis zwischen 460 Mio. und 475 Mio. USD für ein einzelnes Wochenende ist historisch fast beispiellos (nur Endgame lag höher); die Schätzungen könnten auch darüber oder darunter liegen.",
-        "summary_de": "Trotz massiver Vorverkaufszahlen und historischer Erwartungen für das Eröffnungswochenende von Avengers: Doomsday bleibt das spezifische Zielband von 460 bis 475 Millionen US-Dollar hochgradig anspruchsvoll und statistisch unsicher.",
-        "news_used": [
-          "Avengers: Doomsday and Dune 3 Destined for Biggest Weekend Ever at Box Office - Polygon.com",
-          "\"Dunesday\": Avengers: Doomsday and Dune: Part Three target a billion-dollar worldwide opening weekend - KarloBag.eu",
-          "Avengers: Doomsday and Dune: Part Three Could Make December 18 the Biggest Box Office Weekend Ever - The Main Street Mouse",
-          "Avengers: Doomsday Crosses $500 Million in Global Pre-Sales, Eyes Endgame's Historic Worldwide Opening Record - Sacnilk",
-          "‘Avengers: Doomsday,’ ‘Dune: Part Three’ Breaks AMC Presale Record to Top $100 Million - Yahoo",
-          "Avengers: Doomsday could open to $876 million around the world - Pirates and Princesses"
-        ]
       }
     }
   ],
@@ -6537,6 +6531,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2636,
+      "ts": "2026-12-14T21:17:07.563864+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1140,
+      "candidates_found": 49,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 85.83,
+      "errors": []
+    },
+    {
       "id": 2635,
       "ts": "2026-12-14T21:02:11.670396+00:00",
       "dry_run": 0,
@@ -6769,20 +6775,6 @@
       "trades_executed": 0,
       "duration_sec": 76.0,
       "errors": []
-    },
-    {
-      "id": 2616,
-      "ts": "2026-12-14T15:32:01.023774+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1125,
-      "candidates_found": 35,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.04,
-      "errors": [
-        "Forecaster error for 0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
