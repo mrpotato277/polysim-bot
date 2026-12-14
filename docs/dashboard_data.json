@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:46:41.222366+00:00",
+  "generated_at": "2026-12-14T03:02:13.557019+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,38 +11,32 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9991.9,
-    "reconciled_equity_usd": 9991.9,
+    "equity_usd": 9991.51,
+    "reconciled_equity_usd": 9991.51,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 94.84,
+    "positions_value_usd": 94.45,
     "deployed_pct": 0.95,
-    "total_pnl_usd": -8.1,
+    "total_pnl_usd": -8.49,
     "total_pnl_pct": -0.08,
-    "unrealized_pnl_usd": -1121.49,
+    "unrealized_pnl_usd": -1121.88,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.62,
-    "brier_score": 0.2009,
-    "brier_resolved_count": 1731,
-    "brier_blind_score": 0.2365,
-    "brier_market_score": 0.1941,
-    "brier_unique_markets": 184,
-    "total_forecasts": 2736,
+    "brier_score": 0.1999,
+    "brier_resolved_count": 1732,
+    "brier_blind_score": 0.2354,
+    "brier_market_score": 0.1931,
+    "brier_unique_markets": 185,
+    "total_forecasts": 2737,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 40.42,
     "politics": 7.11,
-    "economics": 47.31
+    "economics": 46.92
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-07T03:00:00+00:00",
-      "equity": 10377.9,
-      "cash": 10377.9,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-07T04:00:00+00:00",
       "equity": 10377.9,
@@ -174,13 +168,6 @@
       "equity": 10371.68,
       "cash": 10371.68,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T01:02:12.867716+00:00",
-      "equity": 10371.69,
-      "cash": 9897.06,
-      "deployed_pct": 4.58,
-      "source": "bot"
     },
     {
       "ts": "2026-12-08T01:16:43.437620+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-14T03:00:00+00:00",
+      "equity": 9991.51,
+      "cash": 9991.51,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-14T03:02:13.161683+00:00",
+      "equity": 9991.51,
+      "cash": 9897.06,
+      "deployed_pct": 0.95,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.121,
-      "current_value": 47.31,
-      "unrealized_pnl": -30.89,
+      "current_price": 0.12,
+      "current_value": 46.92,
+      "unrealized_pnl": -31.28,
       "p_yes": 0.207,
       "p_blended": 0.207,
       "edge_net": 0.076,
@@ -4594,6 +4594,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2737,
+      "ts": "2026-12-14T03:02:13.146746+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2520",
+      "p_blind": "0.4500",
+      "p_blended": "0.3200",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0690",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT during December; standard crypto exchange resolution.",
+        "base_rate": 0.42,
+        "bull_case": "Bitcoin has dropped significantly recently (over 30% in a month) and trades near $47,600, leaving only a ~16% gap to $40,000 with high crypto volatility (~84% annualized).",
+        "bear_case": "A 16% drop in roughly 18 days requires a substantial continuation of the downward trend, and current spot prices may hold above $40,000 if macro support or buyer interest steps in.",
+        "summary_de": "Angesichts der hohen Kryptowährungs-Volatilität und des starken jüngsten Kursrückgangs ist ein Rücksetzer auf 40.000 US-Dollar im Dezember durchaus plausibel, wenn auch kein Selbstläufer.",
+        "news_used": [
+          "Bitcoin Falls 31% in a Month. Is $40,833 the Floor Below? - Altcoin Buzz",
+          "Bitcoin Falls 36% in a Month, So Where Is Its Floor? - Altcoin Buzz"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,614.70 (24h range: $47,108.60 - $48,700.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -16.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.1d (1-sigma move = +/-18.8%, distance = 0.93 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2736,
       "ts": "2026-12-14T02:46:40.938098+00:00",
@@ -5082,7 +5114,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-14T03:01:01.968414+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln beziehen sich eindeutig auf den arithmetischen Mittelwert des Ornn OCPI-H100 Index im Dezember 2026, der auf data.ornn.com veröffentlicht wird.",
@@ -5298,7 +5330,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-14T01:00:58.990994+00:00",
+      "last_checked_ts": "2026-12-14T03:01:04.449906+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires precise monitoring of direct air or missile strikes between Israel and Iran until December 31, 2026, 11:59 PM IRST.",
@@ -5342,34 +5374,6 @@
           "Polymarket Odds Today: Iran Airspace, OpenAI IPO, Army-Navy - RG.org"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,801.20 (24h range: $47,376.40 - $48,700.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $45,000.00: -5.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 18.2d (1-sigma move = +/-18.8%, distance = 0.32 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2712,
-      "ts": "2026-12-14T00:31:54.219866+00:00",
-      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5550",
-      "p_blind": "0.3000",
-      "p_blended": "0.4887",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0713",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-14T01:45:42.675979+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official Ornn OCPI-H200 index arithmetic mean for December 2026.",
-        "base_rate": 0.35,
-        "bull_case": "High demand for specialized AI infrastructure and constrained supply of H200 accelerators could keep rental prices elevated above $6.00 through December 2026.",
-        "bear_case": "Rapid hardware depreciation, adoption of newer GPU architectures (like Blackwell), and increasing competition could drive H200 rental prices well below $6.00.",
-        "summary_de": "Aufgrund des technischen Fortschritts und der Alterung der Hardware ist zu erwarten, dass die Mietpreise für H200-Beschleuniger bis Dezember 2026 unter sechs Dollar fallen.",
-        "news_used": []
       }
     }
   ],
@@ -6527,6 +6531,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2572,
+      "ts": "2026-12-14T03:02:13.162373+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1129,
+      "candidates_found": 29,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.85,
+      "errors": []
+    },
+    {
       "id": 2571,
       "ts": "2026-12-14T02:46:40.944235+00:00",
       "dry_run": 0,
@@ -6752,18 +6768,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 78.78,
-      "errors": []
-    },
-    {
-      "id": 2552,
-      "ts": "2026-12-13T22:02:10.755413+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1124,
-      "candidates_found": 41,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.78,
       "errors": []
     }
   ]
