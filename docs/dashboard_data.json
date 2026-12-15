@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:17:57.931988+00:00",
+  "generated_at": "2026-12-15T20:32:06.757880+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9991.92,
-    "reconciled_equity_usd": 9991.92,
+    "equity_usd": 9992.31,
+    "reconciled_equity_usd": 9992.31,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 94.86,
+    "positions_value_usd": 95.25,
     "deployed_pct": 0.95,
-    "total_pnl_usd": -8.08,
+    "total_pnl_usd": -7.69,
     "total_pnl_pct": -0.08,
-    "unrealized_pnl_usd": -1121.47,
+    "unrealized_pnl_usd": -1121.08,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2164,
     "brier_market_score": 0.1768,
     "brier_unique_markets": 222,
-    "total_forecasts": 3055,
+    "total_forecasts": 3056,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 27.99,
     "other": 9.78,
-    "economics": 57.09
+    "economics": 57.48
   },
   "equity_curve": [
     {
@@ -186,13 +186,6 @@
       "equity": 10228.1,
       "cash": 10228.1,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T21:02:16.099334+00:00",
-      "equity": 10228.11,
-      "cash": 9897.06,
-      "deployed_pct": 3.24,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T21:16:51.492476+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T20:32:06.489240+00:00",
+      "equity": 9992.31,
+      "cash": 9897.06,
+      "deployed_pct": 0.95,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.146,
-      "current_value": 57.09,
-      "unrealized_pnl": -21.11,
+      "current_price": 0.147,
+      "current_value": 57.48,
+      "unrealized_pnl": -20.72,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4594,6 +4594,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3056,
+      "ts": "2026-12-15T20:32:06.487267+00:00",
+      "market_id": "0x01fbcce3bb9d784e94d43966ff7347ca0a000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.2400",
+      "p_blended": "0.1055",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle high prices for BTC/USDT during the specified week.",
+        "base_rate": 0.22,
+        "bull_case": "High crypto volatility and fat tails mean a sudden 14.5% rally over a 7-day window is entirely feasible given historical crypto market dynamics.",
+        "bear_case": "Bitcoin is currently trading near $45,422, requiring a significant and sustained bullish impulse of over 14% within just a few days to breach the $52,000 threshold.",
+        "summary_de": "Bitcoin liegt derzeit deutlich unter der Marke von 52.000 US-Dollar, weshalb für ein Erreichen des Ziels innerhalb weniger Tage ein starker und historisch ungewöhnlicher Kurssprung erforderlich wäre.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,422.80 (24h range: $43,636.70 - $46,608.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,000.00: +14.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-10.2%, distance = 1.33 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 3055,
       "ts": "2026-12-15T20:17:57.378321+00:00",
@@ -4611,7 +4640,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:30:54.885040+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -4674,7 +4703,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:30:55.686461+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance 1-minute candle Low price for BTC/USDT before the end of the month.",
@@ -4706,7 +4735,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:30:54.645570+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
@@ -4933,7 +4962,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:30:55.384637+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on who officially holds the position of head of state on Dec 31, 2026, according to official government information or the UN list.",
@@ -4966,7 +4995,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:30:55.231435+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify that the official head of state at the deadline (Dec 31, 2026, 12 PM ET) or UN recognition determines the outcome.",
@@ -5226,7 +5255,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:30:54.765342+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly rely on Binance 1-minute BTC/USDT high candles through 11:59 PM ET on the last day of the month.",
@@ -5372,38 +5401,6 @@
           "Here’s what happened in crypto today"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,345.60 (24h range: $43,636.70 - $46,833.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -11.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-10.7%, distance = 1.17 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3031,
-      "ts": "2026-12-15T18:31:57.432898+00:00",
-      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $42,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.6365",
-      "p_blind": "0.7000",
-      "p_blended": "0.6682",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0352",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T20:15:47.689075+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle Low price for BTC/USDT must touch or go below $42,500 before the month ends.",
-        "base_rate": 0.65,
-        "bull_case": "Bitcoin is experiencing high volatility (84% annualized vol), and spot prices recently dipped near mid-$43,000s, making a further ~6.3% drop entirely plausible within the remaining half of the month.",
-        "bear_case": "Current spot is above $45,300 and macroeconomic conditions or short-term momentum could keep prices elevated, preventing a drop to $42,500 before the end of December.",
-        "summary_de": "Angesichts der hohen Volatilität und der Kursnähe zum Schwellenwert ist ein Rücksetzer auf 42.500 Dollar im Dezember durchaus wahrscheinlich.",
-        "news_used": [
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
-          "Fixed Price, Dedicated Team or Retainer: What a Software Development Company Costs in 2027 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,345.60 (24h range: $43,636.70 - $46,833.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $42,500.00: -6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.4d (1-sigma move = +/-17.9%, distance = 0.36 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6561,6 +6558,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2718,
+      "ts": "2026-12-15T20:32:06.489828+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1119,
+      "candidates_found": 40,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.85,
+      "errors": []
+    },
+    {
       "id": 2717,
       "ts": "2026-12-15T20:17:57.392289+00:00",
       "dry_run": 0,
@@ -6822,20 +6831,6 @@
       "trades_executed": 0,
       "duration_sec": 63.46,
       "errors": []
-    },
-    {
-      "id": 2698,
-      "ts": "2026-12-15T15:32:58.211148+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1219,
-      "candidates_found": 70,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 113.12,
-      "errors": [
-        "Forecaster error for 0x01e9c8c3ca26fa1a67c0036a652f43e625000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
