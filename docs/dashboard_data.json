@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:03:01.567710+00:00",
+  "generated_at": "2026-12-15T23:17:03.732431+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,30 +11,29 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10876.4,
-    "reconciled_equity_usd": 10876.643256,
-    "equity_discrepancy_usd": -0.24,
+    "equity_usd": 9957.93,
+    "reconciled_equity_usd": 9957.93,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 979.583256,
-    "deployed_pct": 9.01,
-    "total_pnl_usd": 876.4,
-    "total_pnl_pct": 8.76,
-    "unrealized_pnl_usd": -236.99,
+    "positions_value_usd": 60.87,
+    "deployed_pct": 0.61,
+    "total_pnl_usd": -42.07,
+    "total_pnl_pct": -0.42,
+    "unrealized_pnl_usd": -237.77,
     "total_trades": 674,
-    "win_rate_pct": 63.6,
-    "max_drawdown_pct": -24.75,
-    "brier_score": 0.1817,
-    "brier_resolved_count": 2074,
-    "brier_blind_score": 0.2164,
-    "brier_market_score": 0.1768,
-    "brier_unique_markets": 222,
-    "total_forecasts": 3074,
-    "circuit_breaker_active": false
+    "win_rate_pct": 60.9,
+    "max_drawdown_pct": -24.87,
+    "brier_score": 0.1814,
+    "brier_resolved_count": 2137,
+    "brier_blind_score": 0.2177,
+    "brier_market_score": 0.1761,
+    "brier_unique_markets": 223,
+    "total_forecasts": 3078,
+    "circuit_breaker_active": true
   },
   "category_exposure": {
-    "other": 917.93,
     "politics": 7.11,
-    "economics": 54.54
+    "economics": 53.76
   },
   "equity_curve": [
     {
@@ -180,13 +179,6 @@
       "equity": 10153.81,
       "cash": 10153.81,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T23:16:26.417626+00:00",
-      "equity": 10154.0,
-      "cash": 9897.06,
-      "deployed_pct": 2.53,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T23:32:25.389246+00:00",
@@ -4544,24 +4536,16 @@
       "cash": 9897.06,
       "deployed_pct": 9.01,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T23:17:02.311639+00:00",
+      "equity": 9957.93,
+      "cash": 9897.06,
+      "deployed_pct": 0.61,
+      "source": "bot"
     }
   ],
   "open_positions": [
-    {
-      "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
-      "question": "Israel x Iran ceasefire continues through December 15?",
-      "category": "other",
-      "outcome": "No",
-      "quantity": 6219.06,
-      "avg_entry_price": 0.1476,
-      "current_price": 0.1476,
-      "current_value": 917.933256,
-      "unrealized_pnl": 0.0,
-      "p_yes": 0.9126,
-      "p_blended": 0.0874,
-      "edge_net": 0.0,
-      "rationale": "Da keine unmittelbaren Anzeichen für einen Bruch des Waffenstillstands vorliegen, überwiegt die Wahrscheinlichkeit, dass dieser bis zum Fristende hält."
-    },
     {
       "market_id": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
       "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
@@ -4584,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1395,
-      "current_value": 54.54,
-      "unrealized_pnl": -23.66,
+      "current_price": 0.1375,
+      "current_value": 53.76,
+      "unrealized_pnl": -24.44,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4594,6 +4578,130 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3078,
+      "ts": "2026-12-15T23:17:02.309182+00:00",
+      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
+      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6955",
+      "p_blind": "0.0200",
+      "p_blended": "0.3535",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.3545",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official CDC measles case counter for the calendar year 2026.",
+        "base_rate": 0.05,
+        "bull_case": "A severe nationwide outbreak coupled with declining vaccination rates could cause U.S. measles cases to spike exponentially into the tens of thousands, historically unseen since elimination.",
+        "bear_case": "Historically, U.S. measles cases remain in the hundreds or low thousands, and even major recent outbreaks (like 2019 or 2024) stayed well below 2,000 cases, making 10,000 an extremely high threshold.",
+        "summary_de": "Historisch verzeichnet die USA selbst in Jahren mit größeren Ausbrüchen selten mehr als paar tausend Masernfälle, weshalb die Schwelle von 10.000 extrem unwahrscheinlich bleibt.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 3077,
+      "ts": "2026-12-15T23:16:57.254784+00:00",
+      "market_id": "0x5c81a3be20f0f627edde217d5ad2ac0d1b03830bfc163ec5ce6a31a66639180c",
+      "question": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
+      "category": "culture",
+      "end_date": "2026-12-21T23:59:00+00:00",
+      "market_price": "0.0800",
+      "p_blind": "0.7200",
+      "p_blended": "0.2802",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Rotten Tomatoes Tomatometer score at the specified Monday deadline after release.",
+        "base_rate": 0.75,
+        "bull_case": "Early reviews from the world premiere indicate a 69% Tomatometer score based on initial critic reviews, comfortably above the 65 threshold.",
+        "bear_case": "Initial scores from early samples can fluctuate significantly as the review pool expands toward wide release.",
+        "summary_de": "Frühe Kritiken nach der Weltpremiere zeigen einen Tomatometer-Wert von 69 Prozent, was über der Schwelle von 65 liegt.",
+        "news_used": [
+          "‘Avengers: Doomsday’ Rotten Tomatoes: Polymarket Odds Dip After World Premiere in LA - Action Network",
+          "Avengers: Doomsday Rotten Tomatoes Score Predictions - Action Network",
+          "Avengers: Doomsday Rotten Tomatoes Score: 69% for 55+ - Action Network",
+          "Highest temperature in Boston on Dec 15, 2026? - Coinbase",
+          "What will the biggest earthquake be on Dec 15, 2026? - Coinbase",
+          "Israel's October 7 Inquiry: What Eisenkot's New Commission Can Investigate - Around Prague"
+        ]
+      }
+    },
+    {
+      "id": 3076,
+      "ts": "2026-12-15T23:16:52.424370+00:00",
+      "market_id": "0x0126277ba8b2a6058f9dcc1ba5cff89a49000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $34,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0515",
+      "p_blind": "0.0300",
+      "p_blended": "0.0438",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.02,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (~84% annualized), meaning a sudden flash crash or liquidation cascade could theoretically bridge a 24% gap in a single week.",
+        "bear_case": "Bitcoin is currently trading near $44,742, requiring a massive ~24% drop within a few days to reach $34,000, which is over 2.7 standard deviations away and statistically very unlikely given current volatility.",
+        "summary_de": "Ein Rückgang von Bitcoin auf 34.000 USD erfordert einen unrealistisch großen Einbruch von rund 24 Prozent innerhalb weniger Tage, weshalb ein negatives Ergebnis äußerst wahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,742.20 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $34,000.00: -24.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.2d (1-sigma move = +/-10.1%, distance = 2.72 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 3075,
+      "ts": "2026-12-15T23:16:47.312134+00:00",
+      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.4500",
+      "p_blended": "0.2125",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0625",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt entscheidet sich eindeutig anhand des Chatbot Arena LLM Leaderboards am 31. Dezember 2026 um 12:00 PM ET.",
+        "base_rate": 0.4,
+        "bull_case": "Google verfügt über enorme Rechenressourcen, hochentwickelte TPUs und eine starke Forschungshistorie (Gemini-Serie), wodurch sie bis Ende 2026 die Spitzenposition in der Chatbot Arena einnehmen oder verteidigen können.",
+        "bear_case": "Konkurrenten wie OpenAI, Anthropic oder Open-Source-Initiativen könnten Google bei der Modellleistung übertreffen und den ersten Platz im Leaderboard halten.",
+        "summary_de": "Google hat gute Chancen mit seiner starken KI-Forschung, konkurriert jedoch hart mit anderen führenden Laboren wie OpenAI und Anthropic um den Spitzenplatz im Chatbot Arena Leaderboard.",
+        "news_used": [
+          "Lyria 4: What Google's New Music Model Does, What It Costs and How to Use It - Fello AI"
+        ]
+      }
+    },
     {
       "id": 3074,
       "ts": "2026-12-15T23:03:01.003497+00:00",
@@ -4811,7 +4919,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T23:15:48.610814+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026 at 12:00 PM ET.",
@@ -5236,7 +5344,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-15T20:30:54.885040+00:00",
+      "last_checked_ts": "2026-12-15T23:15:48.811059+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -5278,137 +5386,6 @@
           "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe",
           "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark - Koimoi",
           "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (2 Day to Go) - Bollymoviereviewz",
-          "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever - CBC"
-        ]
-      }
-    },
-    {
-      "id": 3053,
-      "ts": "2026-12-15T20:17:48.207782+00:00",
-      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $35,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1600",
-      "p_blended": "0.1510",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0110",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T20:30:55.686461+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution rules based on Binance 1-minute candle Low price for BTC/USDT before the end of the month.",
-        "base_rate": 0.18,
-        "bull_case": "Crypto markets are highly volatile with fat tails, meaning sudden liquidity cascades, macroeconomic shocks, or sudden liquidations could trigger a rapid 23% flash crash before the end of December.",
-        "bear_case": "Bitcoin is currently trading near $45,350 and would need a massive 22.8% drop in just over two weeks, whereas current 16-day volatility implies a downward move of that magnitude is statistically unlikely without a major exogenous black swan.",
-        "summary_de": "Bitcoin handelt stabil über 45.000 US-Dollar, sodass ein Rücksetzer auf 35.000 US-Dollar innerhalb von zwei Wochen trotz hoher Krypto-Volatilität unwahrscheinlich ist.",
-        "news_used": [
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
-          "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,359.30 (24h range: $43,636.70 - $46,608.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $35,000.00: -22.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.4d (1-sigma move = +/-17.8%, distance = 1.45 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3052,
-      "ts": "2026-12-15T20:17:41.283296+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6540",
-      "p_blind": "0.4200",
-      "p_blended": "0.5760",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0900",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T20:30:54.645570+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI continues to release cutting-edge models (like recent voice/agent models and GPT series updates) maintaining competitive dominance at the top of the Chatbot Arena.",
-        "bear_case": "Intense competition from Google, Anthropic, and open-source labs could easily surpass OpenAI's top models by late 2026.",
-        "summary_de": "Trotz starker neuer Modelle von OpenAI bleibt der Wettbewerb an der Spitze des Chatbot-Arena-Leaderboards im Dezember 2026 hochgradig umkämpft.",
-        "news_used": [
-          "OpenAI Letter to Albanese: Cyber Models for Australia - explainx.ai",
-          "ChatGPT Skydive: What It Is, Who Gets It and How to Use It on Mac - Fello AI",
-          "OpenAI releases 'Skydive,' an AI model you can control by talking to it - Yahoo Finance",
-          "OpenAI Wants to Replace Your Mouse, Keyboard With Skydive Voice Agent - PCMag",
-          "xQc Rage-Prompts AI Agents to Build Games With OpenAI's Help - Gizmodo",
-          "OpenAI redeems itself after GPT-6.2's failure: New GPT-6.3 Astra ranks second among AI models - Mezha"
-        ]
-      }
-    },
-    {
-      "id": 3051,
-      "ts": "2026-12-15T20:02:03.910837+00:00",
-      "market_id": "0x014199c480afc8a2951ea3b183d7b51bf5000000000000000000000000000000",
-      "question": "Will Ethereum reach $1,600 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0950",
-      "p_blind": "0.2200",
-      "p_blended": "0.1231",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:01:10.859272+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules explicitly rely on Binance 1-minute candle High price for ETH/USDT between Dec 14 and Dec 20.",
-        "base_rate": 0.2,
-        "bull_case": "Crypto markets exhibit high volatility and fat tails, meaning a 13.6% upward spike over a 6-day window is well within normal intraday swings given ~75% annualized volatility.",
-        "bear_case": "ETH is currently trading around $1,408 and requires a rapid move to $1,600 (+13.6%), which requires strong positive catalysts that are currently absent in a sluggish weekend/mid-December market.",
-        "summary_de": "Ethereum notiert derzeit bei rund 1408 US-Dollar und benötigt einen Anstieg von über 13 Prozent innerhalb weniger Tage, um die Marke von 1600 US-Dollar zu erreichen, was bei moderater Volatilität und ohne aktuelle Katalysatoren weniger wahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,407.98 (24h range: $1,352.70 - $1,447.67, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,600.00: +13.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-9.1%, distance = 1.41 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 3050,
-      "ts": "2026-12-15T20:02:02.495847+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1560",
-      "p_blind": "0.3500",
-      "p_blended": "0.2374",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0854",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T20:45:43.537345+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Tracking indicates unprecedented demand and historical pre-sales, but unexpected drops or poor walk-up business could keep the domestic opening weekend below $400 million.",
-        "bear_case": "Major industry tracking and Variety reports explicitly project a $400 million-plus domestic debut, which would make the opening weekend NOT less than 400m.",
-        "summary_de": "Aktuelle Branchenberichte prognostizieren ein Einspielergebnis von über 400 Millionen US-Dollar für das Eröffnungswochenende, wodurch die Wahrscheinlichkeit eines Ergebnisses unter 400 Millionen sinkt.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety",
-          "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe",
-          "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark - Koimoi",
-          "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (2 Day to Go) - Bollymoviereviewz",
-          "Avengers: Doomsday opening weekend advance nears Rs. 190 crores in India, with 48.76 lakh tickets already sold - Bollywood Hungama",
           "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever - CBC"
         ]
       }
@@ -6568,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2727,
+      "ts": "2026-12-15T23:17:02.312112+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1237,
+      "candidates_found": 54,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 74.7,
+      "errors": []
+    },
+    {
       "id": 2726,
       "ts": "2026-12-15T23:03:01.044045+00:00",
       "dry_run": 0,
@@ -6810,18 +6799,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 101.32,
-      "errors": []
-    },
-    {
-      "id": 2707,
-      "ts": "2026-12-15T17:47:30.444754+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1270,
-      "candidates_found": 46,
-      "llm_calls": 9,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 106.5,
       "errors": []
     }
   ]
