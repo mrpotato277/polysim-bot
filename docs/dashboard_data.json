@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:47:22.439038+00:00",
+  "generated_at": "2026-12-15T20:02:04.214201+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,38 +11,32 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9995.98,
-    "reconciled_equity_usd": 9995.98,
+    "equity_usd": 9988.98,
+    "reconciled_equity_usd": 9988.98,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 98.92,
-    "deployed_pct": 0.99,
-    "total_pnl_usd": -4.02,
-    "total_pnl_pct": -0.04,
-    "unrealized_pnl_usd": -1117.41,
+    "positions_value_usd": 91.92,
+    "deployed_pct": 0.92,
+    "total_pnl_usd": -11.02,
+    "total_pnl_pct": -0.11,
+    "unrealized_pnl_usd": -1124.41,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
-    "brier_score": 0.1824,
-    "brier_resolved_count": 2071,
-    "brier_blind_score": 0.2172,
-    "brier_market_score": 0.1774,
-    "brier_unique_markets": 221,
-    "total_forecasts": 3049,
+    "brier_score": 0.1817,
+    "brier_resolved_count": 2074,
+    "brier_blind_score": 0.2164,
+    "brier_market_score": 0.1768,
+    "brier_unique_markets": 222,
+    "total_forecasts": 3051,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 34.2,
+    "geopolitics": 27.99,
     "other": 9.78,
-    "economics": 54.94
+    "economics": 54.15
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-08T20:00:00+00:00",
-      "equity": 10274.84,
-      "cash": 10274.84,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-08T21:00:00+00:00",
       "equity": 10305.94,
@@ -186,13 +180,6 @@
       "equity": 10230.06,
       "cash": 10230.06,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T20:32:11.511788+00:00",
-      "equity": 10230.06,
-      "cash": 9897.06,
-      "deployed_pct": 3.26,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T20:46:39.639416+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.99,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T20:00:00+00:00",
+      "equity": 9988.98,
+      "cash": 9988.98,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-15T20:02:03.915325+00:00",
+      "equity": 9988.98,
+      "cash": 9897.06,
+      "deployed_pct": 0.92,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.0055,
-      "current_value": 34.2,
-      "unrealized_pnl": -883.49,
+      "current_price": 0.0045,
+      "current_value": 27.99,
+      "unrealized_pnl": -889.7,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1405,
-      "current_value": 54.94,
-      "unrealized_pnl": -23.26,
+      "current_price": 0.1385,
+      "current_value": 54.15,
+      "unrealized_pnl": -24.05,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4594,6 +4594,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3051,
+      "ts": "2026-12-15T20:02:03.910837+00:00",
+      "market_id": "0x014199c480afc8a2951ea3b183d7b51bf5000000000000000000000000000000",
+      "question": "Will Ethereum reach $1,600 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.2200",
+      "p_blended": "0.1231",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance 1-minute candle High price for ETH/USDT between Dec 14 and Dec 20.",
+        "base_rate": 0.2,
+        "bull_case": "Crypto markets exhibit high volatility and fat tails, meaning a 13.6% upward spike over a 6-day window is well within normal intraday swings given ~75% annualized volatility.",
+        "bear_case": "ETH is currently trading around $1,408 and requires a rapid move to $1,600 (+13.6%), which requires strong positive catalysts that are currently absent in a sluggish weekend/mid-December market.",
+        "summary_de": "Ethereum notiert derzeit bei rund 1408 US-Dollar und benötigt einen Anstieg von über 13 Prozent innerhalb weniger Tage, um die Marke von 1600 US-Dollar zu erreichen, was bei moderater Volatilität und ohne aktuelle Katalysatoren weniger wahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,407.98 (24h range: $1,352.70 - $1,447.67, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,600.00: +13.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-9.1%, distance = 1.41 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 3050,
+      "ts": "2026-12-15T20:02:02.495847+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1560",
+      "p_blind": "0.3500",
+      "p_blended": "0.2374",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0854",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Tracking indicates unprecedented demand and historical pre-sales, but unexpected drops or poor walk-up business could keep the domestic opening weekend below $400 million.",
+        "bear_case": "Major industry tracking and Variety reports explicitly project a $400 million-plus domestic debut, which would make the opening weekend NOT less than 400m.",
+        "summary_de": "Aktuelle Branchenberichte prognostizieren ein Einspielergebnis von über 400 Millionen US-Dollar für das Eröffnungswochenende, wodurch die Wahrscheinlichkeit eines Ergebnisses unter 400 Millionen sinkt.",
+        "news_used": [
+          "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety",
+          "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe",
+          "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark - Koimoi",
+          "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (2 Day to Go) - Bollymoviereviewz",
+          "Avengers: Doomsday opening weekend advance nears Rs. 190 crores in India, with 48.76 lakh tickets already sold - Bollywood Hungama",
+          "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever - CBC"
+        ]
+      }
+    },
     {
       "id": 3049,
       "ts": "2026-12-15T19:47:18.888373+00:00",
@@ -4872,7 +4936,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:01:02.312727+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based on Binance BTC/USDT 1-minute high candle reaching or exceeding $47,500 before the deadline.",
@@ -5229,7 +5293,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:01:01.000422+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official MPC meeting statement on December 17, 2026 regarding a 25 bps increase.",
@@ -5261,7 +5325,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T20:01:02.168979+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on 1-minute Binance BTC/USDT low candles. Standard crypto exchange data rules apply.",
@@ -5335,77 +5399,6 @@
         "bear_case": "Schneller technologischer Fortschritt und steigendes Angebot an alternativen GPUs führen zu einem Preisverfall unter 6 US-Dollar.",
         "summary_de": "Der Durchschnittspreis für H200-Mietkapazitäten im Dezember 2026 hängt stark von der langfristigen Nachfrage und dem Angebot an KI-Hardware ab, wobei eine leichte Tendenz zu hohen Preisen besteht.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3026,
-      "ts": "2026-12-15T18:02:41.187965+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000400",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0800",
-      "p_blind": "0.1200",
-      "p_blended": "0.0977",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T18:15:43.011622+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day weekend box office on The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.15,
-        "bull_case": "Unprecedented hype and massive global pre-sales indicate an exceptionally large opening weekend, pushing towards the upper historical boundaries of comic book blockbusters.",
-        "bear_case": "An opening weekend box office between $445m and $460m domestic would shatter all-time records (previous record held by Avengers: Endgame at $357m), making this extreme bracket statistically unlikely despite massive tracking.",
-        "summary_de": "Obwohl der Vorverkauf für Avengers: Doomsday rekordverdächtig hoch ist, erscheint ein Inland-Startwochenende zwischen 445 und 460 Millionen US-Dollar angesichts der historischen Bestmarken als äußerst ambitioniert und statistisch unwahrscheinlich.",
-        "news_used": [
-          "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe",
-          "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark - Koimoi",
-          "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (2 Day to Go) - Bollymoviereviewz",
-          "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Face in a Billion-Dollar Box Office Showdown for the Holidays - Popviewers",
-          "Pinkvilla Forecasts: Avengers Doomsday box office & King trailer news update - FlipItMoney",
-          "Avengers: Doomsday opening weekend advance nears Rs. 190 crores in India, with 48.76 lakh tickets already sold - Bollywood Hungama"
-        ]
-      }
-    },
-    {
-      "id": 3025,
-      "ts": "2026-12-15T18:02:33.018429+00:00",
-      "market_id": "0x015fe3a99e8052cbcc8504db8f9a8bcc89000000000000000000000000000000",
-      "question": "Will the price of Ethereum be above $1,500 on December 19?",
-      "category": "crypto",
-      "end_date": "2026-12-19T17:00:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.3200",
-      "p_blended": "0.1868",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the Binance 1-minute candle Close price for ETH/USDT at 12:00 ET on Dec 19, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Ethereum is currently trading around $1,395, requiring a roughly 7.5% rally over the next few days, which is entirely plausible given historical crypto volatility and upcoming network testnet upgrades.",
-        "bear_case": "ETH is currently under heavy selling pressure, holding below $1,450 with large exit queues and bearish sentiment threatening further declines towards the $1,200-$1,300 range.",
-        "summary_de": "Ethereum handelt derzeit deutlich unter der Marke von 1.500 US-Dollar, benötigt jedoch nur einen moderaten Anstieg von rund 7,5 Prozent innerhalb von vier Tagen, um das Ziel zu erreichen.",
-        "news_used": [
-          "BitMine stock at risk of a steep crash as Tom Lee’s Ethereum bet unravels - Invezz",
-          "Ethereum Price Forecast Ahead of Glamsterdam Upgrade on Hoodi Testnet: Will ETH Rally? - CoinGape",
-          "Ethereum Price Under Pressure: What Needs to Happen for ETH to Reclaim $1,500? - Coinpedia",
-          "Glamsterdam Hits Hoodi Today: Can It Lift ETH Back Above $1,500? - WEEX",
-          "Why Ethereum price could plunge another 15% as selling risks mount - Cryptonews.net",
-          "Ethereum ETH-USD Holds $1,449 as ETHA's $243M Bid Meets a 1.47M ETH Exit Queue; $1,660 in Sight - TradingNEWS"
-        ],
-        "market_data": "ETH/USD live spot (Kraken): $1,394.93 (24h range: $1,352.70 - $1,448.81, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,500.00: +7.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-7.7%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/hit') b"
       }
     }
   ],
@@ -6563,6 +6556,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2716,
+      "ts": "2026-12-15T20:02:03.916049+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1183,
+      "candidates_found": 56,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.56,
+      "errors": [
+        "Forecaster error for 0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2715,
       "ts": "2026-12-15T19:47:21.906454+00:00",
       "dry_run": 0,
@@ -6824,20 +6831,6 @@
       "trades_executed": 0,
       "duration_sec": 107.84,
       "errors": []
-    },
-    {
-      "id": 2696,
-      "ts": "2026-12-15T15:02:40.055535+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1138,
-      "candidates_found": 61,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 96.99,
-      "errors": [
-        "Forecaster error for 0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
