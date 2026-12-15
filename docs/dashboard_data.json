@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:31:56.498657+00:00",
+  "generated_at": "2026-12-15T23:03:01.567710+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9973.5,
-    "reconciled_equity_usd": 9973.5,
-    "equity_discrepancy_usd": 0.0,
+    "equity_usd": 10876.4,
+    "reconciled_equity_usd": 10876.643256,
+    "equity_discrepancy_usd": -0.24,
     "cash_usd": 9897.06,
-    "positions_value_usd": 76.44,
-    "deployed_pct": 0.77,
-    "total_pnl_usd": -26.5,
-    "total_pnl_pct": -0.27,
-    "unrealized_pnl_usd": -1139.89,
+    "positions_value_usd": 979.583256,
+    "deployed_pct": 9.01,
+    "total_pnl_usd": 876.4,
+    "total_pnl_pct": 8.76,
+    "unrealized_pnl_usd": -236.99,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.75,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2164,
     "brier_market_score": 0.1768,
     "brier_unique_markets": 222,
-    "total_forecasts": 3072,
+    "total_forecasts": 3074,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 12.44,
+    "other": 917.93,
     "politics": 7.11,
-    "economics": 56.89
+    "economics": 54.54
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-08T23:00:00+00:00",
-      "equity": 10243.74,
-      "cash": 10243.74,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-09T00:00:00+00:00",
       "equity": 10243.74,
@@ -186,13 +180,6 @@
       "equity": 10153.81,
       "cash": 10153.81,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T23:02:08.345841+00:00",
-      "equity": 10153.8,
-      "cash": 9897.06,
-      "deployed_pct": 2.53,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T23:16:26.417626+00:00",
@@ -4544,19 +4531,32 @@
       "cash": 9897.06,
       "deployed_pct": 0.77,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T23:00:00+00:00",
+      "equity": 10878.94,
+      "cash": 10878.94,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-15T23:03:01.043229+00:00",
+      "equity": 10876.4,
+      "cash": 9897.06,
+      "deployed_pct": 9.01,
+      "source": "bot"
     }
   ],
   "open_positions": [
     {
       "market_id": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
       "question": "Israel x Iran ceasefire continues through December 15?",
-      "category": "geopolitics",
+      "category": "other",
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.002,
-      "current_value": 12.44,
-      "unrealized_pnl": -905.25,
+      "current_price": 0.1476,
+      "current_value": 917.933256,
+      "unrealized_pnl": 0.0,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1455,
-      "current_value": 56.89,
-      "unrealized_pnl": -21.31,
+      "current_price": 0.1395,
+      "current_value": 54.54,
+      "unrealized_pnl": -23.66,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4594,6 +4594,78 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3074,
+      "ts": "2026-12-15T23:03:01.003497+00:00",
+      "market_id": "0x0171fc608b5528dff780cc74e051b1d02c000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $40,000 on December 20?",
+      "category": "crypto",
+      "end_date": "2026-12-20T17:00:00+00:00",
+      "market_price": "0.8890",
+      "p_blind": "0.8100",
+      "p_blended": "0.8549",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based on the Binance 1-minute candle Close price at 12:00 ET on Dec 20, 2026.",
+        "base_rate": 0.82,
+        "bull_case": "Bitcoin is currently trading near $44,863, providing a roughly 11% buffer above the $40,000 threshold with heavy buy orders clustering near the $40k support zone.",
+        "bear_case": "Macro bearish momentum, extreme crypto fear, and high annualized volatility (~84%) leave ample room for a rapid downward move of over 11% within the next 5 days.",
+        "summary_de": "Bitcoin liegt derzeit rund 11 Prozent über der Marke von 40.000 US-Dollar, allerdings birgt die hohe Krypto-Volatilität bis zum Verfallsdatum ein signifikantes Restrisiko für einen starken Rücksetzer.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Bitcoin buy orders cluster near $40,000 as losses deepen - Ticker News",
+          "Bitcoin Draws $250 Million in Buy Orders Near $40,000 as Realized Losses Surge - bloomingbit",
+          "Bitcoin fell 3.89% in 24 hours to $44,870, with bearish technical readings keeping $40,000-$41,000 in focus. - Pluang",
+          "Bitcoin Falls 64% From 2025 Peak as Support Zone Emerges - www.tokenpost.com",
+          "Bitcoin Price Today: BTC Sinks Toward $45,000, Down Nearly 50% In A Year As Crypto Fear Index Hits Extreme - International Business Times Au"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,863.10 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -10.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-9.6%, distance = 1.19 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3073,
+      "ts": "2026-12-15T23:02:54.845045+00:00",
+      "market_id": "0x01f4ec4c3e1d8fee0d8687192e3235cf6b000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $40,000 on December 18?",
+      "category": "crypto",
+      "end_date": "2026-12-18T17:00:00+00:00",
+      "market_price": "0.9090",
+      "p_blind": "0.8800",
+      "p_blended": "0.8957",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on the Binance 1-minute candle close for BTC/USDT at 12:00 ET on Dec 18, 2026.",
+        "base_rate": 0.88,
+        "bull_case": "Bitcoin is currently trading near $44,863, providing a solid safety buffer of over 10% above the $40,000 threshold with only 3 days left until resolution.",
+        "bear_case": "Crypto markets exhibit high volatility (~84% annualized), and sharp macroeconomic sell-offs or flash crashes could drag BTC down by more than 10% in under 72 hours.",
+        "summary_de": "Bitcoin handelt mit rund 44.800 US-Dollar komfortabel über der Marke von 40.000 US-Dollar, weshalb die Wahrscheinlichkeit für einen Verbleib darüber bis zum 18. Dezember hoch ist.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Bitcoin Draws $250 Million in Buy Orders Near $40,000 as Realized Losses Surge - bloomingbit",
+          "Bitrue AI Offers 1,000 USDT in New User Rewards as BTC Eyes Double Bottom - Benzinga",
+          "BTC price on Dec 15, 2026 at 7am EST? | Prediction Markets - Coinbase",
+          "Strategy Executive Says Bitcoin May Stay Between $40,000 and $60,000 for 6 to 12 Months - bloomingbit",
+          "Bitcoin falls below $45K as tech sell-off spreads to Asia"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,863.10 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -10.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.3%, distance = 1.57 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 3072,
       "ts": "2026-12-15T22:31:56.194782+00:00",
@@ -4774,7 +4846,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T23:01:11.804926+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Binance 1-minute low price check for ETH/USDT between Dec 14 and Dec 20, 2026.",
@@ -5294,7 +5366,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-15T20:15:47.144006+00:00",
+      "last_checked_ts": "2026-12-15T23:01:10.859272+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly rely on Binance 1-minute candle High price for ETH/USDT between Dec 14 and Dec 20.",
@@ -5339,65 +5411,6 @@
           "Avengers: Doomsday opening weekend advance nears Rs. 190 crores in India, with 48.76 lakh tickets already sold - Bollywood Hungama",
           "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever - CBC"
         ]
-      }
-    },
-    {
-      "id": 3049,
-      "ts": "2026-12-15T19:47:18.888373+00:00",
-      "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.4350",
-      "p_blind": "0.3500",
-      "p_blended": "0.4125",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0375",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T21:01:03.907208+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Based on the official Ornn OCPI-H100 daily settled index values for December 2026, evaluated after finalization.",
-        "base_rate": 0.4,
-        "bull_case": "High persistent enterprise demand for H100 compute paired with supply constraints could keep December spot and short-term rental pricing elevated above $2.90/hr.",
-        "bear_case": "Continued efficiency gains, depreciation of older Hopper architectures, and abundant newer hardware (like H200 and Blackwell) drive the index downward below the $2.90 threshold.",
-        "summary_de": "Aufgrund des technologischen Fortschritts und der zunehmenden Verfügbarkeit alternativer GPU-Generationen tendieren die durchschnittlichen H100-Mietpreise eher unter die Marke von 2,90 US-Dollar.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3048,
-      "ts": "2026-12-15T19:47:15.174307+00:00",
-      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $38,000 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0950",
-      "p_blind": "0.0900",
-      "p_blended": "0.0936",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T21:30:53.446184+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified UTC/ET window.",
-        "base_rate": 0.12,
-        "bull_case": "High crypto volatility and potential fat-tail flash crashes could bridge the 16.5% gap to $38,000 within the 7-day window.",
-        "bear_case": "Bitcoin is currently trading near $45,515 and a 16.5% drop in a week without a major macro shock is statistically unlikely.",
-        "summary_de": "Da Bitcoin aktuell nahe 45.515 USD gehandelt wird, ist ein plötzlicher Absturz um 16,5% auf 38.000 USD innerhalb einer Woche statistisch weniger wahrscheinlich, auch wenn Krypto-Märkte fat Tails aufweisen.",
-        "news_used": [
-          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,515.80 (24h range: $43,636.70 - $46,833.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $38,000.00: -16.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-10.2%, distance = 1.76 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6555,6 +6568,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2726,
+      "ts": "2026-12-15T23:03:01.044045+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1155,
+      "candidates_found": 60,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 112.53,
+      "errors": []
+    },
+    {
       "id": 2725,
       "ts": "2026-12-15T22:31:56.202994+00:00",
       "dry_run": 0,
@@ -6798,22 +6823,6 @@
       "trades_executed": 0,
       "duration_sec": 106.5,
       "errors": []
-    },
-    {
-      "id": 2706,
-      "ts": "2026-12-15T17:32:39.363196+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1258,
-      "candidates_found": 60,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 96.86,
-      "errors": [
-        "Forecaster error for 0x015fe3a99e8052cbcc8504db8f9a8bcc89000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
