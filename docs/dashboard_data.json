@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:46:48.735429+00:00",
+  "generated_at": "2026-12-15T06:16:52.272329+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10005.67,
-    "reconciled_equity_usd": 10005.67,
+    "equity_usd": 10004.89,
+    "reconciled_equity_usd": 10004.89,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 108.61,
-    "deployed_pct": 1.09,
-    "total_pnl_usd": 5.67,
-    "total_pnl_pct": 0.06,
-    "unrealized_pnl_usd": -1107.72,
+    "positions_value_usd": 107.83,
+    "deployed_pct": 1.08,
+    "total_pnl_usd": 4.89,
+    "total_pnl_pct": 0.05,
+    "unrealized_pnl_usd": -1108.5,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2202,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 216,
-    "total_forecasts": 2937,
+    "total_forecasts": 2940,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 27.99,
     "politics": 7.11,
-    "economics": 73.51
+    "economics": 72.73
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-08T06:00:00+00:00",
-      "equity": 10307.89,
-      "cash": 10307.89,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-08T07:00:00+00:00",
       "equity": 10307.89,
@@ -180,13 +174,6 @@
       "equity": 10208.55,
       "cash": 10208.55,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T05:31:54.831952+00:00",
-      "equity": 10208.56,
-      "cash": 9897.06,
-      "deployed_pct": 3.05,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T05:46:28.755260+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.09,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T06:00:00+00:00",
+      "equity": 10005.66,
+      "cash": 10005.66,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-15T06:16:51.746333+00:00",
+      "equity": 10004.89,
+      "cash": 9897.06,
+      "deployed_pct": 1.08,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.188,
-      "current_value": 73.51,
-      "unrealized_pnl": -4.69,
+      "current_price": 0.186,
+      "current_value": 72.73,
+      "unrealized_pnl": -5.47,
       "p_yes": 0.1847,
       "p_blended": 0.1847,
       "edge_net": 0.0127,
@@ -4594,6 +4594,100 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2940,
+      "ts": "2026-12-15T06:16:51.738286+00:00",
+      "market_id": "0x0195989d946e6e411db3c9ede03c48841a000000000000000000000000000000",
+      "question": "Will the price of Ethereum be above $1,200 on December 17?",
+      "category": "crypto",
+      "end_date": "2026-12-17T17:00:00+00:00",
+      "market_price": "0.9535",
+      "p_blind": "0.9600",
+      "p_blended": "0.9555",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0055",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance ETH/USDT 1-minute candle closing at 12:00 ET on December 17, 2026.",
+        "base_rate": 0.9,
+        "bull_case": "Ethereum is currently trading around $1,371, giving a buffer of over 12% above the $1,200 strike with only two days remaining until expiration.",
+        "bear_case": "Cryptocurrency markets exhibit extreme volatility and fat tails, meaning a sudden macro shock or flash crash could theoretically drop ETH by more than 12% within 48 hours.",
+        "summary_de": "Ethereum handelt derzeit mit rund 12 Prozent Puffer über dem Schwellenwert von 1.200 US-Dollar, wodurch ein Absinken bis zum Ablauf in zwei Tagen trotz hoher Volatilität unwahrscheinlich erscheint.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,371.92 (24h range: $1,364.91 - $1,489.37, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,200.00: -12.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-6.1%, distance = 2.21 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2939,
+      "ts": "2026-12-15T06:16:47.373122+00:00",
+      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
+      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8660",
+      "p_blind": "0.6500",
+      "p_blended": "0.8241",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0519",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on official government recognition or UN listing as of Dec 31, 2026, 12 PM ET.",
+        "base_rate": 0.7,
+        "bull_case": "Nicolás Maduro has maintained a firm grip on the military and state apparatus despite severe international pressure, economic sanctions, and disputed election results, making a regime collapse before the end of 2026 less likely than continuity.",
+        "bear_case": "Internal security cracks, intense foreign pressure, or sudden health and political shocks could depose Maduro before the close of 2026.",
+        "summary_de": "Trotz internationalem Druck und anhaltender politischer Krisen hat Maduro seinen Machtapparat bisher erfolgreich kontrolliert, weshalb er voraussichtlich Ende 2026 weiterhin an der Spitze stehen wird.",
+        "news_used": [
+          "2027 Could Bring Cuba’s Communist Leadership Its Own Maduro Moment - Hungarian Conservative"
+        ]
+      }
+    },
+    {
+      "id": 2938,
+      "ts": "2026-12-15T06:16:45.723005+00:00",
+      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1240",
+      "p_blind": "0.9000",
+      "p_blended": "0.5406",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.4064",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends on officially holding the position of head of state of Venezuela on Dec 31, 2026, according to government status or UN protocol.",
+        "base_rate": 0.85,
+        "bull_case": "Recent news headlines indicate Delcy Rodríguez is actively acting with presidential authority, including signing major pardon decrees, strongly signaling she holds or has assumed top executive power in Venezuela.",
+        "bear_case": "Political volatility in Venezuela remains extreme, and unexpected shifts, challenges from military factions, or institutional technicalities could alter the formal head of state designation before the year-end deadline.",
+        "summary_de": "Aktuelle Berichte zeigen, dass Delcy Rodríguez präsidialähnliche Dekrete wie Massenbegnadigungen unterzeichnet, was ihre Position als de-facto- und offizielle Führungspersönlichkeit zum Jahresende 2026 stark untermauert.",
+        "news_used": [
+          "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people - WRAL",
+          "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon - Island.lk",
+          "Venezuela Begins Releases After Delcy Rodríguez Signs Pardon Decree Covering More Than 1,000 - NewsCord",
+          "Venezuela begins releasing prisoners after President Rodriguez pardons over 1,000 people - Vartha Bharati",
+          "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict - MercoPress",
+          "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push - inkl"
+        ]
+      }
+    },
     {
       "id": 2937,
       "ts": "2026-12-15T05:46:48.448237+00:00",
@@ -4611,7 +4705,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T06:15:47.264978+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance ETH/USDT 1-minute low price during the specified window.",
@@ -4794,7 +4888,7 @@
       "resolution_risk": "medium",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T06:15:46.698079+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires at least three of six specific objective criteria to occur within the timeframe.",
@@ -5009,7 +5103,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T06:15:46.698079+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen für einen Branchenabschwung sind klar definiert und hängen von mindestens drei spezifischen quantitativen Kriterien (wie Aktienkursrückgängen oder Insolvenzen) innerhalb eines Zeitfensters von 90 Tagen ab.",
@@ -5191,7 +5285,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-15T03:30:50.147461+00:00",
+      "last_checked_ts": "2026-12-15T06:15:47.048011+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle close for ETH/USDT at 12:00 ET on Dec 19, 2026.",
@@ -5265,107 +5359,6 @@
         "bear_case": "Fortschreitende technologische Effizienzsteigerungen und neue Hardware-Kapazitäten könnten die Mietpreise bis Dezember 2026 unter 11,00 USD drücken.",
         "summary_de": "Der durchschnittliche Mietpreis für den Ornn B300 im Dezember 2026 hängt von der zukünftigen Compute-Nachfrage und dem Angebot ab, wobei angesichts des Zeithorizonts eine ausgeglichene Prognose gerechtfertigt ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 2915,
-      "ts": "2026-12-15T02:32:27.310774+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1390",
-      "p_blind": "0.2200",
-      "p_blended": "0.1585",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0205",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T05:45:45.359769+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution rules based on Binance 1-minute candle Low prices for BTC/USDT.",
-        "base_rate": 0.2,
-        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, and macroeconomic hawkishness or sudden systemic shocks could easily trigger a 23% downward spike before the end of 2026.",
-        "bear_case": "Bitcoin is currently trading well above $45,000 with strong support, requiring a steep correction of over 23% in a short period which remains statistically less likely given current upward momentum.",
-        "summary_de": "Obwohl Bitcoin derzeit deutlich über dem Niveau von 35.000 US-Dollar gehandelt wird, rechtfertigen die bekannten extremen Kursschwankungen und Flash-Crashes im Kryptomarkt eine moderate Wahrscheinlichkeit für einen solchen Rücksetzer bis Ende 2026.",
-        "news_used": [
-          "Bitcoin at $45,000: Polymarket Puts the Odds at 72% After a Quantum Scare and a Hawkish Fed - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,577.90 (24h range: $45,038.00 - $47,855.70, 30d realized annualized vol: ~84%).\nDistance from live spot to $35,000.00: -23.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.1d (1-sigma move = +/-18.2%, distance = 1.45 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2914,
-      "ts": "2026-12-15T02:32:25.492565+00:00",
-      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-      "question": "AI bubble burst in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6925",
-      "p_blind": "0.3500",
-      "p_blended": "0.5445",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1368",
-      "strategy_type": "news_lag",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T03:15:47.923347+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires at least three specific quantitative or corporate events to occur within a 90-day window ending January 1, 2027, making fulfillment dependent on precise metric thresholds.",
-        "base_rate": 0.25,
-        "bull_case": "Macroeconomic pressures, high financing costs for neocloud partners, and softening semiconductor valuations increase the likelihood that multiple trigger conditions (such as NVDA or SOXX drawdowns) could occur simultaneously before year-end.",
-        "bear_case": "Despite market volatility and warnings, foundational AI infrastructure demand remains robust, and major players like OpenAI and Anthropic continue to secure capital, making the simultaneous occurrence of three strict criteria unlikely by the deadline.",
-        "summary_de": "Trotz steigender Marktvolatilität und wachsender Bedenken bezüglich der KI-Infrastruktur müssen drei strenge Bedingungen gleichzeitig eintreten, weshalb ein Platzen der Blase bis Ende 2026 zwar möglich, aber nicht das wahrscheinlichste Szenario bleibt.",
-        "news_used": [
-          "AI Bubble Burst Would Hit Korea, Taiwan Hardest With $1.7 Trillion Loss - Seoul Economic Daily",
-          "Polymarket odds of AI bubble bursting in 2026 climb to 60% as AI stocks fall - Crypto Briefing",
-          "BofA warns of 2008-style risks amid AI boom - Crypto Briefing",
-          "2027 Global Economy on Alert: Ten Black Swans Loom, From AI Bubble to U.S. Debt Default and an Oil Price Collapse - BigGo Finance",
-          "Logan planning commissioners address concerns about data centers bubble bursting - Cache Valley Daily",
-          "Nvidia revenue estimates cut as neocloud partners face financing woes: analyst - Crypto Briefing"
-        ]
-      }
-    },
-    {
-      "id": 2913,
-      "ts": "2026-12-15T01:47:25.280225+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000800",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0430",
-      "p_blind": "0.3500",
-      "p_blended": "0.1248",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T04:15:46.302507+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend box office figures.",
-        "base_rate": 0.2,
-        "bull_case": "Extremely strong advance ticket sales exceeding $100M (combined with Dune 3) and historic hype point toward a record-shattering domestic opening well above $505M.",
-        "bear_case": "A $505M domestic opening weekend would shatter all-time records (current record is Avengers: Endgame at $357M), making it a nearly impossible statistical threshold despite massive hype.",
-        "summary_de": "Trotz historisch starker Vorverkaufswerte und extremer Nachfrage wäre ein Einspielergebnis von über 505 Millionen US-Dollar am Startwochenende der bisherige absolute Rekordhalter-Wert und bleibt daher eine sehr hohe Hürde.",
-        "news_used": [
-          "'Dunesday' might produce the biggest moviegoing weekend ever - kare11.com",
-          "‘Avengers: Doomsday’ Poised To Beat ’Spider-Man: Brand New Day’ Opening Record - Forbes",
-          "‘Dunesday’ is nearly here – ‘Avengers: Doomsday’ and ‘Dune 3’ aim to break box office records - Yahoo",
-          "Avengers: Doomsday Worldwide Box Office: Can The MCU Epic Hit Its Break-Even Mark In Its First Week? - Koimoi",
-          "AVENGERS: DOOMSDAY and DUNE: PART THREE Combine for All-Time Company Record at AMC Theatres and Odeon Cinemas with Over $100M in Advance Tic",
-          "‘Avengers: Doomsday’ and ‘Dune: Part Three’ spark unprecedented cinema demand - The Express Tribune"
-        ]
       }
     }
   ],
@@ -6523,6 +6516,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2665,
+      "ts": "2026-12-15T06:16:51.747088+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1143,
+      "candidates_found": 52,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.07,
+      "errors": []
+    },
+    {
       "id": 2664,
       "ts": "2026-12-15T05:46:48.461512+00:00",
       "dry_run": 0,
@@ -6752,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 75.49,
-      "errors": []
-    },
-    {
-      "id": 2645,
-      "ts": "2026-12-15T00:17:13.674028+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1158,
-      "candidates_found": 35,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 88.46,
       "errors": []
     }
   ]
