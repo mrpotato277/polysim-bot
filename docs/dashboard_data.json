@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:16:50.915012+00:00",
+  "generated_at": "2026-12-15T07:32:24.233340+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2202,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 216,
-    "total_forecasts": 2948,
+    "total_forecasts": 2949,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -180,13 +180,6 @@
       "equity": 10208.55,
       "cash": 10208.55,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T07:16:31.058888+00:00",
-      "equity": 10208.56,
-      "cash": 9897.06,
-      "deployed_pct": 3.05,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T07:31:48.427178+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.1,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T07:32:23.842451+00:00",
+      "equity": 10006.84,
+      "cash": 9897.06,
+      "deployed_pct": 1.1,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4595,6 +4595,35 @@
   ],
   "recent_forecasts": [
     {
+      "id": 2949,
+      "ts": "2026-12-15T07:32:23.838125+00:00",
+      "market_id": "0x014f5994c2611be5fde540005151e79c6d000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0540",
+      "p_blind": "0.0200",
+      "p_blended": "0.0405",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0165",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle Low price for ETH/USDT between Dec 14 and Dec 20, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit extreme volatility and flash crashes, meaning a 27% drop to $1,000 within a week is structurally possible under severe liquidation pressure.",
+        "bear_case": "Ethereum is currently trading around $1,369, requiring a significant flash crash or major macro shock of nearly 27% in just a few days, which exceeds normal 1-sigma expectations.",
+        "summary_de": "Ethereum müsste innerhalb weniger Tage um fast 27 Prozent fallen, um die Marke von 1.000 US-Dollar zu erreichen, was angesichts der aktuellen Volatilität unwahrscheinlich, aber im Krypto-Sektor nicht völlig ausgeschlossen ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,369.09 (24h range: $1,352.70 - $1,489.37, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,000.00: -27.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.9d (1-sigma move = +/-9.4%, distance = 3.34 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
       "id": 2948,
       "ts": "2026-12-15T07:16:50.476287+00:00",
       "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
@@ -4639,7 +4668,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T07:30:57.182721+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low price during the exact date range.",
@@ -5323,7 +5352,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T07:30:56.675942+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based on Binance 1-minute BTC/USDT low price during the specified date range.",
@@ -5333,41 +5362,6 @@
         "summary_de": "Bitcoin liegt aktuell rund 15 Prozent über der Marke von 38.000 US-Dollar, was trotz hoher Kryptovolatilität und dicken Tails eine deutliche Korrektur innerhalb von sechs Tagen erfordert.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $44,669.10 (24h range: $44,537.60 - $47,626.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $38,000.00: -14.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.0d (1-sigma move = +/-10.8%, distance = 1.50 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2924,
-      "ts": "2026-12-15T04:32:06.629292+00:00",
-      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-      "question": "AI bubble burst in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6895",
-      "p_blind": "0.5500",
-      "p_blended": "0.6303",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0677",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T06:15:46.698079+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Bedingungen für einen Branchenabschwung sind klar definiert und hängen von mindestens drei spezifischen quantitativen Kriterien (wie Aktienkursrückgängen oder Insolvenzen) innerhalb eines Zeitfensters von 90 Tagen ab.",
-        "base_rate": 0.35,
-        "bull_case": "Anhaltende Sorgen über die Rentabilität großer KI-Investitionen, sinkende Hardware-Preise und makroökonomische Belastungen könnten zu einer massiven Korrektur bei Halbleiter- und Technologiewerten führen, wodurch die erforderlichen Kriterien erfüllt werden.",
-        "bear_case": "Trotz Marktspekulationen und Warnungen vor einer Blase bleiben die Fundamentaldaten der Tech-Giganten stark, und die Nachfrage nach KI-Infrastruktur hält an, was das gleichzeitige Eintreten von drei harten Kriterien im definierten Zeitraum verhindert.",
-        "summary_de": "Angesichts steigender Marktunsicherheiten und wachsender Warnungen vor einem Abschwung in der KI-Branche preisen Märkte eine höhere Wahrscheinlichkeit für einen Blasenplatzer ein, jedoch bleibt das gleichzeitige Erfüllen der harten vertraglichen Bedingungen unsicher.",
-        "news_used": [
-          "Economists raise Singapore’s 2026 growth forecast to 6%, flag AI bubble burst as key risk: MAS survey - CNA",
-          "AI Bubble Burst Would Hit Korea, Taiwan Hardest With $1.7 Trillion Loss - Seoul Economic Daily",
-          "The AI Bubble’s Popped. But Now What? - Carson Group",
-          "Polymarket odds of AI bubble bursting in 2026 climb to 60% as AI stocks fall - Crypto Briefing",
-          "BofA warns of 2008-style risks amid AI boom - Crypto Briefing",
-          "2027 Global Economy on Alert: Ten Black Swans Loom, From AI Bubble to U.S. Debt Default and an Oil Price Collapse - BigGo Finance"
-        ]
       }
     }
   ],
@@ -6525,6 +6519,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2670,
+      "ts": "2026-12-15T07:32:23.843099+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1117,
+      "candidates_found": 46,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 92.84,
+      "errors": []
+    },
+    {
       "id": 2669,
       "ts": "2026-12-15T07:16:50.480552+00:00",
       "dry_run": 0,
@@ -6752,18 +6758,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 95.89,
-      "errors": []
-    },
-    {
-      "id": 2650,
-      "ts": "2026-12-15T01:32:12.635890+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1200,
-      "candidates_found": 43,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.22,
       "errors": []
     }
   ]
