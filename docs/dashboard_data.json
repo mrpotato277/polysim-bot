@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:47:55.260677+00:00",
+  "generated_at": "2026-12-15T19:02:21.847222+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9996.76,
-    "reconciled_equity_usd": 9996.76,
+    "equity_usd": 9996.37,
+    "reconciled_equity_usd": 9996.37,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 99.7,
-    "deployed_pct": 1.0,
-    "total_pnl_usd": -3.24,
-    "total_pnl_pct": -0.03,
-    "unrealized_pnl_usd": -1116.63,
+    "positions_value_usd": 99.31,
+    "deployed_pct": 0.99,
+    "total_pnl_usd": -3.63,
+    "total_pnl_pct": -0.04,
+    "unrealized_pnl_usd": -1117.02,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2172,
     "brier_market_score": 0.1774,
     "brier_unique_markets": 221,
-    "total_forecasts": 3040,
+    "total_forecasts": 3042,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 34.2,
     "politics": 9.78,
-    "economics": 55.72
+    "economics": 55.33
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-08T19:00:00+00:00",
-      "equity": 10274.84,
-      "cash": 10274.84,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-08T20:00:00+00:00",
       "equity": 10274.84,
@@ -186,13 +180,6 @@
       "equity": 10230.06,
       "cash": 10230.06,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T19:16:57.845494+00:00",
-      "equity": 10230.06,
-      "cash": 9897.06,
-      "deployed_pct": 3.26,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T19:32:13.687340+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.0,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T19:00:00+00:00",
+      "equity": 9996.37,
+      "cash": 9996.37,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-15T19:02:21.528397+00:00",
+      "equity": 9996.37,
+      "cash": 9897.06,
+      "deployed_pct": 0.99,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,16 +4584,79 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1425,
-      "current_value": 55.72,
-      "unrealized_pnl": -22.48,
-      "p_yes": 0.2446,
-      "p_blended": 0.2446,
-      "edge_net": 0.0546,
-      "rationale": "Die Wahrscheinlichkeit basiert auf der Einschätzung, ob die Bank of England die Zinsen im Dezember 2026 konstant hält oder anpasst."
+      "current_price": 0.1415,
+      "current_value": 55.33,
+      "unrealized_pnl": -22.87,
+      "p_yes": 0.2079,
+      "p_blended": 0.2079,
+      "edge_net": 0.0749,
+      "rationale": "Da die Entscheidung erst am 17. Dezember 2026 fällt und die Markterwartungen zwischen Zinssenkungen und einer Zinspause schwanken, wird eine ausgeglichene Wahrscheinlichkeit für unveränderte Zinsen angesetzt."
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3042,
+      "ts": "2026-12-15T19:02:21.526604+00:00",
+      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "category": "economics",
+      "end_date": "2026-12-17T23:59:00+00:00",
+      "market_price": "0.1415",
+      "p_blind": "0.5000",
+      "p_blended": "0.2079",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0749",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official Bank of England MPC rate decision announced on December 17, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Persistent inflation and resilient wage growth may lead the MPC to pause rate cuts, keeping rates unchanged.",
+        "bear_case": "Softer economic data and cooling labor markets could prompt the Bank of England to proceed with further rate cuts at the December meeting.",
+        "summary_de": "Da die Entscheidung erst am 17. Dezember 2026 fällt und die Markterwartungen zwischen Zinssenkungen und einer Zinspause schwanken, wird eine ausgeglichene Wahrscheinlichkeit für unveränderte Zinsen angesetzt.",
+        "news_used": [
+          "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar"
+        ]
+      }
+    },
+    {
+      "id": 3041,
+      "ts": "2026-12-15T19:02:12.829720+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.7350",
+      "p_blind": "0.8200",
+      "p_blended": "0.7794",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0494",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based on Binance BTC/USDT 1-minute high candle reaching or exceeding $47,500 before the deadline.",
+        "base_rate": 0.8,
+        "bull_case": "Bitcoin is trading around $45,350 and recently touched near $46,833, requiring only a modest ~4.7% upward spike over the remaining two weeks of December given high crypto volatility (~84%).",
+        "bear_case": "Market sentiment shows extreme fear and recent downward pressure below $47,500, meaning further macro sell-offs could prevent the asset from reclaiming the necessary threshold before year-end.",
+        "summary_de": "Angesichts der hohen Kryptovolatilität und des aktuellen Spot-Preises von rund 45.350 US-Dollar ist ein Anstieg um knapp 4,7 % bis Jahresende sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin Bottom Still Not Confirmed as Loss Supply Hits 56%: $47.5K Key Level - CryptoRank",
+          "Bitcoin Starts the New Week Around $47,500, Market Grew with Extreme Fear - Bitcoin Sistemi",
+          "Cryptocurrency market volatility continues as Bitcoin falls below $47,500 - Apa.az"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,349.70 (24h range: $43,636.70 - $46,833.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $47,500.00: +4.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.4d (1-sigma move = +/-17.8%, distance = 0.26 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 3040,
       "ts": "2026-12-15T18:47:54.819446+00:00",
@@ -5165,7 +5228,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T19:01:07.962077+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly rely on Binance 1-minute BTC/USDT low prices during December.",
@@ -5334,77 +5397,6 @@
           "Cryptocurrency market volatility continues as Bitcoin falls below $47,500 - Apa.az"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,025.30 (24h range: $43,636.70 - $46,833.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $47,500.00: +5.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.5d (1-sigma move = +/-17.9%, distance = 0.30 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3017,
-      "ts": "2026-12-15T17:47:10.198971+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1535",
-      "p_blind": "0.9200",
-      "p_blended": "0.6230",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.4637",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T18:15:41.686269+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on officially holding the position of head of state of Venezuela on Dec 31, 2026, according to government appointment or UN recognition.",
-        "base_rate": 0.4,
-        "bull_case": "Recent news headlines indicate that Delcy Rodríguez is actively acting as interim president/president of Venezuela and executing major state powers like pardoning political prisoners.",
-        "bear_case": "The political situation in Venezuela remains extremely volatile, and rapid power shifts or unexpected interventions could depose her before the end of the year.",
-        "summary_de": "Aktuelle Berichte bestätigen, dass Delcy Rodríguez als Interimspräsidentin amtiert und bereits weitreichende Entscheidungen trifft, womit sie das Amt zum Jahresende voraussichtlich innehat.",
-        "news_used": [
-          "The New York Times. . Venezuela’s interim president, Delcy Rodríguez, pardoned more than 1,000 people, including political prisoners. Some o",
-          "Hundreds of political prisoners released in Venezuela after mass pardon, but many still remain in custody - CBC",
-          "Venezuela pardons more than a thousand political prisoners from the Maduro era - Atalayar",
-          "Venezuelan President Delcy Rodríguez pardons more than 1,000 people detained over political protests - BBC",
-          "Venezuela releases 141 political prisoners after pardon, rights group says - Antigua News",
-          "Tellado attributes Delcy Rodríguez's pardons to Feijóo's pressure - El Constitucional"
-        ]
-      }
-    },
-    {
-      "id": 3016,
-      "ts": "2026-12-15T17:16:51.017829+00:00",
-      "market_id": "0x01c62516a9c9e792695fe62983a1841194000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $40,000 on December 21?",
-      "category": "crypto",
-      "end_date": "2026-12-21T17:00:00+00:00",
-      "market_price": "0.8835",
-      "p_blind": "0.8600",
-      "p_blended": "0.8747",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "-0.0023",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T18:01:05.607482+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt entscheidet sich klar anhand des Binance BTC/USDT 1-Minuten-Kerzenschlusskurses am Stichtag um 12:00 Uhr ET.",
-        "base_rate": 0.85,
-        "bull_case": "Bitcoin handelt aktuell bei rund $44.870 und liegt damit rund 11% über dem Schwellenwert von $40.000, was eine erhebliche Sicherheitspufferzone bietet.",
-        "bear_case": "Kryptomärkte weisen eine hohe Volatilität auf (~84% annualisiert), und extreme makroökonomische Schocks oder plötzliche Abverkäufe könnten in den verbleibenden Tagen zu einem tiefen Rücksetzer führen.",
-        "summary_de": "Mit dem aktuellen Kurs von knapp 44.800 USD hat Bitcoin einen komfortablen Puffer über der Marke von 40.000 USD, obwohl die hohe Krypto-Volatilität ein Restrisiko darstellt.",
-        "news_used": [
-          "Bitcoin Needs Weekly Close Above $51,600 for Wintermute to Turn Constructive - www.tokenpost.com",
-          "Bitcoin Must Close Week Above $51,600 to Turn Bullish, Largest Crypto Market Maker Says - U.Today",
-          "Bitcoin Slips Under $44K as Dollar Hits 21-Month High Ahead of Central Bank Decisions - BigGo Finance",
-          "Here’s what happened in crypto today",
-          "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable… - Longbridge",
-          "Bitcoin Could Trade Between $40,000 and $60,000 for Six to 12 Months - www.tokenpost.com"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,872.00 (24h range: $43,636.70 - $46,850.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -10.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.0d (1-sigma move = +/-10.8%, distance = 1.07 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6562,6 +6554,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2712,
+      "ts": "2026-12-15T19:02:21.528847+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1151,
+      "candidates_found": 38,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.36,
+      "errors": [
+        "Forecaster error for 0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2711,
       "ts": "2026-12-15T18:47:54.826247+00:00",
       "dry_run": 0,
@@ -6821,18 +6827,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.38,
-      "errors": []
-    },
-    {
-      "id": 2692,
-      "ts": "2026-12-15T13:32:16.600037+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1118,
-      "candidates_found": 61,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 80.09,
       "errors": []
     }
   ]
