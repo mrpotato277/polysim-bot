@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:32:16.890155+00:00",
+  "generated_at": "2026-12-15T13:46:49.958901+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10023.15,
-    "reconciled_equity_usd": 10023.15,
+    "equity_usd": 10024.23,
+    "reconciled_equity_usd": 10024.23,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 126.09,
-    "deployed_pct": 1.26,
-    "total_pnl_usd": 23.15,
-    "total_pnl_pct": 0.23,
-    "unrealized_pnl_usd": -1090.24,
+    "positions_value_usd": 127.17,
+    "deployed_pct": 1.27,
+    "total_pnl_usd": 24.23,
+    "total_pnl_pct": 0.24,
+    "unrealized_pnl_usd": -1089.16,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2186,
     "brier_market_score": 0.1759,
     "brier_unique_markets": 218,
-    "total_forecasts": 2994,
+    "total_forecasts": 2996,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 46.64,
-    "politics": 7.11,
-    "economics": 72.34
+    "politics": 8.0,
+    "economics": 72.53
   },
   "equity_curve": [
     {
@@ -186,13 +186,6 @@
       "equity": 10233.97,
       "cash": 10233.97,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T14:16:36.807375+00:00",
-      "equity": 10232.02,
-      "cash": 9897.06,
-      "deployed_pct": 3.27,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T14:31:35.340704+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 1.26,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T13:46:49.519104+00:00",
+      "equity": 10024.23,
+      "cash": 9897.06,
+      "deployed_pct": 1.27,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4569,9 +4569,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.0045,
+      "current_value": 8.0,
+      "unrealized_pnl": -212.44,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.185,
-      "current_value": 72.34,
-      "unrealized_pnl": -5.86,
+      "current_price": 0.1855,
+      "current_value": 72.53,
+      "unrealized_pnl": -5.67,
       "p_yes": 0.2446,
       "p_blended": 0.2446,
       "edge_net": 0.0546,
@@ -4594,6 +4594,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2996,
+      "ts": "2026-12-15T13:46:49.508815+00:00",
+      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $38,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.0800",
+      "p_blended": "0.0905",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0095",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution rules based on Binance 1-minute BTC/USDT low price between Dec 14 and Dec 20, 2026.",
+        "base_rate": 0.12,
+        "bull_case": "High cryptocurrency volatility (84% annualized) combined with macro shocks or sudden liquidation cascades could cause a swift 17% intraday flash crash.",
+        "bear_case": "Bitcoin is currently trading near $45,750, requiring a significant 17% drop within a few days, which exceeds normal short-term volatility expectations unless a major unexpected catalyst occurs.",
+        "summary_de": "Da Bitcoin aktuell bei rund 45.750 USD gehandelt wird, ist ein plötzlicher Absturz um 17 % auf 38.000 USD innerhalb der verbleibenden Tage aufgrund der historischen Volatilität zwar möglich, aber statistisch eher unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,757.40 (24h range: $43,636.70 - $47,300.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $38,000.00: -17.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.6d (1-sigma move = +/-10.5%, distance = 1.77 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 2995,
+      "ts": "2026-12-15T13:46:45.892086+00:00",
+      "market_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+      "question": "AI bubble burst in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6800",
+      "p_blind": "0.1200",
+      "p_blended": "0.4302",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.2638",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires at least three specific quantitative or corporate events to occur within a 90-day window near the deadline.",
+        "base_rate": 0.15,
+        "bull_case": "Macroeconomic tightening, scaling limits, or enterprise ROI doubts could trigger a severe semiconductor and AI market correction, pushing NVDA down 50% from its ATH and stressing major startups.",
+        "bear_case": "Continued massive enterprise adoption, hyperscaler capex growth, and lack of foundational lab bankruptcies mean the required multi-indicator threshold is unlikely to be met by the end of 2026.",
+        "summary_de": "Trotz zunehmender Marktneriosität und Warnungen vor Blasenbildungen ist das gleichzeitige Eintreten von mindestens drei harten Kriterien bis Ende 2026 weiterhin unwahrscheinlich.",
+        "news_used": [
+          "Bank of England has no specific plans for an AI bubble pop - POLITICO.eu",
+          "South Korea, Taiwan most exposed if AI bubble bursts, Bloomberg warns - 헤럴드경제",
+          "“The stock market correction has already begun”: South Korea and Taiwan face the biggest blow if the AI bubble bursts; preemptive action urg",
+          "AI Bubble Burst Would Hit Korea, Taiwan Hardest With $1.7 Trillion Loss - Seoul Economic Daily",
+          "The AI Bubble’s Popped. But Now What? - Carson Group",
+          "China Is Suddenly Getting Very Nervous About AI - Futurism"
+        ]
+      }
+    },
     {
       "id": 2994,
       "ts": "2026-12-15T13:32:16.576731+00:00",
@@ -5330,71 +5396,6 @@
           "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,295.50 (24h range: $43,636.70 - $47,300.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -11.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-10.1%, distance = 1.23 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 2971,
-      "ts": "2026-12-15T10:32:27.249591+00:00",
-      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.3200",
-      "p_blended": "0.1747",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0447",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T12:45:50.101114+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle high/low prices through Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin is trading around $45,238 and needs a ~21.6% upside move. With high annualized volatility (~84%) over the remaining ~16.8 days until the deadline, sudden liquidity spikes or short squeezes could easily push the Binance 1-minute high to or above $55,000.",
-        "bear_case": "The current spot price is significantly below $55,000 with less than 17 days left in 2026, meaning a sharp upward trend is required without strong immediate catalysts, while downward macro pressure or mean reversion could keep prices capped.",
-        "summary_de": "Bitcoin benötigt einen Anstieg von rund 21,6 % bis zum Jahresende, was angesichts der hohen historischen Volatilität im Kryptomarkt durchaus im Bereich des Möglichen liegt, aber aufgrund der verbleibenden kurzen Zeit von rund 17 Tagen weniger wahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $45,238.00 (24h range: $43,636.70 - $47,300.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $55,000.00: +21.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.8d (1-sigma move = +/-18.0%, distance = 1.08 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2970,
-      "ts": "2026-12-15T10:32:24.144193+00:00",
-      "market_id": "0x01c62516a9c9e792695fe62983a1841194000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $40,000 on December 21?",
-      "category": "crypto",
-      "end_date": "2026-12-21T17:00:00+00:00",
-      "market_price": "0.8820",
-      "p_blind": "0.7800",
-      "p_blended": "0.8386",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "-0.0384",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T13:01:06.203305+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt misst den Binance 1-Minuten-Kerzen-Schlusskurs für BTC/USDT am 21. Dezember um 12:00 Uhr ET.",
-        "base_rate": 0.82,
-        "bull_case": "Bitcoin handelt derzeit bei rund 45.238 USD und hat damit einen Puffer von über 11% zum Zielwert von 40.000 USD, der bei moderater Volatilität bis zum 21. Dezember weitgehend gehalten werden kann.",
-        "bear_case": "Aktueller Abwärtsdruck und Makroängste (Tech-Sell-Off) treiben Bitcoin tiefer, wobei Analysten vor einem potenziellen Sturz Richtung 40.000 USD oder darunter in den kommenden Tagen warnen.",
-        "summary_de": "Trotz aktueller Korrekturen und eines gewissen Abwärtsdrucks bleibt Bitcoin mit rund 45.200 USD komfortabel über der Marke von 40.000 USD, weshalb ein Verbleiben oberhalb dieses Niveaus bis zum 21. Dezember am wahrscheinlichen ist.",
-        "news_used": [
-          "Bitcoin Could Trade Between $40,000 and $60,000 for Six to 12 Months - www.tokenpost.com",
-          "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-          "Bitcoin sinks 8% as a dangerous combination of bearish signals emerges - Invezz",
-          "Here’s what happened in crypto today",
-          "Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed? - BeInCrypto",
-          "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,238.00 (24h range: $43,636.70 - $47,300.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -11.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-11.0%, distance = 1.12 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6552,6 +6553,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2693,
+      "ts": "2026-12-15T13:46:49.519489+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 63,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 65.38,
+      "errors": []
+    },
+    {
       "id": 2692,
       "ts": "2026-12-15T13:32:16.600037+00:00",
       "dry_run": 0,
@@ -6792,18 +6805,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 100.93,
-      "errors": []
-    },
-    {
-      "id": 2673,
-      "ts": "2026-12-15T08:32:25.419090+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1124,
-      "candidates_found": 52,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 89.75,
       "errors": []
     }
   ]
