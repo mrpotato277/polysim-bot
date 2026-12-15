@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:02:14.971344+00:00",
+  "generated_at": "2026-12-15T01:17:06.027299+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9990.01,
-    "reconciled_equity_usd": 9990.01,
+    "equity_usd": 9992.33,
+    "reconciled_equity_usd": 9992.33,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 92.95,
-    "deployed_pct": 0.93,
-    "total_pnl_usd": -9.99,
-    "total_pnl_pct": -0.1,
-    "unrealized_pnl_usd": -1123.38,
+    "positions_value_usd": 95.27,
+    "deployed_pct": 0.95,
+    "total_pnl_usd": -7.67,
+    "total_pnl_pct": -0.08,
+    "unrealized_pnl_usd": -1121.06,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,13 +28,13 @@
     "brier_blind_score": 0.2243,
     "brier_market_score": 0.1794,
     "brier_unique_markets": 211,
-    "total_forecasts": 2906,
+    "total_forecasts": 2910,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "geopolitics": 31.1,
+    "geopolitics": 34.2,
     "politics": 7.11,
-    "economics": 54.74
+    "economics": 53.96
   },
   "equity_curve": [
     {
@@ -168,13 +168,6 @@
       "equity": 10243.74,
       "cash": 10243.74,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-08T23:46:44.467836+00:00",
-      "equity": 10243.75,
-      "cash": 9897.06,
-      "deployed_pct": 3.38,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T00:00:00+00:00",
@@ -4544,6 +4537,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.93,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T01:17:05.732299+00:00",
+      "equity": 9992.33,
+      "cash": 9897.06,
+      "deployed_pct": 0.95,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4554,9 +4554,9 @@
       "outcome": "No",
       "quantity": 6219.06,
       "avg_entry_price": 0.1476,
-      "current_price": 0.005,
-      "current_value": 31.1,
-      "unrealized_pnl": -886.59,
+      "current_price": 0.0055,
+      "current_value": 34.2,
+      "unrealized_pnl": -883.49,
       "p_yes": 0.9126,
       "p_blended": 0.0874,
       "edge_net": 0.0,
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.14,
-      "current_value": 54.74,
-      "unrealized_pnl": -23.46,
+      "current_price": 0.138,
+      "current_value": 53.96,
+      "unrealized_pnl": -24.24,
       "p_yes": 0.1658,
       "p_blended": 0.1658,
       "edge_net": 0.0152,
@@ -4594,6 +4594,134 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2910,
+      "ts": "2026-12-15T01:17:05.728434+00:00",
+      "market_id": "0x015f47072266ef3d12a7ed49f4c6c1d183000000000000000000000000000000",
+      "question": "Will the price of Ethereum be above $1,200 on December 20?",
+      "category": "crypto",
+      "end_date": "2026-12-20T17:00:00+00:00",
+      "market_price": "0.9450",
+      "p_blind": "0.8900",
+      "p_blended": "0.9327",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance ETH/USDT 1-minute candle closing at 12:00 ET on December 20, 2026.",
+        "base_rate": 0.88,
+        "bull_case": "Ethereum is currently trading around $1,390, providing a substantial 13.7% buffer above the $1,200 strike price over the remaining 5.7 days.",
+        "bear_case": "Crypto markets exhibit extreme volatility and high fat tails, meaning a sudden macro shock or flash crash could theoretically wipe out a 13.7% margin in under six days.",
+        "summary_de": "Ethereum handelt derzeit mit rund 14 Prozent Puffer deutlich über der Marke von 1.200 USD, was eine hohe Wahrscheinlichkeit für einen positiven Ausgang bis zum Stichtag im Dezember 2026 begründet.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,390.53 (24h range: $1,364.91 - $1,489.37, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,200.00: -13.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.7d (1-sigma move = +/-9.2%, distance = 1.59 sigma): Gaussian one-touch ('dip/reach/hit') "
+      }
+    },
+    {
+      "id": 2909,
+      "ts": "2026-12-15T01:17:00.489729+00:00",
+      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5150",
+      "p_blind": "0.2500",
+      "p_blended": "0.4406",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0794",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the official Ornn OCPI-H200 index arithmetic mean for December 2026, finalized according to their published daily data.",
+        "base_rate": 0.35,
+        "bull_case": "High persistent demand for NVIDIA H200 chips in AI training and inference could keep cloud rental spot rates elevated above $6.00 through December 2026.",
+        "bear_case": "Rapid adoption of newer GPU architectures (like Blackwell or Rubin) and increasing supply of compute capacity will likely drive down H200 rental prices well below $6.00 by late 2026.",
+        "summary_de": "Da neuere GPU-Generationen bis Dezember 2026 voraussichtlich zu einem Überangebot an älterer Rechenleistung führen, dürfte der durchschnittliche H200-Mietpreis unter sechs US-Dollar fallen.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 2908,
+      "ts": "2026-12-15T01:16:54.660046+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1195",
+      "p_blind": "0.2800",
+      "p_blended": "0.1703",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Unprecedented hype, massive ticket presales, and the return of key characters could lead to an underperformance relative to extreme expectations, or preview numbers could fall short of the $400M all-time record threshold.",
+        "bear_case": "Avengers: Doomsday is tracking for historic numbers, with massive pre-sales potentially pushing it near or above the $350M-$400M domestic opening range, making a sub-$400M result less likely than past MCU films.",
+        "summary_de": "Trotz extrem starker Vorverkaufszahlen bleibt ein inländisches Startwochenende von unter 400 Millionen US-Dollar angesichts historischer Rekorderwartungen für Avengers: Doomsday ein eher unwahrscheinliches Szenario.",
+        "news_used": [
+          "‘Avengers’ and ‘Dune’ Face Off... Opening Weekend Box Office Expected to Hit the ₩1 Trillion Range - 매일경제",
+          "‘Avengers: Doomsday’ Poised To Beat ’Spider-Man: Brand New Day’ Opening Record - Forbes",
+          "‘Dunesday’ is nearly here – ‘Avengers: Doomsday’ and ‘Dune 3’ aim to break box office records - Yahoo",
+          "Avengers Doomsday advance booking: Marvel film enters ₹200 cr box office club India, eyes ₹100+ cr day 1 opening - Livemint",
+          "Avengers: Doomsday Worldwide Box Office: Can The MCU Epic Hit Its Break-Even Mark In Its First Week? - Koimoi",
+          "AVENGERS: DOOMSDAY and DUNE: PART THREE Combine for All-Time Company Record at AMC Theatres and Odeon Cinemas with Over $100M in Advance Tic"
+        ]
+      }
+    },
+    {
+      "id": 2907,
+      "ts": "2026-12-15T01:16:53.338058+00:00",
+      "market_id": "0x01b458f55cd083c7d22d9339ad2af66653000000000000000000000000000000",
+      "question": "Will the price of Ethereum be above $1,500 on December 17?",
+      "category": "crypto",
+      "end_date": "2026-12-17T17:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.1800",
+      "p_blended": "0.1055",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance 1-minute ETH/USDT candle close at 12:00 PM ET on December 17, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "High crypto volatility and potential short covering could drive a rapid 8% rally above $1,500 within the next 48 hours.",
+        "bear_case": "ETH is currently trading below $1,400 with significant overhead resistance, ongoing whale selling, and a large staking exit queue weighing down prices.",
+        "summary_de": "Ethereum handelt derzeit deutlich unter der Marke von 1.500 US-Dollar und ein signifikanter Anstieg um fast 8 Prozent innerhalb von zwei Tagen ist angesichts des Verkaufsdrucks und der bärischen Marktstimmung unwahrscheinlich.",
+        "news_used": [
+          "Ethereum Price Forecast — ETH-USD ($1,449) $1,660 Upside Target on $243M ETHA Bid and 1.47M ETH Exit Queue - TradingNEWS",
+          "Ethereum price stalls below $1,500 as analyst eyes a return to $5,000 - Crypto News",
+          "Ethereum Whale Dumps 13,051 ETH at a Loss as Short Profits Hit $24.65M - The Market Periodical",
+          "Bitcoin, Ethereum And XRP Price Prediction This Week - CryptoRank",
+          "Why Ethereum price could plunge another 15% as selling risks mount - Invezz",
+          "Ethereum price prediction: Can buyers clear $1,500 as staking exit queue grows? - Traders Union"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,390.53 (24h range: $1,364.91 - $1,489.37, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,500.00: +7.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-6.3%, distance = 1.20 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
     {
       "id": 2906,
       "ts": "2026-12-15T01:02:14.663427+00:00",
@@ -4788,7 +4916,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T01:15:47.738360+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on Binance BTC/USDT 1-minute candle Low prices up to December 31, 11:59 PM ET.",
@@ -5063,7 +5191,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T01:15:49.508392+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly via Binance 1-minute BTC/USDT low candle for December.",
@@ -5096,7 +5224,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T01:15:49.508392+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves YES if Binance 1-minute BTC/USDT low candle is <= $40,000 during December.",
@@ -5235,130 +5363,6 @@
         "summary_de": "Trotz der hohen Krypto-Volatilität ist ein Rücksetzer um mehr als 17 Prozent auf 37.500 US-Dollar in der verbleibenden Zeit des Dezembers bei aktuellem Spotpreis eher unwahrscheinlich.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $45,369.70 (24h range: $45,317.60 - $47,990.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $37,500.00: -17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.3d (1-sigma move = +/-18.5%, distance = 1.03 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 2885,
-      "ts": "2026-12-14T22:47:14.955176+00:00",
-      "market_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.8250",
-      "p_blind": "0.4000",
-      "p_blended": "0.7062",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.1238",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T00:45:46.654903+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official MPC meeting outcome on December 17, 2026, comparing the Bank Rate post-meeting to pre-meeting levels.",
-        "base_rate": 0.35,
-        "bull_case": "Goldman Sachs and market analysts increasingly see strong inflationary pressures or economic resilience prompting a 25 bps hike by the Bank of England in December 2026.",
-        "bear_case": "Persistent economic cooling or stable inflation metrics make a rate hold or even a cut more probable than a surprise 25 bps hike.",
-        "summary_de": "Marktbeobachter und Analysten wie Goldman Sachs sehen eine gewisse Wahrscheinlichkeit für eine Zinserhöhung der Bank of England im Dezember 2026, doch bleibt die Gesamtlage unsicher.",
-        "news_used": [
-          "Trading Day: AI gloom thickens - KELO-AM",
-          "Goldman Sachs expects Bank of England to hike rates by 25 bps this week - The Economic Times"
-        ]
-      }
-    },
-    {
-      "id": 2884,
-      "ts": "2026-12-14T22:47:04.723913+00:00",
-      "market_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
-      "category": "economics",
-      "end_date": "2026-12-17T23:59:00+00:00",
-      "market_price": "0.1760",
-      "p_blind": "0.1500",
-      "p_blended": "0.1658",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0152",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T00:30:57.619320+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on the basis point change in the Bank Rate resulting from the December 2026 MPC meeting.",
-        "base_rate": 0.2,
-        "bull_case": "Economic data or unforeseen inflation shocks could cause the MPC to pause rate adjustments at this specific meeting.",
-        "bear_case": "Current market expectations and recent news suggest active rate moves are anticipated by the Bank of England in December.",
-        "summary_de": "Da Markterwartungen und aktuelle Berichte eine Zinsänderung der Bank of England im Dezember nahelegen, ist ein unveränderter Leitzins eher unwahrscheinlich.",
-        "news_used": [
-          "Here’s how many Bank of England moves are expected in 2027 - mpamag.com",
-          "Sterling dips as Bank of England comes into focus - Reuters",
-          "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
-          "3 calls for the Bank of England’s December meeting - Forex Factory",
-          "Bank of England set to raise rates again to tackle Iran war inflation risks - Yahoo Finance",
-          "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance - WSJ"
-        ]
-      }
-    },
-    {
-      "id": 2883,
-      "ts": "2026-12-14T22:02:42.677770+00:00",
-      "market_id": "0x010517130360014d07a26200b7cadc6668000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,100 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0415",
-      "p_blind": "0.0150",
-      "p_blended": "0.0306",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0174",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T01:00:58.378268+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute candle Low prices during December 14-20.",
-        "base_rate": 0.02,
-        "bull_case": "High volatility in crypto markets and fat tails could trigger a sudden flash crash or liquidation cascade down to $1,100.",
-        "bear_case": "ETH is currently trading around $1,424, requiring a more than 22% drop within less than a week, making a touch of $1,100 statistically unlikely under standard volatility models.",
-        "summary_de": "Ethereum müsste innerhalb weniger Tage um über 22 Prozent fallen, um die Marke von 1.100 US-Dollar zu erreichen, was angesichts der aktuellen Volatilität unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,424.05 (24h range: $1,413.49 - $1,489.37, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,100.00: -22.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.3d (1-sigma move = +/-9.7%, distance = 2.66 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 2882,
-      "ts": "2026-12-14T22:02:37.503263+00:00",
-      "market_id": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
-      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.7950",
-      "p_blind": "0.8700",
-      "p_blended": "0.8192",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0292",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T00:30:55.576178+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle high/low prices from market creation through Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.85,
-        "bull_case": "Bitcoin is currently trading around $46,395, which is only about 3% away from the $45,000 threshold, leaving ample room for a routine intraday correction or flash dip before the end of the year given high crypto volatility.",
-        "bear_case": "With less than 18 days remaining until expiry and current upward momentum keeping price comfortably above $46,000, Bitcoin might avoid dipping another 3% if market conditions remain stable or bullish into year-end.",
-        "summary_de": "Da sich Bitcoin mit rund 46.395 US-Dollar nur etwa 3 % über der Marke von 45.000 US-Dollar befindet, ist die Wahrscheinlichkeit eines kurzfristigen Rücksetzers bis Jahresende angesichts der hohen Volatilität beträchtlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,395.80 (24h range: $46,093.20 - $47,990.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $45,000.00: -3.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.3d (1-sigma move = +/-18.4%, distance = 0.17 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6516,6 +6520,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2649,
+      "ts": "2026-12-15T01:17:05.732701+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1132,
+      "candidates_found": 51,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 80.51,
+      "errors": []
+    },
+    {
       "id": 2648,
       "ts": "2026-12-15T01:02:14.677128+00:00",
       "dry_run": 0,
@@ -6743,18 +6759,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 74.77,
-      "errors": []
-    },
-    {
-      "id": 2629,
-      "ts": "2026-12-14T18:46:44.955294+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1136,
-      "candidates_found": 45,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.07,
       "errors": []
     }
   ]
