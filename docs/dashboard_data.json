@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:47:29.586405+00:00",
+  "generated_at": "2026-12-15T09:02:29.098954+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10016.42,
-    "reconciled_equity_usd": 10016.42,
+    "equity_usd": 10015.64,
+    "reconciled_equity_usd": 10015.64,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 119.36,
-    "deployed_pct": 1.19,
-    "total_pnl_usd": 16.42,
+    "positions_value_usd": 118.58,
+    "deployed_pct": 1.18,
+    "total_pnl_usd": 15.64,
     "total_pnl_pct": 0.16,
-    "unrealized_pnl_usd": -1096.97,
+    "unrealized_pnl_usd": -1097.75,
     "total_trades": 674,
     "win_rate_pct": 63.6,
     "max_drawdown_pct": -24.7,
@@ -28,21 +28,15 @@
     "brier_blind_score": 0.2194,
     "brier_market_score": 0.1763,
     "brier_unique_markets": 217,
-    "total_forecasts": 2959,
+    "total_forecasts": 2960,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "geopolitics": 27.99,
     "politics": 7.11,
-    "economics": 84.26
+    "economics": 83.48
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-08T09:00:00+00:00",
-      "equity": 10307.89,
-      "cash": 10307.89,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-08T10:00:00+00:00",
       "equity": 10309.85,
@@ -180,13 +174,6 @@
       "equity": 10216.37,
       "cash": 10216.37,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-09T08:46:40.501465+00:00",
-      "equity": 10214.42,
-      "cash": 9897.06,
-      "deployed_pct": 3.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-09T09:00:00+00:00",
@@ -4544,6 +4531,19 @@
       "cash": 9897.06,
       "deployed_pct": 1.19,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-15T09:00:00+00:00",
+      "equity": 10017.0,
+      "cash": 10017.0,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-15T09:02:28.631537+00:00",
+      "equity": 10015.64,
+      "cash": 9897.06,
+      "deployed_pct": 1.18,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4584,9 +4584,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2155,
-      "current_value": 84.26,
-      "unrealized_pnl": 6.06,
+      "current_price": 0.2135,
+      "current_value": 83.48,
+      "unrealized_pnl": 5.28,
       "p_yes": 0.1847,
       "p_blended": 0.1847,
       "edge_net": 0.0127,
@@ -4594,6 +4594,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 2960,
+      "ts": "2026-12-15T09:02:28.627233+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1250",
+      "p_blind": "0.1800",
+      "p_blended": "0.1386",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0186",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute high prices before the end of December 2026.",
+        "base_rate": 0.25,
+        "bull_case": "High volatility in crypto markets leaves room for a sudden upward spike to $55,000 within the remaining days of December, given the heavy fat tails.",
+        "bear_case": "Bitcoin is currently trading around $44,600, requiring a massive +23.3% rally in a very short timeframe with limited upward momentum.",
+        "summary_de": "Bitcoin liegt aktuell deutlich unter der Marke von 55.000 USD, und ein so starker Anstieg innerhalb des kurzen verbleibenden Zeitraums im Dezember ist trotz hoher Krypto-Volatilität unwahrscheinlich.",
+        "news_used": [
+          "Predict.fun Gives Bitcoin 67% Chance of Reaching $45,000 This Year - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,592.20 (24h range: $43,636.70 - $47,300.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $55,000.00: +23.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.8d (1-sigma move = +/-18.1%, distance = 1.16 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 2959,
       "ts": "2026-12-15T08:47:29.117829+00:00",
@@ -4821,7 +4852,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-15T09:01:08.000754+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based strictly on Binance 1-minute BTC/USDT low candle hitting or dropping below $40,000 during December 2026.",
@@ -5336,35 +5367,6 @@
           "Bitcoin's Weekly Death Cross Returns: Could BTC Fall Below $40,000? - Coinpaper"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,330.60 (24h range: $44,323.60 - $47,626.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -9.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 6.0d (1-sigma move = +/-10.8%, distance = 0.95 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 2935,
-      "ts": "2026-12-15T05:32:18.354737+00:00",
-      "market_id": "0x012eb39f9f25571de1be714144a69c31f6000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $32,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1250",
-      "p_blind": "0.1100",
-      "p_blended": "0.1207",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0007",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T06:45:42.705880+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is strictly determined by Binance 1-minute BTC/USDT low prices up to the end of December 2026.",
-        "base_rate": 0.12,
-        "bull_case": "Crypto markets exhibit extreme volatility with fat tails, meaning a sudden 27% flash crash or cascading liquidation event over the remaining 17 days of December could easily touch $32,500.",
-        "bear_case": "Bitcoin is currently trading near $44,516, requiring a substantial drop of 27% in less than three weeks without any immediate macroeconomic catalysts or panic in sight.",
-        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers noch um rund 27 Prozent fallen, was trotz historischer Volatilität und Fat Tails ein unwahrscheinliches Szenario ohne akuten Makroschock darstellt.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $44,516.00 (24h range: $44,398.30 - $47,626.60, 30d realized annualized vol: ~84%).\nDistance from live spot to $32,500.00: -27.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 17.0d (1-sigma move = +/-18.2%, distance = 1.73 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6522,6 +6524,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2675,
+      "ts": "2026-12-15T09:02:28.632470+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1120,
+      "candidates_found": 58,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 84.84,
+      "errors": []
+    },
+    {
       "id": 2674,
       "ts": "2026-12-15T08:47:29.125883+00:00",
       "dry_run": 0,
@@ -6747,18 +6761,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 78.07,
-      "errors": []
-    },
-    {
-      "id": 2655,
-      "ts": "2026-12-15T03:02:01.452311+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1120,
-      "candidates_found": 51,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 57.88,
       "errors": []
     }
   ]
