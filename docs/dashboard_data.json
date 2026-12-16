@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:47:06.857018+00:00",
+  "generated_at": "2026-12-16T01:02:12.235893+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9963.41,
-    "reconciled_equity_usd": 9963.41,
+    "equity_usd": 9964.58,
+    "reconciled_equity_usd": 9964.58,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 66.35,
-    "deployed_pct": 0.67,
-    "total_pnl_usd": -36.59,
-    "total_pnl_pct": -0.37,
-    "unrealized_pnl_usd": -232.29,
+    "positions_value_usd": 67.52,
+    "deployed_pct": 0.68,
+    "total_pnl_usd": -35.42,
+    "total_pnl_pct": -0.35,
+    "unrealized_pnl_usd": -231.12,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.219,
     "brier_market_score": 0.179,
     "brier_unique_markets": 227,
-    "total_forecasts": 3089,
+    "total_forecasts": 3094,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 7.11,
-    "economics": 59.24
+    "economics": 60.41
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-09T01:00:00+00:00",
-      "equity": 10243.74,
-      "cash": 10243.74,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-09T02:00:00+00:00",
       "equity": 10243.74,
@@ -185,13 +179,6 @@
       "equity": 10121.93,
       "cash": 10121.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T01:02:09.829725+00:00",
-      "equity": 10121.93,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T01:16:35.739257+00:00",
@@ -4543,6 +4530,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.67,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T01:02:11.917939+00:00",
+      "equity": 9964.58,
+      "cash": 9897.06,
+      "deployed_pct": 0.68,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4562,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1515,
-      "current_value": 59.24,
-      "unrealized_pnl": -18.96,
+      "current_price": 0.1545,
+      "current_value": 60.41,
+      "unrealized_pnl": -17.79,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4572,174 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3094,
+      "ts": "2026-12-16T01:02:11.914096+00:00",
+      "market_id": "0x01b6a57828b2687b3e9e53bc0a26c3edde000000000000000000000000000000",
+      "question": "Will Bitcoin reach $48,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.3050",
+      "p_blind": "0.4500",
+      "p_blended": "0.3439",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0439",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle high reaching or exceeding $48,000 between December 14 and December 20.",
+        "base_rate": 0.43,
+        "bull_case": "Bitcoin is trading near $44,300 with high volatility (~85% annualized), meaning a rally of roughly 8.2% is well within normal multi-day high-frequency trading ranges before the December 20 deadline.",
+        "bear_case": "Current spot is comfortably below $48,000 and recent momentum lacks the immediate catalyst needed to breach resistance and touch $48,000 within the specific weekly window.",
+        "summary_de": "Bitcoin liegt aktuell bei rund 44.300 US-Dollar und benötigt einen Anstieg von knapp 8,2 Prozent, um die Marke von 48.000 US-Dollar im vorgegebenen Zeitraum auf Binance zu erreichen. Angesichts der hohen Krypto-Volatilität ist dieses Szenario durchaus realistisch, bleibt jedoch mit einem gewissen Risiko behaftet.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing",
+          "Bitcoin Holds Near $48,000 as Ether Rebounds Toward $1,500 - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,346.20 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $48,000.00: +8.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.2d (1-sigma move = +/-10.1%, distance = 0.79 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3093,
+      "ts": "2026-12-16T01:02:10.515101+00:00",
+      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
+      "question": "Will Variational launch a token by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4805",
+      "p_blind": "0.8500",
+      "p_blended": "0.6601",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1931",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires the token to be actively and publicly transferable and tradable by December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Recent coverage in week 51/2026 specifically highlights 'VAR' alongside other active airdrops, signaling an imminent or active launch before year-end.",
+        "bear_case": "Token announcements often face delays, and trading must be fully live to satisfy the criteria, leaving little time if final hurdles emerge.",
+        "summary_de": "Aktuelle Berichte über den VAR-Airdrop in dieser Woche deuten darauf hin, dass Variational den Token noch vor Jahresende erfolgreich einführen wird.",
+        "news_used": [
+          "Crypto airdrops week 51/2026: Jumper, StandX, Extended, VAR - CryptoTicker.io"
+        ]
+      }
+    },
+    {
+      "id": 3092,
+      "ts": "2026-12-16T01:02:09.411952+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.2770",
+      "p_blind": "0.6500",
+      "p_blended": "0.4439",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1528",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 2027.",
+        "base_rate": 0.2,
+        "bull_case": "Domestic tracking indicates massive front-loaded demand, but reaching or exceeding $400M domestically requires historic breaking of previous records (Avengers: Endgame grossed $357M domestically). If estimates are inflated or international presales dominate the $500M+ figure, domestic could fall short of $400M.",
+        "bear_case": "Multiple industry trackers and recent breaking news point to Avengers: Doomsday potentially hitting or exceeding the unprecedented $400 million domestic opening weekend milestone, supported by massive advance ticket sales.",
+        "summary_de": "Obwohl Rekordvorverkäufe stark für ein historisches Einspielergebnis sprechen, liegt die Marke von 400 Millionen US-Dollar im Inland so extrem hoch, dass ein Verfehlen dieses spezifischen Schwellenwerts weiterhin wahrscheinlich ist.",
+        "news_used": [
+          "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview - Deadline",
+          "A billion-dollar opening weekend for two? Dune vs. Doomsday box office projections - Startefacts",
+          "‘Dunesday’ could break the box office record. Resale tickets are already listed for $300 - Los Angeles Times",
+          "Avengers: Doomsday Tracking For All-Time Box Office Record Opening Weekend - ScreenRant",
+          "Avengers: Doomsday Could Gross $400 Million in Opening Weekend as Global Forecast Nears $900 Million - International Business Times UK",
+          "‘Avengers: Doomsday’ Tops $500 Million In Advance Ticket Sales - Forbes"
+        ]
+      }
+    },
+    {
+      "id": 3091,
+      "ts": "2026-12-16T01:02:07.940050+00:00",
+      "market_id": "0x01b1bb0c3b110c25ecbc6ae1748188d912000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $38,000 on December 18?",
+      "category": "crypto",
+      "end_date": "2026-12-18T17:00:00+00:00",
+      "market_price": "0.9380",
+      "p_blind": "0.9400",
+      "p_blended": "0.9390",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0050",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 18, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is currently trading near $44,346, which gives a substantial ~14.3% buffer above the $38,000 threshold with less than 48 hours remaining until expiry.",
+        "bear_case": "High crypto volatility (~85% annualized) and heavy buy-wall liquidity clusters around $38,000-$41,000 indicate downside tail-risk if macro conditions deteriorate sharply.",
+        "summary_de": "Bitcoin handelt mit rund 14 Prozent Puffer deutlich über dem Schwellenwert von 38.000 US-Dollar, wodurch ein Absinken bis zum Ablaufzeitpunkt in knapp zwei Tagen unwahrscheinlich ist.",
+        "news_used": [
+          "Here’s what happened in crypto today",
+          "Bitcoin Buy Orders Pile Up Near $40K as Glassnode Flags Retest Risk - BigGo Finance",
+          "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' - TradingView",
+          "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing - CryptoSlate",
+          "Bitcoin has more than $250 million in buy orders at $38,000-$41,000, but a durable bottom remains uncertain. - Pluang",
+          "Bitcoin Buy Orders Cluster at $38,000-$41,000 as Costs Diverge - www.tokenpost.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,346.20 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -14.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.2%, distance = 2.14 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3090,
+      "ts": "2026-12-16T01:02:06.524459+00:00",
+      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1345",
+      "p_blind": "0.8500",
+      "p_blended": "0.4931",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.3569",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on official head of state status on Dec 31, 2026, or UN protocol if ambiguous.",
+        "base_rate": 0.3,
+        "bull_case": "Recent news headlines indicate Delcy Rodríguez is currently acting as interim president, executing pardons and consolidating power as 2026 comes to a close.",
+        "bear_case": "Interim or transitional arrangements can shift rapidly, and unexpected political maneuvers or Maduro loyalists could displace her before the exact deadline.",
+        "summary_de": "Delcy Rodríguez fungiert laut aktuellen Berichten als Übergangspräsidentin und hat bereits weitreichende Befugnisse ausgeübt, wodurch eine Fortführung ihrer Amtsgeschäfte bis zum Jahresende sehr wahrscheinlich ist.",
+        "news_used": [
+          "Venezuela announces presidential pardon for more than 1,000 political prisoners - The Guardian",
+          "Delcy Rodríguez cites the EU representative in Venezuela to ask that he withdraw the debate on sanctions - Demócrata",
+          "Over 140 prisoners have been released in Venezuela since acting president's pardon: rights group - New York Post",
+          "The New York Times. . Venezuela’s interim president, Delcy Rodríguez, pardoned more than 1,000 people, including political prisoners. Some o",
+          "More than 140 prisoners released in Venezuela since pardon, rights group says - Reuters",
+          "Venezuela pardons more than a thousand political prisoners from the Maduro era - Atalayar"
+        ]
+      }
+    },
     {
       "id": 3089,
       "ts": "2026-12-16T00:47:06.448509+00:00",
@@ -4818,7 +4980,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T01:01:01.174425+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined clearly by Binance BTC/USDT 1-minute candle lows prior to Dec 31, 2026, 23:59 ET.",
@@ -5148,7 +5310,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T01:00:58.486154+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Ornn OCPI-H200 index settlement relies on finalized daily data for December 2026 published by data.ornn.com.",
@@ -5222,172 +5384,6 @@
           "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,230.90 (24h range: $43,636.70 - $46,295.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $36,000.00: -20.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-10.1%, distance = 2.26 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3069,
-      "ts": "2026-12-15T22:17:02.267155+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1770",
-      "p_blind": "0.4000",
-      "p_blended": "0.2619",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0899",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:30:54.495672+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.85,
-        "bull_case": "Tracking and early pre-sales suggest a historic opening, but reaching or exceeding $400 million domestically is extremely rare and faces intense ceiling limits.",
-        "bear_case": "Recent tracking by Variety and other outlets indicates projections of $400 million-plus, meaning it has a significant probability of hitting or exceeding the $400 million mark, making 'less than 400m' less likely.",
-        "summary_de": "Aktuelle Branchenberichte und Ticket-Tracking deuten darauf hin, dass Avengers: Doomsday die Marke von 400 Millionen US-Dollar am Startwochenende erreichen oder übertreffen könnte.",
-        "news_used": [
-          "A billion-dollar opening weekend for two? Dune vs. Doomsday box office projections - Startefacts",
-          "Avengers: Doomsday Tracking For All-Time Box Office Record Opening Weekend - ScreenRant",
-          "Avengers: Doomsday Could Gross $400 Million in Opening Weekend as Global Forecast Nears $900 Million - International Business Times UK",
-          "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety",
-          "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe",
-          "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark - Koimoi"
-        ]
-      }
-    },
-    {
-      "id": 3068,
-      "ts": "2026-12-15T22:16:57.095352+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6720",
-      "p_blind": "0.4500",
-      "p_blended": "0.5990",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0850",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:15:48.610814+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026 at 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "OpenAI has recently launched competitive models like GPT-6.3 Astra and the Skydive voice agent, showing strong momentum in the final weeks of 2026.",
-        "bear_case": "Competition from Google, Anthropic, and open-source labs is fierce, and previous stumbles with GPT-6.2 show that OpenAI's dominance is not guaranteed.",
-        "summary_de": "Obwohl OpenAI mit neuen Modellen wie GPT-6.3 Astra ein starkes Comeback zeigt, bleibt der Vorsprung an der Spitze der Chatbot Arena hart umkämpft.",
-        "news_used": [
-          "ChatGPT Skydive: What It Is, Who Gets It and How to Use It on Mac - Fello AI",
-          "OpenAI releases 'Skydive,' an AI model you can control by talking to it - Yahoo Finance",
-          "OpenAI Wants to Replace Your Mouse, Keyboard With Skydive Voice Agent - PCMag",
-          "xQc Rage-Prompts AI Agents to Build Games With OpenAI's Help - Gizmodo",
-          "OpenAI redeems itself after GPT-6.2's failure: New GPT-6.3 Astra ranks second among AI models - Mezha",
-          "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble - Bloomberg.com"
-        ]
-      }
-    },
-    {
-      "id": 3067,
-      "ts": "2026-12-15T22:02:27.857016+00:00",
-      "market_id": "0x010517130360014d07a26200b7cadc6668000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,100 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0640",
-      "p_blind": "0.0400",
-      "p_blended": "0.0558",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0142",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:01:11.804926+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard Binance 1-minute low price check for ETH/USDT between Dec 14 and Dec 20, 2026.",
-        "base_rate": 0.08,
-        "bull_case": "High crypto volatility (~74% annualized) and fat tails mean sudden 21% intraday flash crashes can occur within a 7-day window.",
-        "bear_case": "ETH spot is currently around $1,395, requiring a 21.2% drop in a short timeframe without immediate macro or protocol catalysts pointing that low.",
-        "summary_de": "Ethereum müsste innerhalb der verbleibenden Frist um über 21 Prozent fallen, was angesichts der aktuellen Volatilität zwar durch Fat Tails möglich, aber statistisch unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,395.50 (24h range: $1,352.70 - $1,425.34, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,100.00: -21.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-8.9%, distance = 2.66 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 3066,
-      "ts": "2026-12-15T22:02:20.695855+00:00",
-      "market_id": "0x01150b4a6279bae6f5e0d23a3aa752568f000000000000000000000000000000",
-      "question": "Will Solana dip to $40 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1490",
-      "p_blind": "0.0900",
-      "p_blended": "0.1289",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0101",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:45:46.632573+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance 1-minute candle Low prices for SOL/USDT during December 2026.",
-        "base_rate": 0.08,
-        "bull_case": "Solana is currently trading at ~$55.34 with high volatility (~84% annualized), meaning a sudden macro crypto flash crash could easily cover the remaining 27.7% drop before the end of December.",
-        "bear_case": "A 27.7% drop in roughly 15.5 remaining days requires an extreme tail-risk event, and current spot prices show stable consolidation well above the $40 psychological and technical support level.",
-        "summary_de": "Der aktuelle Solana-Kurs liegt bei etwa 55,34 USD, sodass ein Rückgang auf 40 USD im verbleibenden Dezember einen Kursrutsch von fast 28 Prozent erfordern würde. Angesichts der verbleibenden Zeit und der impliziten Volatilität ist ein solcher Tiefpunkt zwar möglich, bleibt jedoch ein statistisch unwahrscheinliches Tail-Risk-Ereignis.",
-        "news_used": [
-          "Oracle’s backlog slips to $638 billion despite $42 billion in new deals - Crypto Briefing"
-        ],
-        "market_data": "SOL/USD live spot (Kraken): $55.34 (24h range: $54.60 - $56.63, 30d realized annualized vol: ~84%).\nDistance from live spot to $40.00: -27.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.3d (1-sigma move = +/-17.7%, distance = 1.83 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
-      }
-    },
-    {
-      "id": 3065,
-      "ts": "2026-12-15T22:02:19.074691+00:00",
-      "market_id": "0x010f4ef4c8daf45e11aa13c545f9f7710a000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $48,000 on December 18?",
-      "category": "crypto",
-      "end_date": "2026-12-18T17:00:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.2800",
-      "p_blended": "0.1765",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0465",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:45:46.189036+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle close at 12:00 ET on Dec 18, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Recent ETF inflows and positive institutional sentiment could spark a sharp relief rally back above $48,000 within the next three days.",
-        "bear_case": "Bitcoin is currently trading around $45,090, requiring a more than 6.5% gain in under three days against a backdrop of sliding AI stocks and recent downward pressure.",
-        "summary_de": "Da der Bitcoin-Kurs aktuell mit rund 45.090 US-Dollar deutlich unter der Marke von 48.000 US-Dollar liegt, ist für einen positiven Ausgang in den kommenden Tagen ein rascher Anstieg von über sechs Prozent erforderlich.",
-        "news_used": [
-          "Bitcoin Must Close Week Above $51,600 to Turn Bullish, Largest Crypto Market Maker Says - U.Today",
-          "Here’s what happened in crypto today",
-          "Bitcoin Ends Nine-Week Losing Streak as Spot ETF Flows Turn Positive, Wintermute Highlights $48K Zone - Hokanews",
-          "Bitcoin Falls to $45K as AI Stocks Slide: Is $41K Next for BTC? - WEEX",
-          "Bitcoin Price Forecast — BTC-USD ($46,749) $51,000 Upside Target on $571.3M ETF Inflows and Fear Index at 6 - TradingNEWS",
-          "Bitcoin falls below $48,000 despite renewed institutional demand - Economies.com"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,090.10 (24h range: $43,636.70 - $46,419.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $48,000.00: +6.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-7.4%, distance = 0.85 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6545,6 +6541,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2734,
+      "ts": "2026-12-16T01:02:11.919223+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1122,
+      "candidates_found": 46,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 74.63,
+      "errors": []
+    },
+    {
       "id": 2733,
       "ts": "2026-12-16T00:47:06.455936+00:00",
       "dry_run": 0,
@@ -6778,20 +6786,6 @@
       "duration_sec": 97.39,
       "errors": [
         "Forecaster error for 0x014199c480afc8a2951ea3b183d7b51bf5000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2714,
-      "ts": "2026-12-15T19:31:59.770711+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1159,
-      "candidates_found": 38,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 68.56,
-      "errors": [
-        "Forecaster error for 0x01ed6f8030f50a099d6e9dce619c7cf93c000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
