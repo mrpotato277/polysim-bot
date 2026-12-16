@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:32:19.644679+00:00",
+  "generated_at": "2026-12-16T23:47:03.183298+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9990.67,
-    "reconciled_equity_usd": 9990.67,
+    "equity_usd": 9989.5,
+    "reconciled_equity_usd": 9989.5,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 93.61,
-    "deployed_pct": 0.94,
-    "total_pnl_usd": -9.33,
-    "total_pnl_pct": -0.09,
-    "unrealized_pnl_usd": -205.03,
+    "positions_value_usd": 92.44,
+    "deployed_pct": 0.93,
+    "total_pnl_usd": -10.5,
+    "total_pnl_pct": -0.1,
+    "unrealized_pnl_usd": -206.2,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2204,
     "brier_market_score": 0.1768,
     "brier_unique_markets": 237,
-    "total_forecasts": 3326,
+    "total_forecasts": 3330,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22,
-    "economics": 87.39
+    "economics": 86.22
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10140.51,
       "cash": 10140.51,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T02:01:46.642846+00:00",
-      "equity": 10140.51,
-      "cash": 9897.06,
-      "deployed_pct": 2.4,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T02:16:31.177274+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.94,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T23:47:02.033910+00:00",
+      "equity": 9989.5,
+      "cash": 9897.06,
+      "deployed_pct": 0.93,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2235,
-      "current_value": 87.39,
-      "unrealized_pnl": 9.19,
+      "current_price": 0.2205,
+      "current_value": 86.22,
+      "unrealized_pnl": 8.02,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,142 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3330,
+      "ts": "2026-12-16T23:47:02.027870+00:00",
+      "market_id": "0x01b6a57828b2687b3e9e53bc0a26c3edde000000000000000000000000000000",
+      "question": "Will Bitcoin reach $48,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3800",
+      "p_blended": "0.2299",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0499",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Binance 1-minute BTC/USDT high reaches or exceeds $48,000 before Dec 20 23:59 ET.",
+        "base_rate": 0.35,
+        "bull_case": "High volatility in December and crypto fat tails mean a sudden 9.2% spike to $48,000 within the remaining 4 days is entirely plausible.",
+        "bear_case": "Current spot is around $43,936 and time is extremely limited with only a few days left, making a rapid multi-thousand dollar surge less likely without a major catalyst.",
+        "summary_de": "Bitcoin liegt derzeit bei etwa 43.936 USD und muss bis zum 20. Dezember um rund 9,2% steigen, um die 48.000-USD-Marke zu erreichen. Aufgrund der hohen Krypto-Volatilität besteht eine moderate Chance auf einen kurzfristigen Ausbruch, jedoch bleibt dies angesichts der verbleibenden Zeit ein ambitioniertes Ziel.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $43,936.70 (24h range: $42,450.80 - $45,196.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $48,000.00: +9.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.2d (1-sigma move = +/-9.1%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3329,
+      "ts": "2026-12-16T23:47:00.492352+00:00",
+      "market_id": "0xb55304ca8bc797d9ccaebb2284fdd1b4c21312a096c1f1806a7bb6b62720a0e8",
+      "question": "Will 6 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1335",
+      "p_blind": "0.4500",
+      "p_blended": "0.2370",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1150",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln zählen namentlich berichtete Affären bis zum 31. Dezember 2026, beginnend bei drei.",
+        "base_rate": 0.3,
+        "bull_case": "Jüngste Berichte von Medien wie The Hill und Decrypt deuten auf das Bekanntwerden weiterer Affären mit ausländischen Staatsangehörigen hin, wodurch die Schwelle von 6 erreicht werden könnte.",
+        "bear_case": "Obwohl neue Berichte vorliegen, ist unklar, ob genau drei zusätzliche distincte Personen namentlich oder offiziell als Affären bis zum Jahresende bestätigt und gezählt werden.",
+        "summary_de": "Aktuelle Medienberichte über zusätzliche Affären erhöhen die Wahrscheinlichkeit, dass die Gesamtzahl bis Jahresende sechs erreicht, auch wenn die exakte Zählung unsicher bleibt.",
+        "news_used": [
+          "Jensen Huang reveals more affairs with foreign nationals: Report - The Hill",
+          "‘Let him go back to making his chips’: Trump defends Nvidia’s Jensen Huang after G20 summit - Fortune",
+          "Nvidia VP Kimberly Powell on leave amid affair with CEO Jensen Huang - Crypto Briefing",
+          "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount - Decrypt",
+          "A trader just placed a $10K bet against 4 Jensen Huang affairs being reported by December 31 - Quiver Quantitative",
+          "Jensen Huang reportedly admits to more affairs with foreign nationals - Crypto Briefing"
+        ]
+      }
+    },
+    {
+      "id": 3328,
+      "ts": "2026-12-16T23:46:58.882977+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000100",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.2385",
+      "p_blind": "0.2800",
+      "p_blended": "0.2554",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0334",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on official final weekend box office numbers from The Numbers or Box Office Mojo by January 2027.",
+        "base_rate": 0.15,
+        "bull_case": "Early tracking and estimates point to an enormous opening weekend reaching around the $400 million mark, fitting right into this specific bracket.",
+        "bear_case": "Extremely poor reviews (e.g., 47% on Rotten Tomatoes) and slowing daily ticket sales may cause actual weekend grosses to fall short or miss the targeted high bracket.",
+        "summary_de": "Trotz massiver Erwartungen an den Start von Avengers: Doomsday dämpfen extrem schlechte Kritiken und nachlassende Ticketverkäufe die Aussichten auf einen Rekordwert im Bereich von 400 bis 415 Millionen US-Dollar.",
+        "news_used": [
+          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
+          "Avengers Doomsday Daily Ticket Sales Slow as Marvel Suffers Worst Reviews in MCU History - Yahoo",
+          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
+          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية",
+          "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns - Deadline"
+        ]
+      }
+    },
+    {
+      "id": 3327,
+      "ts": "2026-12-16T23:46:55.505455+00:00",
+      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.4535",
+      "p_blind": "0.3500",
+      "p_blended": "0.4066",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0554",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on final domestic opening weekend box office figures from The Numbers or Box Office Mojo by January 20, 2027.",
+        "base_rate": 0.25,
+        "bull_case": "Tracking and recent hype suggest Avengers: Doomsday is eyeing an opening near or above $400 million, placing the $360m-$400m window right in play.",
+        "bear_case": "Mixed early reception and Rotten Tomatoes scores, combined with the possibility that expectations outpace actual ticket sales, could pull the final weekend figure below $360m or above the $400m cap.",
+        "summary_de": "Trotz starker Einspielerwartungen um die 400 Millionen Dollar bleibt das genaue Intervall zwischen 360m und 400m umkämpft, insbesondere angesichts gemischter Kritiken.",
+        "news_used": [
+          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
+          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
+          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية",
+          "Avengers Doomsday Faces Criticism Ahead of Record Box Office Weekend - BeritaJejaring.co.id",
+          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro"
+        ]
+      }
+    },
     {
       "id": 3326,
       "ts": "2026-12-16T23:32:19.169724+00:00",
@@ -5066,7 +5202,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T23:45:45.800988+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic opening weekend figure, defaulting to Box Office Mojo if necessary.",
@@ -5288,141 +5424,6 @@
           "Avengers: Doomsday Box Office: Record Presales Fuel Huge Opening Forecasts - Around Prague",
           "Avengers: Doomsday Already The 12th Highest-Grossing Movie Of The Year Before It Even Debuts - ScreenRant"
         ]
-      }
-    },
-    {
-      "id": 3305,
-      "ts": "2026-12-16T22:02:25.953173+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.5065",
-      "p_blind": "0.5800",
-      "p_blended": "0.5344",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0314",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T23:30:58.817983+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is clear-cut based on Binance 1-minute BTC/USDT low price candles during December 2026.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin is currently trading around $43,964, requiring roughly a 9% drop to hit $40,000. With high annualized volatility (~84%) and roughly 15 days left in December, crypto fat tails make a flash dip entirely plausible.",
-        "bear_case": "The distance to $40,000 is still nearly 9%, and recent market ranges have held above $42,450 over the last 24 hours, meaning sellers need a fresh macroeconomic catalyst or heavy liquidation cascade to push it below the threshold.",
-        "summary_de": "Angesichts der hohen Volatilität von Bitcoin und des Abstands von etwa 9 Prozent zur Marke von 40.000 Dollar ist ein kurzfristiger Rücksetzer im verbleibenden Dezember durchaus wahrscheinlich.",
-        "news_used": [
-          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
-          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative",
-          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $43,964.80 (24h range: $42,450.80 - $45,332.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -9.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-17.3%, distance = 0.55 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3304,
-      "ts": "2026-12-16T22:02:18.665626+00:00",
-      "market_id": "0xe806bcecc517a4aab86c1d00f4f60c12d71d127e252ea45c6043bf6f75a74f05",
-      "question": "Will 7 or more Jensen Huang affairs be reported by December 31?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1435",
-      "p_blind": "0.8500",
-      "p_blended": "0.5023",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.3490",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules clearly define counting based on reported affairs as of Dec 31, starting at 3.",
-        "base_rate": 0.3,
-        "bull_case": "Recent breaking reports indicate Jensen Huang has admitted to multiple additional affairs with foreign nationals, rapidly pushing the count past the threshold.",
-        "bear_case": "Media reporting might conflate rumors or single additional disclosures, failing to reach the total of 7 distinct individuals before the deadline.",
-        "summary_de": "Aktuelle Medienberichte über zahlreiche weitere Affären lassen es sehr wahrscheinlich erscheinen, dass die Schwelle von sieben Personen bis Jahresende erreicht wird.",
-        "news_used": [
-          "Jensen Huang reveals more affairs with foreign nationals: Report - The Hill",
-          "Nvidia VP Kimberly Powell on leave amid affair with CEO Jensen Huang - Crypto Briefing",
-          "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount - Decrypt",
-          "A trader just placed a $10K bet against 4 Jensen Huang affairs being reported by December 31 - Quiver Quantitative",
-          "Jensen Huang reportedly admits to more affairs with foreign nationals - Crypto Briefing",
-          "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times"
-        ]
-      }
-    },
-    {
-      "id": 3303,
-      "ts": "2026-12-16T22:02:17.105704+00:00",
-      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.3800",
-      "p_blended": "0.2533",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0833",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T23:15:45.671840+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly by Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Google has demonstrated massive compute scale and rapid iteration velocity with its Gemini and specialized frontier models, positioning it well to capture the top spot by the end of 2026.",
-        "bear_case": "OpenAI and other competitors like Anthropic maintain a fierce pace of frontier releases, and recent market shifts indicate OpenAI models holding strong or leading arena preferences.",
-        "summary_de": "Obwohl Google kontinuierlich neue KI-Modelle wie Gemini Titanium veröffentlicht, bleibt die Konkurrenz durch OpenAI und andere Anbieter auf dem Chatbot Arena Leaderboard extrem stark.",
-        "news_used": [
-          "Google launches Titanium, its first dedicated frontier cyber model",
-          "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI",
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "What is Gemini Titanium, and can you use it? Google's cyber AI model is for vetted defenders only - Nacionale",
-          "Lyria 4: What Google's New Music Model Does, What It Costs and How to Use It - Fello AI"
-        ]
-      }
-    },
-    {
-      "id": 3302,
-      "ts": "2026-12-16T22:02:10.687879+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1830",
-      "p_blind": "0.1200",
-      "p_blended": "0.1622",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0218",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T23:01:05.361138+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute low candles up to December 31, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "High macro volatility and potential liquidity shocks could trigger a sudden flash crash down to $35,000 over the extended timeframe.",
-        "bear_case": "Current spot is around $44,000 and the remaining time until the deadline is only roughly half a month, requiring a fast ~20% drop without much current downward momentum.",
-        "summary_de": "Mit Bitcoin knapp unter 44.000 USD und nur noch wenigen verbleibenden Wochen bis Jahresende ist ein plötzlicher Absturz um über 20 Prozent auf 35.000 USD statistisch unwahrscheinlich.",
-        "news_used": [
-          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link",
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
-          "How Do Crypto Network Fees Compare with PayPal Fees? - Cryptonews.net"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $43,964.80 (24h range: $42,450.80 - $45,332.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $35,000.00: -20.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-17.3%, distance = 1.32 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6580,6 +6581,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2818,
+      "ts": "2026-12-16T23:47:02.034721+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1199,
+      "candidates_found": 42,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 78.11,
+      "errors": []
+    },
+    {
       "id": 2817,
       "ts": "2026-12-16T23:32:19.199832+00:00",
       "dry_run": 0,
@@ -6814,18 +6827,6 @@
       "errors": [
         "Forecaster error for 0xa38985f7c04415707a7cb1d7c7deb7d147d45211c1636a2a22e50575252ff720: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2798,
-      "ts": "2026-12-16T18:17:27.951750+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1230,
-      "candidates_found": 44,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 105.57,
-      "errors": []
     }
   ]
 }
