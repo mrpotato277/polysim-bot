@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:02:22.974223+00:00",
+  "generated_at": "2026-12-16T02:32:03.122914+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9964.58,
-    "reconciled_equity_usd": 9964.58,
+    "equity_usd": 9964.97,
+    "reconciled_equity_usd": 9964.97,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 67.52,
+    "positions_value_usd": 67.91,
     "deployed_pct": 0.68,
-    "total_pnl_usd": -35.42,
+    "total_pnl_usd": -35.03,
     "total_pnl_pct": -0.35,
-    "unrealized_pnl_usd": -231.12,
+    "unrealized_pnl_usd": -230.73,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1797,
     "brier_unique_markets": 232,
-    "total_forecasts": 3101,
+    "total_forecasts": 3102,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 7.11,
-    "economics": 60.41
+    "economics": 60.8
   },
   "equity_curve": [
     {
@@ -185,13 +185,6 @@
       "equity": 10122.13,
       "cash": 10122.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T03:01:56.718888+00:00",
-      "equity": 10122.13,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T03:16:47.961140+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.68,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T02:32:02.745504+00:00",
+      "equity": 9964.97,
+      "cash": 9897.06,
+      "deployed_pct": 0.68,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1545,
-      "current_value": 60.41,
-      "unrealized_pnl": -17.79,
+      "current_price": 0.1555,
+      "current_value": 60.8,
+      "unrealized_pnl": -17.4,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3102,
+      "ts": "2026-12-16T02:32:02.741815+00:00",
+      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $35,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.1800",
+      "p_blended": "0.1705",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0105",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is standard based on Binance 1-minute candle lows for BTC/USDT through December 31, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Crypto markets exhibit extreme volatility and fat tails, meaning a sudden liquidation cascade or macro shock could drop BTC 21.4% from current levels ($44.5k down to $35k) before the end of December.",
+        "bear_case": "Bitcoin is currently trading safely above $44,500 with strong support, requiring a massive flash crash or unexpected severe black swan event within ~16 days to reach $35,000.",
+        "summary_de": "Bitcoin handelt derzeit stabil über 44.000 US-Dollar, sodass ein plötzlicher Absturz um über 21 Prozent auf 35.000 US-Dollar innerhalb der verbleibenden zwei Wochen im Dezember zwar durch Kryptovolatilität möglich, aber eher unwahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
+          "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,519.70 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -21.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.1d (1-sigma move = +/-17.8%, distance = 1.35 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3101,
       "ts": "2026-12-16T02:02:22.548579+00:00",
@@ -4762,7 +4794,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T02:30:48.400106+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Binance 1-minute candle Close for BTC/USDT at 12:00 ET on December 18, 2026.",
@@ -4930,7 +4962,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T02:30:48.400106+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 18, 2026.",
@@ -5100,7 +5132,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T02:30:49.926562+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Prüfung basiert strikt auf den 1-Minuten-Kerzen von Binance BTC/USDT während des Dezember 2026.",
@@ -5158,7 +5190,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T02:30:50.516444+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle High price for BTC/USDT during the exact date range.",
@@ -5289,7 +5321,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-16T00:01:00.606214+00:00",
+      "last_checked_ts": "2026-12-16T02:30:48.400106+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the Binance BTC/USDT 1-minute candle close at 12:00 ET on Dec 18, 2026.",
@@ -5358,7 +5390,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-16T00:01:02.448328+00:00",
+      "last_checked_ts": "2026-12-16T02:30:50.074557+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official CDC measles case counter for the calendar year 2026.",
@@ -5367,41 +5399,6 @@
         "bear_case": "Historically, U.S. measles cases remain in the hundreds or low thousands, and even major recent outbreaks (like 2019 or 2024) stayed well below 2,000 cases, making 10,000 an extremely high threshold.",
         "summary_de": "Historisch verzeichnet die USA selbst in Jahren mit größeren Ausbrüchen selten mehr als paar tausend Masernfälle, weshalb die Schwelle von 10.000 extrem unwahrscheinlich bleibt.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3077,
-      "ts": "2026-12-15T23:16:57.254784+00:00",
-      "market_id": "0x5c81a3be20f0f627edde217d5ad2ac0d1b03830bfc163ec5ce6a31a66639180c",
-      "question": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-      "category": "culture",
-      "end_date": "2026-12-21T23:59:00+00:00",
-      "market_price": "0.0800",
-      "p_blind": "0.7200",
-      "p_blended": "0.2802",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T01:45:41.229024+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Rotten Tomatoes Tomatometer score at the specified Monday deadline after release.",
-        "base_rate": 0.75,
-        "bull_case": "Early reviews from the world premiere indicate a 69% Tomatometer score based on initial critic reviews, comfortably above the 65 threshold.",
-        "bear_case": "Initial scores from early samples can fluctuate significantly as the review pool expands toward wide release.",
-        "summary_de": "Frühe Kritiken nach der Weltpremiere zeigen einen Tomatometer-Wert von 69 Prozent, was über der Schwelle von 65 liegt.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Rotten Tomatoes: Polymarket Odds Dip After World Premiere in LA - Action Network",
-          "Avengers: Doomsday Rotten Tomatoes Score Predictions - Action Network",
-          "Avengers: Doomsday Rotten Tomatoes Score: 69% for 55+ - Action Network",
-          "Highest temperature in Boston on Dec 15, 2026? - Coinbase",
-          "What will the biggest earthquake be on Dec 15, 2026? - Coinbase",
-          "Israel's October 7 Inquiry: What Eisenkot's New Commission Can Investigate - Around Prague"
-        ]
       }
     }
   ],
@@ -6559,6 +6556,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2739,
+      "ts": "2026-12-16T02:32:02.746335+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1211,
+      "candidates_found": 53,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 76.08,
+      "errors": []
+    },
+    {
       "id": 2738,
       "ts": "2026-12-16T02:02:22.553956+00:00",
       "dry_run": 0,
@@ -6788,18 +6797,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 75.98,
-      "errors": []
-    },
-    {
-      "id": 2719,
-      "ts": "2026-12-15T20:47:20.446277+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 44,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 102.14,
       "errors": []
     }
   ]
