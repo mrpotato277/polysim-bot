@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:02:12.235893+00:00",
+  "generated_at": "2026-12-16T01:17:18.106503+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9964.58,
-    "reconciled_equity_usd": 9964.58,
+    "equity_usd": 9964.19,
+    "reconciled_equity_usd": 9964.19,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 67.52,
-    "deployed_pct": 0.68,
-    "total_pnl_usd": -35.42,
-    "total_pnl_pct": -0.35,
-    "unrealized_pnl_usd": -231.12,
+    "positions_value_usd": 67.13,
+    "deployed_pct": 0.67,
+    "total_pnl_usd": -35.81,
+    "total_pnl_pct": -0.36,
+    "unrealized_pnl_usd": -231.51,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.219,
     "brier_market_score": 0.179,
     "brier_unique_markets": 227,
-    "total_forecasts": 3094,
+    "total_forecasts": 3096,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 7.11,
-    "economics": 60.41
+    "economics": 60.02
   },
   "equity_curve": [
     {
@@ -179,13 +179,6 @@
       "equity": 10121.93,
       "cash": 10121.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T01:16:35.739257+00:00",
-      "equity": 10121.93,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T01:46:45.449959+00:00",
@@ -4532,10 +4525,23 @@
       "source": "bot"
     },
     {
+      "ts": "2026-12-16T01:00:00+00:00",
+      "equity": 9964.38,
+      "cash": 9964.38,
+      "source": "polysim"
+    },
+    {
       "ts": "2026-12-16T01:02:11.917939+00:00",
       "equity": 9964.58,
       "cash": 9897.06,
       "deployed_pct": 0.68,
+      "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T01:17:17.667821+00:00",
+      "equity": 9964.19,
+      "cash": 9897.06,
+      "deployed_pct": 0.67,
       "source": "bot"
     }
   ],
@@ -4562,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1545,
-      "current_value": 60.41,
-      "unrealized_pnl": -17.79,
+      "current_price": 0.1535,
+      "current_value": 60.02,
+      "unrealized_pnl": -18.18,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4572,6 +4578,77 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3096,
+      "ts": "2026-12-16T01:17:17.657557+00:00",
+      "market_id": "0x01b1bb0c3b110c25ecbc6ae1748188d912000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $38,000 on December 18?",
+      "category": "crypto",
+      "end_date": "2026-12-18T17:00:00+00:00",
+      "market_price": "0.9405",
+      "p_blind": "0.9100",
+      "p_blended": "0.9264",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance 1-minute candle Close for BTC/USDT at 12:00 ET on December 18, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin currently trades near $44,462, providing a comfortable ~14.5% cushion above the $38,000 threshold with only about 2.7 days remaining until resolution.",
+        "bear_case": "Crypto markets are highly volatile with significant tail risk, and heavy buy walls and retest warnings near $40,000 indicate the potential for sharp sudden drops.",
+        "summary_de": "Bitcoin handelt deutlich über der Schwelle von 38.000 US-Dollar, was eine sehr hohe Wahrscheinlichkeit für ein positives Ergebnis in den verbleibenden knapp drei Tagen bedingt.",
+        "news_used": [
+          "Bitcoin Faces $40K Retest Risk With $250M Buy Wall Below Crash Low, Glassnode Says - Stocktwits",
+          "Here’s what happened in crypto today",
+          "Bitcoin Buy Orders Pile Up Near $40K as Glassnode Flags Retest Risk - BigGo Finance",
+          "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' - TradingView",
+          "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing - CryptoSlate",
+          "Bitcoin has more than $250 million in buy orders at $38,000-$41,000, but a durable bottom remains uncertain. - Pluang"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,462.20 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -14.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.2%, distance = 2.17 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3095,
+      "ts": "2026-12-16T01:17:15.806704+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3650",
+      "p_blind": "0.9500",
+      "p_blended": "0.8002",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.4279",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln zählen spezifisch die Anzahl gemeldeter Affären (Start bei 3: Alice Huang, Kimberly Powell, Reuters-Mitarbeiterin). Aktuelle Berichte erwähnen weitere Frauen.",
+        "base_rate": 0.8,
+        "bull_case": "Aktuelle Nachrichten von NYT, Bloomberg und SMH (innerhalb der letzten Stunde) berichten explizit, dass Jensen Huang sexuelle Kontakte zu weiteren Frauen eingeräumt hat, womit die Schwelle von 4 locker überschritten wird.",
+        "bear_case": "Die Medienberichte könnten sich als ungenau oder bloße Wiederholungen erweisen, ohne dass eine namentliche oder offizielle vierte Person formell als Affäre dazugezählt wird.",
+        "summary_de": "Aktuelle Medienberichte bestätigen übereinstimmend weitere sexuelle Kontakte von Jensen Huang, wodurch die Zahl von vier gemeldeten Affären vor dem Fristende erreicht ist.",
+        "news_used": [
+          "Huang admitted to sex with more foreign women: report - SMH.com.au",
+          "Nvidia CEO Huang Disclosed More Sexual Encounters With Foreign Nationals, NYT Reports - U.S. News & World Report",
+          "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says - Bloomberg",
+          "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times",
+          "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High - Forbes",
+          "What Happened with Nvidia and the Jensen Huang Scandal? A Complete Timeline - Newsweek"
+        ]
+      }
+    },
     {
       "id": 3094,
       "ts": "2026-12-16T01:02:11.914096+00:00",
@@ -4788,7 +4865,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T01:15:48.950879+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly rely on Binance 1-minute BTC/USDT low prices through the end of December 2026.",
@@ -4885,7 +4962,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T01:15:50.794270+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln sind präzise auf die 1-Minuten-Kerzen des Binance ETH/USDT-Paares bis zum 31. Dezember 2026 ausgerichtet.",
@@ -5011,7 +5088,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T01:15:49.466031+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices up to December 31, 2026, 23:59 ET.",
@@ -5320,71 +5397,6 @@
         "summary_de": "Da der Dezember 2026 gerade erst begonnen hat, hängt die durchschnittliche Miete für H200-Compute stark von der kurzfristigen Marktentwicklung und dem Angebot neuerer GPU-Generationen ab.",
         "news_used": []
       }
-    },
-    {
-      "id": 3071,
-      "ts": "2026-12-15T22:31:50.817958+00:00",
-      "market_id": "0x01e9c8c3ca26fa1a67c0036a652f43e625000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.2150",
-      "p_blind": "0.3200",
-      "p_blended": "0.2531",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0431",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T00:45:46.120121+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Binance 1-minute BTC/USDT low price between Dec 14 and Dec 20, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Bitcoin has recently fallen below $45,000 amid a broader tech and crypto sell-off, with high volatility increasing the probability of a quick flash crash or wick down to the $40,000 support level.",
-        "bear_case": "BTC currently trades around $45,230, requiring an 11.6% drop within a few days. Strong psychological support around $42,000-$43,000 may hold unless macro panic escalates severely.",
-        "summary_de": "Bitcoin steht aktuell bei rund 45.230 US-Dollar, wodurch ein Rücksetzer auf 40.000 US-Dollar innerhalb der verbleibenden Tage zwar durch die anhaltende Marktvolatilität möglich, aber statistisch ein signifikanter Schritt ist.",
-        "news_used": [
-          "Bitcoin price December 14-20: Live Odds - Crypto Briefing",
-          "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-          "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia",
-          "Bitcoin's Weekly Death Cross Returns: Could BTC Fall Below $40,000? - Coinpaper"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,230.90 (24h range: $43,636.70 - $46,295.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -11.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-10.1%, distance = 1.22 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3070,
-      "ts": "2026-12-15T22:31:49.494514+00:00",
-      "market_id": "0x01590a19fda758343be7bafdb7786965c3000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $36,000 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0745",
-      "p_blind": "0.0400",
-      "p_blended": "0.0622",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0178",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T00:45:45.405940+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle Low prices during December 14-20.",
-        "base_rate": 0.03,
-        "bull_case": "Crypto markets exhibit heavy fat tails and flash crashes that can occasionally cover a 20% drop within a week under high volatility.",
-        "bear_case": "Bitcoin is currently trading near $45,230, requiring a drop of over 20% within the next few days to hit $36,000, which is statistically improbable given current realized volatility.",
-        "summary_de": "Bitcoin müsste innerhalb weniger Tage um über 20 Prozent fallen, um die Marke von 36.000 US-Dollar zu erreichen, was angesichts des aktuellen Spotpreises von rund 45.230 US-Dollar statistisch sehr unwahrscheinlich ist.",
-        "news_used": [
-          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,230.90 (24h range: $43,636.70 - $46,295.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $36,000.00: -20.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-10.1%, distance = 2.26 sigma): Gaussian one-touch ('dip/reach/h"
-      }
     }
   ],
   "trade_journal": [
@@ -5407,7 +5419,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.22 hat Fair Value 0.24 erreicht (Entry 0.19); Kapital wird für neue Chancen frei.",
-      "filled_quantity": "384.4100",
+      "filled_quantity": "430.1500",
       "fully_executed_origin": "fill_sync",
       "fully_executed_at": "2026-12-01T11:15:08.708152+00:00"
     },
@@ -5430,7 +5442,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.49 hat Fair Value 0.46 erreicht (Entry 0.39); Kapital wird für neue Chancen frei.",
-      "filled_quantity": "1300.5500",
+      "filled_quantity": "1341.1000",
       "fully_executed_origin": "fill_sync",
       "fully_executed_at": "2026-12-01T06:20:37.543260+00:00"
     },
@@ -5453,7 +5465,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.49 < Bid 0.59; Kapital schützen.",
-      "filled_quantity": "95.6800",
+      "filled_quantity": "191.3600",
       "fully_executed_origin": "fill_sync",
       "fully_executed_at": "2026-12-01T00:06:18.086456+00:00"
     },
@@ -5476,7 +5488,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.32 < Bid 0.40; Kapital schützen.",
-      "filled_quantity": "134.0000",
+      "filled_quantity": "268.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5499,7 +5511,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.32 < Bid 0.40; Kapital schützen.",
-      "filled_quantity": "134.0000",
+      "filled_quantity": "268.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5522,7 +5534,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.32 < Bid 0.40; Kapital schützen.",
-      "filled_quantity": "155.0000",
+      "filled_quantity": "310.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5545,7 +5557,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.32 < Bid 0.40; Kapital schützen.",
-      "filled_quantity": "205.0000",
+      "filled_quantity": "410.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5568,7 +5580,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.32 < Bid 0.40; Kapital schützen.",
-      "filled_quantity": "130.0000",
+      "filled_quantity": "260.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5591,7 +5603,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "Thesis-Break: Fair Value 0.32 < Bid 0.40; Kapital schützen.",
-      "filled_quantity": "75.2000",
+      "filled_quantity": "150.4000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5614,7 +5626,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Aktuelle Berichte über fortgeschrittene Koalitionsgespräche und Einheitsregierungsverhandlungen deuten auf eine bevorstehende Regierungsbildung hin.",
-      "filled_quantity": "95.6800",
+      "filled_quantity": "105.3600",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T20:37:06.070916+00:00"
     },
@@ -5683,7 +5695,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.91 hat Fair Value 0.90 erreicht (Entry 0.88); Kapital wird für neue Chancen frei.",
-      "filled_quantity": "485.7800",
+      "filled_quantity": "935.5600",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T17:17:13.396651+00:00"
     },
@@ -5706,7 +5718,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Da die Einheitsgespräche zwischen Benjamin Netanyahu und Herausforderern wie Gadi Eisenkot kurzfristig gescheitert sind, sinkt die Wahrscheinlichkeit einer Regierungsbildung bis zum Fristdatum deutlich.",
-      "filled_quantity": "384.4100",
+      "filled_quantity": "450.5700",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T17:09:19.567740+00:00"
     },
@@ -5729,7 +5741,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.66 hat Fair Value 0.61 erreicht (Entry 0.48); Kapital wird für neue Chancen frei.",
-      "filled_quantity": "1275.6500",
+      "filled_quantity": "2551.3000",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T16:39:13.295047+00:00"
     },
@@ -5752,7 +5764,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Da Gukesh Dommaraju in der sechsten Partie mit den weißen Steinen spielt, ist ein Sieg von Javokhir Sindarov als Nachziehender statistisch weniger wahrscheinlich als ein Remis oder ein Sieg von Weiß.",
-      "filled_quantity": "1275.6500",
+      "filled_quantity": "1511.3000",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T16:09:31.539479+00:00"
     },
@@ -5772,12 +5784,12 @@
       "est_fee_usd": "0.00",
       "edge_net": "0.1471",
       "strategy_type": "news_lag",
-      "status": "CANCELLED",
+      "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Trotz aktueller Gespräche über eine Einheitsregierung sind jüngste Verhandlungen gescheitert, und eine tatsächliche Regierungsbildung bis Mitte Dezember erscheint angesichts der politischen Blockaden unwahrscheinlich.",
-      "filled_quantity": "158.0700",
-      "fully_executed_origin": null,
-      "fully_executed_at": null
+      "filled_quantity": "210.7600",
+      "fully_executed_origin": "historical_import",
+      "fully_executed_at": "2026-11-30T16:51:41.593517+00:00"
     },
     {
       "id": 95,
@@ -5792,13 +5804,13 @@
       "price": "0.2",
       "quantity": "2482.87",
       "notional_usd": "496.57",
-      "est_fee_usd": "0.04",
+      "est_fee_usd": "0.08",
       "edge_net": "0.1596",
       "strategy_type": "news_lag",
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Die Wahrscheinlichkeit für keine Zinsänderung der Bank of England nach der Dezembersitzung 2026 wird als moderat hoch eingeschätzt, da eine stabile Wirtschaftsentwicklung einen Zinsschritt überflüssig machen könnte.",
-      "filled_quantity": "25.0000",
+      "filled_quantity": "50.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5815,13 +5827,13 @@
       "price": "0.2",
       "quantity": "3308.65",
       "notional_usd": "661.73",
-      "est_fee_usd": "0.29",
+      "est_fee_usd": "0.58",
       "edge_net": "0.2091",
       "strategy_type": "news_lag",
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Da keine drastischen Konjunkturdaten vorliegen, wird erwartet, dass die Bank of England die Zinsen bei der Dezember-Sitzung unverändert lässt.",
-      "filled_quantity": "183.0000",
+      "filled_quantity": "366.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5867,7 +5879,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[carry] Bitcoin handelt mit rund 59.160 US-Dollar deutlich über dem Schwellenwert von 56.000 US-Dollar, sodass bei einer verbleibenden Laufzeit von weniger als zwei Tagen ein Halten des Niveaus sehr wahrscheinlich ist.",
-      "filled_quantity": "485.7800",
+      "filled_quantity": "971.5600",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T14:50:10.286758+00:00"
     },
@@ -5884,13 +5896,13 @@
       "price": "0.2",
       "quantity": "2534.72",
       "notional_usd": "506.94",
-      "est_fee_usd": "0.29",
+      "est_fee_usd": "0.58",
       "edge_net": "0.1596",
       "strategy_type": "news_lag",
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Angesichts der jüngsten Inflations- und Konjunkturtrends ist eine Zinspause der Bank of England im Dezember die wahrscheinlichste Option.",
-      "filled_quantity": "183.0000",
+      "filled_quantity": "366.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -5936,7 +5948,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.22 hat Fair Value 0.23 erreicht (Entry 0.19); Kapital wird für neue Chancen frei.",
-      "filled_quantity": "2310.7700",
+      "filled_quantity": "2360.4200",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T14:13:02.698560+00:00"
     },
@@ -5959,7 +5971,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Gukesh steht nach seiner Niederlage in der fünften Partie unter Zugzwang, hat aber mit den weißem Steinen gute Chancen auf einen sofortigen Konter.",
-      "filled_quantity": "639.5900",
+      "filled_quantity": "823.9800",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T13:44:37.562475+00:00"
     },
@@ -5982,7 +5994,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Gukesh muss nach seiner Niederlage in Partie 5 in Partie 6 kontern, während Sindarov aktuell im Vorteil ist.",
-      "filled_quantity": "1306.9300",
+      "filled_quantity": "1313.8600",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T13:20:41.615505+00:00"
     },
@@ -6074,7 +6086,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "Take-Profit: Kurs 0.79 hat Fair Value 0.79 erreicht (Entry 0.58); Kapital wird für neue Chancen frei.",
-      "filled_quantity": "1132.1200",
+      "filled_quantity": "1184.3300",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T12:32:56.895429+00:00"
     },
@@ -6143,7 +6155,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Test-Cricket-Matches enden aufgrund von Wetter oder defensiver Spielweise gelegentlich unentschieden, jedoch führt die moderne Spielweise meist zu klaren Resultaten.",
-      "filled_quantity": "864.1700",
+      "filled_quantity": "1056.3400",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T03:36:35.810687+00:00"
     },
@@ -6166,7 +6178,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Die Wahrscheinlichkeit für ein Unentschieden im Test-Cricket zwischen Neuseeland und Indien ist historisch eher gering, da moderne Mannschaften meist auf Sieg spielen, bleibt jedoch als Option im Testformat stets im einstelligen bis niedrigen zweistelligen Bereich möglich.",
-      "filled_quantity": "2563.0200",
+      "filled_quantity": "3526.0400",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-30T02:09:28.598510+00:00"
     },
@@ -6209,12 +6221,12 @@
       "est_fee_usd": "0.00",
       "edge_net": "0.1973",
       "strategy_type": "news_lag",
-      "status": "CANCELLED",
+      "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Da die Gespräche zur Bildung einer Einheitsregierung kürzlich gescheitert sind und tiefe Gräben bestehen, ist eine Regierungsbildung bis zum Fristablauf unwahrscheinlich.",
-      "filled_quantity": "250.0000",
-      "fully_executed_origin": null,
-      "fully_executed_at": null
+      "filled_quantity": "500.0000",
+      "fully_executed_origin": "historical_import",
+      "fully_executed_at": "2026-11-29T23:31:46.496010+00:00"
     },
     {
       "id": 76,
@@ -6235,7 +6247,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Javokhir Sindarov führt nach seinem Sieg in Partie 5, allerdings bleiben Duelle auf Weltniveau gegen Gukesh statistisch hochgradig ausgeglichen.",
-      "filled_quantity": "1199.2600",
+      "filled_quantity": "1582.0000",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-29T23:41:26.279022+00:00"
     },
@@ -6258,7 +6270,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Trotz jüngster Gespräche über eine Einheitsregierung zwischen Netanjahu und Eisenkot blieben die Verhandlungen erfolglos, weshalb eine Regierungsbildung bis zum Fristablauf unwahrscheinlich bleibt.",
-      "filled_quantity": "150.0000",
+      "filled_quantity": "300.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -6281,7 +6293,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Nach seinem überraschenden Sieg in Partie 5 führt Sindarov zwar das Match an, jedoch bleibt Gukesh als starker Spieler mit Weiß in Partie 6 der leichte Favorit auf den Tagessieg.",
-      "filled_quantity": "1111.5100",
+      "filled_quantity": "2223.0200",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-29T22:59:18.137656+00:00"
     },
@@ -6304,7 +6316,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Trotz aktueller Gespräche zwischen Netanyahu und Eisenkot scheinen die Hürden für eine rasche Bildung einer neuen Regierung bis Mitte Dezember hoch zu sein.",
-      "filled_quantity": "100.0000",
+      "filled_quantity": "200.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -6327,7 +6339,7 @@
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Da die Gespräche zur Bildung einer Einheitsregierung kürzlich gescheitert sind und tiefe politische Differenzen bestehen, ist eine Regierungsneubildung bis zum Fristdatum unwahrscheinlich.",
-      "filled_quantity": "100.0000",
+      "filled_quantity": "200.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -6373,7 +6385,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Nach dem Scheitern der Gespräche zwischen Netanyahu und Eisenkot ist die Bildung einer neuen israelischen Regierung bis Anfang Dezember höchst unwahrscheinlich.",
-      "filled_quantity": "240.5700",
+      "filled_quantity": "241.1400",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-29T20:49:50.717376+00:00"
     },
@@ -6390,13 +6402,13 @@
       "price": "0.62",
       "quantity": "521.19",
       "notional_usd": "323.13",
-      "est_fee_usd": "0.43",
+      "est_fee_usd": "0.86",
       "edge_net": "0.2258",
       "strategy_type": "news_lag",
       "status": "CANCELLED",
       "dry_run": 0,
       "rationale": "[news_lag] Die Gespräche zur Bildung einer israelischen Einheitsregierung sind aktuell gescheitert, wodurch eine Regierungsbildung bis zum Fristdatum extrem unwahrscheinlich wird.",
-      "filled_quantity": "184.0000",
+      "filled_quantity": "368.0000",
       "fully_executed_origin": null,
       "fully_executed_at": null
     },
@@ -6419,7 +6431,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Trotz anhaltender Spannungen und Drohungen zwischen Israel und Iran hält der brüchige Waffenstillstand vorerst an, wobei das Risiko einer Eskalation bis Mitte Dezember moderat bleibt.",
-      "filled_quantity": "1934.1100",
+      "filled_quantity": "2052.0500",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-29T17:48:11.903930+00:00"
     },
@@ -6511,7 +6523,7 @@
       "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Trotz aktueller Koalitionsgespräche zwischen Netanjahu und Eisenkot zeigen Berichte über gescheiterte Annäherungsversuche und tiefe Gräben, dass eine Regierungsbildung bis Mitte Dezember unwahrscheinlich ist.",
-      "filled_quantity": "176.9800",
+      "filled_quantity": "203.9600",
       "fully_executed_origin": "historical_import",
       "fully_executed_at": "2026-11-29T14:52:16.075259+00:00"
     },
@@ -6528,18 +6540,30 @@
       "price": "0.56",
       "quantity": "167.92",
       "notional_usd": "94.03",
-      "est_fee_usd": "0.37",
+      "est_fee_usd": "0.74",
       "edge_net": "0.1632",
       "strategy_type": "news_lag",
-      "status": "CANCELLED",
+      "status": "FILLED",
       "dry_run": 0,
       "rationale": "[news_lag] Gespräche zwischen Netanyahu und Eisenkot über eine neue Regierungsbildung scheiterten unmittelbar und wurden abgesagt, wodurch eine Regierungsbildung bis zum Fristdatum extrem unwahrscheinlich wird.",
-      "filled_quantity": "148.2900",
-      "fully_executed_origin": null,
-      "fully_executed_at": null
+      "filled_quantity": "296.5800",
+      "fully_executed_origin": "historical_import",
+      "fully_executed_at": "2026-11-29T14:36:16.425998+00:00"
     }
   ],
   "recent_runs": [
+    {
+      "id": 2735,
+      "ts": "2026-12-16T01:17:17.668221+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1147,
+      "candidates_found": 53,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 91.44,
+      "errors": []
+    },
     {
       "id": 2734,
       "ts": "2026-12-16T01:02:11.919223+00:00",
@@ -6772,20 +6796,6 @@
       "duration_sec": 64.56,
       "errors": [
         "Forecaster error for 0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2715,
-      "ts": "2026-12-15T19:47:21.906454+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1180,
-      "candidates_found": 47,
-      "llm_calls": 8,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 97.39,
-      "errors": [
-        "Forecaster error for 0x014199c480afc8a2951ea3b183d7b51bf5000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
