@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:17:28.351021+00:00",
+  "generated_at": "2026-12-16T19:02:34.143545+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9994.19,
-    "reconciled_equity_usd": 9994.19,
+    "equity_usd": 9997.51,
+    "reconciled_equity_usd": 9997.51,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 97.13,
-    "deployed_pct": 0.97,
-    "total_pnl_usd": -5.81,
-    "total_pnl_pct": -0.06,
-    "unrealized_pnl_usd": -201.51,
+    "positions_value_usd": 100.45,
+    "deployed_pct": 1.0,
+    "total_pnl_usd": -2.49,
+    "total_pnl_pct": -0.02,
+    "unrealized_pnl_usd": -198.19,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.2204,
     "brier_market_score": 0.1768,
     "brier_unique_markets": 237,
-    "total_forecasts": 3259,
+    "total_forecasts": 3261,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 6.22,
-    "economics": 90.91
+    "economics": 94.23
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-09T19:00:00+00:00",
-      "equity": 10230.06,
-      "cash": 10230.06,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-09T20:00:00+00:00",
       "equity": 10230.06,
@@ -191,13 +185,6 @@
       "equity": 10246.09,
       "cash": 10246.09,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T20:02:16.487236+00:00",
-      "equity": 10246.09,
-      "cash": 9897.06,
-      "deployed_pct": 3.41,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T20:17:03.322001+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.97,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T19:00:00+00:00",
+      "equity": 9996.93,
+      "cash": 9996.93,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-16T19:02:33.796014+00:00",
+      "equity": 9997.51,
+      "cash": 9897.06,
+      "deployed_pct": 1.0,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2325,
-      "current_value": 90.91,
-      "unrealized_pnl": 12.71,
+      "current_price": 0.241,
+      "current_value": 94.23,
+      "unrealized_pnl": 16.03,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,68 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3261,
+      "ts": "2026-12-16T19:02:33.794502+00:00",
+      "market_id": "0xb073e7e3bcbb21a2a149478f0e5cb38ece94a02ffd19b0073b8d465fafe93145",
+      "question": "Will Ethereum dip to $1,250 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6250",
+      "p_blind": "0.7200",
+      "p_blended": "0.6526",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0326",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance ETH/USDT 1-minute candle Low hitting or exceeding $1,250 by Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.65,
+        "bull_case": "Ethereum is currently trading around $1,339, which is only ~6.7% away from the $1,250 threshold, and high crypto volatility makes a brief downward spike extremely likely over the remaining two weeks.",
+        "bear_case": "Market sentiment may stabilize or rebound before touching $1,250, preventing any further flash crashes or downward wicks to the target price.",
+        "summary_de": "Da Ethereum nahe der Marke von 1.339 US-Dollar gehandelt wird und nur noch rund 6,7 Prozent von der Schwelle von 1.250 US-Dollar entfernt ist, erscheint ein kurzfristiger Kursrücksetzer bis Jahresende sehr wahrscheinlich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,339.49 (24h range: $1,303.00 - $1,416.10, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,250.00: -6.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.4d (1-sigma move = +/-15.3%, distance = 0.45 sigma): Gaussian one-touch ('dip/reach/hit')"
+      }
+    },
+    {
+      "id": 3260,
+      "ts": "2026-12-16T19:02:19.241047+00:00",
+      "market_id": "0xe806bcecc517a4aab86c1d00f4f60c12d71d127e252ea45c6043bf6f75a74f05",
+      "question": "Will 7 or more Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1440",
+      "p_blind": "0.4200",
+      "p_blended": "0.2216",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0886",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The market resolves based on the cumulative count of reported affairs by December 31, 2026, starting at a baseline of three.",
+        "base_rate": 0.25,
+        "bull_case": "Recent New York Times and Crypto Briefing reports indicate additional affairs with foreign women have emerged, rapidly pushing the count up towards or past seven before the end of December.",
+        "bear_case": "While new reports have emerged, scaling from three baseline affairs plus recent revelations up to seven distinct individuals within a short timeframe requires a very high volume of investigative scoops before the strict December 31 deadline.",
+        "summary_de": "Jüngste Medienberichte über weitere außereheliche Beziehungen erhöhen die Wahrscheinlichkeit, dass die Schwelle von sieben Affären bis Jahresende erreicht wird.",
+        "news_used": [
+          "A trader just placed a $10K bet against 4 Jensen Huang affairs being reported by December 31 - Quiver Quantitative",
+          "Jensen Huang reportedly admits to more affairs with foreign nationals - Crypto Briefing",
+          "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times",
+          "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High - Forbes"
+        ]
+      }
+    },
     {
       "id": 3259,
       "ts": "2026-12-16T18:17:27.933818+00:00",
@@ -4822,7 +4884,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T19:01:08.974592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resloves based on official domestic 3-day opening weekend box office numbers from The Numbers or Box Office Mojo by January 20, 2027.",
@@ -4892,7 +4954,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T19:01:08.974592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic opening weekend figure, or Box Office Mojo as fallback.",
@@ -4987,7 +5049,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T19:01:09.198939+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices between Dec 14 and Dec 20.",
@@ -5219,7 +5281,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T19:01:08.974592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify domestic 3-day opening weekend using The Numbers or Box Office Mojo, resolving by Jan 20, 2027.",
@@ -5282,7 +5344,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T19:01:08.974592+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic opening weekend figure, or Box Office Mojo as fallback.",
@@ -5330,74 +5392,6 @@
           "A trader just placed a $10K bet against 4 Jensen Huang affairs being reported by December 31 - Quiver Quantitative",
           "Jensen Huang reportedly admits to more affairs with foreign nationals - Crypto Briefing",
           "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times"
-        ]
-      }
-    },
-    {
-      "id": 3236,
-      "ts": "2026-12-16T16:17:29.533961+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.6540",
-      "p_blind": "0.6800",
-      "p_blended": "0.6639",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0119",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low prices during December 2026.",
-        "base_rate": 0.65,
-        "bull_case": "Bitcoin is already trading near $42,686 and has recently slipped below $45,000 amid broader tech and macro sell-offs, leaving only a ~6.3% gap to $40,000 with over half a month left in December and high volatility.",
-        "bear_case": "Macro conditions could stabilize or bounce before reaching the psychological $40,000 threshold, and a 6.3% drop requires a sudden liquidation cascade that may not materialize in the remaining timeframe.",
-        "summary_de": "Da Bitcoin bereits nahe bei 42.600 US-Dollar gehandelt wird und durch anhaltende Marktkorrekturen unter Druck steht, ist ein Rücksetzer um rund 6,3 % auf die Marke von 40.000 US-Dollar bis Monatsende wahrscheinlich.",
-        "news_used": [
-          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative",
-          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link",
-          "Bitcoin falls below $45K as tech sell-off spreads to Asia"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $42,686.20 (24h range: $42,621.10 - $45,812.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.5d (1-sigma move = +/-17.5%, distance = 0.37 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3235,
-      "ts": "2026-12-16T16:17:27.703217+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5535",
-      "p_blind": "0.4200",
-      "p_blended": "0.4942",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0388",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T17:15:51.852461+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify clear reliance on The Numbers or Box Office Mojo for final domestic 3-day opening weekend figure.",
-        "base_rate": 0.35,
-        "bull_case": "Enormous MCU brand equity, massive pre-sales, and event-film status could propel the opening weekend past the historic $400M domestic barrier despite mixed reviews.",
-        "bear_case": "Critically poor early reviews (e.g., 50% Rotten Tomatoes, Wall Street concerns) point to soft word-of-mouth and front-loaded ticket sales, risking falling short of the unprecedented $400M domestic threshold.",
-        "summary_de": "Trotz massiver Vorverkäufe und hoher Markenbekanntheit dämpfen extrem schwache erste Kritiken und Analystenwarnungen die Erwartungen an ein historisches Einspielergebnis von über 400 Millionen US-Dollar.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Resu",
-          "Avengers: Doomsday lands in India with the franchise's lowest critic score - EasternEye",
-          "‘Dunesday’ Has Arrived, and Every Box Office Record Could Be Shattered - Yahoo News Singapore",
-          "Doomed? ‘Avengers: Doomsday’ Debuts to Classic Split - Murphy's Multiverse",
-          "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better - The Hol",
-          "Avengers: Doomsday Scores 50% on Rotten Tomatoes, Now Among MCU's Lowest Rated Films - Yahoo"
         ]
       }
     }
@@ -6556,6 +6550,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2799,
+      "ts": "2026-12-16T19:02:33.796478+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1139,
+      "candidates_found": 48,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 87.32,
+      "errors": [
+        "Forecaster error for 0xa38985f7c04415707a7cb1d7c7deb7d147d45211c1636a2a22e50575252ff720: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2798,
       "ts": "2026-12-16T18:17:27.951750+00:00",
       "dry_run": 0,
@@ -6809,20 +6817,6 @@
       "trades_executed": 0,
       "duration_sec": 107.65,
       "errors": []
-    },
-    {
-      "id": 2779,
-      "ts": "2026-12-16T13:32:26.162731+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1157,
-      "candidates_found": 56,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 91.5,
-      "errors": [
-        "Forecaster error for 0x01b6a57828b2687b3e9e53bc0a26c3edde000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
