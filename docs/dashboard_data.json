@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:46:45.304788+00:00",
+  "generated_at": "2026-12-16T16:02:41.138077+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9984.02,
-    "reconciled_equity_usd": 9984.02,
+    "equity_usd": 9993.01,
+    "reconciled_equity_usd": 9993.01,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 86.96,
-    "deployed_pct": 0.87,
-    "total_pnl_usd": -15.98,
-    "total_pnl_pct": -0.16,
-    "unrealized_pnl_usd": -211.68,
+    "positions_value_usd": 95.95,
+    "deployed_pct": 0.96,
+    "total_pnl_usd": -6.99,
+    "total_pnl_pct": -0.07,
+    "unrealized_pnl_usd": -202.69,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.2213,
     "brier_market_score": 0.1775,
     "brier_unique_markets": 236,
-    "total_forecasts": 3229,
+    "total_forecasts": 3230,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 6.22,
-    "economics": 80.74
+    "economics": 89.73
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-09T16:00:00+00:00",
-      "equity": 10226.15,
-      "cash": 10226.15,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-09T17:00:00+00:00",
       "equity": 10224.19,
@@ -191,13 +185,6 @@
       "equity": 10290.05,
       "cash": 10290.05,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T17:02:22.274908+00:00",
-      "equity": 10289.85,
-      "cash": 9897.06,
-      "deployed_pct": 3.82,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T17:17:36.955218+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.87,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T16:00:00+00:00",
+      "equity": 9993.02,
+      "cash": 9993.02,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-16T16:02:40.761864+00:00",
+      "equity": 9993.01,
+      "cash": 9897.06,
+      "deployed_pct": 0.96,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2065,
-      "current_value": 80.74,
-      "unrealized_pnl": 2.54,
+      "current_price": 0.2295,
+      "current_value": 89.73,
+      "unrealized_pnl": 11.53,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3230,
+      "ts": "2026-12-16T16:02:40.750200+00:00",
+      "market_id": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1800",
+      "p_blind": "0.3500",
+      "p_blended": "0.2167",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0367",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on the official Ornn OCPI-H100 index arithmetic mean for December 2026, rounded to the nearest cent.",
+        "base_rate": 0.4,
+        "bull_case": "Continued high demand for AI compute and specialized LLM training could keep H100 rental prices elevated above $2.90/hr through late 2026.",
+        "bear_case": "Rapid hardware depreciation, newer GPU architectures (like Blackwell or later chips), and increasing supply continue to push cloud GPU rental rates downward over time.",
+        "summary_de": "Da neuere GPU-Architekturen auf den Markt kommen und das Angebot an Rechenleistung wächst, sinken die durchschnittlichen Mieten für H100-Chips in der Regel kontinuierlich unter die Marke von 2,90 US-Dollar.",
+        "news_used": []
+      }
+    },
     {
       "id": 3229,
       "ts": "2026-12-16T15:46:44.982082+00:00",
@@ -4595,7 +4623,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T16:01:07.313759+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle High for ETH/USDT up to Dec 20, 2026, 11:59 PM ET.",
@@ -4760,7 +4788,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T16:01:09.031157+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official head of state of Venezuela on December 31, 2026, relying on government information or UN protocol listings.",
@@ -4793,7 +4821,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T16:01:07.915741+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market tracks reported affairs by Dec 31; baseline count starts at 3 (Alice Huang, Kimberly Powell, Reuters employee) and increases with each new report.",
@@ -4971,7 +4999,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T16:01:09.699469+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "A senior diplomatic meeting includes direct or indirect meetings for diplomacy, negotiation, or humanitarian issues like prisoner exchanges.",
@@ -5211,7 +5239,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T16:01:08.897883+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the officially recognized head of state of Venezuela on December 31, 2026, relying on official government sources or the UN list.",
@@ -5350,41 +5378,6 @@
         "summary_de": "Aktuelle Berichte über einen VAR-Airdrop im Dezember 2026 deuten stark darauf hin, dass Variational seinen Token noch vor Fristablauf lancieren wird.",
         "news_used": [
           "Crypto airdrops week 51/2026: Jumper, StandX, Extended, VAR - CryptoTicker.io"
-        ]
-      }
-    },
-    {
-      "id": 3205,
-      "ts": "2026-12-16T13:47:21.311147+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000300",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0590",
-      "p_blind": "0.1200",
-      "p_blended": "0.0839",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T15:01:07.140193+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure, falling back to Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Enormous global hype, strong international advance bookings, and massive cultural event status ('Dunesday' weekend) could push domestic opening weekend to historic record-breaking levels in the $430m-$445m range.",
-        "bear_case": "A domestic opening between $430m and $445m requires an unprecedented, record-shattering performance well above previous MCU highs (like Endgame's $357m), making it statistically a very narrow and ambitious bracket.",
-        "summary_de": "Obwohl Avengers: Doomsday enorme Vorverkaufszahlen und weltweites Interesse generiert, liegt das geforderte Einspielergebnis von 430 bis 445 Millionen US-Dollar am Startwochenende weit über bisherigen Rekorden, weshalb diese spezifische Spanne unwahrscheinlich bleibt.",
-        "news_used": [
-          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 5 DC",
-          "Avengers: Doomsday India Box Office Day 1 Advance Booking: Already Becomes 10th Biggest Opening In India With 24 Hours Left For Release! - K",
-          "Avengers: Doomsday vs Dune: Part 3 - RDJ Film Eyes Biggest India Opening, Dune Barely Surpasses ₹10 Cr - MensXP",
-          "‘Avengers: Doomsday’ and ‘Dune: Part 3’ Eye $1 Billion Box Office Debut - Collider",
-          "Avengers Doomsday box office prediction: Despite bad reviews, Marvel film set for record ₹125 crore opening, better than Dhurandhar, Baahuba",
-          "Avengers: Doomsday and Dune: Part Three set for ‘Dunesday’ weekend that could smash box‑office records - The Independent"
         ]
       }
     }
@@ -6543,6 +6536,21 @@
   ],
   "recent_runs": [
     {
+      "id": 2789,
+      "ts": "2026-12-16T16:02:40.763126+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1183,
+      "candidates_found": 57,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 94.66,
+      "errors": [
+        "Forecaster error for 0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "Forecaster error for 0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2788,
       "ts": "2026-12-16T15:46:44.988783+00:00",
       "dry_run": 0,
@@ -6785,20 +6793,6 @@
       "trades_executed": 0,
       "duration_sec": 81.08,
       "errors": []
-    },
-    {
-      "id": 2769,
-      "ts": "2026-12-16T10:47:11.680607+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1131,
-      "candidates_found": 56,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 91.88,
-      "errors": [
-        "Forecaster error for 0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
