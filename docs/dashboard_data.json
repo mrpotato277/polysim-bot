@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:17:00.904864+00:00",
+  "generated_at": "2026-12-16T11:31:55.848871+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9993.41,
-    "reconciled_equity_usd": 9993.41,
+    "equity_usd": 9995.36,
+    "reconciled_equity_usd": 9995.36,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 96.35,
-    "deployed_pct": 0.96,
-    "total_pnl_usd": -6.59,
-    "total_pnl_pct": -0.07,
-    "unrealized_pnl_usd": -202.29,
+    "positions_value_usd": 98.3,
+    "deployed_pct": 0.98,
+    "total_pnl_usd": -4.64,
+    "total_pnl_pct": -0.05,
+    "unrealized_pnl_usd": -200.34,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2213,
     "brier_market_score": 0.1775,
     "brier_unique_markets": 236,
-    "total_forecasts": 3179,
+    "total_forecasts": 3181,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 6.22,
-    "economics": 90.13
+    "economics": 92.08
   },
   "equity_curve": [
     {
@@ -179,13 +179,6 @@
       "equity": 10113.87,
       "cash": 10113.87,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T11:46:45.263937+00:00",
-      "equity": 10113.1,
-      "cash": 9897.06,
-      "deployed_pct": 2.14,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T12:00:00+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.96,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T11:31:55.472211+00:00",
+      "equity": 9995.36,
+      "cash": 9897.06,
+      "deployed_pct": 0.98,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2305,
-      "current_value": 90.13,
-      "unrealized_pnl": 11.93,
+      "current_price": 0.2355,
+      "current_value": 92.08,
+      "unrealized_pnl": 13.88,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3181,
+      "ts": "2026-12-16T11:31:55.465682+00:00",
+      "market_id": "0x0126277ba8b2a6058f9dcc1ba5cff89a49000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $34,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0460",
+      "p_blind": "0.0150",
+      "p_blended": "0.0329",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0131",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance 1-minute candle Low for BTC/USDT between Dec 14 and Dec 20, 2026.",
+        "base_rate": 0.02,
+        "bull_case": "Severe macro shocks or sudden exchange liquidity cascades could trigger a flash crash of over 22% within the remaining days of the week.",
+        "bear_case": "Bitcoin is currently trading near $44,000, requiring a massive ~23% drop in a short window, making a dip to $34,000 statistically unlikely given current volatility.",
+        "summary_de": "Angesichts des aktuellen Spotpreises von rund 44.000 US-Dollar ist ein plötzlicher Sturz um mehr als 22 % auf 34.000 US-Dollar innerhalb der verbleibenden Tage statistisch sehr unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $43,959.90 (24h range: $43,333.00 - $46,121.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $34,000.00: -22.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-9.6%, distance = 2.67 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3180,
+      "ts": "2026-12-16T11:31:47.683610+00:00",
+      "market_id": "0x487c395a01745992556f7d4a677e5c7a3c8868532325f847cdf5200240562b2b",
+      "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.2850",
+      "p_blind": "0.9500",
+      "p_blended": "0.6871",
+      "confidence": "0.9000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.4071",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Direct or indirect senior-level diplomatic meeting counts, including humanitarian issues such as prisoner exchanges.",
+        "base_rate": 0.85,
+        "bull_case": "Recent reports show high-level talks occurred in Abu Dhabi last month leading to the massive prisoner swap currently underway in December 2026, satisfying the criteria.",
+        "bear_case": "If all talks concluded strictly prior to the market creation date and no further senior-level contacts occur before Dec 31, it might depend on the exact timing, but recent intermediary meetings (like in Abu Dhabi/Belarus) already meet the definition.",
+        "summary_de": "Da vor Kurzem hochrangige Gespräche in Abu Dhabi stattfanden und ein großer Gefangenenaustausch läuft, ist ein diplomatisches Treffen im Sinne des Vertrages bereits erfolgt.",
+        "news_used": [
+          "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "Russia and Ukraine begin largest prisoner exchange of the war",
+          "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "Russia Orders Full Ceasefire in Ukraine Over Christmas, New Year - Kyiv Post"
+        ]
+      }
+    },
     {
       "id": 3179,
       "ts": "2026-12-16T11:17:00.492628+00:00",
@@ -4666,7 +4730,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T11:30:50.838423+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on reported affairs count starting at 3 (Alice Huang, Kimberly Powell, Reuters employee) and incrementing for each new distinct person reported by December 31.",
@@ -4698,7 +4762,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T11:30:52.478784+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Binance 1-minute candle Low price rule for BTC/USDT.",
@@ -5145,7 +5209,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T11:30:50.838423+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on the number of reported affairs by December 31, 2026, starting from an initial count of three.",
@@ -5180,7 +5244,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-16T08:45:39.232031+00:00",
+      "last_checked_ts": "2026-12-16T11:30:50.606535+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly relies on Binance ETH/USDT 1-minute candlestick low prices before the deadline.",
@@ -5324,72 +5388,6 @@
           "Avengers: Doomsday $400 Million Opening Weekend Now In Play (Report) - Cosmic Book News",
           "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer hits Rs 250 crore in India - The Times of India"
         ]
-      }
-    },
-    {
-      "id": 3156,
-      "ts": "2026-12-16T08:16:58.483194+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5075",
-      "p_blind": "0.8500",
-      "p_blended": "0.7108",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1903",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T09:01:08.448277+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag schließt das inländische (USA/Kanada) 3-Tage-Eröffnungswochenende vom 18.-20. Dezember ein, basierend auf The Numbers oder Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Extrem hohe globale und inländische Vorverkäufe lassen ein historisches Box-Office-Wochenende erwarten, bei dem das inländische Ergebnis auch knapp unter oder nahe an die 400-Millionen-Marke geraten könnte.",
-        "bear_case": "Bislang haben nur sehr wenige Filme (wie Avengers: Endgame mit 357 Mio. USD) die 350-Millionen-Dollar-Marke domestic geknackt; 400 Millionen sind selbst für einen Blockbuster wie Avengers: Doomsday eine historische und statistisch sehr seltene Hürde, weshalb ein Ergebnis unter 400 Millionen sehr wahrscheinlich ist.",
-        "summary_de": "Obwohl Avengers: Doomsday historische Einspielergebnisse erzielt, ist ein inländisches Wochenende von über 400 Millionen US-Dollar historisch beispiellos, weshalb das Ergebnis mit hoher Wahrscheinlichkeit darunter liegen wird.",
-        "news_used": [
-          "Avengers: Doomsday and Dune: Part Three set for record-breaking weekend - The Independent",
-          "Avengers Doomsday Box Office: Marvel scripts history assembling Rs. 200 Cr presales in India - Pinkvilla",
-          "Disney/Marvel Studios’ ‘Avengers: Doomsday’ and Warner Bros/Legendary’s ‘Dune: Part Three’ are still on course to post a combined $1.1 billi",
-          "Avengers Doomsday Box Office Prediction Day 1: Marvel film sells 26 lakh tickets; to surpass Dhurandhar 2 - The Indian Express",
-          "Avengers: Doomsday advance box office collection: Film crosses Rs 250 crore in pre-sales, eyes Baahubali 2 ... - Firstpost",
-          "‘Avengers: Doomsday’ has a $400M price tag, CultureCrave reports - Digg"
-        ]
-      }
-    },
-    {
-      "id": 3155,
-      "ts": "2026-12-16T08:02:28.288829+00:00",
-      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $38,000 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.1250",
-      "p_blind": "0.1200",
-      "p_blended": "0.1235",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0065",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T09:45:47.132174+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
-        "base_rate": 0.12,
-        "bull_case": "Crypto markets exhibit heavy fat tails and sudden flash crashes, meaning a 14.6% drop over a multi-day period remains a tangible tail risk.",
-        "bear_case": "Bitcoin is currently trading well above $44,000, requiring a massive and sudden drop of nearly 15% within a few days to hit the $38,000 threshold on Binance 1m candles.",
-        "summary_de": "Bitcoin handelt derzeit deutlich über dem Niveau von 38.000 USD, wodurch ein Rücksetzer in diesem Zeitraum ein geringeres, aber durch Krypto-Volatilität nicht unmögliches Tail-Risiko darstellt.",
-        "news_used": [
-          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,480.10 (24h range: $43,877.10 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -14.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.9d (1-sigma move = +/-9.8%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6547,6 +6545,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2771,
+      "ts": "2026-12-16T11:31:55.472940+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 43,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.44,
+      "errors": []
+    },
+    {
       "id": 2770,
       "ts": "2026-12-16T11:17:00.506481+00:00",
       "dry_run": 0,
@@ -6783,18 +6793,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 65.78,
-      "errors": []
-    },
-    {
-      "id": 2751,
-      "ts": "2026-12-16T05:47:12.253439+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1128,
-      "candidates_found": 56,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 88.18,
       "errors": []
     }
   ]
