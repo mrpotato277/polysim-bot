@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:17:58.548859+00:00",
+  "generated_at": "2026-12-16T00:32:18.637309+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.219,
     "brier_market_score": 0.179,
     "brier_unique_markets": 227,
-    "total_forecasts": 3084,
+    "total_forecasts": 3086,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -179,13 +179,6 @@
       "equity": 10121.73,
       "cash": 10121.73,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T00:32:07.310098+00:00",
-      "equity": 10121.73,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T00:46:58.212879+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.61,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T00:32:18.240999+00:00",
+      "equity": 9957.93,
+      "cash": 9897.06,
+      "deployed_pct": 0.61,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4578,6 +4578,64 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3086,
+      "ts": "2026-12-16T00:32:18.239177+00:00",
+      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $37,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2965",
+      "p_blind": "0.3800",
+      "p_blended": "0.3185",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0265",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Prüfung basiert strikt auf den 1-Minuten-Kerzen von Binance BTC/USDT während des Dezember 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Mit einer hohen historischen Volatilität und der verbleibenden Zeit im Dezember ist ein extremer Flash-Crash um knapp 16 % durchaus möglich.",
+        "bear_case": "Der aktuelle Spot-Kurs liegt stabil bei rund 44.500 USD, was einen signifikanten Abfall in den verbleibenden Tagen weniger wahrscheinlich macht.",
+        "summary_de": "Trotz hoher Krypto-Volatilität und Fat-Tails ist ein Rücksetzer um fast 16 Prozent bis zum Monatsende statistisch weniger wahrscheinlich als ein Verbleiben über der Marke.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,581.80 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $37,500.00: -15.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.2d (1-sigma move = +/-17.8%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3085,
+      "ts": "2026-12-16T00:32:16.329633+00:00",
+      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1240",
+      "p_blind": "0.0800",
+      "p_blended": "0.1101",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0139",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln sind präzise auf die 1-Minuten-Kerzen des Binance ETH/USDT-Paares bis zum 31. Dezember 2026 ausgerichtet.",
+        "base_rate": 0.05,
+        "bull_case": "Ein starker Makro-Krypto-Crash oder Liquidationskaskaden könnten ETH kurzzeitig um rund 28% einbrechen lassen, um die $1.000-Marke zu berühren.",
+        "bear_case": "ETH hält sich derzeit stabil bei rund $1.390, und angesichts der verbleibenden Zeit bis zum Fristende ist ein so extremer Docht nach unten statistisch unwahrscheinlich.",
+        "summary_de": "Ethereum müsste von seinem aktuellen Niveau um etwa 28 Prozent fallen, um die Marke von 1000 US-Dollar zu erreichen, was angesichts der Volatilität und der verbleibenden Zeit möglich, aber statistisch eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,389.34 (24h range: $1,352.70 - $1,421.46, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,000.00: -28.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.2d (1-sigma move = +/-15.7%, distance = 2.10 sigma): Gaussian one-touch ('dip/reach/hit'"
+      }
+    },
     {
       "id": 3084,
       "ts": "2026-12-16T00:17:58.101444+00:00",
@@ -5285,7 +5343,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T00:30:56.810717+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend figures on The Numbers or Box Office Mojo.",
@@ -5329,76 +5387,6 @@
         "bear_case": "Technologische Effizienzsteigerungen und sinkende Hardwarekosten könnten die Mietpreise für B300-Einheiten im Dezember 2026 unter 11,00 USD drücken.",
         "summary_de": "Der Ausgang dieses Marktes hängt vom genauen monatlichen Durchschnittspreis des Ornn B300 Index im Dezember 2026 ab, wobei Angebot und Nachfrage für Compute-Ressourcen zu diesem Zeitpunkt den Ausschlag geben.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3061,
-      "ts": "2026-12-15T21:16:56.734333+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1720",
-      "p_blind": "0.3500",
-      "p_blended": "0.2444",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0744",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:30:54.495672+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resovles based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Advance ticket sales surpassing $500 million and current tracking indicate a historic opening weekend that could fall short of the $400 million threshold if estimates are slightly inflated.",
-        "bear_case": "Current tracking and advance sales strongly point to an opening weekend of $400 million or more, driven by unprecedented demand for 'Avengers: Doomsday'.",
-        "summary_de": "Trotz starker Vorverkaufszahlen und Rekordprognosen über 400 Millionen US-Dollar besteht aufgrund möglicher Abweichungen bei Endabrechnungen ein Restrisiko für ein Unterschreiten der Marke.",
-        "news_used": [
-          "‘Dunesday’ could break the box office record. Resale tickets are already listed for $300 - Los Angeles Times",
-          "Avengers: Doomsday Tracking For All-Time Box Office Record Opening Weekend - ScreenRant",
-          "Avengers: Doomsday Could Gross $400 Million in Opening Weekend as Global Forecast Nears $900 Million - International Business Times UK",
-          "‘Avengers: Doomsday’ Tops $500 Million In Advance Ticket Sales - Forbes",
-          "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety",
-          "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe"
-        ]
-      }
-    },
-    {
-      "id": 3060,
-      "ts": "2026-12-15T21:02:17.658695+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1700",
-      "p_blind": "0.3500",
-      "p_blended": "0.2430",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0770",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-15T23:30:54.495672+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on official domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Severe tracking models and major trade reports (Variety, ScreenRant) indicate Avengers: Doomsday is tracking to hit or exceed the historic $400 million threshold, making a sub-$400m result less likely.",
-        "bear_case": "Pre-release tracking can be notoriously optimistic, and crossing $400m domestically has never been achieved, meaning even a slight underperformance or lower-than-expected walk-up business could keep it below the mark.",
-        "summary_de": "Jüngste Branchenprognosen und Ticket-Vorverkäufe deuten darauf hin, dass Avengers: Doomsday die historische Marke von 400 Millionen US-Dollar am Startwochenende erreichen oder übertreffen könnte, weshalb ein Ergebnis unter diesem Wert weniger wahrscheinlich erscheint.",
-        "news_used": [
-          "Avengers: Doomsday Tracking For All-Time Box Office Record Opening Weekend - ScreenRant",
-          "Avengers: Doomsday Could Gross $400 Million in Opening Weekend as Global Forecast Nears $900 Million - International Business Times UK",
-          "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch - Variety",
-          "Think ‘Barbenheimer’ was big? ‘Dunesday’ may produce the biggest moviegoing weekend ever - The Boston Globe",
-          "Avengers: Doomsday China Box Office: Witnesses Massive Pre-Sales Surge On Penultimate Day, Edges Closer To $40M Mark - Koimoi",
-          "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever - CBC"
-        ]
       }
     }
   ],
@@ -6556,6 +6544,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2732,
+      "ts": "2026-12-16T00:32:18.241845+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1214,
+      "candidates_found": 41,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 85.57,
+      "errors": [
+        "Forecaster error for 0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2731,
       "ts": "2026-12-16T00:17:58.110006+00:00",
       "dry_run": 0,
@@ -6789,20 +6791,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 78.85,
-      "errors": [
-        "Forecaster error for 0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2712,
-      "ts": "2026-12-15T19:02:21.528847+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1151,
-      "candidates_found": 38,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.36,
       "errors": [
         "Forecaster error for 0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
