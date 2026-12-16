@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:17:20.368245+00:00",
+  "generated_at": "2026-12-16T08:32:04.528357+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,29 +11,29 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9977.59,
-    "reconciled_equity_usd": 9977.59,
+    "equity_usd": 9976.81,
+    "reconciled_equity_usd": 9976.81,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 80.53,
-    "deployed_pct": 0.81,
-    "total_pnl_usd": -22.41,
-    "total_pnl_pct": -0.22,
-    "unrealized_pnl_usd": -218.11,
+    "positions_value_usd": 79.75,
+    "deployed_pct": 0.8,
+    "total_pnl_usd": -23.19,
+    "total_pnl_pct": -0.23,
+    "unrealized_pnl_usd": -218.89,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
-    "brier_score": 0.1834,
-    "brier_resolved_count": 2183,
-    "brier_blind_score": 0.2176,
-    "brier_market_score": 0.179,
-    "brier_unique_markets": 233,
-    "total_forecasts": 3160,
+    "brier_score": 0.1836,
+    "brier_resolved_count": 2236,
+    "brier_blind_score": 0.2191,
+    "brier_market_score": 0.1787,
+    "brier_unique_markets": 234,
+    "total_forecasts": 3161,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 8.0,
-    "economics": 72.53
+    "economics": 71.75
   },
   "equity_curve": [
     {
@@ -185,13 +185,6 @@
       "equity": 10122.32,
       "cash": 10122.32,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T09:02:00.255781+00:00",
-      "equity": 10123.1,
-      "cash": 9897.06,
-      "deployed_pct": 2.23,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T09:16:31.437898+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.81,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T08:32:04.146670+00:00",
+      "equity": 9976.81,
+      "cash": 9897.06,
+      "deployed_pct": 0.8,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1855,
-      "current_value": 72.53,
-      "unrealized_pnl": -5.67,
+      "current_price": 0.1835,
+      "current_value": 71.75,
+      "unrealized_pnl": -6.45,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3161,
+      "ts": "2026-12-16T08:32:04.143613+00:00",
+      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1255",
+      "p_blind": "0.0600",
+      "p_blended": "0.1016",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0244",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly relies on Binance ETH/USDT 1-minute candlestick low prices before the deadline.",
+        "base_rate": 0.05,
+        "bull_case": "Severe crypto market crashes, flash crashes, or sudden macro liquidity shocks could drive ETH down by roughly 28% to reach $1,000 within the remaining timeframe.",
+        "bear_case": "Ethereum is currently trading around $1,384, requiring a ~27.7% drop in the next two weeks, which is unlikely without a catastrophic black swan event.",
+        "summary_de": "Ethereum handelt derzeit bei etwa 1.384 USD und ein Rücksetzer auf 1.000 USD innerhalb der verbleibenden zwei Wochen erfordert einen schnellen Rückgang von fast 28 %, was angesichts der aktuellen Volatilität zwar nicht unmöglich, aber unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,384.02 (24h range: $1,361.87 - $1,421.46, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,000.00: -27.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.9d (1-sigma move = +/-15.5%, distance = 2.10 sigma): Gaussian one-touch ('dip/reach/hit'"
+      }
+    },
     {
       "id": 3160,
       "ts": "2026-12-16T08:17:19.357658+00:00",
@@ -4623,7 +4652,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T08:30:53.891022+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves to Binance 1-minute close at 12:00 ET on Dec 18, 2026; price bracket includes lower bound up to upper bound.",
@@ -5079,7 +5108,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T08:30:55.541958+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance 1-minute candle low prices for BTC/USDT through the end of December 2026.",
@@ -5367,42 +5396,6 @@
           "‘Avengers: Doomsday’ has a $400M price tag, CultureCrave reports - Digg",
           "Will Avengers: Doomsday's 50% Rotten Tomatoes score hurt its box office? What past films show - Nacionale"
         ]
-      }
-    },
-    {
-      "id": 3136,
-      "ts": "2026-12-16T06:32:13.468740+00:00",
-      "market_id": "0x015fe3a99e8052cbcc8504db8f9a8bcc89000000000000000000000000000000",
-      "question": "Will the price of Ethereum be above $1,500 on December 19?",
-      "category": "crypto",
-      "end_date": "2026-12-19T17:00:00+00:00",
-      "market_price": "0.1050",
-      "p_blind": "0.2200",
-      "p_blended": "0.1404",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary outcome dependent on Binance ETH/USDT 1-minute close at 12:00 ET on Dec 19, 2026.",
-        "base_rate": 0.2,
-        "bull_case": "Ethereum can rally +7.7% within three days given high crypto volatility (~74% ann. vol.) and potential positive momentum from testnet upgrades.",
-        "bear_case": "ETH is currently trading under pressure around $1,392, requiring a significant move to reclaim $1,500 by December 19 against prevailing bearish headwinds.",
-        "summary_de": "Ethereum handelt derzeit deutlich unter der Marke von 1.500 US-Dollar, und trotz hoher Krypto-Volatilität ist ein rascher Anstieg um knapp acht Prozent innerhalb von drei Tagen unwahrscheinlich.",
-        "news_used": [
-          "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - TradingView",
-          "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-          "BitMine stock at risk of a steep crash as Tom Lee’s Ethereum bet unravels - Invezz",
-          "Ethereum Price Forecast Ahead of Glamsterdam Upgrade on Hoodi Testnet: Will ETH Rally? - CoinGape",
-          "Ethereum Price Under Pressure: What Needs to Happen for ETH to Reclaim $1,500? - Coinpedia",
-          "Glamsterdam Hits Hoodi Today: Can It Lift ETH Back Above $1,500? - WEEX"
-        ],
-        "market_data": "ETH/USD live spot (Kraken): $1,392.55 (24h range: $1,352.70 - $1,421.46, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,500.00: +7.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.4d (1-sigma move = +/-7.2%, distance = 1.03 sigma): Gaussian one-touch ('dip/reach/hit') b"
       }
     }
   ],
@@ -6560,6 +6553,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2761,
+      "ts": "2026-12-16T08:32:04.147447+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1166,
+      "candidates_found": 41,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.24,
+      "errors": []
+    },
+    {
       "id": 2760,
       "ts": "2026-12-16T08:17:19.366143+00:00",
       "dry_run": 0,
@@ -6797,18 +6802,6 @@
       "errors": [
         "Forecaster error for 0xce5484c96e7e2a527fc56b840fe743fd47e3f21f5511344d9fa6c40e2ee3572f: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2741,
-      "ts": "2026-12-16T03:02:10.108875+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1116,
-      "candidates_found": 59,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 70.9,
-      "errors": []
     }
   ]
 }
