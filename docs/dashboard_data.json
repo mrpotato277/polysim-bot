@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:02:18.435774+00:00",
+  "generated_at": "2026-12-16T13:17:30.571652+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9977.37,
-    "reconciled_equity_usd": 9977.37,
+    "equity_usd": 9979.92,
+    "reconciled_equity_usd": 9979.92,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 80.31,
-    "deployed_pct": 0.8,
-    "total_pnl_usd": -22.63,
-    "total_pnl_pct": -0.23,
-    "unrealized_pnl_usd": -218.33,
+    "positions_value_usd": 82.86,
+    "deployed_pct": 0.83,
+    "total_pnl_usd": -20.08,
+    "total_pnl_pct": -0.2,
+    "unrealized_pnl_usd": -215.78,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2213,
     "brier_market_score": 0.1775,
     "brier_unique_markets": 236,
-    "total_forecasts": 3195,
+    "total_forecasts": 3198,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 6.22,
-    "economics": 74.09
+    "economics": 76.64
   },
   "equity_curve": [
     {
@@ -179,13 +179,6 @@
       "equity": 10121.33,
       "cash": 10121.33,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T13:47:12.531168+00:00",
-      "equity": 10116.44,
-      "cash": 9897.06,
-      "deployed_pct": 2.17,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T14:00:00+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.8,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T13:17:30.181818+00:00",
+      "equity": 9979.92,
+      "cash": 9897.06,
+      "deployed_pct": 0.83,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1895,
-      "current_value": 74.09,
-      "unrealized_pnl": -4.11,
+      "current_price": 0.196,
+      "current_value": 76.64,
+      "unrealized_pnl": -1.56,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,107 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3198,
+      "ts": "2026-12-16T13:17:30.179305+00:00",
+      "market_id": "0x014b9f90d1fc028a23283a374a1aeb640f000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.5950",
+      "p_blind": "0.6200",
+      "p_blended": "0.6020",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0120",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low prices during the specified UTC/ET window.",
+        "base_rate": 0.65,
+        "bull_case": "Bitcoin is only 4.3% away from $42,000, and with annualized volatility around 84%, a modest intraday pullback over the remaining days of the window could easily trigger a touch of the $42,000 level.",
+        "bear_case": "Current spot price is comfortably above $43,800, and recent market momentum or support levels might prevent a sufficient correction before the December 20 deadline.",
+        "summary_de": "Bitcoin liegt nahe am Zielkurs von 42.000 USD und die hohe Volatilität erhöht die Wahrscheinlichkeit eines temporären Rücksetzers während des verbleibenden Zeitraums.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $43,870.70 (24h range: $43,333.00 - $45,944.90, 30d realized annualized vol: ~84%).\nDistance from live spot to $42,000.00: -4.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-9.5%, distance = 0.46 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3197,
+      "ts": "2026-12-16T13:17:22.879128+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.6360",
+      "p_blind": "0.3800",
+      "p_blended": "0.5118",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1312",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves clearly based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo by January 2027.",
+        "base_rate": 0.25,
+        "bull_case": "Record-breaking advance bookings indicate massive mainstream demand and cultural event status that can overcome poor early critical reception.",
+        "bear_case": "The film has received the franchise's lowest-ever Rotten Tomatoes score (48%), which may severely depress word-of-mouth and truncate the box office opening below the historic $400M threshold.",
+        "summary_de": "Trotz rekordverdächtiger Vorverkäufe belasten historisch schwache Kritiken (48 Prozent auf Rotten Tomatoes) die Aussichten auf ein monumentales Eröffnungswochenende von über 400 Millionen US-Dollar.",
+        "news_used": [
+          "Avengers: Doomsday lands in India with the franchise's lowest critic score - EasternEye",
+          "'Doomsday' is the lowest-rated 'Avengers' film on Rotten Tomatoes - NewsBytes",
+          "‘At Least Give Us One Or Two Screens’: Laxman Utekar On Eetha Losing Shows To Avengers: Doomsday - iDiva",
+          "Avengers: Doomsday Gets Franchise's Lowest Rotten Tomatoes Score of 48% Amid Record-Breaking Advance Bookings - Sacnilk",
+          "Avengers: Doomsday Gets Lowest-Ever Rotten Tomatoes Score For An Avengers Film Ahead Of India Release - News18",
+          "Avengers: Doomsday is likely planning an exclusive post-credits scene that not everyone will get to see - primetimer.com"
+        ]
+      }
+    },
+    {
+      "id": 3196,
+      "ts": "2026-12-16T13:17:16.889347+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.3650",
+      "p_blind": "0.6200",
+      "p_blended": "0.4829",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1209",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.85,
+        "bull_case": "Tracking indicates a record-breaking opening between $300M and $400M, leaving a distinct possibility that it falls under the $400M threshold despite strong pre-sales.",
+        "bear_case": "Unprecedented hype, massive global pre-sales, and dual-tentpole 'Dunesday' weekend momentum could push actual domestic weekend figures above $400M.",
+        "summary_de": "Obwohl Avengers: Doomsday enorme Vorverkaufszahlen und Rekorderwartungen verzeichnet, bleibt ein inländisches Startwochenende von unter 400 Millionen US-Dollar angesichts historischer Blockbuster-Grenzen statistisch sehr wahrscheinlich.",
+        "news_used": [
+          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 5 DC",
+          "Avengers: Doomsday Box Office: Marvel Tracking for Record $300M-$400M Opening Despite Mixed Reviews - www.mltzm.com",
+          "‘Avengers: Doomsday’ and ‘Dune: Part 3’ Eye $1 Billion Box Office Debut - Collider",
+          "Avengers: Doomsday and Dune: Part Three set for ‘Dunesday’ weekend that could smash box‑office records - The Independent",
+          "Avengers Doomsday Box Office: Marvel scripts history assembling Rs. 200 Cr presales in India - Pinkvilla",
+          "Avengers Doomsday Box Office Prediction Day 1: Marvel film sells 26 lakh tickets; to surpass Dhurandhar 2 - The Indian Express"
+        ]
+      }
+    },
     {
       "id": 3195,
       "ts": "2026-12-16T13:02:17.867131+00:00",
@@ -5292,91 +5393,6 @@
         "bear_case": "Eine Summe von 380 bis 399 Posts in exakt 7 Tagen erfordert einen extrem hohen Durchschnitt von ca. 54 bis 57 Posts pro Tag, was ohne besondere Ereignisse oder intensive Online-Phasen selten so exakt getroffen wird.",
         "summary_de": "Ein Ziel von 380 bis 399 Tweets in einer Woche ist eine sehr spezifische Spanne, die ein extrem hohes und präzises Posting-Verhalten erfordert, weshalb die Wahrscheinlichkeit für diesen genauen Bereich eher gering ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3173,
-      "ts": "2026-12-16T10:16:58.501982+00:00",
-      "market_id": "0x028c8d317fe04dfbb9a8e9b512b21f67ef001e00000000000000000000000e00",
-      "question": "Will Elon Musk post 280-299 tweets from December 11 to December 18, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-18T17:00:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.1200",
-      "p_blended": "0.1163",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T12:45:42.642012+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Auswertung erfolgt über den definierten xtracker-Zähler von Dezember 11 bis Dezember 18, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk postet in manchen Wochen extrem aktiv, wodurch er in dieses spezifische Zielband von 280-299 Posts fallen könnte.",
-        "bear_case": "Sein durchschnittliches Tweet-Volumen weicht oft nach oben oder unten ab, weshalb ein so schmales Intervall von nur 20 Posts statistisch unwahrscheinlich ist.",
-        "summary_de": "Da das Zielintervall von 280 bis 299 Tweets sehr eng gefasst ist, liegt die Wahrscheinlichkeit eines Treffers auf Basis historischer Volumenschwankungen eher niedrig.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3172,
-      "ts": "2026-12-16T09:47:09.807770+00:00",
-      "market_id": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2000",
-      "p_blind": "0.5000",
-      "p_blended": "0.2633",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0633",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T13:01:03.834798+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the official Ornn OCPI-H200 index arithmetic mean for December 2026.",
-        "base_rate": 0.5,
-        "bull_case": "High demand for advanced AI workloads and enterprise GPU scarcity could keep H200 rental rates elevated above $6.00/hour.",
-        "bear_case": "Rapid adoption of newer generations (e.g., Blackwell) and increased supply could drive H200 rental prices down below $6.00.",
-        "summary_de": "Da der Termin im Dezember 2026 liegt und aktuelle Marktdaten fehlen, bleibt die Wahrscheinlichkeit für einen Durchschnittspreis über sechs US-Dollar nahe dem Ausgangswert.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3171,
-      "ts": "2026-12-16T09:47:06.034663+00:00",
-      "market_id": "0x010517130360014d07a26200b7cadc6668000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,100 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0685",
-      "p_blind": "0.0250",
-      "p_blended": "0.0512",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0258",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T11:15:42.468390+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance ETH/USDT 1-minute candle Low price between Dec 14 and Dec 20.",
-        "base_rate": 0.02,
-        "bull_case": "High crypto volatility and fat tails could trigger a sudden flash crash of roughly 19.5% within the remaining days of the weekly window.",
-        "bear_case": "Current spot price sits around $1,366, requiring a nearly 20% drop which is statistically unlikely over a short multi-day timeframe without an active major macro catalyst.",
-        "summary_de": "Ethereum handelt derzeit bei etwa 1.366 US-Dollar, sodass ein Rücksetzer auf 1.100 US-Dollar einen Abstand von fast 20 Prozent erfordert, was angesichts der verbleibenden Zeit und der statistischen Volatilität unwahrscheinlich, aber im Krypto-Bereich nicht völlig ausgeschlossen ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,366.28 (24h range: $1,350.72 - $1,421.46, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,100.00: -19.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.8d (1-sigma move = +/-8.5%, distance = 2.55 sigma): Gaussian one-touch ('dip/reach/hit') "
       }
     }
   ],
@@ -6534,6 +6550,21 @@
   ],
   "recent_runs": [
     {
+      "id": 2778,
+      "ts": "2026-12-16T13:17:30.182558+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1208,
+      "candidates_found": 53,
+      "llm_calls": 8,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 103.67,
+      "errors": [
+        "Forecaster error for 0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "Forecaster error for 0x010f4ef4c8daf45e11aa13c545f9f7710a000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2777,
       "ts": "2026-12-16T13:02:17.886222+00:00",
       "dry_run": 0,
@@ -6767,18 +6798,6 @@
         "Forecaster error for 0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
         "Forecaster error for 0x028c8d317fe04dfbb9a8e9b512b21f67ef001e00000000000000000000000d00: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2758,
-      "ts": "2026-12-16T07:32:25.751181+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1119,
-      "candidates_found": 58,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 91.99,
-      "errors": []
     }
   ]
 }
