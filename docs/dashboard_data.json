@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:46:55.630834+00:00",
+  "generated_at": "2026-12-16T17:02:59.501936+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2213,
     "brier_market_score": 0.1775,
     "brier_unique_markets": 236,
-    "total_forecasts": 3239,
+    "total_forecasts": 3242,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -36,12 +36,6 @@
     "economics": 89.34
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-09T17:00:00+00:00",
-      "equity": 10224.19,
-      "cash": 10224.19,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-09T18:00:00+00:00",
       "equity": 10230.06,
@@ -191,13 +185,6 @@
       "equity": 10260.33,
       "cash": 10260.33,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T18:01:47.344449+00:00",
-      "equity": 10260.33,
-      "cash": 9897.06,
-      "deployed_pct": 3.54,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T18:16:38.972445+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.96,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T17:00:00+00:00",
+      "equity": 9992.63,
+      "cash": 9992.63,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-16T17:02:59.003437+00:00",
+      "equity": 9992.62,
+      "cash": 9897.06,
+      "deployed_pct": 0.96,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4578,6 +4578,110 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3242,
+      "ts": "2026-12-16T17:02:58.993597+00:00",
+      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $35,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2550",
+      "p_blind": "0.2800",
+      "p_blended": "0.2642",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0142",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify clear Binance 1-minute candle Low price for BTC/USDT through December 31, 2026.",
+        "base_rate": 0.24,
+        "bull_case": "Mit ~18.6% Abstand und hoher Krypto-Volatilität (~85% anualisiert) innerhalb von rund 15 Tagen kann ein plötzlicher Liquidationskaskaden-Crash den Kurs auf $35.000 drücken.",
+        "bear_case": "Bitcoin handelt stabil über $42.500 und es sind keine unmittelbaren makroökonomischen Schocks oder systemischen Krisen im Gange, die einen so tiefen Sturz in den verbleibenden Tagen wahrscheinlich machen.",
+        "summary_de": "Trotz hoher Krypto-Volatilität ist ein Rücksetzer um fast 19% auf 35.000 USD in den verbleibenden zwei Wochen des Dezembers eher unwahrscheinlich, bleibt aber bei plötzlichen Liquidationswellen im Bereich des Möglichen.",
+        "news_used": [
+          "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says - Bitcoin News",
+          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link",
+          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
+          "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $42,987.10 (24h range: $42,500.00 - $45,812.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -18.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.5d (1-sigma move = +/-17.4%, distance = 1.18 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3241,
+      "ts": "2026-12-16T17:02:49.929091+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.5110",
+      "p_blind": "0.4200",
+      "p_blended": "0.4684",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0646",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify clear reliance on The Numbers or Box Office Mojo for final domestic 3-day weekend box office.",
+        "base_rate": 0.45,
+        "bull_case": "Enormous brand recognition, massive pre-sales, and high public interest could drive historic opening weekend totals despite negative reviews.",
+        "bear_case": "Critically panned with a historically low Rotten Tomatoes score (50%), which could severely hurt word-of-mouth and front-load ticket sales, causing a sharp drop-off before reaching the $400M threshold.",
+        "summary_de": "Trotz extrem negativer Kritiken und historisch schwacher Bewertungen könnte das große Franchise-Interesse zu Rekordeinnahmen führen, wobei das Erreichen der 400-Millionen-Marke jedoch unsicher bleibt.",
+        "news_used": [
+          "Avengers: Doomsday & Dune: Part Three Set to Break an All-Time Box Office Record - Comic Book Resources",
+          "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes - IGN",
+          "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Resu",
+          "Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records - CNN",
+          "Avengers: Doomsday lands in India with the franchise's lowest critic score - EasternEye",
+          "‘Dunesday’ Has Arrived, and Every Box Office Record Could Be Shattered - Yahoo News Singapore"
+        ]
+      }
+    },
+    {
+      "id": 3240,
+      "ts": "2026-12-16T17:02:44.173540+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.4910",
+      "p_blind": "0.5500",
+      "p_blended": "0.5158",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0288",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify domestic 3-day opening weekend using The Numbers or Box Office Mojo, resolving by Jan 20, 2027.",
+        "base_rate": 0.4,
+        "bull_case": "Mixed reviews and analyst alarm bells could suppress word-of-mouth, causing the opening weekend to fall short of the high-end projections and land below $400M.",
+        "bear_case": "Massive pre-sales, intense hype, and record-tracking of $300M-$400M indicate a strong possibility of hitting or exceeding the $400M threshold despite mixed reviews.",
+        "summary_de": "Trotz starker Vorverkäufe und Rekorderwartungen zwischen 300 und 400 Millionen Dollar könnten durchwachsene Kritiken das Einspielergebnis am Startwochenende dämpfen.",
+        "news_used": [
+          "Box Office: Avengers: Doomsday Axes Entire Lifetime Of The Odyssey With India Weekend Pre-Sales - 6th Highest Hollywood Grosser Of All Time!",
+          "Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records - CNN",
+          "Avengers: Doomsday's Production Budget Makes It One Of The Most Expensive Movies Of All Time - ComicBookMovie.com",
+          "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better - The Hol",
+          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 9 Minneapolis-St. Paul",
+          "Avengers: Doomsday Box Office: Marvel Tracking for Record $300M-$400M Opening Despite Mixed Reviews - www.mltzm.com"
+        ]
+      }
+    },
     {
       "id": 3239,
       "ts": "2026-12-16T16:46:55.318321+00:00",
@@ -5284,109 +5388,6 @@
         "bear_case": "Historically, U.S. measles cases rarely reach even a few thousand annually (e.g., around 1,200 in 2019 was a multi-decade high), making 10,000 extremely unlikely.",
         "summary_de": "Historisch gesehen verzeichnet die USA selbst in Jahren mit größeren Ausbrüchen selten mehr als tausend Masernfälle, weshalb die Schwelle von 10.000 Fällen extrem unwahrscheinlich ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3217,
-      "ts": "2026-12-16T14:32:17.588400+00:00",
-      "market_id": "0x487c395a01745992556f7d4a677e5c7a3c8868532325f847cdf5200240562b2b",
-      "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.9200",
-      "p_blended": "0.6022",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.4322",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T16:01:09.699469+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "A senior diplomatic meeting includes direct or indirect meetings for diplomacy, negotiation, or humanitarian issues like prisoner exchanges.",
-        "base_rate": 0.85,
-        "bull_case": "Recent news reports ongoing large-scale prisoner swaps mediated in Belarus, involving senior delegations and diplomatic contact, with ongoing ceasefire agreements.",
-        "bear_case": "The meetings are strictly operational for prisoner swaps and might not meet the strict formal definition of diplomatic negotiation, or could collapse before verification.",
-        "summary_de": "Aktuelle Berichte über hochrangige Gefangenenaustausche und Verhandlungen in Belarus belegen direkten oder indirekten diplomatischen Kontakt zwischen Russland und der Ukraine vor Ablauf der Frist.",
-        "news_used": [
-          "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-          "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-          "Watch: Crowds cross border in major Ukraine-Russia prisoner swap"
-        ]
-      }
-    },
-    {
-      "id": 3216,
-      "ts": "2026-12-16T14:32:08.588124+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.6275",
-      "p_blind": "0.0800",
-      "p_blended": "0.2980",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.3126",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T15:01:07.520288+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Unprecedented hype and massive MCU ensemble power could push opening weekend past the historic $400 million domestic barrier despite pre-release concerns.",
-        "bear_case": "Extremely poor early critical reviews ('Rotten' on Rotten Tomatoes) will heavily suppress audience turnout and word-of-mouth, keeping the gross well below $400m.",
-        "summary_de": "Enttäuschende Kritiken und historisch niedrige Rotten-Tomatoes-Scores für Avengers: Doomsday dämpfen die Erwartungen stark, weshalb ein Einspielergebnis von über 400 Millionen US-Dollar am Startwochenende sehr unwahrscheinlich ist.",
-        "news_used": [
-          "Avengers: Doomsday Debuts 'Rotten' on Rotten Tomatoes - USA Herald",
-          "‘Dunesday’ Has Arrived, and Every Box Office Record Could Be Shattered - Yahoo News Singapore",
-          "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better - The Hol",
-          "Avengers: Doomsday lands in India with the franchise's lowest critic score - EasternEye",
-          "'Avengers: Doomsday' Joins Lowest-Rated Marvel Movies List as Its Rotten Tomatoes Score Raises Eyebrows - Parade Magazine",
-          "Disney’s new Avengers: Doomsday film battles critical reviews - The Straits Times"
-        ]
-      }
-    },
-    {
-      "id": 3215,
-      "ts": "2026-12-16T14:32:06.952015+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1600",
-      "p_blind": "0.4000",
-      "p_blended": "0.2438",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0838",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T15:16:06.758531+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly based on Chatbot Arena leaderboard rank on Dec 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Recent market buzz suggests strong upcoming model releases ('Fable Next'), and analysts like Citi's Heath Terry point to Anthropic leading the next wave of foundational models.",
-        "bear_case": "Competition from OpenAI, Google (Alphabet), and open-source alternatives is fierce, making holding the #1 Chatbot Arena spot difficult against rapid, multi-player iteration cycles.",
-        "summary_de": "Anthropic besitzt starkes Momentum und neue Modellgerüchte, konkurriert jedoch in einem äußerst dynamischen Umfeld mit Google und OpenAI um die Spitze im Chatbot-Arena-Ranking.",
-        "news_used": [
-          "Anthropic Will ‘Lead The Way’ Citi’s Heath Terry Says — But AI Won’t Be A ‘Winner-Take-All’ Market - TradingView",
-          "Anthropic Stock Jumps Nearly 4% on ‘Fable Next’ Rumors - Yahoo Finance",
-          "Anthropic shares jump 4% overnight over new model buzz - Invezz",
-          "Anthropic says AI agents now outnumber its employees by 8:1 - Open Magazine",
-          "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
-          "Anthropic CEO Dario Amodei: \"We don't know how\" AI models work, and other tech leaders don't get it either - TechSpot"
-        ]
       }
     }
   ],
@@ -6544,6 +6545,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2793,
+      "ts": "2026-12-16T17:02:59.004327+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1173,
+      "candidates_found": 59,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 109.33,
+      "errors": [
+        "Forecaster error for 0x01e9c8c3ca26fa1a67c0036a652f43e625000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2792,
       "ts": "2026-12-16T16:46:55.332317+00:00",
       "dry_run": 0,
@@ -6793,18 +6808,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 106.11,
-      "errors": []
-    },
-    {
-      "id": 2773,
-      "ts": "2026-12-16T12:02:09.070950+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1122,
-      "candidates_found": 45,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.68,
       "errors": []
     }
   ]
