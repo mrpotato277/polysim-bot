@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:32:26.188816+00:00",
+  "generated_at": "2026-12-16T08:02:37.377067+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9966.14,
-    "reconciled_equity_usd": 9966.14,
+    "equity_usd": 9977.48,
+    "reconciled_equity_usd": 9977.48,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 69.08,
-    "deployed_pct": 0.69,
-    "total_pnl_usd": -33.86,
-    "total_pnl_pct": -0.34,
-    "unrealized_pnl_usd": -229.56,
+    "positions_value_usd": 80.42,
+    "deployed_pct": 0.81,
+    "total_pnl_usd": -22.52,
+    "total_pnl_pct": -0.23,
+    "unrealized_pnl_usd": -218.22,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1797,
     "brier_unique_markets": 232,
-    "total_forecasts": 3153,
+    "total_forecasts": 3155,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 7.11,
-    "economics": 61.97
+    "economics": 73.31
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-09T08:00:00+00:00",
-      "equity": 10216.37,
-      "cash": 10216.37,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-09T09:00:00+00:00",
       "equity": 10214.42,
@@ -185,13 +179,6 @@
       "equity": 10121.54,
       "cash": 10121.54,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T08:32:02.379785+00:00",
-      "equity": 10122.13,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T08:46:53.304073+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.69,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T08:00:00+00:00",
+      "equity": 9977.48,
+      "cash": 9977.48,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-16T08:02:36.994651+00:00",
+      "equity": 9977.48,
+      "cash": 9897.06,
+      "deployed_pct": 0.81,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1585,
-      "current_value": 61.97,
-      "unrealized_pnl": -16.23,
+      "current_price": 0.1875,
+      "current_value": 73.31,
+      "unrealized_pnl": -4.89,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3155,
+      "ts": "2026-12-16T08:02:28.288829+00:00",
+      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $38,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1250",
+      "p_blind": "0.1200",
+      "p_blended": "0.1235",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0065",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.12,
+        "bull_case": "Crypto markets exhibit heavy fat tails and sudden flash crashes, meaning a 14.6% drop over a multi-day period remains a tangible tail risk.",
+        "bear_case": "Bitcoin is currently trading well above $44,000, requiring a massive and sudden drop of nearly 15% within a few days to hit the $38,000 threshold on Binance 1m candles.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über dem Niveau von 38.000 USD, wodurch ein Rücksetzer in diesem Zeitraum ein geringeres, aber durch Krypto-Volatilität nicht unmögliches Tail-Risiko darstellt.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,480.10 (24h range: $43,877.10 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -14.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.9d (1-sigma move = +/-9.8%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3154,
+      "ts": "2026-12-16T08:02:23.329884+00:00",
+      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.4000",
+      "p_blended": "0.2477",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0877",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves strictly based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET with style control off.",
+        "base_rate": 0.35,
+        "bull_case": "Anthropic has consistently maintained top-tier model performance with Claude iterations and strong recent buzz around upcoming model drops, making a #1 Chatbot Arena spot plausible by year-end 2026.",
+        "bear_case": "Competition from OpenAI, Google DeepMind, and open-weights developers is extremely intense, and historical leaderboard dominance often shifts rapidly with little warning.",
+        "summary_de": "Anthropic konkurriert an der Spitze der LLM-Entwicklung, jedoch ist der Führungsanspruch auf dem Chatbot Arena Leaderboard gegen Google und OpenAI zum Jahresende 2026 hochgradig umstritten.",
+        "news_used": [
+          "Anthropic shares jump 4% overnight over new model buzz - Invezz",
+          "Anthropic says AI agents now outnumber its employees by 8:1 - Open Magazine",
+          "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+          "Anthropic vs. OpenAI: Which actually takes AI safety more seriously? - ZDNET",
+          "Should You Buy Anthropic Stock Before the Year Ends? - Nasdaq",
+          "Jefferies' Brent Thill Just Named Anthropic a Top Pick With a $165 Target. Today the Stock Is Sliding 4% Ahead of a 303 Million-Share Lockup"
+        ]
+      }
+    },
     {
       "id": 3153,
       "ts": "2026-12-16T07:32:25.739578+00:00",
@@ -5081,7 +5147,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T08:01:03.381506+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves strictly based on Chatbot Arena Leaderboard rank on Dec 31, 2026, 12:00 PM ET with style control off.",
@@ -5335,75 +5401,6 @@
         "news_used": [
           "Lyria 4: What Google's New Music Model Does, What It Costs and How to Use It - Fello AI"
         ]
-      }
-    },
-    {
-      "id": 3130,
-      "ts": "2026-12-16T05:47:09.880902+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.6380",
-      "p_blind": "0.2800",
-      "p_blended": "0.4745",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1512",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T07:30:59.050241+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Massive pre-sales (1.61 million advance tickets internationally/domestically) and intense hype for the return of the Avengers make a record-breaking $400 million domestic opening technically in play.",
-        "bear_case": "Critically panned reviews (50-51% on Rotten Tomatoes, 41 on Metacritic) threaten to severely suppress word-of-mouth and front-load ticket sales, making a historic $400M milestone difficult to reach.",
-        "summary_de": "Trotz starker Vorverkaufszahlen und enormem Hype drängen historisch schlechte Kritiken den Film in eine kritische Position, wodurch ein Einspielwert von 400 Millionen US-Dollar am Startwochenende unwahrscheinlich bleibt.",
-        "news_used": [
-          "Avengers Doomsday Rotten Tomatoes Score Out: Lowest Rated Avengers Film Ever - TrackTollywood",
-          "Avengers: Doomsday Scores 50% on Rotten Tomatoes, Worst-Rated Avengers Film Yet - Yahoo",
-          "Avengers: Doomsday $400 Million Opening Weekend Now In Play (Report) - Cosmic Book News",
-          "Avengers: Doomsday Reviews Are In, and So Far It’s the Lowest-Rated Avengers - Pirates and Princesses",
-          "1.61 Million Advance Tickets, Yet a “Rotten” Humiliation... The Avengers Return After 7 Years to Clashing Reactions - 매일경제",
-          "Avengers: Doomsday Reviews, Explained: 51% on Rotten Tomatoes, a 41 on Metacritic, and the Lowest Score Any Avengers Movie Has Ever Gotten -"
-        ]
-      }
-    },
-    {
-      "id": 3129,
-      "ts": "2026-12-16T05:47:07.537689+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4265",
-      "p_blind": "0.6200",
-      "p_blended": "0.5129",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0899",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T06:30:57.631239+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low prices during December 2026.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin has already dropped toward $41,000 recently amidst broader tech sell-offs and macro pressures, leaving only a ~10.8% drop to reach $40,000 with over two weeks left in December and high volatility (~85% annualized).",
-        "bear_case": "Despite recent drops, Bitcoin is currently hovering near $44,800, and strong dip-buying by retail and steady support levels around $41,000-$42,000 may prevent a further break down to $40,000 before the end of the month.",
-        "summary_de": "Bitcoin handelt nahe 44.800 USD und hat eine kürzliche Korrektur in Richtung 41.000 USD erlebt, wodurch ein Rücksetzer auf 40.000 USD bei hoher Marktvolatilität im Dezember gut erreichbar bleibt.",
-        "news_used": [
-          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link",
-          "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-          "Small Bitcoin Holders Buy 17,400 BTC After $41K Drop, ETFs See $6.2B Outflows - KuCoin",
-          "Bitcoin Ends Nine-Week Losing Streak as Quantum Fears Pressure Market - Coin Edition"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,827.80 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -10.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.0d (1-sigma move = +/-17.8%, distance = 0.64 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6561,6 +6558,21 @@
   ],
   "recent_runs": [
     {
+      "id": 2759,
+      "ts": "2026-12-16T08:02:36.995514+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1137,
+      "candidates_found": 59,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 96.79,
+      "errors": [
+        "Forecaster error for 0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "Forecaster error for 0x028c8d317fe04dfbb9a8e9b512b21f67ef001e00000000000000000000000d00: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2758,
       "ts": "2026-12-16T07:32:25.751181+00:00",
       "dry_run": 0,
@@ -6794,18 +6806,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 59.01,
-      "errors": []
-    },
-    {
-      "id": 2739,
-      "ts": "2026-12-16T02:32:02.746335+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1211,
-      "candidates_found": 53,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 76.08,
       "errors": []
     }
   ]
