@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:02:15.905754+00:00",
+  "generated_at": "2026-12-16T04:16:56.746248+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1797,
     "brier_unique_markets": 232,
-    "total_forecasts": 3110,
+    "total_forecasts": 3111,
     "circuit_breaker_active": true
   },
   "category_exposure": {
@@ -179,13 +179,6 @@
       "equity": 10122.13,
       "cash": 10122.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T04:32:04.040776+00:00",
-      "equity": 10122.13,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T04:46:43.060831+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.65,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T04:16:56.354008+00:00",
+      "equity": 9962.23,
+      "cash": 9897.06,
+      "deployed_pct": 0.65,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4578,6 +4578,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3111,
+      "ts": "2026-12-16T04:16:56.338402+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.3520",
+      "p_blind": "0.7800",
+      "p_blended": "0.5651",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2028",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the final Domestic 3-day opening weekend figure from The Numbers or Box Office Mojo.",
+        "base_rate": 0.85,
+        "bull_case": "While massive presales exist, reaching a domestic 3-day opening weekend over $400M has never been done (Avengers: Endgame holds the record at $357M), making $400M+ an extreme outlier even for a blockbuster.",
+        "bear_case": "Recent breaking reports and massive global/domestic presales indicate that 'Avengers: Doomsday' has historic demand that could shatter previous records and cross the unprecedented $400M domestic opening threshold.",
+        "summary_de": "Obwohl Rekord-Vorverkäufe gemeldet wurden, hat noch nie ein Film die Marke von 400 Millionen US-Dollar am US-Inlandsstartwochenende erreicht, was ein Ergebnis unter 400 Millionen weiterhin sehr wahrscheinlich macht.",
+        "news_used": [
+          "‘Avengers: Doomsday’ has a $400M price tag, CultureCrave reports - Digg",
+          "Will Avengers: Doomsday's 50% Rotten Tomatoes score hurt its box office? What past films show - Nacionale",
+          "Avengers: Doomsday $400 Million Opening Weekend Now In Play (Report) - Cosmic Book News",
+          "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview - Deadline",
+          "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview - Yahoo",
+          "A billion-dollar opening weekend for two? Dune vs. Doomsday box office projections - Startefacts"
+        ]
+      }
+    },
     {
       "id": 3110,
       "ts": "2026-12-16T04:02:15.619428+00:00",
@@ -4862,7 +4897,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T04:15:41.076356+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is standard based on Binance 1-minute candle lows for BTC/USDT through December 31, 2026.",
@@ -4991,7 +5026,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T04:15:39.979580+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends strictly on who holds the title of head of state on Dec 31, 2026, according to official government information or the UN list.",
@@ -5265,7 +5300,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-16T01:30:55.320958+00:00",
+      "last_checked_ts": "2026-12-16T04:15:39.979580+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on official head of state status on Dec 31, 2026, or UN protocol if ambiguous.",
@@ -5380,35 +5415,6 @@
           "Bitcoin Stays Below $48,000 Ahead of U.S. Data and Fed Speeches - TOKENPOST"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,496.90 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $48,000.00: +7.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.3%, distance = 1.05 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 3086,
-      "ts": "2026-12-16T00:32:18.239177+00:00",
-      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $37,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2965",
-      "p_blind": "0.3800",
-      "p_blended": "0.3185",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0265",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T02:30:49.926562+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Prüfung basiert strikt auf den 1-Minuten-Kerzen von Binance BTC/USDT während des Dezember 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Mit einer hohen historischen Volatilität und der verbleibenden Zeit im Dezember ist ein extremer Flash-Crash um knapp 16 % durchaus möglich.",
-        "bear_case": "Der aktuelle Spot-Kurs liegt stabil bei rund 44.500 USD, was einen signifikanten Abfall in den verbleibenden Tagen weniger wahrscheinlich macht.",
-        "summary_de": "Trotz hoher Krypto-Volatilität und Fat-Tails ist ein Rücksetzer um fast 16 Prozent bis zum Monatsende statistisch weniger wahrscheinlich als ein Verbleiben über der Marke.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $44,581.80 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $37,500.00: -15.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.2d (1-sigma move = +/-17.8%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6566,6 +6572,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2745,
+      "ts": "2026-12-16T04:16:56.354700+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1115,
+      "candidates_found": 58,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 80.72,
+      "errors": []
+    },
+    {
       "id": 2744,
       "ts": "2026-12-16T04:02:15.640996+00:00",
       "dry_run": 0,
@@ -6795,18 +6813,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 112.53,
-      "errors": []
-    },
-    {
-      "id": 2725,
-      "ts": "2026-12-15T22:31:56.202994+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1120,
-      "candidates_found": 59,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.48,
       "errors": []
     }
   ]
