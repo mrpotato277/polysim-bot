@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:02:10.510229+00:00",
+  "generated_at": "2026-12-16T03:32:17.480786+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9963.41,
-    "reconciled_equity_usd": 9963.41,
+    "equity_usd": 9963.02,
+    "reconciled_equity_usd": 9963.02,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 66.35,
-    "deployed_pct": 0.67,
-    "total_pnl_usd": -36.59,
+    "positions_value_usd": 65.96,
+    "deployed_pct": 0.66,
+    "total_pnl_usd": -36.98,
     "total_pnl_pct": -0.37,
-    "unrealized_pnl_usd": -232.29,
+    "unrealized_pnl_usd": -232.68,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1797,
     "brier_unique_markets": 232,
-    "total_forecasts": 3105,
+    "total_forecasts": 3108,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "politics": 7.11,
-    "economics": 59.24
+    "economics": 58.85
   },
   "equity_curve": [
     {
@@ -179,13 +179,6 @@
       "equity": 10122.13,
       "cash": 10122.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T03:46:33.369325+00:00",
-      "equity": 10121.54,
-      "cash": 9897.06,
-      "deployed_pct": 2.22,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T04:00:00+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.67,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T03:32:17.207545+00:00",
+      "equity": 9963.02,
+      "cash": 9897.06,
+      "deployed_pct": 0.66,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1515,
-      "current_value": 59.24,
-      "unrealized_pnl": -18.96,
+      "current_price": 0.1505,
+      "current_value": 58.85,
+      "unrealized_pnl": -19.35,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,108 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3108,
+      "ts": "2026-12-16T03:32:17.204859+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6450",
+      "p_blind": "0.7300",
+      "p_blended": "0.6799",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0399",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves to Yes if any Binance 1-minute BTC/USDT high candle hits or exceeds $47,500 before the end of the month.",
+        "base_rate": 0.7,
+        "bull_case": "Bitcoin is already near the target level around $44,700, requiring a modest ~6.3% rally with over two weeks left in December, well within normal crypto volatility.",
+        "bear_case": "Downward momentum and macroeconomic resistance could keep Bitcoin suppressed below $47,500 for the remainder of December.",
+        "summary_de": "Bitcoin liegt nahe am Zielwert und benötigt im verbleibenden Dezember nur noch einen moderaten Anstieg von rund sechs Prozent, was bei der vorherrschenden Kryptovolatilität sehr gut möglich ist.",
+        "news_used": [
+          "Bitcoin Starts the New Week Around $47,500, Market Grew with Extreme Fear - Bitcoin Sistemi",
+          "Cryptocurrency market volatility continues as Bitcoin falls below $47,500 - Apa.az"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,695.50 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.1d (1-sigma move = +/-17.8%, distance = 0.34 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 3107,
+      "ts": "2026-12-16T03:32:13.653232+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.6420",
+      "p_blind": "0.6500",
+      "p_blended": "0.6454",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0144",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Resolution erfolgt klar über 'The Numbers' oder alternativ 'Box Office Mojo' für das 3-Tage-Wochenende vom 18. bis 20. Dezember 2026.",
+        "base_rate": 0.2,
+        "bull_case": "Rekordverdächtige Vorverkaufszahlen und massiver Hype rund um die Rückkehr der Avengers deuten auf ein Eröffnungs-Wochenende von über 400 Mio. USD hin.",
+        "bear_case": "Trotz starker Presales belasten gemischte bis negative Kritiken und der niedrigste Rotten-Tomatoes-Score der Franchise-Geschichte das Long-Tail-Publikumsinteresse.",
+        "summary_de": "Trotz durchwachsener Kritiken deuten die extrem starken Vorverkaufszahlen von Avengers: Doomsday auf ein inländisches Startwochenende von über 400 Millionen US-Dollar hin.",
+        "news_used": [
+          "Avengers: Doomsday Reviews Are In, and So Far It’s the Lowest-Rated Avengers - Pirates and Princesses",
+          "1.61 Million Advance Tickets, Yet a “Rotten” Humiliation... The Avengers Return After 7 Years to Clashing Reactions - 매일경제",
+          "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview - Deadline",
+          "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record - Yahoo",
+          "Avengers Doomsday Drives Record Cinema Presales in Portugal - BeritaJejaring.co.id",
+          "Avengers: Doomsday Box Office Tracking Historic Opening Weekend Record - ScreenRant"
+        ]
+      }
+    },
+    {
+      "id": 3106,
+      "ts": "2026-12-16T03:32:12.135216+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.3590",
+      "p_blind": "0.2500",
+      "p_blended": "0.3056",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0664",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic opening weekend figure for Avengers: Doomsday.",
+        "base_rate": 0.2,
+        "bull_case": "While historic records are being targeted, unexpected underperformance or tighter screen counts could theoretically keep the opening below the massive 400 million threshold.",
+        "bear_case": "Global and domestic presales are tracking at unprecedented levels, with industry projections pointing to a domestic opening that could reach or exceed 400 million dollars.",
+        "summary_de": "Historische Vorverkaufszahlen und Box-Office-Prognosen deuten darauf hin, dass Avengers: Doomsday die Marke von 400 Millionen US-Dollar im Eröffnungswochenende erreichen oder übertreffen könnte.",
+        "news_used": [
+          "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview - Deadline",
+          "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview - Yahoo",
+          "A billion-dollar opening weekend for two? Dune vs. Doomsday box office projections - Startefacts",
+          "Spider-Man Breaks His Own Box Office Record Ahead of ‘Avengers: Doomsday’ - Collider",
+          "Avengers: Doomsday Box Office Tracking Historic Opening Weekend Record - ScreenRant",
+          "Avengers: Doomsday Could Gross $400 Million in Opening Weekend as Global Forecast Nears $900 Million - International Business Times UK"
+        ]
+      }
+    },
     {
       "id": 3105,
       "ts": "2026-12-16T03:02:10.106195+00:00",
@@ -4595,7 +4697,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T03:30:52.335284+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle high for BTC/USDT before the end of December 2026.",
@@ -5303,105 +5405,6 @@
           "Bitcoin Price Prediction: Buyers Step In After Fourth-Worst Week Since 2020 - KuCoin"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,279.30 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +12.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.2d (1-sigma move = +/-10.1%, distance = 1.20 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3083,
-      "ts": "2026-12-16T00:17:52.855530+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.5005",
-      "p_blind": "0.5800",
-      "p_blended": "0.5294",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0294",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T01:45:41.508699+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT during December 2026.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin is currently trading near $44,279 with high volatility (85% annualized) and active downward momentum, recently testing low-$41k ranges, leaving a ~9.7% drop well within reach during a high-stress macro environment.",
-        "bear_case": "Bitcoin has shown strong buying interest from retail and small holders near the low-$41k region, and a further ~10% drop within the remaining ~15 days requires continued severe macro selling pressure which may not materialize.",
-        "summary_de": "Bitcoin handelt nahe 44.279 USD mit hoher Volatilität, wodurch ein Rücksetzer auf 40.000 USD vor Monatsende bei anhaltendem Marktdruck realistisch bleibt.",
-        "news_used": [
-          "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-          "Small Bitcoin Holders Buy 17,400 BTC After $41K Drop, ETFs See $6.2B Outflows - KuCoin",
-          "Bitcoin Ends Nine-Week Losing Streak as Quantum Fears Pressure Market - Coin Edition",
-          "Bitcoin Falls 31% in a Month. Is $40,833 the Floor Below? - Altcoin Buzz"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,279.30 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.2d (1-sigma move = +/-17.8%, distance = 0.57 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3082,
-      "ts": "2026-12-16T00:17:50.834668+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1780",
-      "p_blind": "0.2400",
-      "p_blended": "0.1943",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0163",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T01:01:01.174425+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined clearly by Binance BTC/USDT 1-minute candle lows prior to Dec 31, 2026, 23:59 ET.",
-        "base_rate": 0.22,
-        "bull_case": "Crypto markets are notoriously volatile with fat tails, and a 21% drop within the next 16 days is well within historical flash-crash probabilities for Bitcoin.",
-        "bear_case": "Bitcoin is currently trading near $44,280, requiring a swift 21% correction in a very short window of about two weeks without any obvious macro catalyst triggering such a steep leg down.",
-        "summary_de": "Trotz hoher Volatilität und Fat-Tail-Risiken im Kryptomarkt ist ein Einbruch um 21 % auf 35.000 USD innerhalb der verbleibenden zwei Wochen ohne akuten Auslöser eher unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,279.30 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -21.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.2d (1-sigma move = +/-17.8%, distance = 1.32 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3081,
-      "ts": "2026-12-16T00:17:45.619461+00:00",
-      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4905",
-      "p_blind": "0.6200",
-      "p_blended": "0.5401",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0501",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T01:15:49.466031+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices up to December 31, 2026, 23:59 ET.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin is currently trading around $44,279 with high daily volatility (85% annualized) and active market concerns regarding macro headwinds, tech/AI sell-offs, and liquidity squeezes, requiring less than a 10% drop to breach $40,000 before the end of the year.",
-        "bear_case": "With only roughly 16 days remaining until the deadline, Bitcoin would need to overcome strong support levels, and current spot prices remain cushioned safely above $43,600 over the past 24 hours.",
-        "summary_de": "Angesichts der hohen Kryptovolatilität und des geringen Abstands von knapp zehn Prozent zum Schwellenwert ist ein Rücksetzer auf 40.000 US-Dollar vor Jahresende wahrscheinlich.",
-        "news_used": [
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
-          "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-          "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia",
-          "Bitcoin at $45,000: Polymarket Puts the Odds at 72% After a Quantum Scare and a Hawkish Fed - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,279.30 (24h range: $43,636.70 - $46,121.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 16.2d (1-sigma move = +/-17.8%, distance = 0.57 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6559,6 +6562,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2742,
+      "ts": "2026-12-16T03:32:17.208329+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1209,
+      "candidates_found": 47,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 88.57,
+      "errors": [
+        "Forecaster error for 0xce5484c96e7e2a527fc56b840fe743fd47e3f21f5511344d9fa6c40e2ee3572f: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2741,
       "ts": "2026-12-16T03:02:10.108875+00:00",
       "dry_run": 0,
@@ -6786,18 +6803,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 88.91,
-      "errors": []
-    },
-    {
-      "id": 2722,
-      "ts": "2026-12-15T21:32:13.230260+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1119,
-      "candidates_found": 45,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 83.71,
       "errors": []
     }
   ]
