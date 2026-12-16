@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:02:34.047611+00:00",
+  "generated_at": "2026-12-16T22:16:50.480063+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9984.22,
-    "reconciled_equity_usd": 9984.22,
+    "equity_usd": 9992.82,
+    "reconciled_equity_usd": 9992.82,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 87.16,
-    "deployed_pct": 0.87,
-    "total_pnl_usd": -15.78,
-    "total_pnl_pct": -0.16,
-    "unrealized_pnl_usd": -211.48,
+    "positions_value_usd": 95.76,
+    "deployed_pct": 0.96,
+    "total_pnl_usd": -7.18,
+    "total_pnl_pct": -0.07,
+    "unrealized_pnl_usd": -202.88,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2204,
     "brier_market_score": 0.1768,
     "brier_unique_markets": 237,
-    "total_forecasts": 3306,
+    "total_forecasts": 3311,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "other": 6.22,
-    "economics": 80.94
+    "economics": 89.54
   },
   "equity_curve": [
     {
@@ -185,13 +185,6 @@
       "equity": 10178.47,
       "cash": 10178.47,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-10T23:32:00.875252+00:00",
-      "equity": 10162.92,
-      "cash": 9897.06,
-      "deployed_pct": 2.62,
-      "source": "bot"
     },
     {
       "ts": "2026-12-10T23:46:23.160461+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.87,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T22:16:50.172864+00:00",
+      "equity": 9992.82,
+      "cash": 9897.06,
+      "deployed_pct": 0.96,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.207,
-      "current_value": 80.94,
-      "unrealized_pnl": 2.74,
+      "current_price": 0.229,
+      "current_value": 89.54,
+      "unrealized_pnl": 11.34,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,177 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3311,
+      "ts": "2026-12-16T22:16:50.154312+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3350",
+      "p_blind": "0.4200",
+      "p_blended": "0.3661",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0361",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle High price exceeding $50,000 before the end of December.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin trades around $44,000 with high volatility (~84% annualized), meaning a ~13.5% upward move is well within typical historical short-term crypto tail-risk spikes before month-end.",
+        "bear_case": "BTC would need a rapid ~13.5% rally within a short timeframe against current consolidation pressure, and time remaining until December 31 is limited.",
+        "summary_de": "Bitcoin handelt nahe 44.000 US-Dollar, sodass ein Anstieg auf 50.000 US-Dollar vor Jahresende angesichts der hohen Volatilität und der verbleibenden Zeit im Dezember durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin Bottom Is Forming, Says Raid After Accurate $50K Prediction - Coin Edition"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,034.10 (24h range: $42,450.80 - $45,332.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $50,000.00: +13.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-17.3%, distance = 0.74 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3310,
+      "ts": "2026-12-16T22:16:48.637820+00:00",
+      "market_id": "0x7978663d03b5c053dcea87b39e06fad5bcdd036b0c7febfa4309502c02f70c2c",
+      "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.2200",
+      "p_blended": "0.1816",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0316",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules state any announcement of resignation/removal before December 31, 2026, 11:59 PM ET resolves the market to Yes.",
+        "base_rate": 0.15,
+        "bull_case": "Intense political and legal scrutiny, upcoming testimony, leaked communications, and controversies surrounding family firm dealings could force his resignation or termination before the end of the year.",
+        "bear_case": "Cabinets typically retain members despite scandals unless direct presidential dismissal or severe legal fallout occurs, and Trump often backs his appointees through early controversies.",
+        "summary_de": "Steigender Druck und juristische Kontroversen um Howard Lutnick erhöhen das Risiko eines Rücktritts oder einer Entlassung vor Jahresende leicht, aber ein Verbleiben im Amt bleibt das wahrscheinlichere Szenario.",
+        "news_used": [
+          "Lutnick lawyer drama intensifies - Politico",
+          "Howard Lutnick will testify Thursday. He's already started answering questions - CNBC",
+          "What to expect from Howard Lutnick’s Capitol Hill hearing - The Hill",
+          "Trump Goon Melts Down Over NYT’s Scathing Op-Ed - The Daily Beast",
+          "Leaked Messages Show How Howard Lutnick Helped Family Firm After Trump Tapped Him for Commerce Job - Vanity Fair",
+          "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets. - MarketWatch"
+        ]
+      }
+    },
+    {
+      "id": 3309,
+      "ts": "2026-12-16T22:16:45.290103+00:00",
+      "market_id": "0xb1e1dca4667dd319266cddcf3fa914e0fca7df8bec3db62e250d4e0917d2472e",
+      "question": "Will 5 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3405",
+      "p_blind": "0.8500",
+      "p_blended": "0.6366",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2934",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules state the count starts at 3 (Alice Huang, Kimberly Powell, Reuters employee) and increases for each additional reported affair by Dec 31, 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Recent breaking news reports from The Hill, Decrypt, and NYT indicate Jensen Huang admitted to affairs with multiple foreign nationals, pushing the reported total well past the threshold of 5.",
+        "bear_case": "Media counts can be ambiguous regarding distinct individuals vs. previously reported figures, or retraction/clarification could limit the official distinct count below 5 before the deadline.",
+        "summary_de": "Aktuelle Medienberichte über mehrere neu aufgedeckte Affären von Jensen Huang lassen es als hochgradig wahrscheinlich erscheinen, dass die Marke von fünf Personen bis zum Jahresende erreicht oder überschritten wird.",
+        "news_used": [
+          "Jensen Huang reveals more affairs with foreign nationals: Report - The Hill",
+          "Nvidia VP Kimberly Powell on leave amid affair with CEO Jensen Huang - Crypto Briefing",
+          "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount - Decrypt",
+          "A trader just placed a $10K bet against 4 Jensen Huang affairs being reported by December 31 - Quiver Quantitative",
+          "Jensen Huang reportedly admits to more affairs with foreign nationals - Crypto Briefing",
+          "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times"
+        ]
+      }
+    },
+    {
+      "id": 3308,
+      "ts": "2026-12-16T22:16:44.001692+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.5230",
+      "p_blind": "0.6500",
+      "p_blended": "0.5835",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0665",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules clearly specify domestic 3-day weekend box office via The Numbers or Box Office Mojo.",
+        "base_rate": 0.4,
+        "bull_case": "Enormous brand equity, massive pre-sales, and high general audience demand mean Avengers: Doomsday could shatter domestic box office records despite mediocre reviews.",
+        "bear_case": "Critically panned with historically low Rotten Tomatoes scores for an MCU film, leading to potentially severe front-loading and word-of-mouth drops that suppress the 3-day total below 400m.",
+        "summary_de": "Trotz schlechter Kritiken und niedriger Kritikerwertungen sprechen die enormen Vorverkaufszahlen und das große Franchise-Interesse für ein Einspielergebnis von über 400 Millionen US-Dollar am Startwochenende.",
+        "news_used": [
+          "Is Avengers: Doomsday the worst-rated Marvel movie? Its 46% now ties for last on Rotten Tomatoes - شبكة تواصل الإخبارية",
+          "Avengers: Doomsday lands 50% on Rotten Tomatoes, fourth-lowest in the MCU - astig.ph",
+          "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Resu",
+          "Disney’s New ‘Avengers’ Film Battles Critical Reviews - Bloomberg",
+          "Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records - CNN",
+          "Avengers: Doomsday gets the lowest Rotten Tomatoes score in the franchise - EasternEye"
+        ]
+      }
+    },
+    {
+      "id": 3307,
+      "ts": "2026-12-16T22:16:42.021479+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.8500",
+      "p_blended": "0.6389",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2866",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln zählen namentlich berichtete Affären bis zum 31. Dezember 2026. Aktuelle Medienberichte deuten auf weitere Fälle hin.",
+        "base_rate": 0.4,
+        "bull_case": "Jüngste Berichte von New York Times und The Hill innerhalb der letzten Stunden bestätigen weitere Affären mit ausländischen Staatsangehörigen, wodurch die Schwelle von 4 erreicht oder überschritten wird.",
+        "bear_case": "Unbestätigte oder generalisierte Berichte über 'weitere Affären' zählen möglicherweise nicht als distincte namentliche Personen, oder die Gesamtzahl bleibt unter vier spezifischen Personen.",
+        "summary_de": "Aktuelle Medienberichte über neu aufgedeckte Affären von Jensen Huang erhöhen die Wahrscheinlichkeit stark, dass mindestens vier Fälle offiziell berichtet wurden.",
+        "news_used": [
+          "Jensen Huang reveals more affairs with foreign nationals: Report - The Hill",
+          "Nvidia VP Kimberly Powell on leave amid affair with CEO Jensen Huang - Crypto Briefing",
+          "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount - Decrypt",
+          "A trader just placed a $10K bet against 4 Jensen Huang affairs being reported by December 31 - Quiver Quantitative",
+          "Jensen Huang reportedly admits to more affairs with foreign nationals - Crypto Briefing",
+          "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns - The New York Times"
+        ]
+      }
+    },
     {
       "id": 3306,
       "ts": "2026-12-16T22:02:32.888018+00:00",
@@ -4595,7 +4766,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T22:15:42.741887+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic opening weekend gross, falling back to Box Office Mojo.",
@@ -5250,177 +5421,6 @@
           "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $43,748.70 (24h range: $42,450.80 - $45,385.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $40,000.00: -8.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-17.3%, distance = 0.52 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3286,
-      "ts": "2026-12-16T20:47:22.464635+00:00",
-      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $38,000 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.1450",
-      "p_blind": "0.1400",
-      "p_blended": "0.1436",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0064",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T22:01:06.898618+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices during the specified UTC/ET timeframe.",
-        "base_rate": 0.15,
-        "bull_case": "High crypto volatility (~84% annualized) creates fat tails, meaning a sudden liquidation cascade or macro shock could drop spot prices by 13.2% within the remaining days.",
-        "bear_case": "Bitcoin is currently trading safely above $43,760, and a 13.2% drop in a few days requires a significant adverse catalyst that is not currently priced in or underway.",
-        "summary_de": "Bitcoin handelt derzeit komfortabel über dem Niveau von 43.760 USD, sodass ein spontaner Absturz um 13,2% auf 38.000 USD innerhalb der verbleibenden Tage trotz hoher Volatilität unwahrscheinlich bleibt.",
-        "news_used": [
-          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $43,760.20 (24h range: $42,450.80 - $45,448.80, 30d realized annualized vol: ~84%).\nDistance from live spot to $38,000.00: -13.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.3d (1-sigma move = +/-9.2%, distance = 1.53 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 3285,
-      "ts": "2026-12-16T20:47:11.690169+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5265",
-      "p_blind": "0.6200",
-      "p_blended": "0.5685",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0525",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers domestic opening weekend figure for the 3-day weekend (December 18-20), falling back to Box Office Mojo if needed.",
-        "base_rate": 0.45,
-        "bull_case": "Enormous pre-release hype, massive IP pull, and record-breaking tracking numbers point to an opening well above the $400M threshold despite critical reception.",
-        "bear_case": "Disastrous reviews (lowest Rotten Tomatoes score in the franchise, 50%) and warnings from Wall Street analysts signal severe front-loading and word-of-mouth suppression that could cap the opening weekend below $400M.",
-        "summary_de": "Trotz massiver negativer Kritiken und besorgter Analysten bleibt das Vorverkaufs- und Event-Potenzial von Avengers: Doomsday stark genug, um die Marke von 400 Millionen US-Dollar am Startwochenende wahrscheinlich zu knacken.",
-        "news_used": [
-          "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns - Deadline",
-          "‘Avengers: Doomsday’ arrives with lowest Rotten Tomatoes score in ‘Avengers’ franchise - Washington Times",
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro",
-          "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes - IGN",
-          "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Resu",
-          "Disney’s New ‘Avengers’ Film Battles Critical Reviews - Bloomberg.com"
-        ]
-      }
-    },
-    {
-      "id": 3284,
-      "ts": "2026-12-16T20:47:05.324233+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000200",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.1800",
-      "p_blended": "0.1408",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Record-breaking advance ticket sales and massive hype could push the opening weekend past $415M into this specific higher bracket.",
-        "bear_case": "An opening weekend between $415M and $430M is an exceptionally narrow and historically unprecedented range, as movies typically gross either significantly less or break past $430M+ when setting all-time records.",
-        "summary_de": "Obwohl Rekord-Vorverkaufszahlen ein historisches Einspielergebnis erwarten lassen, ist die angepeilte Spanne zwischen 415 und 430 Millionen US-Dollar extrem schmal und statistisch unwahrscheinlich.",
-        "news_used": [
-          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro",
-          "Avengers: Doomsday Box Office: Record Presales Fuel Huge Opening Forecasts - Around Prague",
-          "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (1 Day to Go) - Bollymoviereviewz",
-          "Box Office: Avengers: Doomsday Axes Entire Lifetime Of The Odyssey With India Weekend Pre-Sales - 6th Highest Hollywood Grosser Of All Time!"
-        ]
-      }
-    },
-    {
-      "id": 3283,
-      "ts": "2026-12-16T20:31:58.177334+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000200",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.0800",
-      "p_blended": "0.0965",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0235",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Record-breaking presales and enormous worldwide hype suggest a historical domestic opening weekend that could easily land in the $415m-$430m range.",
-        "bear_case": "A $415m to $430m range for a 3-day domestic opening weekend is unprecedented (surpassing Endgame's $357m record by a massive margin), making higher brackets extremely unlikely despite strong presales.",
-        "summary_de": "Trotz massiver Vorverkaufszahlen und Rekorderwartungen erscheint ein dreitägiges heimisches Einspielergebnis zwischen 415 und 430 Millionen US-Dollar historisch zu hoch gegriffen, da dies den bisherigen Rekord von Endgame drastisch übertreffen müsste.",
-        "news_used": [
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro",
-          "Avengers: Doomsday Box Office: Record Presales Fuel Huge Opening Forecasts - Around Prague",
-          "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (1 Day to Go) - Bollymoviereviewz",
-          "Box Office: Avengers: Doomsday Axes Entire Lifetime Of The Odyssey With India Weekend Pre-Sales - 6th Highest Hollywood Grosser Of All Time!",
-          "Disney’s Avengers could miss one record on a $1 billion weekend - TheStreet",
-          "'Avengers: Doomsday': Disney Analyst Rings the Alarm Bells on Quality - The Hollywood Reporter"
-        ]
-      }
-    },
-    {
-      "id": 3282,
-      "ts": "2026-12-16T20:31:56.729119+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.4800",
-      "p_blind": "0.1800",
-      "p_blended": "0.3143",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1492",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T21:15:46.274131+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.25,
-        "bull_case": "Mixed or negative critical reception could suppress word-of-mouth and cause front-loaded presales to fall short of the massive 400m threshold.",
-        "bear_case": "Record-shattering presales, massive global hype, and historic advance bookings point toward an unprecedented opening weekend that comfortably clears 400m domestically.",
-        "summary_de": "Aufgrund historisch starker Vorverkauf Zahlen und enormer Erwartungen liegt die Wahrscheinlichkeit für ein Einspielergebnis unter 400 Millionen US-Dollar auf niedrigem Niveau.",
-        "news_used": [
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro",
-          "Avengers: Doomsday Box Office: Record Presales Fuel Huge Opening Forecasts - Around Prague",
-          "Avengers: Doomsday Advance Booking Report Worldwide Box Office Collection Prediction Daywise (1 Day to Go) - Bollymoviereviewz",
-          "HISTORY MADE! Avengers: Doomsday becomes FIRST Hollywood film to cross Rs. 100 crores in Day 1 advance bookings in India - Bollywood Hungama",
-          "Critics are panning ‘Avengers: Doomsday,’ but this weekend could still break box office records - CNN"
-        ]
       }
     }
   ],
@@ -6578,6 +6578,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2812,
+      "ts": "2026-12-16T22:16:50.173684+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1193,
+      "candidates_found": 42,
+      "llm_calls": 7,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.36,
+      "errors": []
+    },
+    {
       "id": 2811,
       "ts": "2026-12-16T22:02:32.924676+00:00",
       "dry_run": 0,
@@ -6820,18 +6832,6 @@
       "errors": [
         "Forecaster error for 0x01e9c8c3ca26fa1a67c0036a652f43e625000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2792,
-      "ts": "2026-12-16T16:46:55.332317+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1157,
-      "candidates_found": 60,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.89,
-      "errors": []
     }
   ]
 }
