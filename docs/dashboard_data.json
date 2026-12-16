@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:47:17.223480+00:00",
+  "generated_at": "2026-12-16T23:02:33.877356+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9991.65,
-    "reconciled_equity_usd": 9991.65,
+    "equity_usd": 9992.62,
+    "reconciled_equity_usd": 9992.62,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 94.59,
-    "deployed_pct": 0.95,
-    "total_pnl_usd": -8.35,
-    "total_pnl_pct": -0.08,
-    "unrealized_pnl_usd": -204.05,
+    "positions_value_usd": 95.56,
+    "deployed_pct": 0.96,
+    "total_pnl_usd": -7.38,
+    "total_pnl_pct": -0.07,
+    "unrealized_pnl_usd": -203.08,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.2204,
     "brier_market_score": 0.1768,
     "brier_unique_markets": 237,
-    "total_forecasts": 3315,
+    "total_forecasts": 3318,
     "circuit_breaker_active": true
   },
   "category_exposure": {
     "other": 6.22,
-    "economics": 88.37
+    "economics": 89.34
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-09T23:00:00+00:00",
-      "equity": 10153.81,
-      "cash": 10153.81,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-10T00:00:00+00:00",
       "equity": 10121.73,
@@ -191,13 +185,6 @@
       "equity": 10158.05,
       "cash": 10158.05,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T00:31:55.477396+00:00",
-      "equity": 10147.13,
-      "cash": 9897.06,
-      "deployed_pct": 2.46,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T01:00:00+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.95,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-16T23:00:00+00:00",
+      "equity": 9992.43,
+      "cash": 9992.43,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-16T23:02:33.575974+00:00",
+      "equity": 9992.62,
+      "cash": 9897.06,
+      "deployed_pct": 0.96,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.226,
-      "current_value": 88.37,
-      "unrealized_pnl": 10.17,
+      "current_price": 0.2285,
+      "current_value": 89.34,
+      "unrealized_pnl": 11.14,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,101 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3318,
+      "ts": "2026-12-16T23:02:33.571211+00:00",
+      "market_id": "0x01590a19fda758343be7bafdb7786965c3000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $36,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0690",
+      "p_blind": "0.0400",
+      "p_blended": "0.0592",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0158",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance 1-minute BTC/USDT low prices from Dec 14 to Dec 20.",
+        "base_rate": 0.04,
+        "bull_case": "Crypto volatility and fat-tailed flash crashes can cover a roughly 18% distance within a 7-day window.",
+        "bear_case": "Bitcoin is currently trading near $43,800, requiring a significant and sudden drop of nearly 18% in a matter of days without major breaking macroeconomic catalysts.",
+        "summary_de": "Mit einem aktuellen Spotpreis von rund 43.800 USD ist ein Rücksetzer auf 36.000 USD innerhalb weniger Tage und trotz hoher Krypto-Volatilität unwahrscheinlich, bleibt aber durch Tail-Risiken denkbar.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $43,842.40 (24h range: $42,450.80 - $45,196.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $36,000.00: -17.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.2d (1-sigma move = +/-9.1%, distance = 2.16 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3317,
+      "ts": "2026-12-16T23:02:23.926725+00:00",
+      "market_id": "0x0134d811d611cc73eb040a02460ccbcef3000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $38,000 on December 19?",
+      "category": "crypto",
+      "end_date": "2026-12-19T17:00:00+00:00",
+      "market_price": "0.9550",
+      "p_blind": "0.9700",
+      "p_blended": "0.9603",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0083",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 19, 2026.",
+        "base_rate": 0.95,
+        "bull_case": "Bitcoin is currently trading around $43,842, which provides a comfortable 13.3% buffer above the $38,000 threshold with only about 3 days left until expiry.",
+        "bear_case": "Extreme crypto market volatility and potential sudden flash crashes or black swan events could theoretically cause a drop exceeding 13% within 72 hours.",
+        "summary_de": "Bitcoin liegt aktuell rund 13,3% über der Schwelle von 38.000 USD, wodurch ein Bruch vor Ablauf in drei Tagen bei normaler Volatilität unwahrscheinlich ist.",
+        "news_used": [
+          "Here’s what happened in crypto today"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $43,842.40 (24h range: $42,450.80 - $45,196.00, 30d realized annualized vol: ~84%).\nDistance from live spot to $38,000.00: -13.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.3%, distance = 1.95 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3316,
+      "ts": "2026-12-16T23:02:18.170464+00:00",
+      "market_id": "0x7978663d03b5c053dcea87b39e06fad5bcdd036b0c7febfa4309502c02f70c2c",
+      "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1600",
+      "p_blind": "0.1200",
+      "p_blended": "0.1402",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0198",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regel besagt, dass eine offizielle Ankündigung des Rücktritts oder der Entlassung vor dem 31. Dezember 2026, 23:59 Uhr ET, sofort zu 'Ja' führt.",
+        "base_rate": 0.15,
+        "bull_case": "Anhaltender politischer Druck, juristische Kontroversen (wie kürzlich berichtete Skandale um Familienfirmen) und bevorstehende harte Senatsanhörungen könnten zu Lutnicks vorzeitigem Rücktritt oder seiner Entlassung führen.",
+        "bear_case": "Trotz heftiger Kritik halten Kabinettsmitglieder zu Beginn einer Administration oft stand, und Trump zeigt sich selten schnell bereit, frisch ernannte Minister fallen zu lassen.",
+        "summary_de": "Trotz intensiver politischer und medialer Angriffe vor bevorstehenden Anhörungen ist ein tatsächlicher Rücktritt oder eine Entlassung von Howard Lutnick bis Jahresende historisch gesehen unwahrscheinlich.",
+        "news_used": [
+          "Lutnick lawyer drama intensifies - Politico",
+          "No Trump Official Has Faced the Grilling Lutnick Is About to Get - The New York Times",
+          "Howard Lutnick will testify Thursday. He's already started answering questions - CNBC",
+          "What to expect from Howard Lutnick’s Capitol Hill hearing - The Hill",
+          "Leaked Messages Show How Howard Lutnick Helped Family Firm After Trump Tapped Him for Commerce Job - Vanity Fair",
+          "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets. - MarketWatch"
+        ]
+      }
+    },
     {
       "id": 3315,
       "ts": "2026-12-16T22:47:16.751389+00:00",
@@ -4623,7 +4718,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T23:01:05.818388+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if any 1-minute Binance ETH/USDT low candle is <= $1,300 before Jan 1, 2027.",
@@ -5037,7 +5132,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T23:01:05.361138+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute low candles up to December 31, 2026.",
@@ -5270,7 +5365,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-16T23:01:06.621838+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low price on or before Dec 31, 2026, 23:59 ET. Standard spot resolution.",
@@ -5316,104 +5411,6 @@
         "summary_de": "Bitcoin müsste in kurzer Zeit um fast zwanzig Prozent steigen, um die Marke von 52.500 US-Dollar zu erreichen, was angesichts der aktuellen Spotpreise und verbleibenden Tage unwahrscheinlich, aber im volatilen Kryptomarkt nicht unmöglich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $43,792.30 (24h range: $42,450.80 - $45,344.40, 30d realized annualized vol: ~84%).\nDistance from live spot to $52,500.00: +19.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-17.3%, distance = 1.05 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3293,
-      "ts": "2026-12-16T21:16:58.447460+00:00",
-      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
-      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1365",
-      "p_blind": "0.0800",
-      "p_blended": "0.1171",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0189",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance 1-minute candle Low for ETH/USDT up to Dec 31, 2026, 23:59 ET.",
-        "base_rate": 0.15,
-        "bull_case": "Ethereum is currently around $1,347 and faces ongoing macroeconomic and crypto market headwinds, leaving a ~25.8% drop necessary before the end of 2026, which is entirely plausible given historical crypto volatility and fat tails.",
-        "bear_case": "With only about two weeks left until the expiration on December 31, 2026, a 25.8% sudden flash crash to $1,000 without any ongoing panic catalysts is statistically less probable than holding above that threshold.",
-        "summary_de": "Ethereum handelt bei rund 1347 USD und benötigt einen Rückgang von etwa 25,8% bis zum Jahresende 2026, was angesichts der verbleibenden kurzen Zeit von rund zwei Wochen und trotz hoher Krypto-Volatilität eher unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,347.38 (24h range: $1,303.00 - $1,412.51, 30d realized annualized vol: ~74%).\nDistance from live spot to $1,000.00: -25.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-15.2%, distance = 1.96 sigma): Gaussian one-touch ('dip/reach/hit'"
-      }
-    },
-    {
-      "id": 3292,
-      "ts": "2026-12-16T21:16:51.703039+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5340",
-      "p_blind": "0.0500",
-      "p_blended": "0.1818",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.3387",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-16T22:31:04.525907+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution rules based on final domestic 3-day weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Enormous brand power of the Avengers franchise alongside immense pre-release ticket sales and massive theater footprint could push the opening weekend over the historic $400M threshold.",
-        "bear_case": "Severe critical backlash (including historically low Rotten Tomatoes scores for an Avengers movie) points to potential negative word-of-mouth and front-loading, combined with the fact that no film in history has ever grossed $400M domestically in a 3-day opening.",
-        "summary_de": "Obwohl Avengers: Doomsday ein riesiges Blockbuster-Potenzial hat, macht ein historisch beispielloses 400-Millionen-Dollar-Wochenende in Kombination mit stark enttäuschenden Kritiken einen solchen Rekord äußerst unwahrscheinlich.",
-        "news_used": [
-          "‘Avengers: Doomsday’ arrives with lowest Rotten Tomatoes score in ‘Avengers’ franchise - Washington Times",
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro",
-          "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes - IGN",
-          "Disney’s New ‘Avengers’ Film Battles Critical Reviews - Bloomberg",
-          "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Resu",
-          "Avengers: Doomsday Already The 12th Highest-Grossing Movie Of The Year Before It Even Debuts - ScreenRant"
-        ]
-      }
-    },
-    {
-      "id": 3291,
-      "ts": "2026-12-16T21:16:46.742193+00:00",
-      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $42,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.8165",
-      "p_blind": "0.8800",
-      "p_blended": "0.8502",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0342",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies unambiguously on Binance 1m low for BTC/USDT through Dec 31, 2026.",
-        "base_rate": 0.85,
-        "bull_case": "BTC is already trading very close to $42,500 (around $43,792 live spot, with recent 24h lows near $42,450 on some feeds) amidst ongoing ETF outflows and heavy liquidations.",
-        "bear_case": "The market could stabilize or rally toward year-end before touching the exact $42,500 threshold on Binance spot.",
-        "summary_de": "Da Bitcoin aktuell sehr nahe an der Schwelle von 42.500 US-Dollar handelt und starke Abflüsse verzeichnet, ist ein Test dieses Niveaus im Dezember hochwahrscheinlich.",
-        "news_used": [
-          "Bitcoin Price Today: BTC Slides Toward $42,500 as ETF Outflows Near $780 Million and Liquidations Top $480 Million - BBN Times",
-          "Strategy’s MSTR Plummets to Near 3-Year Low as Bitcoin Paper Losses Mount - CryptoPotato",
-          "Bitcoin Christmas Rally: $43,800, Hayes and BitMine - shattered.io",
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $43,792.30 (24h range: $42,450.80 - $45,344.40, 30d realized annualized vol: ~84%).\nDistance from live spot to $42,500.00: -3.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.3d (1-sigma move = +/-17.3%, distance = 0.17 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6571,6 +6568,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2815,
+      "ts": "2026-12-16T23:02:33.576719+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1133,
+      "candidates_found": 47,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 90.8,
+      "errors": []
+    },
+    {
       "id": 2814,
       "ts": "2026-12-16T22:47:16.753995+00:00",
       "dry_run": 0,
@@ -6807,18 +6816,6 @@
       "errors": [
         "Forecaster error for 0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2795,
-      "ts": "2026-12-16T17:32:35.402348+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1139,
-      "candidates_found": 44,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 106.85,
-      "errors": []
     }
   ]
 }
