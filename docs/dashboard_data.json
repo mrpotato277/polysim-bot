@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:17:08.534467+00:00",
+  "generated_at": "2026-12-17T04:31:50.931198+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9983.56,
-    "reconciled_equity_usd": 9983.56,
+    "equity_usd": 9983.95,
+    "reconciled_equity_usd": 9983.95,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 86.5,
+    "positions_value_usd": 86.89,
     "deployed_pct": 0.87,
-    "total_pnl_usd": -16.44,
+    "total_pnl_usd": -16.05,
     "total_pnl_pct": -0.16,
-    "unrealized_pnl_usd": -212.14,
+    "unrealized_pnl_usd": -211.75,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2189,
     "brier_market_score": 0.177,
     "brier_unique_markets": 241,
-    "total_forecasts": 3374,
+    "total_forecasts": 3375,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 8.89,
-    "economics": 77.61
+    "economics": 78.0
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10096.6,
       "cash": 10096.6,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T07:16:48.501603+00:00",
-      "equity": 10093.47,
-      "cash": 9897.06,
-      "deployed_pct": 1.95,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T07:46:33.029165+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.87,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T04:31:50.563203+00:00",
+      "equity": 9983.95,
+      "cash": 9897.06,
+      "deployed_pct": 0.87,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1985,
-      "current_value": 77.61,
-      "unrealized_pnl": -0.59,
+      "current_price": 0.1995,
+      "current_value": 78.0,
+      "unrealized_pnl": -0.2,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3375,
+      "ts": "2026-12-17T04:31:50.560664+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4050",
+      "p_blind": "0.5200",
+      "p_blended": "0.4352",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0352",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Binance 1m high price check for BTC/USDT before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.54,
+        "bull_case": "Bitcoin is currently trading near $45,000 with high volatility (~85% annualized), requiring an +11.2% move to reach $50,000, which is well within historical monthly high-low ranges for crypto bull/bear swings.",
+        "bear_case": "With current spot at ~$44,971 and less than half a month remaining in December 2026, momentum has slowed, and breaking resistance toward $50k may not occur before the strict year-end deadline.",
+        "summary_de": "Bitcoin handelt bei rund 45.000 US-Dollar und benötigt bis Monatsende einen Anstieg von etwa 11 Prozent, was angesichts der hohen Krypto-Volatilität durchaus erreichbar ist.",
+        "news_used": [
+          "Bitcoin Bottom Is Forming, Says Raid After Accurate $50K Prediction - Coin Edition"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,971.10 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +11.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.0d (1-sigma move = +/-17.3%, distance = 0.61 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3374,
       "ts": "2026-12-17T04:17:07.952274+00:00",
@@ -4848,7 +4879,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T04:30:48.631093+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic opening weekend figure by January 20, 2027.",
@@ -5211,7 +5242,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:15:42.912163+00:00",
+      "last_checked_ts": "2026-12-17T04:30:48.942226+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln definieren die Zählung klar anhand von Medienberichten bis zum 31. Dezember.",
@@ -5368,41 +5399,6 @@
           "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,078.90 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.1d (1-sigma move = +/-17.4%, distance = 0.69 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3350,
-      "ts": "2026-12-17T01:32:01.966643+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.4830",
-      "p_blind": "0.5500",
-      "p_blended": "0.5112",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0312",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T03:01:13.585411+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure (Dec 18-20), fallback to Box Office Mojo.",
-        "base_rate": 0.4,
-        "bull_case": "Avengers franchise power and massive pre-sales ensure a record-breaking opening weekend over $400 million despite reviews.",
-        "bear_case": "Franchise-worst Rotten Tomatoes scores and poor early word-of-mouth could suppress weekend walk-up ticket sales below $400 million.",
-        "summary_de": "Trotz historisch schwacher Kritiken und starker negativer Berichterstattung in den letzten Stunden bleibt das Einspielergebnis-Potenzial eines Avengers-Films hoch genug, um die 400-Millionen-Marke knapp zu erreichen.",
-        "news_used": [
-          "Avengers: Doomsday Gets Franchise-Worst Audience Score In China - Cosmic Book News",
-          "Avengers: Doomsday Rotten Tomatoes Score Hits MCU Record Low - BBN Times",
-          "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - Yahoo News Singapore",
-          "\"Avengers: Doomsday\" is poised to bring in a massive box office haul, but one Wall Street analyst says poor reviews are a worry for Disney a",
-          "Is Avengers: Doomsday the worst-rated Marvel movie? Its 46% now ties for last on Rotten Tomatoes - شبكة تواصل الإخبارية",
-          "‘Avengers: Doomsday’ arrives with lowest Rotten Tomatoes score in ‘Avengers’ franchise - Washington Times"
-        ]
       }
     }
   ],
@@ -6560,6 +6556,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2837,
+      "ts": "2026-12-17T04:31:50.563907+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1103,
+      "candidates_found": 43,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.93,
+      "errors": []
+    },
+    {
       "id": 2836,
       "ts": "2026-12-17T04:17:07.966031+00:00",
       "dry_run": 0,
@@ -6785,18 +6793,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 78.11,
-      "errors": []
-    },
-    {
-      "id": 2817,
-      "ts": "2026-12-16T23:32:19.199832+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1152,
-      "candidates_found": 59,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 87.61,
       "errors": []
     }
   ]
