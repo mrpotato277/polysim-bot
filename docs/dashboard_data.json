@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:02:30.809779+00:00",
+  "generated_at": "2026-12-17T02:16:54.542958+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9983.04,
-    "reconciled_equity_usd": 9983.04,
+    "equity_usd": 9980.89,
+    "reconciled_equity_usd": 9980.89,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 85.98,
-    "deployed_pct": 0.86,
-    "total_pnl_usd": -16.96,
-    "total_pnl_pct": -0.17,
-    "unrealized_pnl_usd": -212.66,
+    "positions_value_usd": 83.83,
+    "deployed_pct": 0.84,
+    "total_pnl_usd": -19.11,
+    "total_pnl_pct": -0.19,
+    "unrealized_pnl_usd": -214.81,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2186,
     "brier_market_score": 0.1754,
     "brier_unique_markets": 239,
-    "total_forecasts": 3358,
+    "total_forecasts": 3360,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22,
-    "economics": 79.76
+    "economics": 77.61
   },
   "equity_curve": [
     {
@@ -191,13 +191,6 @@
       "equity": 10144.19,
       "cash": 10144.19,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T04:46:49.105301+00:00",
-      "equity": 10141.46,
-      "cash": 9897.06,
-      "deployed_pct": 2.41,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T05:00:00+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.86,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T02:16:54.201026+00:00",
+      "equity": 9980.89,
+      "cash": 9897.06,
+      "deployed_pct": 0.84,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.204,
-      "current_value": 79.76,
-      "unrealized_pnl": 1.56,
+      "current_price": 0.1985,
+      "current_value": 77.61,
+      "unrealized_pnl": -0.59,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,75 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3360,
+      "ts": "2026-12-17T02:16:54.195141+00:00",
+      "market_id": "0x01e9c8c3ca26fa1a67c0036a652f43e625000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.2800",
+      "p_blended": "0.2050",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0450",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute BTC/USDT low price between Dec 14 and Dec 20 (11:59 PM ET).",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin has already traded down near $42,450 recently and ongoing ETF outflows could drive a quick flash crash or liquidation cascade toward $40,000.",
+        "bear_case": "Current spot is at $44,797, requiring an additional ~10.7% drop within the remaining few days, while downside momentum has slowed.",
+        "summary_de": "Bitcoin liegt aktuell rund 10,7% über der Marke von 40.000 US-Dollar, weshalb ein Rücksetzer vor dem Fristende zwar möglich, aber statistisch weniger wahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin Price Prediction: BTC Braces for Its Next Leg Down as ETF Outflows Resume - FXEmpire",
+          "Bitcoin’s worst-case floor is $30,000, CryptoQu... - Pluang",
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,797.70 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -10.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-9.0%, distance = 1.25 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3359,
+      "ts": "2026-12-17T02:16:52.868036+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4235",
+      "p_blind": "0.5200",
+      "p_blended": "0.4659",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0469",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Binance 1m Low candle reaching or dipping below $40,000 by Dec 31, 2026, 23:59 ET.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin recently fell below $43,000 with high liquidations and analysts warning of a test of $40,000 or lower before year-end, keeping a drop well within reach given high volatility.",
+        "bear_case": "Current spot price remains safely above $44,000 with less than a month remaining, and structural macro support could prevent a drop of over 10% to the $40,000 threshold.",
+        "summary_de": "Da Bitcoin kürzlich unter 43.000 USD gefallen ist und die Volatilität hoch bleibt, ist ein weiterer Rücksetzer auf die Marke von 40.000 USD bis Jahresende durchaus wahrscheinlich.",
+        "news_used": [
+          "$485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Potential Test of $40,000 by Year-End - Moomoo",
+          "Prediction markets assign Bitcoin a 48% chance of hitting $25,000 before $100,000 through December 2027. - Pluang",
+          "Prediction markets favor further bitcoin declines, with Kalshi traders assigning 48% odds to $25,000 before $100,000. - Pluang",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative",
+          "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says - Bitcoin News",
+          "CryptoQuant CEO Flags $40,000 as Bitcoin's Likely Floor, $30,000 as Worst Case - BigGo Finance"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,797.70 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -10.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.1d (1-sigma move = +/-17.3%, distance = 0.65 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3358,
       "ts": "2026-12-17T02:02:30.377229+00:00",
@@ -4685,7 +4754,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T02:15:42.912163+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln definieren die Zählung klar anhand von Medienberichten bis zum 31. Dezember.",
@@ -4931,7 +5000,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T02:15:42.566802+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure, or Box Office Mojo as fallback.",
@@ -5266,7 +5335,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T02:15:42.566802+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers or Box Office Mojo domestic 3-day weekend box office figures for Avengers: Doomsday.",
@@ -5347,76 +5416,6 @@
         "news_used": [
           "Avengers: Doomsday Rotten Tomatoes Score Hits MCU Record Low - BBN Times",
           "'Avengers: Doomsday' Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - TheWrap",
-          "\"Avengers: Doomsday\" is poised to bring in a massive box office haul, but one Wall Street analyst says poor reviews are a worry for Disney a",
-          "Avengers: Doomsday hits 45% on Rotten Tomatoes, the lowest score for any Avengers film - Yahoo",
-          "Is Avengers: Doomsday the worst-rated Marvel movie? Its 46% now ties for last on Rotten Tomatoes - شبكة تواصل الإخبارية",
-          "‘Avengers: Doomsday’ arrives with lowest Rotten Tomatoes score in ‘Avengers’ franchise - Washington Times"
-        ]
-      }
-    },
-    {
-      "id": 3335,
-      "ts": "2026-12-17T00:32:35.555299+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1585",
-      "p_blind": "0.8200",
-      "p_blended": "0.4888",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.3264",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T01:45:47.439778+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on who officially holds the position of head of state of Venezuela on Dec 31, 2026, according to official government or UN recognition.",
-        "base_rate": 0.75,
-        "bull_case": "Recent news explicitly refers to Delcy Rodríguez as Venezuela's acting president issuing presidential pardons, signaling her active consolidation of executive power toward the end of 2026.",
-        "bear_case": "Political volatility in Venezuela is high, and unexpected regime shifts, internal military repositioning, or sudden external pressures could displace her before the December 31 cutoff.",
-        "summary_de": "Aktuelle Berichte und Handlungen als amtierende Präsidentin sprechen dafür, dass Delcy Rodríguez zum Jahresende 2026 die Führung in Venezuela behält.",
-        "news_used": [
-          "Venezuela frees at least 225 prisoners, rights group says - Reuters",
-          "Venezuela: Rodríguez Issues Presidential Pardons, Calls for National Reconciliation - Venezuelanalysis",
-          "Delcy Rodríguez Rejects EU Pressure and Pledges UK-Held Gold to Venezuelan Workers - Orinoco Tribune",
-          "The EU extends sanctions against Delcy Rodríguez by three weeks pending Feijóo's new government in Spain - El Constitucional",
-          "The PSOE points to Feijóo as the only EU leader who defends imposing sanctions on Delcy Rodríguez - Demócrata",
-          "Venezuela's acting president pardons over 1,000 people amid pressure to free political detainees - The Business Standard"
-        ]
-      }
-    },
-    {
-      "id": 3334,
-      "ts": "2026-12-17T00:17:12.580632+00:00",
-      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.4550",
-      "p_blind": "0.1800",
-      "p_blended": "0.3097",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1358",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T00:45:43.802058+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.4,
-        "bull_case": "The massive pre-release hype, cultural footprint, and enormous historical opening potential of an Avengers movie still provide a path toward a record-breaking domestic debut above $400m.",
-        "bear_case": "Catastrophically poor early reviews (such as a 45% Rotten Tomatoes score and low international reception metrics) signal severe word-of-mouth toxicity that will heavily suppress casual weekend ticket sales.",
-        "summary_de": "Trotz enormer Vorschusslorbeeren belasten historisch schwache Kritiken und Rekord-Tiefststände bei Rotten Tomatoes das Eröffnungswochenende, weshalb ein Einspielergebnis von über 400 Millionen US-Dollar nun unwahrscheinlicher wird.",
-        "news_used": [
-          "Marvel Fans Furious as 'Doomsday' Hits Lowest CGV Egg Index - 조선일보",
-          "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes - Yahoo",
           "\"Avengers: Doomsday\" is poised to bring in a massive box office haul, but one Wall Street analyst says poor reviews are a worry for Disney a",
           "Avengers: Doomsday hits 45% on Rotten Tomatoes, the lowest score for any Avengers film - Yahoo",
           "Is Avengers: Doomsday the worst-rated Marvel movie? Its 46% now ties for last on Rotten Tomatoes - شبكة تواصل الإخبارية",
@@ -6579,6 +6578,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2828,
+      "ts": "2026-12-17T02:16:54.201804+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1193,
+      "candidates_found": 54,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 74.0,
+      "errors": []
+    },
+    {
       "id": 2827,
       "ts": "2026-12-17T02:02:30.380469+00:00",
       "dry_run": 0,
@@ -6805,20 +6816,6 @@
       "trades_executed": 0,
       "duration_sec": 108.91,
       "errors": []
-    },
-    {
-      "id": 2808,
-      "ts": "2026-12-16T21:17:08.676948+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1148,
-      "candidates_found": 53,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 85.1,
-      "errors": [
-        "Forecaster error for 0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
