@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:16:41.503613+00:00",
+  "generated_at": "2026-12-17T03:32:16.036749+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9985.71,
-    "reconciled_equity_usd": 9985.71,
+    "equity_usd": 9986.3,
+    "reconciled_equity_usd": 9986.3,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 88.65,
+    "positions_value_usd": 89.24,
     "deployed_pct": 0.89,
-    "total_pnl_usd": -14.29,
+    "total_pnl_usd": -13.7,
     "total_pnl_pct": -0.14,
-    "unrealized_pnl_usd": -209.99,
+    "unrealized_pnl_usd": -209.4,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2177,
     "brier_market_score": 0.1747,
     "brier_unique_markets": 240,
-    "total_forecasts": 3367,
+    "total_forecasts": 3368,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 8.89,
-    "economics": 79.76
+    "economics": 80.35
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10106.59,
       "cash": 10106.59,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T06:02:35.555068+00:00",
-      "equity": 10106.59,
-      "cash": 9897.06,
-      "deployed_pct": 2.07,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T06:16:44.648279+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.89,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T03:32:15.596961+00:00",
+      "equity": 9986.3,
+      "cash": 9897.06,
+      "deployed_pct": 0.89,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.204,
-      "current_value": 79.76,
-      "unrealized_pnl": 1.56,
+      "current_price": 0.2055,
+      "current_value": 80.35,
+      "unrealized_pnl": 2.15,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3368,
+      "ts": "2026-12-17T03:32:15.592080+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2150",
+      "p_blind": "0.3800",
+      "p_blended": "0.2563",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0463",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle High price reaching or exceeding $52,500 before the end of December 2026.",
+        "base_rate": 0.4,
+        "bull_case": "High crypto volatility and fat tails mean a 17.1% upward move over the remaining ~2 weeks of December is entirely plausible during a squeeze or macro rally.",
+        "bear_case": "Bitcoin is currently trading around $44,833, requiring a rapid ~17.1% surge in a short timeframe without any immediate bullish catalysts in the news.",
+        "summary_de": "Bitcoin liegt aktuell rund 17 Prozent unter der Marke von 52.500 US-Dollar, was trotz hoher Kryptovolatilität und Tail-Risk-Potenzial in den verbleibenden Dezembertagen ein ambitioniertes Ziel darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,833.20 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $52,500.00: +17.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.1d (1-sigma move = +/-17.3%, distance = 0.91 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3367,
       "ts": "2026-12-17T03:16:41.170575+00:00",
@@ -5383,41 +5412,6 @@
           "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
           "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
           "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards - PR New"
-        ]
-      }
-    },
-    {
-      "id": 3343,
-      "ts": "2026-12-17T01:02:21.790907+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5250",
-      "p_blind": "0.5500",
-      "p_blended": "0.5355",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0105",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:01:13.795616+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers or Box Office Mojo domestic 3-day opening weekend figure.",
-        "base_rate": 0.5,
-        "bull_case": "Early tracking and estimates suggest an opening around $385M-$401M, with mixed reviews potentially pulling the final actual numbers below the $400M mark.",
-        "bear_case": "High hype and massive pre-sales could easily push the actual weekend gross past $400 million, setting a new domestic box office record.",
-        "summary_de": "Trotz massiven Hypes und potenzieller Rekordzahlen könnten durchwachsene Kritiken das Einspielergebnis knapp unter der 400-Millionen-Dollar-Marke halten.",
-        "news_used": [
-          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
-          "Avengers Doomsday Daily Ticket Sales Slow as Marvel Suffers Worst Reviews in MCU History - Yahoo",
-          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles",
-          "AVENGERS: DOOMSDAY Still Eyes Potential Record $385-401M+ Domestic Launch, DUNE: PART THREE Chasing $83M+ as Early Reactions Influence Final",
-          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية",
-          "Avengers Doomsday Faces Criticism Ahead of Record Box Office Weekend - BeritaJejaring.co.id"
         ]
       }
     }
@@ -6576,6 +6570,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2833,
+      "ts": "2026-12-17T03:32:15.597782+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1158,
+      "candidates_found": 58,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 79.25,
+      "errors": []
+    },
+    {
       "id": 2832,
       "ts": "2026-12-17T03:16:41.175153+00:00",
       "dry_run": 0,
@@ -6801,18 +6807,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 87.08,
-      "errors": []
-    },
-    {
-      "id": 2813,
-      "ts": "2026-12-16T22:32:19.544887+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1090,
-      "candidates_found": 56,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 76.71,
       "errors": []
     }
   ]
