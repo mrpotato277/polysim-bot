@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:46:44.929892+00:00",
+  "generated_at": "2026-12-17T03:02:11.592650+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9985.0,
-    "reconciled_equity_usd": 9985.0,
+    "equity_usd": 9985.41,
+    "reconciled_equity_usd": 9985.41,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 87.94,
+    "positions_value_usd": 88.35,
     "deployed_pct": 0.88,
-    "total_pnl_usd": -15.0,
+    "total_pnl_usd": -14.59,
     "total_pnl_pct": -0.15,
-    "unrealized_pnl_usd": -210.7,
+    "unrealized_pnl_usd": -210.29,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.2177,
     "brier_market_score": 0.1747,
     "brier_unique_markets": 240,
-    "total_forecasts": 3361,
+    "total_forecasts": 3364,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 6.22,
-    "economics": 81.72
+    "other": 8.0,
+    "economics": 80.35
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-10T03:00:00+00:00",
-      "equity": 10122.13,
-      "cash": 10122.13,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-10T04:00:00+00:00",
       "equity": 10122.13,
@@ -197,13 +191,6 @@
       "equity": 10110.37,
       "cash": 10110.37,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T05:31:50.544133+00:00",
-      "equity": 10108.81,
-      "cash": 9897.06,
-      "deployed_pct": 2.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T05:47:09.069296+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.88,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T03:00:00+00:00",
+      "equity": 9984.52,
+      "cash": 9984.52,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-17T03:02:11.281335+00:00",
+      "equity": 9985.41,
+      "cash": 9897.06,
+      "deployed_pct": 0.88,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4553,9 +4553,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0035,
-      "current_value": 6.22,
-      "unrealized_pnl": -214.22,
+      "current_price": 0.0045,
+      "current_value": 8.0,
+      "unrealized_pnl": -212.44,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.209,
-      "current_value": 81.72,
-      "unrealized_pnl": 3.52,
+      "current_price": 0.2055,
+      "current_value": 80.35,
+      "unrealized_pnl": 2.15,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,107 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3364,
+      "ts": "2026-12-17T03:02:11.274127+00:00",
+      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $38,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.0800",
+      "p_blended": "0.0764",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices during December 14-20.",
+        "base_rate": 0.12,
+        "bull_case": "High crypto volatility (~85% annualized) and heavy downside tail risk can produce sudden flash crashes over a 7-day window, requiring a 15% drop from current spot.",
+        "bear_case": "Bitcoin is currently trading comfortably above $44,700, and a 15% drop within a few days requires a severe liquidation cascade which may not materialize before the December 20 deadline.",
+        "summary_de": "Bitcoin wird derzeit deutlich über der Marke von 38.000 US-Dollar gehandelt, sodass ein plötzlicher Flash-Crash um 15 Prozent innerhalb des verbleibenden kurzen Zeitfensters unwahrscheinlich, aber angesichts der hohen Krypto-Volatilität nicht völlig auszuschließen ist.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,707.60 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -15.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-9.0%, distance = 1.81 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3363,
+      "ts": "2026-12-17T03:02:09.884657+00:00",
+      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.4000",
+      "p_blended": "0.2427",
+      "confidence": "0.5500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0827",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Anthropic continues aggressive model releases (e.g., Mythos/Opus 5 series) and holds strong momentum in frontier AI development, positioning them at the top of the LMSYS leaderboard.",
+        "bear_case": "Competition from OpenAI and Google remains fierce, with OpenAI frequently capturing the #1 spot on Chatbot Arena and dominating market share.",
+        "summary_de": "Anthropic zeigt starke Fortschritte und neue Modellversionen, bleibt jedoch in einem hochkompetitiven Umfeld gegen starke Konkurrenz von OpenAI und Google.",
+        "news_used": [
+          "Anthropic announces Claude Fable 5.2 and Mythos 5.2. They'e already solved black hole physics problems. - Mashable",
+          "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety - Mashable",
+          "Morgan Stanley gives $175 price target for Anthropic as top AI stock pick for 2027 - Blockspace Media",
+          "'Anthropic Is Going to Lead the Way,' Says Citi's Heath Terry. The Stock Just Climbed 4% as Piper Sandler Joins the Bulls With a $170 Target",
+          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
+          "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance"
+        ]
+      }
+    },
+    {
+      "id": 3362,
+      "ts": "2026-12-17T03:02:05.918646+00:00",
+      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1550",
+      "p_blind": "0.4000",
+      "p_blended": "0.2398",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0898",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Google maintains a rapid release cycle with advanced models like Gemini variants securing top positions on the Chatbot Arena leaderboard.",
+        "bear_case": "OpenAI and other competitors frequently outpace Google at the absolute frontier of general-purpose LLM benchmarking.",
+        "summary_de": "Google konkurriert stark im Bereich der Sprachmodelle, bleibt jedoch hinter führenden Konkurrenten wie OpenAI auf der Chatbot Arena zurück.",
+        "news_used": [
+          "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA - MarkTechPost",
+          "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
+          "Google launches Titanium, its first dedicated frontier cyber model",
+          "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI",
+          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
+          "What is Gemini Titanium, and can you use it? Google's cyber AI model is for vetted defenders only - Nacionale"
+        ]
+      }
+    },
     {
       "id": 3361,
       "ts": "2026-12-17T02:32:09.676598+00:00",
@@ -4822,7 +4923,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:01:13.585411+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on official final domestic 3-day weekend box office on The Numbers or Box Office Mojo.",
@@ -4963,7 +5064,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:01:13.585411+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure (Dec 18-20), fallback to Box Office Mojo.",
@@ -5169,7 +5270,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:01:14.245972+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves strictly based on Chatbot Arena rank at December 31, 2026, 12:00 PM ET.",
@@ -5274,7 +5375,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:01:13.585411+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure or Box Office Mojo as fallback.",
@@ -5318,107 +5419,6 @@
         "bear_case": "Rapid hardware depreciation, increased supply of newer generation GPUs (such as Blackwell chips), and market competition could drive H200 rental prices below $6.00.",
         "summary_de": "Der Durchschnittspreis für H200-Verleih im Dezember 2026 hängt von der Marktsättigung durch neuere Hardware und der anhaltenden Nachfrage ab, wobei ein Wert um die Marke von 6 US-Dollar wahrscheinlich ist.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3339,
-      "ts": "2026-12-17T00:32:52.928908+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6360",
-      "p_blind": "0.5800",
-      "p_blended": "0.6179",
-      "confidence": "0.5500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0201",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T01:30:54.426759+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the Chatbot Arena leaderboard rank on Dec 31, 2026, 12:00 PM ET with style control off.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI maintains a rapid release cadence, potentially launching frontier models like GPT-5 or successors that dominate benchmark evaluations and Chatbot Arena.",
-        "bear_case": "Intense competition from Anthropic, Google (Gemini), and open-source alternatives could surpass OpenAI's offerings by late 2026.",
-        "summary_de": "OpenAI führt aktuelle Marktprognosen an, steht jedoch im harten Wettbewerb mit Google und Anthropic um die Spitzenposition im Chatbot-Arena-Ranking Ende 2026.",
-        "news_used": [
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "OpenAI's Astra Prices at One-111th of Anthropic's Top Model as Nvidia Moves to Rent Its Chips - BigGo Finance"
-        ]
-      }
-    },
-    {
-      "id": 3338,
-      "ts": "2026-12-17T00:32:48.319241+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.4595",
-      "p_blind": "0.4500",
-      "p_blended": "0.4555",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0045",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:15:42.566802+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers or Box Office Mojo domestic 3-day weekend box office figures for Avengers: Doomsday.",
-        "base_rate": 0.25,
-        "bull_case": "Early tracking and opening day reporting indicate massive historic demand, eyeing a record-breaking $400 million opening weekend.",
-        "bear_case": "Critically poor reviews (lowest-rated MCU film with a 47% Rotten Tomatoes score) could cause steep front-loading and word-of-mouth suppression, capping the ceiling below $360m or pushing it toward the very high end around $400m+.",
-        "summary_de": "Trotz historisch starker Vorverkäufe und Erwartungen an ein Rekordergebnis von rund 400 Millionen US-Dollar dämpfen extrem schwache Kritiken die Zuversicht, weshalb das Einspielergebnis im anvisierten Korridor zwischen 360m und 400m landen könnte.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - Yahoo News Singapore",
-          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية",
-          "Avengers Doomsday Faces Criticism Ahead of Record Box Office Weekend - BeritaJejaring.co.id",
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro"
-        ]
-      }
-    },
-    {
-      "id": 3337,
-      "ts": "2026-12-17T00:32:43.755784+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000100",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.2530",
-      "p_blind": "0.2800",
-      "p_blended": "0.2641",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0211",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T00:45:43.516202+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the final 3-day domestic opening weekend figure from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Pre-sales and early tracking point directly to a massive opening around the $400M mark, making this specific bracket within striking distance.",
-        "bear_case": "Historically poor reviews (lowest-rated MCU film on Rotten Tomatoes) and slowing daily ticket sales could suppress the opening weekend just below the $400M threshold or push it past the high end of this bracket.",
-        "summary_de": "Trotz massiver Vorverkaufszahlen und Erwartungen um die 400 Millionen Dollar könnten historische Tiefstwerte bei den Kritiken das Einspielergebnis dämpfen oder in eine andere Gewinnklasse verschieben.",
-        "news_used": [
-          "'Avengers: Doomsday' Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - TheWrap",
-          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
-          "Avengers Doomsday Daily Ticket Sales Slow as Marvel Suffers Worst Reviews in MCU History - Yahoo",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية",
-          "Weekend Preview: AVENGERS DOOMSDAY x DUNE PART THREE and a Record-Breaking Weekend - Boxoffice Pro"
-        ]
       }
     }
   ],
@@ -6576,6 +6576,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2831,
+      "ts": "2026-12-17T03:02:11.282229+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1098,
+      "candidates_found": 50,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.85,
+      "errors": []
+    },
+    {
       "id": 2830,
       "ts": "2026-12-17T02:46:44.558160+00:00",
       "dry_run": 0,
@@ -6801,18 +6813,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 69.36,
-      "errors": []
-    },
-    {
-      "id": 2811,
-      "ts": "2026-12-16T22:02:32.924676+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1155,
-      "candidates_found": 55,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 90.28,
       "errors": []
     }
   ]
