@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:32:16.036749+00:00",
+  "generated_at": "2026-12-17T03:46:42.021117+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,29 +11,29 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9986.3,
-    "reconciled_equity_usd": 9986.3,
+    "equity_usd": 9987.47,
+    "reconciled_equity_usd": 9987.47,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 89.24,
-    "deployed_pct": 0.89,
-    "total_pnl_usd": -13.7,
-    "total_pnl_pct": -0.14,
-    "unrealized_pnl_usd": -209.4,
+    "positions_value_usd": 90.41,
+    "deployed_pct": 0.91,
+    "total_pnl_usd": -12.53,
+    "total_pnl_pct": -0.13,
+    "unrealized_pnl_usd": -208.23,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
-    "brier_score": 0.1808,
-    "brier_resolved_count": 2286,
-    "brier_blind_score": 0.2177,
-    "brier_market_score": 0.1747,
-    "brier_unique_markets": 240,
-    "total_forecasts": 3368,
+    "brier_score": 0.1828,
+    "brier_resolved_count": 2287,
+    "brier_blind_score": 0.2189,
+    "brier_market_score": 0.177,
+    "brier_unique_markets": 241,
+    "total_forecasts": 3369,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 8.89,
-    "economics": 80.35
+    "economics": 81.52
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10106.59,
       "cash": 10106.59,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T06:16:44.648279+00:00",
-      "equity": 10100.51,
-      "cash": 9897.06,
-      "deployed_pct": 2.01,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T06:32:04.061944+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.89,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T03:46:41.670374+00:00",
+      "equity": 9987.47,
+      "cash": 9897.06,
+      "deployed_pct": 0.91,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2055,
-      "current_value": 80.35,
-      "unrealized_pnl": 2.15,
+      "current_price": 0.2085,
+      "current_value": 81.52,
+      "unrealized_pnl": 3.32,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,42 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3369,
+      "ts": "2026-12-17T03:46:41.649984+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3865",
+      "p_blind": "0.4200",
+      "p_blended": "0.4012",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0152",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Binance BTC/USDT 1-minute candle Low prices reaching or falling below $40,000 before December 31, 2026, 23:59 ET.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin is currently trading near $45,000 with high volatility (~85%), putting a drop of roughly 11% well within reach during sharp market corrections or macro shocks over the remainder of the observation period.",
+        "bear_case": "Bitcoin's macro trend or strong support levels could hold above $40,000, preventing any 1-minute candle from breaching the threshold before the deadline.",
+        "summary_de": "Angesichts der hohen Volatilität von Bitcoin und dem aktuellen Spot-Kurs nahe 45.000 US-Dollar ist ein temporärer Rücksetzer um elf Prozent bis Ende 2026 durchaus plausibel.",
+        "news_used": [
+          "Will Bitcoin Price Crash to $40K by the End of 2026? Here’s Why - CoinGape",
+          "The Coin Toss: Kalshi Traders See 48% Odds of Bitcoin Hitting $25K Before $100K - Bitcoin News",
+          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative",
+          "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says - Bitcoin News",
+          "CryptoQuant CEO Flags $40,000 as Bitcoin's Likely Floor, $30,000 as Worst Case - BigGo Finance"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,019.30 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.1d (1-sigma move = +/-17.3%, distance = 0.68 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3368,
       "ts": "2026-12-17T03:32:15.592080+00:00",
@@ -4788,7 +4824,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:45:46.636092+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
@@ -4889,7 +4925,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:45:43.012485+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly depends on Binance 1m Low candle reaching or dipping below $40,000 by Dec 31, 2026, 23:59 ET.",
@@ -4954,7 +4990,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:45:43.697333+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as US-initiated air or surface-to-surface missile strikes directly impacting Iran before 11:59 PM Iran Standard Time on December 18, 2026.",
@@ -5120,7 +5156,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:45:46.636092+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Chatbot Arena Leaderboard rank on December 31, 2026, 12:00 PM ET with style control off.",
@@ -5155,7 +5191,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T03:45:43.012485+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance 1-minute candle Low for BTC/USDT before December 31, 2026, 23:59 ET.",
@@ -5331,7 +5367,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-17T01:30:54.079867+00:00",
+      "last_checked_ts": "2026-12-17T03:45:45.626999+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly count distinct individuals reported to have had an affair with Jensen Huang by Dec 31. Current count is 3, and recent news discusses additional admissions/reports.",
@@ -5378,41 +5414,6 @@
           "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,727.00 (24h range: $42,450.80 - $45,196.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +11.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.2d (1-sigma move = +/-9.1%, distance = 1.23 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 3344,
-      "ts": "2026-12-17T01:02:23.407337+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.4500",
-      "p_blended": "0.2722",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1022",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T03:01:14.245972+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly based on Chatbot Arena rank at December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Anthropic continues rapid release cycles with top-tier models like Claude Opus 5.5 and Mythos, maintaining strong momentum on Chatbot Arena.",
-        "bear_case": "Competitors like OpenAI and Google possess massive compute resources and could release dominant frontier models before the December 31 cutoff.",
-        "summary_de": "Anthropic zeigt starke Produktzyklen im KI-Sektor, konkurriert jedoch mit finanzstarken Rivalen wie OpenAI und Google um die Spitzenposition im Chatbot Arena Ranking.",
-        "news_used": [
-          "Anthropic announces Claude Fable 5.2 and Mythos 5.2. They'e already solved black hole physics problems. - Mashable",
-          "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety - Mashable",
-          "'Anthropic Is Going to Lead the Way,' Says Citi's Heath Terry. The Stock Just Climbed 4% as Piper Sandler Joins the Bulls With a $170 Target",
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
-          "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards - PR New"
-        ]
       }
     }
   ],
@@ -6570,6 +6571,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2834,
+      "ts": "2026-12-17T03:46:41.671138+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1220,
+      "candidates_found": 51,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.0,
+      "errors": []
+    },
+    {
       "id": 2833,
       "ts": "2026-12-17T03:32:15.597782+00:00",
       "dry_run": 0,
@@ -6795,18 +6808,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 90.8,
-      "errors": []
-    },
-    {
-      "id": 2814,
-      "ts": "2026-12-16T22:47:16.753995+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1109,
-      "candidates_found": 41,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 87.08,
       "errors": []
     }
   ]
