@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:46:45.128022+00:00",
+  "generated_at": "2026-12-17T13:17:12.850163+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2209,
     "brier_market_score": 0.1759,
     "brier_unique_markets": 243,
-    "total_forecasts": 3460,
+    "total_forecasts": 3462,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -36,12 +36,6 @@
     "economics": 390.8
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-10T13:00:00+00:00",
-      "equity": 10121.33,
-      "cash": 10121.33,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-10T14:00:00+00:00",
       "equity": 10116.45,
@@ -203,13 +197,6 @@
       "equity": 10130.44,
       "cash": 10130.44,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T16:17:38.735838+00:00",
-      "equity": 10127.51,
-      "cash": 9897.06,
-      "deployed_pct": 2.28,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T16:31:59.920186+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 3.88,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T13:00:00+00:00",
+      "equity": 10296.75,
+      "cash": 10296.75,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-17T13:17:12.352825+00:00",
+      "equity": 10296.75,
+      "cash": 9897.06,
+      "deployed_pct": 3.88,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4579,6 +4579,66 @@
   ],
   "recent_forecasts": [
     {
+      "id": 3462,
+      "ts": "2026-12-17T13:17:12.342743+00:00",
+      "market_id": "0x01e12104652ad7bc135375ba0fb28d3198000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.3200",
+      "p_blended": "0.1387",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute high candles during the specified dates.",
+        "base_rate": 0.28,
+        "bull_case": "Mit einer hohen historischen Volatilität von über 85% und einer Differenz von nur knapp 9,8% zum Zielpreis kann Bitcoin in den verbleibenden Tagen einen starken Aufwärtsimpuls oder 'Short Squeeze' erleben, um die 50.000-Dollar-Marke zu berühren.",
+        "bear_case": "Der aktuelle Spotpreis liegt deutlich unter 50.000 US-Dollar, und ein Anstieg um fast 10% in wenigen Tagen erfordert ein massives, unwahrscheinliches Momentum ohne unmittelbare fundamentale Katalysatoren.",
+        "summary_de": "Trotz der hohen Volatilität von Bitcoin ist ein Anstieg um fast zehn Prozent in wenigen Tagen bis zum Fristende statistisch weniger wahrscheinlich, bleibt aber aufgrund von Krypto-Schwankungen im Rahmen des Möglichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,527.10 (24h range: $42,450.80 - $45,882.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $50,000.00: +9.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.7d (1-sigma move = +/-8.6%, distance = 1.09 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3461,
+      "ts": "2026-12-17T13:17:10.812465+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4300",
+      "p_blind": "0.6200",
+      "p_blended": "0.5022",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0722",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle high reaching or exceeding $50,000 by the end of December.",
+        "base_rate": 0.58,
+        "bull_case": "Bitcoin trades around $45.5k with high volatility (~86% annualized), requiring less than a 10% upward push to touch $50,000 before the end of December.",
+        "bear_case": "Momentum may stall or retrace toward lower supports (such as $42k), and remaining time in December is limited to roughly two weeks, lowering the probability of a sharp spike.",
+        "summary_de": "Angesichts der hohen Volatilität und des aktuellen Spotpreises von rund 45.500 US-Dollar ist ein Anstieg um knapp 10 Prozent auf 50.000 US-Dollar bis Jahresende durchaus realistisch.",
+        "news_used": [
+          "Why I Expect Bitcoin to Hit $42,100 Before $50,000 - Investing.com"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,527.10 (24h range: $42,450.80 - $45,882.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $50,000.00: +9.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.7d (1-sigma move = +/-17.2%, distance = 0.54 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 3460,
       "ts": "2026-12-17T12:46:44.727564+00:00",
       "market_id": "0x01bddb11c5ea76a32664e430002ca7bc02000000000000000000000000000000",
@@ -4595,7 +4655,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T13:15:47.758528+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Binance 1-minute BTC/USDT high hits or exceeds $46,000 between Dec 14 and Dec 20, 2026.",
@@ -4624,7 +4684,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T13:15:49.099410+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves strictly by the LMNT (LMSYS Chatbot Arena) leaderboard rank on December 31, 2026 at 12:00 PM ET, style control off.",
@@ -5157,7 +5217,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T13:15:48.176198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers or Box Office Mojo domestic 3-day opening weekend figure for Avengers: Doomsday.",
@@ -5325,7 +5385,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T13:15:48.176198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktsegment richtet sich nach dem offiziellen Inlands-Einspielergebnis (Domestic 3-Day Weekend) laut The Numbers oder Box Office Mojo.",
@@ -5341,73 +5401,6 @@
           "Avengers: Doomsday scores 45% on Rotten Tomatoes, becomes Marvel’s lowest-rated MCU film - News9live",
           "Avengers: Doomsday Sets Record as Lowest-Rated MCU Film - Udaipur Kiran"
         ]
-      }
-    },
-    {
-      "id": 3437,
-      "ts": "2026-12-17T10:46:44.684258+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6460",
-      "p_blind": "0.6200",
-      "p_blended": "0.6367",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0133",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T11:15:51.961141+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank with style control off on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.55,
-        "bull_case": "OpenAI consistently releases frontier models like GPT-6 variants that dominate benchmarks and maintain top-tier Chatbot Arena performance.",
-        "bear_case": "Competitors like Anthropic and Google continue to rapidly iterate and could surpass OpenAI's offerings on the Chatbot Arena leaderboard by year-end 2026.",
-        "summary_de": "OpenAI hält starke Marktanteile und kontinuierliche Modellupdates, bleibt jedoch starker Konkurrenz durch Anthropic und Google ausgesetzt.",
-        "news_used": [
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "OpenAI's Astra Prices at One-111th of Anthropic's Top Model as Nvidia Moves to Rent Its Chips - BigGo Finance",
-          "Introducing GPT-6 Sol and Luna - OpenAI"
-        ]
-      }
-    },
-    {
-      "id": 3436,
-      "ts": "2026-12-17T10:46:43.273117+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.3405",
-      "p_blind": "0.4200",
-      "p_blended": "0.3767",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0377",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T11:30:58.240185+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution strictly depends on Binance 1-minute BTC/USDT low price hitting or dipping below $40,000 before January 1, 2027.",
-        "base_rate": 0.4,
-        "bull_case": "Bitcoin has already shown high volatility with recent 24-hour lows dipping toward $42,450, and with roughly two weeks remaining in December, typical crypto market flash crashes or macro shocks could easily push the price down another ~11.9% to touch $40,000.",
-        "bear_case": "Bitcoin currently trades firmly above $45,000 with strong support and crowded short positions defending the $40,000 floor, making a sharp drop of nearly 12% in the remaining days of December statistically less likely than holding range.",
-        "summary_de": "Angesichts der hohen Krypto-Volatilität und einer Distanz von knapp 12 % zum Niveau von 40.000 US-Dollar besteht eine moderate Wahrscheinlichkeit eines Rücksetzers vor Monatsende.",
-        "news_used": [
-          "Bitcoin's $40,000 Floor: Analyst Says Shorts Are Too Crowded to Break It - BigGo Finance",
-          "Bitcoin trades above $45,000 as US spot ETFs se... - Pluang",
-          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News",
-          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
-          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,391.60 (24h range: $42,450.80 - $45,654.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -11.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.8d (1-sigma move = +/-17.2%, distance = 0.73 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6565,6 +6558,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2869,
+      "ts": "2026-12-17T13:17:12.353691+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1099,
+      "candidates_found": 67,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 86.18,
+      "errors": [
+        "Forecaster error for 0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2868,
       "ts": "2026-12-17T12:46:44.737567+00:00",
       "dry_run": 0,
@@ -6799,18 +6806,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 89.73,
-      "errors": []
-    },
-    {
-      "id": 2849,
-      "ts": "2026-12-17T08:01:51.611991+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1130,
-      "candidates_found": 69,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 56.35,
       "errors": []
     }
   ]
