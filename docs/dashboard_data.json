@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:02:58.390428+00:00",
+  "generated_at": "2026-12-17T11:16:51.109047+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9940.36,
-    "reconciled_equity_usd": 9940.36,
+    "equity_usd": 9945.64,
+    "reconciled_equity_usd": 9945.64,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 43.3,
-    "deployed_pct": 0.44,
-    "total_pnl_usd": -59.64,
-    "total_pnl_pct": -0.6,
-    "unrealized_pnl_usd": -255.34,
+    "positions_value_usd": 48.58,
+    "deployed_pct": 0.49,
+    "total_pnl_usd": -54.36,
+    "total_pnl_pct": -0.54,
+    "unrealized_pnl_usd": -250.06,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -25.22,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2185,
     "brier_market_score": 0.1764,
     "brier_unique_markets": 242,
-    "total_forecasts": 3441,
+    "total_forecasts": 3445,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 8.89,
-    "economics": 34.41
+    "economics": 39.69
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10129.46,
       "cash": 10129.46,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T14:31:57.533693+00:00",
-      "equity": 10114.29,
-      "cash": 9897.06,
-      "deployed_pct": 2.15,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T14:46:51.696117+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.44,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T11:16:50.851319+00:00",
+      "equity": 9945.64,
+      "cash": 9897.06,
+      "deployed_pct": 0.49,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.088,
-      "current_value": 34.41,
-      "unrealized_pnl": -43.79,
+      "current_price": 0.1015,
+      "current_value": 39.69,
+      "unrealized_pnl": -38.51,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,136 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3445,
+      "ts": "2026-12-17T11:16:50.845751+00:00",
+      "market_id": "0x012eb39f9f25571de1be714144a69c31f6000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $32,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0650",
+      "p_blind": "0.0700",
+      "p_blended": "0.0664",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules rely strictly on Binance BTC/USDT 1-minute candles through December 31, 2026.",
+        "base_rate": 0.08,
+        "bull_case": "High crypto volatility and fat tails mean sudden macro shocks or liquidations could trigger a flash crash of nearly 29% before month-end.",
+        "bear_case": "Bitcoin is currently trading near $45,650, requiring a massive and rapid drop of almost 29% in just a couple of weeks without any immediate bearish catalysts in sight.",
+        "summary_de": "Bitcoin müsste innerhalb von weniger als zwei Wochen um fast 29 Prozent einbrechen, was angesichts des aktuellen Kurses und fehlender akuter Schocks ein historisch unwahrscheinliches Ereignis darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,650.10 (24h range: $42,450.80 - $45,800.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $32,500.00: -28.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.7d (1-sigma move = +/-17.3%, distance = 1.96 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3444,
+      "ts": "2026-12-17T11:16:49.567102+00:00",
+      "market_id": "0x01fbcce3bb9d784e94d43966ff7347ca0a000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0410",
+      "p_blind": "0.1800",
+      "p_blended": "0.0647",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify exact Binance 1-minute candle High price for BTC/USDT during Dec 14-20.",
+        "base_rate": 0.15,
+        "bull_case": "High volatility in crypto can bridge a 13.9% gap within a few days, especially if an unexpected catalyst sparks a sudden rally.",
+        "bear_case": "Bitcoin is currently trading around $45,650, requiring a rapid ~14% spike in a very short window, making it unlikely given the remaining timeframe.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um fast 14 Prozent steigen, um die Marke von 52.000 US-Dollar auf Binance zu erreichen, was angesichts der aktuellen Volatilität unwahrscheinlich, aber nicht unmöglich ist.",
+        "news_used": [
+          "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,650.10 (24h range: $42,450.80 - $45,800.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $52,000.00: +13.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.7d (1-sigma move = +/-8.7%, distance = 1.49 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3443,
+      "ts": "2026-12-17T11:16:48.480893+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.2395",
+      "p_blind": "0.3800",
+      "p_blended": "0.3003",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0673",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers or Box Office Mojo domestic 3-day opening weekend figure for Avengers: Doomsday.",
+        "base_rate": 0.15,
+        "bull_case": "Unprecedented hype and massive pre-sales push the 3-day opening weekend to the historic $400M threshold despite mixed early tracking.",
+        "bear_case": "Historically poor reviews (lowest Rotten Tomatoes score in MCU history at 45%) heavily depress walk-up ticket sales and front-loaded demand, keeping the opening below $400M.",
+        "summary_de": "Trotz extrem starkem Vorverkauf drücken historisch schwache Kritiken und der niedrigste Rotten-Tomatoes-Wert im MCU die Erwartungen leicht unter die Marke von 400 Millionen US-Dollar.",
+        "news_used": [
+          "'Avengers: Doomsday' reviews: Movie gets lowest Rotten Tomatoes score in MCU history - Yahoo",
+          "'Avengers: Doomsday' could drive a record box office weekend - WCVB",
+          "Avengers: Doomsday Is Now Marvel Studios' Lowest-Rated Movie On Rotten Tomatoes Ahead Of $400M Opening - ComicBookMovie.com",
+          "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - IMDb",
+          "'Avengers: Doomsday' Earns Lowest Rotten Tomatoes Score in Marvel History - Tempo.co English",
+          "Avengers: Doomsday scores 45% on Rotten Tomatoes, becomes Marvel’s lowest-rated MCU film - News9live"
+        ]
+      }
+    },
+    {
+      "id": 3442,
+      "ts": "2026-12-17T11:16:46.758822+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.7550",
+      "p_blind": "0.3500",
+      "p_blended": "0.5779",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1712",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic opening weekend figure, or Box Office Mojo if unavailable by January 20, 2027.",
+        "base_rate": 0.2,
+        "bull_case": "Despite massive pre-sales and hype, mixed reviews and front-loaded demand could cause actual domestic ticket sales to fall just short of the monumental $400M threshold.",
+        "bear_case": "Industry tracking and massive international/domestic pre-sales point directly to a historic opening weekend that meets or exceeds $400 million domestically.",
+        "summary_de": "Trotz gemischter Kritiken deuten die massiven Vorverkäufe und das historische Einspielergebnis darauf hin, dass die Wahrscheinlichkeit eines inländischen Startwochenendes von unter 400 Millionen US-Dollar moderat ist.",
+        "news_used": [
+          "'Avengers: Doomsday' could drive a record box office weekend - WBAL-TV",
+          "Avengers: Doomsday Is Now Marvel Studios' Lowest-Rated Movie On Rotten Tomatoes Ahead Of $400M Opening - ComicBookMovie.com",
+          "Avengers: Doomsday Becomes First Film in History to Hit 50 Lakh BMS and District Pre-Sales - Sacnilk",
+          "Avengers: Doomsday Box Office: ₹281 Crore Opening Weekend A… - theopenpress.in",
+          "Avengers Doomsday box office collection day 1 (updated live): Despite bad reviews, Marvel film mints ₹69 crore, breaks Brand New Day's recor",
+          "Avengers Doomsday India Box Office Day 1 Morning Occupancy: Axes Every Single Bollywood Film Of 2026, Sells 9 Tickets Every Single Second On"
+        ]
+      }
+    },
     {
       "id": 3441,
       "ts": "2026-12-17T11:02:57.957998+00:00",
@@ -4728,7 +4858,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T11:15:51.961141+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank with style control off on December 31, 2026, 12:00 PM ET.",
@@ -4966,7 +5096,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T11:15:50.448654+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices.",
@@ -5290,138 +5420,6 @@
           "Bitcoin Must Close Week Above $51,600 to Turn Bullish, Largest Crypto Market Maker Says - U.Today"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,867.80 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $48,000.00: +7.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.3d (1-sigma move = +/-8.1%, distance = 0.83 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 3420,
-      "ts": "2026-12-17T09:16:47.101382+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.7610",
-      "p_blind": "0.3500",
-      "p_blended": "0.6015",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1496",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic (US) 3-day opening weekend box office figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.15,
-        "bull_case": "Mixed early reviews or front-loaded fan demand could cause word-of-mouth to soften Saturday/Sunday grosses, keeping the total under $400M.",
-        "bear_case": "Avengers: Doomsday is tracking for historic, record-breaking global and domestic pre-sales, making a US domestic opening weekend over $400M entirely plausible given the return of Robert Downey Jr.",
-        "summary_de": "Trotz massiver internationaler Rekorde ist ein US-Inlandswochenende von über 400 Millionen US-Dollar für Avengers: Doomsday angesichts der enormen Vorverkäufe und des Hypes sehr wahrscheinlich, weshalb die Wahrscheinlichkeit für ein Ergebnis unter 400 Millionen bei unter 40 Prozent liegt.",
-        "news_used": [
-          "Avengers: Doomsday Box Office: ₹281 Crore Opening Weekend A… - theopenpress.in",
-          "Avengers Doomsday box office collection day 1 (updated live): Despite bad reviews, Marvel film mints ₹62 crore, breaks Brand New Day's recor",
-          "Avengers: Doomsday box office collection: Robert Downey Jr's film opens big - Business Standard",
-          "Doctor Doom's $790 Million Box Office Legacy Could Be Surpassed by Avengers: Doomsday in Just One Weekend - Sacnilk",
-          "Avengers: Doomsday India Box Office Day 1 Advance Booking (Final): Records Highest Pre-Sales, Grosses 19% More Than Pushpa 2! - Koimoi",
-          "Avengers: Doomsday China Box Office: Beats Spider-Man: Brand New Day, Scores 2nd Biggest Hollywood Opening Post-COVID! - Koimoi"
-        ]
-      }
-    },
-    {
-      "id": 3419,
-      "ts": "2026-12-17T09:01:57.114160+00:00",
-      "market_id": "0x014e7c1dcaf9eab03ee31b17560251a890000000000000000000000000000000",
-      "question": "Will Ethereum reach $1,500 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.2250",
-      "p_blind": "0.4500",
-      "p_blended": "0.2787",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0587",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle High price reaches or exceeds $1,500 between December 14 and December 20, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Crypto markets exhibit high volatility (~75% annualized vol) with fat tails, meaning a 7.1% surge from the current $1,400 spot price is well within normal multi-day high ranges over a 7-day window.",
-        "bear_case": "ETH is currently trading around $1,400 with a recent 24h high of $1,410, requiring a notable upward momentum shift and sustained buying pressure to clear a 7.1% gap before the December 20 deadline.",
-        "summary_de": "Ethereum handelt aktuell bei etwa 1.400 USD, weshalb ein Anstieg um rund 7,1 % auf 1.500 USD innerhalb der verbleibenden Tage angesichts der hohen Krypto-Volatilität durchaus möglich, aber keineswegs garantiert ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,400.22 (24h range: $1,303.00 - $1,410.00, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,500.00: +7.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.8d (1-sigma move = +/-7.7%, distance = 0.89 sigma): Gaussian one-touch ('dip/reach/hit') b"
-      }
-    },
-    {
-      "id": 3418,
-      "ts": "2026-12-17T09:01:52.870605+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.7590",
-      "p_blind": "0.9200",
-      "p_blended": "0.8626",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1106",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T09:15:46.469266+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Historically, only Avengers: Endgame has crossed $350m domestically, and $400m remains an unprecedented threshold that even massive blockbusters rarely approach.",
-        "bear_case": "With extreme hype, the return of Robert Downey Jr. as Doctor Doom, and massive global pre-sales, Doomsday has a remote possibility of shattering historical domestic box office records.",
-        "summary_de": "Historisch hat nur Avengers: Endgame die Marke von 350 Millionen US-Dollar am Startwochenende übertroffen, weshalb ein Einspielergebnis von unter 400 Millionen sehr wahrscheinlich ist.",
-        "news_used": [
-          "Avengers: Doomsday Box Office: ₹281 Crore Opening Weekend A… - theopenpress.in",
-          "Avengers: Doomsday box office collection: Robert Downey Jr's film opens big - Business Standard",
-          "Doctor Doom's $790 Million Box Office Legacy Could Be Surpassed by Avengers: Doomsday in Just One Weekend - Sacnilk",
-          "Avengers: Doomsday India Box Office Day 1 Advance Booking (Final): Records Highest Pre-Sales, Grosses 19% More Than Pushpa 2! - Koimoi",
-          "Avengers: Doomsday China Box Office: Beats Spider-Man: Brand New Day, Scores 2nd Biggest Hollywood Opening Post-COVID! - Koimoi",
-          "Avengers: Doomsday Post-Credits Scene Comes With a Premium Price as Infinity Vision Generates Rs 46 Cr in Pre-Sales - Sacnilk"
-        ]
-      }
-    },
-    {
-      "id": 3417,
-      "ts": "2026-12-17T08:47:13.885586+00:00",
-      "market_id": "0x487c395a01745992556f7d4a677e5c7a3c8868532325f847cdf5200240562b2b",
-      "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0900",
-      "p_blind": "0.9500",
-      "p_blended": "0.5021",
-      "confidence": "0.9000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T09:01:03.515770+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules explicitly include meetings limited to humanitarian issues like prisoner exchanges, provided representatives meet deliberately for diplomacy.",
-        "base_rate": 0.85,
-        "bull_case": "Recent news shows US envoys attended a massive Russia-Ukraine prisoner swap in Belarus involving over 2,000 POWs, indicating direct or indirect senior-level engagement and facilitation meeting the definition before the end of December.",
-        "bear_case": "If the Belarus prisoner exchange is deemed entirely mediated without direct or indirect diplomatic contact between authorized senior officials, or if no further meetings occur by Dec 31.",
-        "summary_de": "Da vor Kurzem ein massiver Gefangenenaustausch unter Vermittlung stattfand und humanitäre Treffen laut Regeln ausreichen, ist ein hochrangiges diplomatisches Zusammentreffen höchstwahrscheinlich bereits erfolgt.",
-        "news_used": [
-          "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-          "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-          "Latvian security guard jailed for spying for Russia",
-          "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap"
-        ]
       }
     }
   ],
@@ -6579,6 +6577,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2862,
+      "ts": "2026-12-17T11:16:50.851971+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1182,
+      "candidates_found": 74,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.67,
+      "errors": []
+    },
+    {
       "id": 2861,
       "ts": "2026-12-17T11:02:57.960853+00:00",
       "dry_run": 0,
@@ -6811,18 +6821,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 78.58,
-      "errors": []
-    },
-    {
-      "id": 2842,
-      "ts": "2026-12-17T06:02:05.934929+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1095,
-      "candidates_found": 73,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 68.41,
       "errors": []
     }
   ]
