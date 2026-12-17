@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:31:52.683348+00:00",
+  "generated_at": "2026-12-17T09:47:17.481384+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9964.99,
-    "reconciled_equity_usd": 9964.99,
+    "equity_usd": 9944.66,
+    "reconciled_equity_usd": 9944.66,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 67.93,
-    "deployed_pct": 0.68,
-    "total_pnl_usd": -35.01,
-    "total_pnl_pct": -0.35,
-    "unrealized_pnl_usd": -230.71,
+    "positions_value_usd": 47.6,
+    "deployed_pct": 0.48,
+    "total_pnl_usd": -55.34,
+    "total_pnl_pct": -0.55,
+    "unrealized_pnl_usd": -251.04,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -25.22,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2185,
     "brier_market_score": 0.1764,
     "brier_unique_markets": 242,
-    "total_forecasts": 3426,
+    "total_forecasts": 3428,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 8.89,
-    "economics": 59.04
+    "economics": 38.71
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10125.96,
       "cash": 10125.96,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T12:32:31.680056+00:00",
-      "equity": 10120.88,
-      "cash": 9897.06,
-      "deployed_pct": 2.27,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T12:46:46.592272+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.68,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T09:47:17.038752+00:00",
+      "equity": 9944.66,
+      "cash": 9897.06,
+      "deployed_pct": 0.48,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.151,
-      "current_value": 59.04,
-      "unrealized_pnl": -19.16,
+      "current_price": 0.099,
+      "current_value": 38.71,
+      "unrealized_pnl": -39.49,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,71 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3428,
+      "ts": "2026-12-17T09:47:17.036127+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1950",
+      "p_blind": "0.3800",
+      "p_blended": "0.2384",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0484",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle high prices for BTC/USDT through the end of December 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin's high historical volatility combined with about half a month remaining leaves ample room for a +16.8% upward spike to hit $52,500.",
+        "bear_case": "Bitcoin is currently trading near $44,950, requiring a swift rally of nearly 17% against recent range-bound or subdued momentum before the end of the month.",
+        "summary_de": "Bitcoin handelt aktuell bei rund 44.950 USD und benötigt bis Monatsende einen Anstieg von fast 17 Prozent, um die Marke von 52.500 USD zu erreichen, was angesichts der verbleibenden Zeit und der impliziten Volatilität möglich, aber unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,948.70 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $52,500.00: +16.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.8d (1-sigma move = +/-17.2%, distance = 0.91 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3427,
+      "ts": "2026-12-17T09:47:06.317347+00:00",
+      "market_id": "0x01e9c8c3ca26fa1a67c0036a652f43e625000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.1800",
+      "p_blended": "0.1507",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0207",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute low price during December 14-20, 2026.",
+        "base_rate": 0.2,
+        "bull_case": "Bitcoin has recently traded down near $42,450 with high volatility (~85% annualized) and intense ETF outflows, meaning a further ~5.8% drop to $40,000 within the date window is well within expected tail risk.",
+        "bear_case": "Bitcoin has rebounded above $45,000 and the live spot price sits comfortably above $44,900, leaving a buffer of over 11% with only a few days remaining until December 20.",
+        "summary_de": "Obwohl Bitcoin zuletzt stark schwankte und die Volatilität hoch ist, notiert der aktuelle Kurs mit über 45.000 US-Dollar zu weit von der 40.000-Dollar-Marke entfernt, als dass ein Rücksetzer in der verbleibenden kurzen Zeit sehr wahrscheinlich wäre.",
+        "news_used": [
+          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News",
+          "$485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Potential Test of $40,000 by Year-End - Moomoo",
+          "Kalshi odds of Bitcoin falling below $40,000 be... - Pluang",
+          "Bitcoin Double Bottom Points to $61,400 if $40,000 Holds: Bitrue - Benzinga",
+          "Bitcoin's $40,000 Crash Odds Have Increased Eightfold Since September - Coinpaper",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,948.70 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.8d (1-sigma move = +/-8.7%, distance = 1.34 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 3426,
       "ts": "2026-12-17T09:31:52.415542+00:00",
@@ -4595,7 +4660,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T09:45:51.229566+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official or consensus-confirmed mutual ceasefire in effect by Dec 31, 2026, lasting continuously for at least 10 calendar days.",
@@ -4629,7 +4694,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T09:45:51.041991+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt verlangt eine offizielle und öffentliche Ankündigung der Aufhebung durch die US-Regierung bis zum 31. Dezember 2026.",
@@ -5341,76 +5406,6 @@
         "bear_case": "Rapid hardware depreciation, newer GPU releases (e.g., Blackwell/B200 architecture), and increased supply drive H200 rental prices below $6.00.",
         "summary_de": "Aufgrund des technischen Fortschritts und der Alterung der H200-Architektur bis Ende 2026 ist ein Absinken des durchschnittlichen Mietpreises unter sechs Dollar wahrscheinlich.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3403,
-      "ts": "2026-12-17T07:16:42.730911+00:00",
-      "market_id": "0xbd8f87f5a0b904443a273cd14e723461649c7f430e537235c1e38b2aff96b9f6",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0470",
-      "p_blind": "0.2800",
-      "p_blended": "0.1095",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T07:45:52.449328+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers or Box Office Mojo final domestic 3-day opening weekend figure (Dec 18-20).",
-        "base_rate": 0.2,
-        "bull_case": "Massive global and domestic advance ticket sales and immense hype push the opening weekend past $300m into record territory.",
-        "bear_case": "Mixed early reviews or front-loaded fan demand could restrict the final domestic 3-day weekend to either below $300m or above $340m if historic records like Endgame are approached.",
-        "summary_de": "Angesichts des enormen Vorverkaufs für Avengers: Doomsday liegt die Wahrscheinlichkeit eines Einspielergebnisses zwischen 300 und 340 Millionen US-Dollar im moderaten Bereich, wobei auch ein höheres Rekordergebnis möglich ist.",
-        "news_used": [
-          "Avengers: Doomsday Box Office Collection Day 1: MCU Epic Off To Massive Start; Check Earnings - NDTV Profit",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Avengers: Doomsday Rs 120 Cr (Incl. Blocks) Final Day 1 Advance Surpasses Combined India Debuts of Last Two Instalments - Sacnilk",
-          "Avengers: Doomsday Final Advance Booking Report Worldwide Box Office Collection Prediction Daywise (0 Day to Go) - Bollymoviereviewz",
-          "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate? - The Hollywood Reporter",
-          "'Avengers: Doomsday' Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - TheWrap"
-        ]
-      }
-    },
-    {
-      "id": 3402,
-      "ts": "2026-12-17T07:16:39.450411+00:00",
-      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0440",
-      "p_blind": "0.0200",
-      "p_blended": "0.0285",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0155",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T07:45:52.244609+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal military offensive intended to establish control over Cuban land territory by Dec 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Reported Trump ultimatums and aggressive rhetoric regarding regime change in Cuba raise tensions to unprecedented levels.",
-        "bear_case": "An outright U.S. military invasion of Cuba remains an extreme, high-cost geopolitical move with massive diplomatic and domestic hurdles, making actual execution within the remaining days of 2026 extremely unlikely.",
-        "summary_de": "Trotz verschärfter Rhetorik und angeblicher Ultimaten der US-Regierung bleibt eine tatsächliche militärische Invasion Kubas vor Jahresende äußerst unwahrscheinlich.",
-        "news_used": [
-          "Cuba Warns US Invasion Would Be ‘Heinous International Crime’ After Reported Trump Ultimatum - Common Dreams",
-          "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "Could US President Donald Trump push for regime change in Cuba? - DW.com",
-          "Why a U.S. Invasion of Cuba Is Unlikely Anytime Soon - National Review",
-          "Trump started the year in Venezuela but may end it in Cuba - Responsible Statecraft",
-          "Opinion | Trump sees toppling Cuba as crucial to his legacy. It’s not so simple. - MS NOW"
-        ]
       }
     }
   ],
@@ -6568,6 +6563,20 @@
   ],
   "recent_runs": [
     {
+      "id": 2856,
+      "ts": "2026-12-17T09:47:17.039165+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1139,
+      "candidates_found": 72,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 88.42,
+      "errors": [
+        "Forecaster error for 0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 2855,
       "ts": "2026-12-17T09:31:52.430701+00:00",
       "dry_run": 0,
@@ -6793,18 +6802,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.93,
-      "errors": []
-    },
-    {
-      "id": 2836,
-      "ts": "2026-12-17T04:17:07.966031+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1134,
-      "candidates_found": 51,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 83.08,
       "errors": []
     }
   ]
