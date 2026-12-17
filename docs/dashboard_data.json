@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:01:56.402110+00:00",
+  "generated_at": "2026-12-17T04:17:08.534467+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9985.04,
-    "reconciled_equity_usd": 9985.04,
+    "equity_usd": 9983.56,
+    "reconciled_equity_usd": 9983.56,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 87.98,
-    "deployed_pct": 0.88,
-    "total_pnl_usd": -14.96,
-    "total_pnl_pct": -0.15,
-    "unrealized_pnl_usd": -210.66,
+    "positions_value_usd": 86.5,
+    "deployed_pct": 0.87,
+    "total_pnl_usd": -16.44,
+    "total_pnl_pct": -0.16,
+    "unrealized_pnl_usd": -212.14,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,12 +28,12 @@
     "brier_blind_score": 0.2189,
     "brier_market_score": 0.177,
     "brier_unique_markets": 241,
-    "total_forecasts": 3371,
+    "total_forecasts": 3374,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 9.78,
-    "economics": 78.2
+    "other": 8.89,
+    "economics": 77.61
   },
   "equity_curve": [
     {
@@ -197,13 +197,6 @@
       "equity": 10096.6,
       "cash": 10096.6,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T07:02:20.963314+00:00",
-      "equity": 10096.6,
-      "cash": 9897.06,
-      "deployed_pct": 1.98,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T07:16:48.501603+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 0.88,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T04:17:07.965215+00:00",
+      "equity": 9983.56,
+      "cash": 9897.06,
+      "deployed_pct": 0.87,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4553,9 +4553,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0055,
-      "current_value": 9.78,
-      "unrealized_pnl": -210.66,
+      "current_price": 0.005,
+      "current_value": 8.89,
+      "unrealized_pnl": -211.55,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.2,
-      "current_value": 78.2,
-      "unrealized_pnl": 0.0,
+      "current_price": 0.1985,
+      "current_value": 77.61,
+      "unrealized_pnl": -0.59,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,106 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3374,
+      "ts": "2026-12-17T04:17:07.952274+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4010",
+      "p_blind": "0.3200",
+      "p_blended": "0.3682",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0358",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binance 1-minute BTC/USDT low price candle during December 2026. Exact criteria, clear source.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin is currently trading around $44,955 with a 24h low near $42,450. High crypto volatility (~85% annualized) means an 11% drop to $40,000 in the remaining two weeks of December is well within statistical reach given crypto fat tails.",
+        "bear_case": "Bitcoin would need to drop 11% from current spot levels amidst lack of immediate macroeconomic panic, and time is running short with only half of December remaining.",
+        "summary_de": "Mit dem aktuellen Spotpreis von rund 44.955 US-Dollar ist ein Rücksetzer auf 40.000 US-Dollar im Dezember bei der typischen Krypto-Volatilität durchaus möglich, bleibt aber ein Abwärtsszenario mit geringerer Wahrscheinlichkeit.",
+        "news_used": [
+          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,955.80 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.0d (1-sigma move = +/-17.3%, distance = 0.68 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3373,
+      "ts": "2026-12-17T04:17:06.420238+00:00",
+      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1345",
+      "p_blind": "0.2800",
+      "p_blended": "0.1800",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0460",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by Binance 1-minute candle Low for BTC/USDT reaching <= $35,000 before December 31, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Crypto markets exhibit extreme fat tails and macro shocks, sudden flash crashes, or prolonged liquidations could drive BTC down 22% from current levels (~$45k) to $35k before year-end.",
+        "bear_case": "Bitcoin is currently trading near $45,000 with strong support and high realized volatility pricing in much of the downside risk; reaching $35,000 requires a substantial structural breakdown.",
+        "summary_de": "Trotz hoher Volatilität im Kryptomarkt liegt der Bitcoin-Spotpreis aktuell bei rund 45.000 US-Dollar, wodurch ein Rücksetzer auf 35.000 US-Dollar vor Jahresende ein unwahrscheinlicheres, aber historisch mögliches Fat-Tail-Ereignis bleibt.",
+        "news_used": [
+          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link",
+          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io",
+          "How Do Crypto Network Fees Compare with PayPal Fees? - Cryptonews.net"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,955.80 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -22.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 15.0d (1-sigma move = +/-17.3%, distance = 1.45 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3372,
+      "ts": "2026-12-17T04:17:04.523023+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.6760",
+      "p_blind": "0.6500",
+      "p_blended": "0.6652",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0238",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.85,
+        "bull_case": "Mixed early reviews and lowest-rated MCU film status could dampen enthusiasm, keeping the opening weekend below the historic $400 million threshold.",
+        "bear_case": "Massive franchise hype, Robert Downey Jr.'s return, and extreme pre-sale demand point toward a record-shattering opening that may reach or exceed $400 million domestically.",
+        "summary_de": "Obwohl Avengers: Doomsday enorme Vorverkaufszahlen generiert, bleibt ein Rekord von über 400 Millionen US-Dollar am Startwochenende historisch selten, wodurch eine Chance besteht, dass das Ergebnis darunter liegt.",
+        "news_used": [
+          "With Avengers Doomsday, Marvel eyes box-office history in India, but can it sustain the buzz? - Moneycontrol.com",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
+          "'Avengers: Doomsday' Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - TheWrap",
+          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
+          "'Avengers: Doomsday' vs 'Dune: Part Three' box office: Robert Downey Jr starrer races towards Rs 125 cror - The Times of India",
+          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles"
+        ]
+      }
+    },
     {
       "id": 3371,
       "ts": "2026-12-17T04:01:55.869995+00:00",
@@ -4595,7 +4695,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T04:15:47.180486+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based on daily settled values of the Ornn OCPI-B200 index for December 2026, averaging above $8.40.",
@@ -5021,7 +5121,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T04:15:49.553924+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute candle High/Low data for ETH/USDT up to December 31, 2026, 11:59 PM ET.",
@@ -5181,7 +5281,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:01:13.795616+00:00",
+      "last_checked_ts": "2026-12-17T04:15:49.044180+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
@@ -5302,111 +5402,6 @@
           "\"Avengers: Doomsday\" is poised to bring in a massive box office haul, but one Wall Street analyst says poor reviews are a worry for Disney a",
           "Is Avengers: Doomsday the worst-rated Marvel movie? Its 46% now ties for last on Rotten Tomatoes - شبكة تواصل الإخبارية",
           "‘Avengers: Doomsday’ arrives with lowest Rotten Tomatoes score in ‘Avengers’ franchise - Washington Times"
-        ]
-      }
-    },
-    {
-      "id": 3349,
-      "ts": "2026-12-17T01:32:00.428227+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5110",
-      "p_blind": "0.6500",
-      "p_blended": "0.5709",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0629",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:01:13.795616+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers or Box Office Mojo domestic 3-day opening weekend figure for Avengers: Doomsday.",
-        "base_rate": 0.85,
-        "bull_case": "Mixed to poor reviews (47% Rotten Tomatoes score) and slowing daily ticket sales indicate the film may fall short of the monumental $400 million threshold.",
-        "bear_case": "Massive advance bookings with over 1 million tickets sold in national chains set the movie up for a historic opening weekend that could challenge or exceed $400 million.",
-        "summary_de": "Trotz historischer Vorverkäufe deuten schlechte Kritiken und nachlassende Ticketverkäufe darauf hin, dass die 400-Millionen-Dollar-Marke für das Startwochenende wahrscheinlich verfehlt wird.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - Yahoo News Singapore",
-          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
-          "Avengers Doomsday Daily Ticket Sales Slow as Marvel Suffers Worst Reviews in MCU History - Yahoo",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية",
-          "Avengers Doomsday Final Advance Booking: Marvel's film emerges first film to sell over 1 million tickets in National Chains, set for HISTORI"
-        ]
-      }
-    },
-    {
-      "id": 3348,
-      "ts": "2026-12-17T01:16:40.896839+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.4145",
-      "p_blind": "0.5500",
-      "p_blended": "0.4710",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0580",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:15:42.566802+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure, or Box Office Mojo as fallback.",
-        "base_rate": 0.25,
-        "bull_case": "Early industry tracking and Box Office Theory estimates point to a massive domestic launch in the $385m to $401m+ range, landing squarely in the 360m–400m window.",
-        "bear_case": "Despite massive hype, mixed critical reactions and the lowest Rotten Tomatoes score for an MCU film could suppress walk-up business or cause the actual weekend gross to fall slightly short of record expectations.",
-        "summary_de": "Aktuelle Branchenschätzungen deuten auf ein Einspielergebnis am oberen Ende hin, weshalb das Eröffnungswochenende im Bereich von 360 bis 400 Millionen US-Dollar wahrscheinlich ist.",
-        "news_used": [
-          "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - Yahoo News Singapore",
-          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
-          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "AVENGERS: DOOMSDAY Still Eyes Potential Record $385-401M+ Domestic Launch, DUNE: PART THREE Chasing $83M+ as Early Reactions Influence Final",
-          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية"
-        ]
-      }
-    },
-    {
-      "id": 3347,
-      "ts": "2026-12-17T01:16:39.476784+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5255",
-      "p_blind": "0.5800",
-      "p_blended": "0.5485",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0235",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T02:01:13.795616+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the final 3-day domestic opening weekend figure from The Numbers or Box Office Mojo.",
-        "base_rate": 0.45,
-        "bull_case": "Mit katastrophalen Kritiken (47% Rotten Tomatoes) und verlangsamten Ticketverkäufen könnte der Film den Rekord von 400 Mio. USD verfehlen.",
-        "bear_case": "Trotz schlechter Kritiken haben die Avengers-Marke und massives Vorverkaufsinteresse das Potenzial, die 400-Millionen-Marke zu erreichen oder knapp zu übertreffen.",
-        "summary_de": "Aufgrund historisch schlechter Kritiken und sich verlangsamender Ticketverkäufe am Eröffnungswochenende liegt die Wahrscheinlichkeit für ein Einspielergebnis von unter 400 Millionen US-Dollar leicht über 50 Prozent.",
-        "news_used": [
-          "'Avengers: Doomsday' Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - TheWrap",
-          "‘Avengers: Doomsday’ eyes $400 million opening: Can it break the US box office record? - The American Bazaar",
-          "Avengers Doomsday Daily Ticket Sales Slow as Marvel Suffers Worst Reviews in MCU History - Yahoo",
-          "Marvel banking on box office gold with 'Avengers: Doomsday' - FOX 11 Los Angeles",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "Will Avengers: Doomsday's 47% Rotten Tomatoes score hurt its box office? What past films show - شبكة تواصل الإخبارية"
         ]
       }
     }
@@ -6565,6 +6560,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2836,
+      "ts": "2026-12-17T04:17:07.966031+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1134,
+      "candidates_found": 51,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 83.08,
+      "errors": []
+    },
+    {
       "id": 2835,
       "ts": "2026-12-17T04:01:56.052709+00:00",
       "dry_run": 0,
@@ -6790,18 +6797,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 87.61,
-      "errors": []
-    },
-    {
-      "id": 2816,
-      "ts": "2026-12-16T23:17:30.040123+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1158,
-      "candidates_found": 40,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 108.3,
       "errors": []
     }
   ]
