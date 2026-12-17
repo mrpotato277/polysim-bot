@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:46:44.338575+00:00",
+  "generated_at": "2026-12-17T06:02:06.248036+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 9963.82,
-    "reconciled_equity_usd": 9963.62,
-    "equity_discrepancy_usd": 0.2,
+    "equity_usd": 9964.6,
+    "reconciled_equity_usd": 9964.6,
+    "equity_discrepancy_usd": 0.0,
     "cash_usd": 9897.06,
-    "positions_value_usd": 66.56,
-    "deployed_pct": 0.67,
-    "total_pnl_usd": -36.18,
-    "total_pnl_pct": -0.36,
-    "unrealized_pnl_usd": -232.08,
+    "positions_value_usd": 67.54,
+    "deployed_pct": 0.68,
+    "total_pnl_usd": -35.4,
+    "total_pnl_pct": -0.35,
+    "unrealized_pnl_usd": -231.1,
     "total_trades": 674,
     "win_rate_pct": 60.9,
     "max_drawdown_pct": -24.87,
@@ -28,20 +28,14 @@
     "brier_blind_score": 0.2185,
     "brier_market_score": 0.1764,
     "brier_unique_markets": 242,
-    "total_forecasts": 3386,
+    "total_forecasts": 3388,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "politics": 8.89,
-    "economics": 57.67
+    "economics": 58.65
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-10T06:00:00+00:00",
-      "equity": 10112.6,
-      "cash": 10112.6,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-10T07:00:00+00:00",
       "equity": 10122.91,
@@ -197,13 +191,6 @@
       "equity": 10109.36,
       "cash": 10109.36,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T08:47:07.089842+00:00",
-      "equity": 10103.89,
-      "cash": 9897.06,
-      "deployed_pct": 2.05,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T09:00:00+00:00",
@@ -4543,6 +4530,19 @@
       "cash": 9897.06,
       "deployed_pct": 0.67,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T06:00:00+00:00",
+      "equity": 9964.6,
+      "cash": 9964.6,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-17T06:02:05.934143+00:00",
+      "equity": 9964.6,
+      "cash": 9897.06,
+      "deployed_pct": 0.68,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4568,9 +4568,9 @@
       "outcome": "Yes",
       "quantity": 391.0,
       "avg_entry_price": 0.2,
-      "current_price": 0.1475,
-      "current_value": 57.67,
-      "unrealized_pnl": -20.53,
+      "current_price": 0.15,
+      "current_value": 58.65,
+      "unrealized_pnl": -19.55,
       "p_yes": 0.2079,
       "p_blended": 0.2079,
       "edge_net": 0.0749,
@@ -4578,6 +4578,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3388,
+      "ts": "2026-12-17T06:02:05.927786+00:00",
+      "market_id": "0x01b6a57828b2687b3e9e53bc0a26c3edde000000000000000000000000000000",
+      "question": "Will Bitcoin reach $48,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.2200",
+      "p_blind": "0.4800",
+      "p_blended": "0.2812",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0612",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any 1-minute Binance BTC/USDT candle reaches or exceeds $48,000 by Dec 20, 2026, 11:59 PM ET.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin is currently around $44,964 and needs a ~6.8% move over the next few days. High crypto volatility and fat tails mean sudden macro or crypto headlines can easily spark a spike exceeding 7%.",
+        "bear_case": "A 6.8% rally within a few days requires strong momentum, which is currently lacking with spot trading below $45k and no major catalysts in sight before the Dec 20 deadline.",
+        "summary_de": "Bitcoin benötigt einen Anstieg von rund 6,8 Prozent innerhalb von wenigen Tagen, was angesichts der hohen Krypto-Volatilität durchaus im Bereich des Möglichen liegt, jedoch mangels aktueller Katalysatoren unwahrscheinlich bleibt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,964.30 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $48,000.00: +6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-8.9%, distance = 0.74 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3387,
+      "ts": "2026-12-17T06:02:02.261937+00:00",
+      "market_id": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1930",
+      "p_blind": "0.3500",
+      "p_blended": "0.2586",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0776",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.4,
+        "bull_case": "Enormous pre-sales, massive hype surrounding the return of key Marvel actors, and historical Avengers-level opening potential could push domestic weekend gross past the $400 million threshold.",
+        "bear_case": "Critically poor reviews and franchise-worst reception metrics across major platforms (Rotten Tomatoes, international scores) could depress walk-up business and front-load ticket sales, stalling short of $400 million.",
+        "summary_de": "Trotz enormer Vorverkäufe und des Avengers-Status dämpfen schwache Kritiken und historische Tiefstwerte bei Bewertungsportalen die Erwartungen an ein Einspielergebnis von über 400 Millionen US-Dollar am Startwochenende.",
+        "news_used": [
+          "Avengers: Doomsday Sets Record as Lowest-Rated MCU Film - Udaipur Kiran",
+          "'Avengers: Doomsday' Box Office: Eyes Historic ₹130 Crore India Opening Amid Lowest-Ever MCU Rotten Tomatoes Score - The Hollywood Reporter ",
+          "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run - IMDb",
+          "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate? - The Hollywood Reporter",
+          "‘Avengers: Doomsday’ Becomes Marvel’s Lowest-Rated Movie Ever on Rotten Tomatoes - Parade Magazine",
+          "Avengers: Doomsday Gets Franchise-Worst Audience Score In China - Cosmic Book News"
+        ]
+      }
+    },
     {
       "id": 3386,
       "ts": "2026-12-17T05:46:44.065258+00:00",
@@ -5011,7 +5075,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T06:01:00.966520+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance 1-minute candle Low for BTC/USDT reaching <= $35,000 before December 31, 2026.",
@@ -5314,76 +5378,6 @@
           "Bitcoin price December 14-20: Live Odds - Crypto Briefing"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,707.60 (24h range: $42,450.80 - $45,322.10, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -15.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-9.0%, distance = 1.81 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 3363,
-      "ts": "2026-12-17T03:02:09.884657+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1650",
-      "p_blind": "0.4000",
-      "p_blended": "0.2427",
-      "confidence": "0.5500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0827",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T05:45:35.750318+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic continues aggressive model releases (e.g., Mythos/Opus 5 series) and holds strong momentum in frontier AI development, positioning them at the top of the LMSYS leaderboard.",
-        "bear_case": "Competition from OpenAI and Google remains fierce, with OpenAI frequently capturing the #1 spot on Chatbot Arena and dominating market share.",
-        "summary_de": "Anthropic zeigt starke Fortschritte und neue Modellversionen, bleibt jedoch in einem hochkompetitiven Umfeld gegen starke Konkurrenz von OpenAI und Google.",
-        "news_used": [
-          "Anthropic announces Claude Fable 5.2 and Mythos 5.2. They'e already solved black hole physics problems. - Mashable",
-          "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety - Mashable",
-          "Morgan Stanley gives $175 price target for Anthropic as top AI stock pick for 2027 - Blockspace Media",
-          "'Anthropic Is Going to Lead the Way,' Says Citi's Heath Terry. The Stock Just Climbed 4% as Piper Sandler Joins the Bulls With a $170 Target",
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance"
-        ]
-      }
-    },
-    {
-      "id": 3362,
-      "ts": "2026-12-17T03:02:05.918646+00:00",
-      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1550",
-      "p_blind": "0.4000",
-      "p_blended": "0.2398",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0898",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T03:45:46.636092+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Google maintains a rapid release cycle with advanced models like Gemini variants securing top positions on the Chatbot Arena leaderboard.",
-        "bear_case": "OpenAI and other competitors frequently outpace Google at the absolute frontier of general-purpose LLM benchmarking.",
-        "summary_de": "Google konkurriert stark im Bereich der Sprachmodelle, bleibt jedoch hinter führenden Konkurrenten wie OpenAI auf der Chatbot Arena zurück.",
-        "news_used": [
-          "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA - MarkTechPost",
-          "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
-          "Google launches Titanium, its first dedicated frontier cyber model",
-          "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI",
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "What is Gemini Titanium, and can you use it? Google's cyber AI model is for vetted defenders only - Nacionale"
-        ]
       }
     }
   ],
@@ -6541,6 +6535,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2842,
+      "ts": "2026-12-17T06:02:05.934929+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1095,
+      "candidates_found": 73,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 68.41,
+      "errors": []
+    },
+    {
       "id": 2841,
       "ts": "2026-12-17T05:46:44.079315+00:00",
       "dry_run": 0,
@@ -6766,18 +6772,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 85.93,
-      "errors": []
-    },
-    {
-      "id": 2822,
-      "ts": "2026-12-17T00:46:40.860947+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1163,
-      "candidates_found": 54,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 59.32,
       "errors": []
     }
   ]
