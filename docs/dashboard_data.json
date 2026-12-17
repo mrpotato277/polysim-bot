@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:32:04.308571+00:00",
+  "generated_at": "2026-12-17T12:46:45.128022+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2209,
     "brier_market_score": 0.1759,
     "brier_unique_markets": 243,
-    "total_forecasts": 3457,
+    "total_forecasts": 3460,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -203,13 +203,6 @@
       "equity": 10130.44,
       "cash": 10130.44,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-11T16:02:07.797975+00:00",
-      "equity": 10130.44,
-      "cash": 9897.06,
-      "deployed_pct": 2.3,
-      "source": "bot"
     },
     {
       "ts": "2026-12-11T16:17:38.735838+00:00",
@@ -4543,6 +4536,13 @@
       "cash": 9897.06,
       "deployed_pct": 3.88,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-17T12:46:44.735816+00:00",
+      "equity": 10296.75,
+      "cash": 9897.06,
+      "deployed_pct": 3.88,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4578,6 +4578,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3460,
+      "ts": "2026-12-17T12:46:44.727564+00:00",
+      "market_id": "0x01bddb11c5ea76a32664e430002ca7bc02000000000000000000000000000000",
+      "question": "Will Bitcoin reach $46,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.8950",
+      "p_blind": "0.9100",
+      "p_blended": "0.8996",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0096",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Binance 1-minute BTC/USDT high hits or exceeds $46,000 between Dec 14 and Dec 20, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is currently trading near $45,680, requiring less than a 1% upward move over the remaining days to hit the $46,000 threshold given high crypto volatility.",
+        "bear_case": "Downward macro pressure or a consolidation phase could prevent BTC from crossing the very narrow 0.7% gap before the Dec 20 deadline.",
+        "summary_de": "Bitcoin handelt nahe am Schwellenwert von 46.000 US-Dollar, sodass angesichts der typischen Volatilität eine geringe Aufwärtsbewegung ausreichen dürfte, um das Ziel zu erreichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,680.10 (24h range: $42,450.80 - $45,882.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $46,000.00: +0.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.7d (1-sigma move = +/-8.7%, distance = 0.08 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3459,
+      "ts": "2026-12-17T12:46:40.053288+00:00",
+      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.3800",
+      "p_blended": "0.2459",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0859",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves strictly by the LMNT (LMSYS Chatbot Arena) leaderboard rank on December 31, 2026 at 12:00 PM ET, style control off.",
+        "base_rate": 0.35,
+        "bull_case": "Anthropic continues its strong execution, capital injection, and enterprise adoption leadership, maintaining or surpassing model capability leadership right at year-end 2026.",
+        "bear_case": "OpenAI and Google retain massive compute and distribution advantages, potentially launching next-generation models (such as GPT-6 iterations) that edge out Anthropic on LMSYS Arena.",
+        "summary_de": "Anthropic konkurriert hart an der Spitze der KI-Modelle, doch OpenAI und Google halten weiterhin starke Positionen auf der LMSYS Chatbot Arena.",
+        "news_used": [
+          "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
+          "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive - Analytics India Magazine",
+          "Morgan Stanley gives $175 price target for Anthropic as top AI stock pick for 2027 - Blockspace Media",
+          "'Anthropic Is Going to Lead the Way,' Says Citi's Heath Terry. The Stock Just Climbed 4% as Piper Sandler Joins the Bulls With a $170 Target",
+          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
+          "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards - PR New"
+        ]
+      }
+    },
+    {
+      "id": 3458,
+      "ts": "2026-12-17T12:46:31.638875+00:00",
+      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.7540",
+      "p_blind": "0.3500",
+      "p_blended": "0.5962",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.1528",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office via The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Mixed critical reviews (lowest-rated on Rotten Tomatoes) could dampen enthusiasm, keeping the opening weekend below the historic $400M threshold.",
+        "bear_case": "Pre-sales and industry tracking suggest massive demand that could push the opening weekend past $400M, driven by massive event-movie hype.",
+        "summary_de": "Trotz gemischter Kritiken deuten die Ticketverkäufe auf ein historisch starkes Eröffnungswochenende hin, wodurch ein Einspielergebnis von unter 400 Millionen US-Dollar eher unwahrscheinlich ist.",
+        "news_used": [
+          "Box Office Success Doesn’t Happen Overnight. ‘Avengers: Doomsday’ Is a Reminder - Inc.com",
+          "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
+          "'Avengers: Doomsday' could drive a record box office weekend - WCVB",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
+          "Avengers: Doomsday Is Now Marvel Studios' Lowest-Rated Movie On Rotten Tomatoes Ahead Of $400M Opening - ComicBookMovie.com",
+          "Avengers: Doomsday Box Office Day 1: Marvel film creates HISTORY; Rs. 77.63 CRORES registered by 2:30 PM - Bollywood Hungama"
+        ]
+      }
+    },
     {
       "id": 3457,
       "ts": "2026-12-17T12:32:03.965124+00:00",
@@ -4729,7 +4828,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-17T12:45:39.172667+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Bestimmt durch das 1-Minuten-Tief des Binance BTC/USDT-Paares bis zum 21. Dezember 2026 um 05:00 UTC (11:59 PM ET).",
@@ -5309,107 +5408,6 @@
           "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,391.60 (24h range: $42,450.80 - $45,654.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -11.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.8d (1-sigma move = +/-17.2%, distance = 0.73 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3435,
-      "ts": "2026-12-17T10:46:41.158645+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.7535",
-      "p_blind": "0.7500",
-      "p_blended": "0.7519",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0021",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T11:45:44.967274+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo.",
-        "base_rate": 0.85,
-        "bull_case": "Early tracking and Yahoo reports indicate poor reviews (44% Rotten Tomatoes) could drag the domestic opening to around $300M, keeping it safely below the $400M mark.",
-        "bear_case": "Pre-sales and massive hype could push actual domestic grosses higher than initial low projections towards or above $400M.",
-        "summary_de": "Trotz enormer Vorverkäufe deuten schlechte Kritiken und aktuelle Schätzungen auf ein inländisches Startwochenende von rund 300 Millionen Dollar hin, was unter der 400-Millionen-Grenze liegt.",
-        "news_used": [
-          "Avengers: Doomsday Is Now Marvel Studios' Lowest-Rated Movie On Rotten Tomatoes Ahead Of $400M Opening - ComicBookMovie.com",
-          "Avengers: Doomsday Becomes First Film in History to Hit 50 Lakh BMS and District Pre-Sales - Sacnilk",
-          "Avengers: Doomsday Box Office: ₹281 Crore Opening Weekend A… - theopenpress.in",
-          "Avengers Doomsday box office collection day 1 (updated live): Despite bad reviews, Marvel film mints ₹69 crore, breaks Brand New Day's recor",
-          "Avengers: Doomsday box office collection: Robert Downey Jr's film opens big - Business Standard",
-          "Despite 44% Rotten Tomatoes Score, 'Avengers: Doomsday' Could Earn $300 Million This Weekend - Yahoo"
-        ]
-      }
-    },
-    {
-      "id": 3434,
-      "ts": "2026-12-17T10:31:46.574027+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1215",
-      "p_blind": "0.1800",
-      "p_blended": "0.1422",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0212",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T11:01:30.732723+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Binance BTC/USDT 1-minute candle Low prices.",
-        "base_rate": 0.25,
-        "bull_case": "Crypto markets exhibit extreme volatility with fat tails, and a 23.2% drop from current levels is entirely plausible within a couple of weeks if macro shocks or forced liquidations occur.",
-        "bear_case": "Bitcoin is currently trading around $45,585 with strong support near recent lows of $42,450; dropping to $35,000 requires a steep 23% correction in a very short remaining timeframe of roughly two weeks without imminent catalysts of that magnitude.",
-        "summary_de": "Trotz hoher Krypto-Volatilität ist ein Rücksetzer auf 35.000 USD in den verbleibenden zwei Wochen bei aktuellem Kursniveau von rund 45.500 USD eher unwahrscheinlich, bleibt aber durch Tail-Risiken möglich.",
-        "news_used": [
-          "Metaplanet and Trump Media send more bitcoin to exchanges - Howl.Link",
-          "Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,585.20 (24h range: $42,450.80 - $45,600.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $35,000.00: -23.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.8d (1-sigma move = +/-17.3%, distance = 1.53 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3433,
-      "ts": "2026-12-17T10:31:45.138171+00:00",
-      "market_id": "0x02d3b5e3278b95e0de947ccecb1105402c000300000000000000000000000200",
-      "question": "Will Manchester United FC win on 2026-12-20?",
-      "category": "sports",
-      "end_date": "2026-12-20T16:30:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.2300",
-      "p_blended": "0.1677",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0377",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T10:45:49.143775+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard Premier League football match resolution based on official match outcome by December 22, 2026.",
-        "base_rate": 0.22,
-        "bull_case": "Manchester United has shown strong tactical performances in high-profile away matches and could exploit defensive vulnerabilities in Arsenal's lineup.",
-        "bear_case": "Arsenal is playing at home and is widely favored by bookmakers and analysts to defeat Manchester United given current league form.",
-        "summary_de": "Arsenal geht als klarer Favorit in dieses Premier-League-Heimspiel gegen Manchester United, weshalb ein Auswärtssieg eher unwahrscheinlich ist.",
-        "news_used": [
-          "Arsenal FC - Manchester United prediction & tips 20.12.2026 - Transfermarkt",
-          "Arsenal - Manchester Utd - Flashscore.com",
-          "Arsenal vs Manchester United predictions: Premier League tips & 5/1 Bet Builder - Ladbrokes",
-          "arsenal-v-united-20-december-2026 - Manchester United Website",
-          "Man Utd transfer news: Fabrizio Romano delivers major update on Red Devils' January pursuit of Scott McTominay - Sports Mole"
-        ]
       }
     }
   ],
@@ -6567,6 +6565,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2868,
+      "ts": "2026-12-17T12:46:44.737567+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1233,
+      "candidates_found": 70,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.18,
+      "errors": []
+    },
+    {
       "id": 2867,
       "ts": "2026-12-17T12:32:04.002399+00:00",
       "dry_run": 0,
@@ -6801,18 +6811,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.35,
-      "errors": []
-    },
-    {
-      "id": 2848,
-      "ts": "2026-12-17T07:47:11.841016+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1160,
-      "candidates_found": 74,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.52,
       "errors": []
     }
   ]
