@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:46:42.471483+00:00",
+  "generated_at": "2026-12-18T08:32:03.190875+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10295.17,
-    "reconciled_equity_usd": 10295.17,
+    "equity_usd": 10294.28,
+    "reconciled_equity_usd": 10294.28,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 7.11,
-    "deployed_pct": 0.07,
-    "total_pnl_usd": 295.17,
-    "total_pnl_pct": 2.95,
-    "unrealized_pnl_usd": -213.33,
+    "positions_value_usd": 6.22,
+    "deployed_pct": 0.06,
+    "total_pnl_usd": 294.28,
+    "total_pnl_pct": 2.94,
+    "unrealized_pnl_usd": -214.22,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 254,
-    "total_forecasts": 3637,
+    "total_forecasts": 3642,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "politics": 7.11
+    "politics": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-11T08:00:00+00:00",
-      "equity": 10109.36,
-      "cash": 10109.36,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-11T09:00:00+00:00",
       "equity": 10110.69,
@@ -202,13 +196,6 @@
       "equity": 10083.51,
       "cash": 10083.51,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T11:46:59.884621+00:00",
-      "equity": 10076.5,
-      "cash": 9897.06,
-      "deployed_pct": 1.78,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T12:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.07,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T08:00:00+00:00",
+      "equity": 10295.17,
+      "cash": 10295.17,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-18T08:32:02.787478+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.004,
-      "current_value": 7.11,
-      "unrealized_pnl": -213.33,
+      "current_price": 0.0035,
+      "current_value": 6.22,
+      "unrealized_pnl": -214.22,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,174 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3642,
+      "ts": "2026-12-18T08:32:02.777365+00:00",
+      "market_id": "0x0181abfd7ce798e504e3fe7513da38fc17000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.2200",
+      "p_blended": "0.1386",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute ETH/USDT low price between Dec 14 and Dec 20 (ET). Current time is Dec 18, so the window is currently active and partially historical.",
+        "base_rate": 0.2,
+        "bull_case": "High crypto volatility and downward pressure could trigger a flash crash or wick down to $1,300, which is roughly 9% below current spot.",
+        "bear_case": "ETH is currently trading around $1,430 and has held above $1,399 in the last 24 hours, making a drop below $1,300 within the remaining timeframe less probable given standard volatility models.",
+        "summary_de": "Ethereum notiert aktuell bei rund 1430 US-Dollar, womit ein Rücksetzer auf 1,300 US-Dollar in der verbleibenden Zeit zwar im Bereich des Möglichen, aber statistisch weniger wahrscheinlich ist.",
+        "news_used": [
+          "Ethereum Price Prediction: Will ETH Fall Below $1,300? - Coinpedia"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,429.51 (24h range: $1,399.01 - $1,508.91, 30d realized annualized vol: ~77%).\nDistance from live spot to $1,300.00: -9.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.9d (1-sigma move = +/-6.8%, distance = 1.39 sigma): Gaussian one-touch ('dip/reach/hit') b"
+      }
+    },
+    {
+      "id": 3641,
+      "ts": "2026-12-18T08:32:00.883399+00:00",
+      "market_id": "0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.1890",
+      "p_blind": "0.6500",
+      "p_blended": "0.3578",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1542",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure (Dec 18-20), falling back to Box Office Mojo if needed.",
+        "base_rate": 0.2,
+        "bull_case": "The film just posted a massive all-time domestic preview record of over $72M, putting a $340m-$360m weekend well within reach if word-of-mouth holds up.",
+        "bear_case": "Despite the record previews, recent forecasts have experienced downward revisions, and weekend multipliers could compress if front-loaded fan demand drops off sharply.",
+        "summary_de": "Nach einem rekordverdächtigen Vorschau-Einspielergebnis von über 72 Millionen US-Dollar stehen die Chancen für ein Gesamtwochenergebnis zwischen 340 und 360 Millionen gut, trotz leicht gesunkener Prognosen.",
+        "news_used": [
+          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
+          "Avengers Doomsday's Box Office Forecasts Drop by 10% in North America and 43% in China Despite 84% Audience Score - Sacnilk",
+          "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update - Yahoo",
+          "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+ - Deadline",
+          "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
+          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook"
+        ]
+      }
+    },
+    {
+      "id": 3640,
+      "ts": "2026-12-18T08:31:58.907694+00:00",
+      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.6075",
+      "p_blind": "0.1200",
+      "p_blended": "0.3457",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.2529",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Massive global opening and strong hype could push domestic box office toward the upper end of historical blockbuster ranges, landing in the 360m-400m bracket.",
+        "bear_case": "Recent forecasts dropped by 10% in North America and high-end Marvel openings rarely exceed $350m domestically, with Endgame's record being $357m.",
+        "summary_de": "Trotz starker internationaler Zahlen und hohem Hype liegt das inländische Eröffnungswochenende historisch gesehen fast immer unter 360 Millionen, selbst für Rekordfilme wie Endgame.",
+        "news_used": [
+          "Dune 3 vs. Avengers: Doomsday: Can Dunesday Deliver the Biggest Box Office Weekend in Hollywood History? - High On Films",
+          "‘Avengers: Doomsday’ Smashes $100 Million USD Overseas on Day One - Hypebeast",
+          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
+          "Avengers: Doomsday China Box Office: Crashes 64% On Day 2 Despite Scoring 2nd Biggest Post-COVID Thursday For CBMs - Koimoi",
+          "Avengers: Doomsday box office silences the fatigue talk - Gulf News",
+          "Avengers Doomsday's Box Office Forecasts Drop by 10% in North America and 43% in China Despite 84% Audience Score - Sacnilk"
+        ]
+      }
+    },
+    {
+      "id": 3639,
+      "ts": "2026-12-18T08:31:56.342967+00:00",
+      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
+      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8445",
+      "p_blind": "0.7800",
+      "p_blended": "0.8166",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0304",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on official head of state status on Dec 31, 2026, relying on government or UN recognition.",
+        "base_rate": 0.75,
+        "bull_case": "Maduro has maintained control of the state apparatus and security forces despite international pressure and disputed elections, cementing his de facto power.",
+        "bear_case": "Internal instability, severe economic crisis, or unexpected external interventions could abruptly depose him before the deadline.",
+        "summary_de": "Trotz internationaler Drucks und anhaltender Vorwürfe hat Nicolás Maduro den Staatsapparat fest im Griff, was eine Fortführung seiner Herrschaft bis Ende 2026 wahrscheinlich macht.",
+        "news_used": [
+          "Venezuelan President Maduro, wife move to dismiss US charges on immunity - The Assam Tribune",
+          "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution - The Washington Post",
+          "Nicolas Maduro again asks court to dismiss US charges - Inner East Review",
+          "| Kyabram Free Press - Kyabram Free Press",
+          "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity - Al Jazeera",
+          "International coalition of lawyers groups urges US court to dismiss case against Nicolás Maduro and Cilia Flores - Struggle-La Lucha"
+        ]
+      }
+    },
+    {
+      "id": 3638,
+      "ts": "2026-12-18T08:31:54.637938+00:00",
+      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $35,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1300",
+      "p_blind": "0.2200",
+      "p_blended": "0.1609",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0309",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based on Binance 1-minute BTC/USDT low candle hitting or dropping below $35,000 before month-end.",
+        "base_rate": 0.18,
+        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, and a sharp macro shock or cascading liquidation event could easily shave over 20 percent off spot within the remaining days of December.",
+        "bear_case": "Bitcoin is currently trading near $44,600, requiring a massive ~21.5% drop in less than two weeks without any immediate bearish catalysts driving such a severe drawdown.",
+        "summary_de": "Bitcoin handelt stabil über 44.000 USD, wodurch ein plötzlicher Rücksetzer auf 35.000 USD in den verbleibenden Dezembertagen trotz Krypto-Volatilität ein unwahrscheinliches, wenngleich durch Fat-Tails mögliches Ereignis bleibt.",
+        "news_used": [
+          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io",
+          "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says - Bitcoin News"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,599.20 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -21.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.9d (1-sigma move = +/-16.5%, distance = 1.47 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3637,
       "ts": "2026-12-18T07:46:42.155622+00:00",
@@ -4950,7 +5118,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T08:30:56.902427+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
@@ -4985,7 +5153,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T08:30:56.621967+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
@@ -5020,7 +5188,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T08:30:54.603612+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on The Numbers or Box Office Mojo final domestic opening weekend figure by Jan 20, 2027.",
@@ -5213,7 +5381,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T08:30:54.603612+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves based on official domestic 3-day weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
@@ -5228,163 +5396,6 @@
           "Avengers: Doomsday Box Office Collection Day 1: Film Becomes Hollywood's Biggest Opener In India With Rs 131 Crore Despite Backlash - NDTV",
           "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
           "'Dunesday' draws crowds to cinemas for epic box office battle - Reuters"
-        ]
-      }
-    },
-    {
-      "id": 3617,
-      "ts": "2026-12-18T05:32:11.356551+00:00",
-      "market_id": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.9250",
-      "p_blind": "0.0500",
-      "p_blended": "0.4328",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T07:31:07.279881+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires qualifying military action (air strike or surface-to-surface missile strike directly impacting the other country) to have been avoided through Dec 31, 11:59 PM IRST.",
-        "base_rate": 0.15,
-        "bull_case": "If hostilities have somehow lulled and both sides maintain restraint for the final two weeks of December.",
-        "bear_case": "Recent news headlines indicate active strikes and attacks in the region (e.g., tanker strikes in Hormuz tied to ongoing conflict), signaling that active military engagements remain a high probability.",
-        "summary_de": "Angesichts der jüngsten Eskalationen und anhaltender militärischer Angriffe ist ein Fortbestehen des Waffenstillstands bis Jahresende äußerst unwahrscheinlich.",
-        "news_used": [
-          "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll"
-        ]
-      }
-    },
-    {
-      "id": 3616,
-      "ts": "2026-12-18T05:16:48.826373+00:00",
-      "market_id": "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8",
-      "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1820",
-      "p_blind": "0.1500",
-      "p_blended": "0.1727",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0183",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T07:15:46.580707+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a formal announcement or legal act of compulsory mobilization by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.2,
-        "bull_case": "Escalation in Ukraine or heavy personnel losses could force the Kremlin to resort to an official second wave of mobilization despite political risks.",
-        "bear_case": "Russia has preferred covert mobilization, high enlistment bonuses for volunteers, and reliance on foreign recruits to avoid domestic political fallout.",
-        "summary_de": "Trotz anhaltender militärischer Anstrengungen bevorzugt die russische Führung verdeckte Rekrutierungsmethoden und finanzielle Anreize, um eine unpopuläre offizielle Mobilmachung zu vermeiden.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3615,
-      "ts": "2026-12-18T05:16:46.191400+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5035",
-      "p_blind": "0.4200",
-      "p_blended": "0.4663",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0487",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T07:15:47.201064+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Record-shattering previews of over $72M indicate massive front-loaded demand, putting a historic $350M+ opening weekend within reach.",
-        "bear_case": "An opening weekend between 360m and 400m requires an exceptionally high multiplier off a $72M preview, and while historic, $400M+ or sub-$350M might be more likely depending on true weekend legs.",
-        "summary_de": "Mit rekordverdächtigen Previews von über 72 Millionen US-Dollar steuert Avengers: Doomsday auf ein historisches Startwochenende zu, wobei das Zielband von 360 bis 400 Millionen durchaus realistisch ist.",
-        "news_used": [
-          "Avengers Doomsday India box office Day 1: Marvel's film beats Baahubali 2 - India Today",
-          "Box Office: 'Doomsday' Hits Record $72M+ Previews; 'Dune 3' at $19M+ - Deadline",
-          "Avengers Doomsday Box Office Day 1: 131.50 Crore Nett - Howl.Link",
-          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook",
-          "Avengers: Doomsday Box Office Collection Day 1: Film Becomes Hollywood's Biggest Opener In India With Rs 131 Crore Despite Backlash - NDTV",
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk"
-        ]
-      }
-    },
-    {
-      "id": 3614,
-      "ts": "2026-12-18T05:02:04.263279+00:00",
-      "market_id": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef",
-      "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0490",
-      "p_blind": "0.0500",
-      "p_blended": "0.0493",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T07:45:49.984872+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear rules specifying Binance BTC/USDT 1-minute candle Low prices.",
-        "base_rate": 0.08,
-        "bull_case": "Severe macroeconomic shocks or crypto market liquidations could trigger a rapid flash crash down to $30,000 before the end of the year.",
-        "bear_case": "Bitcoin is currently trading well above $44,000 with strong support, making a ~33% drop within a short timeframe unlikely barring an extreme liquidity crisis.",
-        "summary_de": "Bitcoin handelt derzeit stabil weit über 44.000 US-Dollar, wodurch ein plötzlicher Absturz um über 30 Prozent auf 30.000 US-Dollar vor Jahresende unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $44,580.10 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $30,000.00: -32.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.0d (1-sigma move = +/-16.6%, distance = 2.38 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3613,
-      "ts": "2026-12-18T05:01:59.913706+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5470",
-      "p_blind": "0.2500",
-      "p_blended": "0.3989",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1286",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T07:15:47.201064+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by Jan 20, 2027.",
-        "base_rate": 0.2,
-        "bull_case": "The massive international opening and huge hype around Robert Downey Jr.'s return in Avengers: Doomsday could push domestic 3-day opening weekend numbers right into the 360m-400m range.",
-        "bear_case": "An opening between 360m and 400m requires historical record-breaking domestic performance (exceeding Endgame's $357m record), which is an extremely high and narrow statistical hurdle.",
-        "summary_de": "Der Film erzielt zwar stark weltweite Startzahlen, aber ein heimisches Eröffnungswochenende zwischen 360 und 400 Millionen Dollar erfordert das Übertreffen historischer Rekorde, weshalb die Wahrscheinlichkeit moderat bleibt.",
-        "news_used": [
-          "Avengers Doomsday India box office Day 1: Marvel's film beats Baahubali 2 - India Today",
-          "Avengers Doomsday Box Office Day 1: 131.50 Crore Nett - Howl.Link",
-          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook",
-          "Avengers: Doomsday Box Office Collection Day 1: Film Becomes Hollywood's Biggest Opener In India With Rs 131 Crore Despite Backlash - NDTV",
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Avengers Doomsday box office collection day 1: Robert Downey Jr's MCU film opens at Rs 130 crore, beats Spide - India.com"
         ]
       }
     }
@@ -6543,6 +6554,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2937,
+      "ts": "2026-12-18T08:32:02.788356+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1185,
+      "candidates_found": 80,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.81,
+      "errors": []
+    },
+    {
       "id": 2936,
       "ts": "2026-12-18T07:46:42.170396+00:00",
       "dry_run": 0,
@@ -6771,18 +6794,6 @@
       "errors": [
         "Forecaster error for 0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 2917,
-      "ts": "2026-12-18T02:32:02.516121+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1123,
-      "candidates_found": 61,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 73.86,
-      "errors": []
     }
   ]
 }
