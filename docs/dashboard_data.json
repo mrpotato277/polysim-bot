@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:32:14.694160+00:00",
+  "generated_at": "2026-12-18T22:46:59.755448+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2134,
     "brier_market_score": 0.171,
     "brier_unique_markets": 263,
-    "total_forecasts": 3741,
+    "total_forecasts": 3745,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -196,13 +196,6 @@
       "equity": 10097.26,
       "cash": 10097.26,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T01:02:20.690701+00:00",
-      "equity": 10097.26,
-      "cash": 9897.06,
-      "deployed_pct": 1.98,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T01:16:57.111709+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.03,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T22:46:59.293115+00:00",
+      "equity": 10291.62,
+      "cash": 10288.06,
+      "deployed_pct": 0.03,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,135 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3745,
+      "ts": "2026-12-18T22:46:59.285406+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2840",
+      "p_blind": "0.3800",
+      "p_blended": "0.3185",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0355",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low price during December.",
+        "base_rate": 0.4,
+        "bull_case": "Mit einer verbleibenden Laufzeit bis zum Monatsende und einerannualisierten Volatilität von ca. 86% ist ein Einbruch um rund 13% auf 40.000 US-Dollar statistisch durchaus erreichbar, insbesondere bei plötzlichen Liquidationskaskaden im Derivatemarkt.",
+        "bear_case": "Bitcoin handelt derzeit stabil über 45.000 USD, starke institutionelle ETF-Zuflüsse und überfüllte Short-Positionen stützen den Kurs, weshalb ein Rücksetzer um fast 13% in den verbleibenden Tagen unwahrscheinlicher wird.",
+        "summary_de": "Trotz hoher Krypto-Volatilität und eines Abstands von rund 13% zum Zielpreis notiert Bitcoin stabil über 45.000 USD, was einen Sturz auf 40.000 USD bis Jahresende weniger wahrscheinlich macht.",
+        "news_used": [
+          "Bitcoin's $40,000 Floor: Analyst Says Shorts Are Too Crowded to Break It - BigGo Finance",
+          "Bitcoin trades above $45,000 as US spot ETFs se... - Pluang",
+          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,911.90 (24h range: $43,772.80 - $46,178.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -12.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.3d (1-sigma move = +/-16.3%, distance = 0.84 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3744,
+      "ts": "2026-12-18T22:46:57.836813+00:00",
+      "market_id": "0xfe1c00ef5583143875abb67bef9254a7e1a2afeb48ff83926c3c61ff947a927d",
+      "question": "Will Solana dip to $50 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3270",
+      "p_blind": "0.3800",
+      "p_blended": "0.3413",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0243",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on Binance 1-minute SOL/USDT Low price candles through the end of the year, standard and objective.",
+        "base_rate": 0.4,
+        "bull_case": "Solana is currently trading near $57.92, requiring only a 13.7% drop from spot to hit $50. With 84% annualized volatility and less than two weeks remaining until the year-end deadline, normal market drawdowns or sudden flash crashes easily bridge this distance.",
+        "bear_case": "The remaining timeframe is very short (under 14 days), and current spot levels have held above the $54 support level over the last 24 hours, meaning a sharp downward shock is required rather than standard drift.",
+        "summary_de": "Solana handelt nahe 58 USD und erfordert somit nur einen Rückgang von rund 14%, um die Marke von 50 USD angesichts der hohen Krypto-Volatilität bis Jahresende zu berühren.",
+        "news_used": [
+          "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+          "Solana co-founder eyes quantum-resistant block finality in Q1 2027"
+        ],
+        "market_data": "SOL/USD live spot (Kraken): $57.92 (24h range: $54.61 - $58.47, 30d realized annualized vol: ~84%).\nDistance from live spot to $50.00: -13.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.3d (1-sigma move = +/-16.0%, distance = 0.92 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
+      }
+    },
+    {
+      "id": 3743,
+      "ts": "2026-12-18T22:46:56.031177+00:00",
+      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.3200",
+      "p_blended": "0.1371",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle high/low up to Dec 31, 2026, 23:59 ET.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin has high volatility (~86% annualized) and needs a ~19.8% rally from current levels (~$45,911) over roughly two weeks, which is well within historical fat-tail crypto swing capabilities.",
+        "bear_case": "Time remaining is short (less than two weeks), and current spot price is significantly below $55,000, requiring a sharp and rapid momentum reversal that may not materialize without a major unexpected catalyst.",
+        "summary_de": "Bitcoin liegt aktuell rund zwanzig Prozent unter der Marke von 55.000 US-Dollar, und die verbleibende Zeit bis zum Jahresende ist sehr kurz, obwohl die hohe Volatilität eine kleine Chance auf einen raschen Ausbruch lässt.",
+        "news_used": [
+          "Claude AI Bitcoin Price Prediction: $55,000 by End of 2027 - Cryptonews"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,911.90 (24h range: $43,772.80 - $46,178.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $55,000.00: +19.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.3d (1-sigma move = +/-16.3%, distance = 1.10 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3742,
+      "ts": "2026-12-18T22:46:54.197704+00:00",
+      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
+      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8230",
+      "p_blind": "0.8500",
+      "p_blended": "0.8372",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0202",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on the CDC official measles case counter for 2026, ending December 31, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Recent news headlines and CDC reports indicate that measles cases in the U.S. in 2026 are actively closing in on the 10,000 threshold with days remaining in the year.",
+        "bear_case": "Historically, U.S. measles outbreaks rarely approach 10,000 cases annually since elimination, and final verification may lag or stay just below the milestone.",
+        "summary_de": "Aktuelle Berichte und CDC-Daten zeigen, dass die Masernfälle in den USA im Jahr 2026 kurz vor dem Erreichen oder Überschreiten der Schwelle von 10.000 Fällen stehen.",
+        "news_used": [
+          "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NewsBreak: Local News & Alerts",
+          "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
+          "House votes to approve Chinese car ban, sends to Trump - NBC News",
+          "CDC warns COVID-19 hospitalizations could surpass 10,000 in the week before Christmas as a new variant spreads - Latin Times"
+        ]
+      }
+    },
     {
       "id": 3741,
       "ts": "2026-12-18T22:32:14.122130+00:00",
@@ -4612,7 +4741,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T22:45:47.033996+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual commencement of a military offensive intended to establish control over Cuban land territory by December 31, 2026.",
@@ -4647,7 +4776,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T22:45:45.724073+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official CDC measles case counter for 2026, ending December 31, 2026.",
@@ -4714,7 +4843,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T22:45:46.369638+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is strictly determined by Binance BTC/USDT 1-minute candle High price during December 14-20, ending Dec 20 at 11:59 PM ET.",
@@ -5004,7 +5133,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T22:45:47.033996+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal military offensive to establish control over Cuban land territory by December 31, 2026.",
@@ -5163,7 +5292,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T22:45:45.724073+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the official CDC measles case counter for the calendar year 2026.",
@@ -5239,147 +5368,6 @@
         "summary_de": "Eine Bewertung von 2 Billionen US-Dollar bis Ende 2026 erfordert einen enormen privaten Marktsprung, der angesichts der aktuellen wirtschaftlichen und wettbewerblichen Bedingungen unwahrscheinlich ist.",
         "news_used": [
           "EPL: 2027 Champion: Brighton (Polymarket): chart and data - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 3720,
-      "ts": "2026-12-18T20:31:50.745287+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8490",
-      "p_blind": "0.2500",
-      "p_blended": "0.6169",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2278",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T21:45:47.916499+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on the official head of state of Venezuela on Dec 31, 2026, or per UN protocol if disputed.",
-        "base_rate": 0.35,
-        "bull_case": "Maduro has maintained an iron grip on the military and state apparatus despite international pressure and disputed elections, making sudden removal difficult.",
-        "bear_case": "Recent U.S. legal indictments, intense geopolitical isolation, and internal instability significantly threaten his grip on power through the end of 2026.",
-        "summary_de": "Trotz seiner historischen Kontrolle über den Staatsapparat ist Nicolás Maduro starkem internationalen Druck und anhaltender Instabilität ausgesetzt, was seine Machtposition bis Ende 2026 gefährdet.",
-        "news_used": [
-          "The Farce Against Nicolás Maduro Has Entered the Courtroom - Jacobin",
-          "Ousted Venezuelan Leader Nicolas Maduro Urges U.S. Judge to Dismiss Charges on Sovereign Immunity Grounds - 재경일보",
-          "Ex-Venezuelan President Maduro claims sovereign immunity in US court - Mathrubhumi English",
-          "Nicolas Maduro urges U.S. judge to end his criminal case - NPR",
-          "Venezuelan President Maduro, wife move to dismiss US charges on immunity - The Assam Tribune",
-          "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution - The Washington Post"
-        ]
-      }
-    },
-    {
-      "id": 3719,
-      "ts": "2026-12-18T20:17:23.271049+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8535",
-      "p_blind": "0.0200",
-      "p_blended": "0.3242",
-      "confidence": "0.9000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.5308",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T21:45:47.916499+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt definiert klar den Status als offizielles Staatsoberhaupt basierend auf der venezolanischen Regierung oder der UN-Protokollliste zum Stichtag.",
-        "base_rate": 0.05,
-        "bull_case": "Unterstützer argumentieren, dass das Regime in Caracas trotz internationalem Druck und rechtlichen Schritten weiterhin die physische und institutionelle Kontrolle über den Staatsapparat ausübt.",
-        "bear_case": "Aktuelle Medienberichte und die juristische Verfolgung sowie der Verlust des offiziellen Status machen deutlich, dass Maduro bereits als 'ousteds' (abgesetztes) Staatsoberhaupt gilt und die Macht abgegeben hat.",
-        "summary_de": "Da Berichte und Gerichtsverfahren belegen, dass Nicolás Maduro bereits abgesetzt wurde und nicht mehr das Amt des Staatsoberhauptes innehat, ist eine Rückkehr vor Jahresende äußerst unwahrscheinlich.",
-        "news_used": [
-          "Ousted Venezuelan Leader Nicolas Maduro Urges U.S. Judge to Dismiss Charges on Sovereign Immunity Grounds - 재경일보",
-          "Ex-Venezuelan President Maduro claims sovereign immunity in US court - Mathrubhumi English",
-          "Nicolas Maduro urges U.S. judge to end his criminal case - NPR",
-          "Venezuelan President Maduro, wife move to dismiss US charges on immunity - The Assam Tribune",
-          "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution - The Washington Post",
-          "Nicolas Maduro again asks court to dismiss US charges - Inner East Review"
-        ]
-      }
-    },
-    {
-      "id": 3718,
-      "ts": "2026-12-18T20:17:19.700990+00:00",
-      "market_id": "0x01e09f3336041a144a98233a6f571a30fa000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $48,000 on December 21?",
-      "category": "crypto",
-      "end_date": "2026-12-21T17:00:00+00:00",
-      "market_price": "0.0950",
-      "p_blind": "0.3200",
-      "p_blended": "0.1791",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T20:30:57.520139+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the Binance 1 minute candle Close for BTC/USDT at 12:00 ET on Dec 21, 2026.",
-        "base_rate": 0.3,
-        "bull_case": "Bitcoin has rebounded strongly to around $45,600 and momentum could carry it up another 5.2% over the next three days given high volatility.",
-        "bear_case": "Bitcoin currently trades near $45,600, requiring a ~5.2% gain within 72 hours, which is a steep hurdle despite high volatility.",
-        "summary_de": "Bitcoin handelt aktuell um 45.600 USD und müsste innerhalb von drei Tagen um mehr als 5 Prozent steigen, um die Schwelle von 48.000 USD zu überschreiten.",
-        "news_used": [
-          "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-          "Here’s what happened in crypto today",
-          "Bitcoin Price Today: BTC Holds Near $47,900 and Is on Track to End Its Nine-Week Losing Streak - BBN Times",
-          "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io",
-          "Crypto news: Bitcoin climbs back above $45,500 as altcoins follow - CryptoTicker.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,636.70 (24h range: $43,772.80 - $46,180.30, 30d realized annualized vol: ~85%).\nDistance from live spot to $48,000.00: +5.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.9d (1-sigma move = +/-7.6%, distance = 0.67 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 3717,
-      "ts": "2026-12-18T20:17:13.784121+00:00",
-      "market_id": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0435",
-      "p_blind": "0.0200",
-      "p_blended": "0.0288",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0152",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official announcement of resignation or removal as CEO between market creation and Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.05,
-        "bull_case": "Recent political and board turbulence could lead to further sudden executive changes given the chaotic events of November 2026.",
-        "bear_case": "Jensen Huang was just reinstated on November 23, 2026, and NVIDIA's board recently defended bringing him back because there is no replacement, making another resignation or removal within weeks highly unlikely.",
-        "summary_de": "Da Jensen Huang erst kürzlich vom Vorstand nach kurzer Abwesenheit wieder als CEO eingesetzt wurde, ist eine erneute Rücktrittserklärung oder Entlassung vor Jahresende äußerst unwahrscheinlich.",
-        "news_used": [
-          "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned — letter suggests board planned to reinstate Huang",
-          "Nvidia tells Congress it brought Jensen Huang back as it had no obvious replacement - Quartz",
-          "Nvidia Says It Had to Reinstate Jensen Huang Because No One Else Could Replace Him - Yahoo Finance",
-          "Nvidia's Board Reportedly Explained Congress Why it Quickly Reinstated Jensen Huang at The Helm - Yahoo",
-          "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report - Yahoo Finance",
-          "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back - The New York Times"
         ]
       }
     }
@@ -6538,6 +6526,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2985,
+      "ts": "2026-12-18T22:46:59.293854+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1240,
+      "candidates_found": 55,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.92,
+      "errors": []
+    },
+    {
       "id": 2984,
       "ts": "2026-12-18T22:32:14.234071+00:00",
       "dry_run": 0,
@@ -6777,20 +6777,6 @@
         "Forecaster error for 0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
         "Forecaster error for 0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
         "Forecaster error for 0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 2965,
-      "ts": "2026-12-18T17:31:52.312097+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1177,
-      "candidates_found": 59,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 56.82,
-      "errors": [
-        "Forecaster error for 0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
