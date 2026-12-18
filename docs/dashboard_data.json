@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:02:04.447131+00:00",
+  "generated_at": "2026-12-18T04:17:28.753813+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2202,
     "brier_market_score": 0.1789,
     "brier_unique_markets": 251,
-    "total_forecasts": 3603,
+    "total_forecasts": 3606,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -202,13 +202,6 @@
       "equity": 10083.03,
       "cash": 10083.03,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T08:02:16.580663+00:00",
-      "equity": 10083.03,
-      "cash": 9897.06,
-      "deployed_pct": 1.84,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T08:16:33.209409+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T04:17:28.287812+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,111 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3606,
+      "ts": "2026-12-18T04:17:28.283915+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4140",
+      "p_blind": "0.4800",
+      "p_blended": "0.4386",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0246",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT during December 2026.",
+        "base_rate": 0.51,
+        "bull_case": "Bitcoin is trading around $44,683 and needs a 10.5% drop to hit $40,000. With high crypto volatility (~85% annualized) and roughly two weeks remaining in December, flash crashes or sharp liquidation cascades frequently span double-digit percentage moves.",
+        "bear_case": "Bitcoin currently sits comfortably above $45,000 with strong support around the $40,000 psychological floor, and shorts may be overcrowded making deep sweeps less likely before the end of the month.",
+        "summary_de": "Bitcoin handelt nahe 44.600 USD, wodurch ein Rücksetzer auf 40.000 USD im Dezember bei hoher Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin's $40,000 Floor: Analyst Says Shorts Are Too Crowded to Break It - BigGo Finance",
+          "Bitcoin trades above $45,000 as US spot ETFs se... - Pluang",
+          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News",
+          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,683.20 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -10.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.0d (1-sigma move = +/-16.6%, distance = 0.67 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3605,
+      "ts": "2026-12-18T04:17:24.345188+00:00",
+      "market_id": "0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.3175",
+      "p_blind": "0.2200",
+      "p_blended": "0.2693",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0577",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic opening weekend figure, or Box Office Mojo as fallback.",
+        "base_rate": 0.15,
+        "bull_case": "Massive global opening and strong international momentum indicate unprecedented demand, potentially pushing domestic opening past historical $350M+ records.",
+        "bear_case": "A $340m-$360m domestic opening weekend would shatter all-time domestic records (currently held by Avengers: Endgame at $357.1M); achieving this precise ultra-high bracket is historically rare and faces stiff competition and mixed reviews.",
+        "summary_de": "Trotz starker internationaler Startzahlen bleibt ein US-Wochenende im extrem hohen Bereich zwischen 340 und 360 Millionen US-Dollar historisch gesehen eine enorme Hürde.",
+        "news_used": [
+          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook",
+          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
+          "'Dunesday' draws crowds to cinemas for epic box office battle - Reuters",
+          "Avengers Doomsday box office collection day 1: MCU film defies bad reviews to mint ₹131 crore, beats Baahubali 2, Dhurandhar 2 on their home",
+          "Avengers: Doomsday Already Breaking Box Office Records After Just 1 Day - ComicBook.com",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk"
+        ]
+      }
+    },
+    {
+      "id": 3604,
+      "ts": "2026-12-18T04:17:18.639249+00:00",
+      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.4730",
+      "p_blind": "0.1800",
+      "p_blended": "0.3180",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1355",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on official domestic 3-day weekend box office from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Massive global opening and strong international debuts indicate peak blockbuster demand, putting domestic projections firmly in the upper hundreds of millions.",
+        "bear_case": "An opening weekend domestic gross between 360m and 400m is an extremely narrow and exceptionally high bracket, historically achieved by only a tiny fraction of MCU films.",
+        "summary_de": "Obwohl der Film stark anläuft, liegt das sehr enge und historisch seltene Zielband zwischen 360 und 400 Millionen US-Dollar für das Eröffnungswochenende im Inland am oberen Rand der Erwartungen.",
+        "news_used": [
+          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook",
+          "Avengers: Doomsday Box Office Collection Day 1: Film Becomes Hollywood's Biggest Opener In India With Rs 131 Crore Despite Backlash - NDTV",
+          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
+          "Avengers Doomsday box office collection day 1: Robert Downey Jr's MCU film opens at Rs 130 crore, beats Spide - India.com",
+          "Avengers Doomsday Box Office Collection Day 1 Live Updates: Robert Downey Jr film earns over Rs 155 cr in India - The Indian Express",
+          "'Dunesday': Fans Hit Theaters For 'Dune' And 'Avengers: Doomsday' - Barron's"
+        ]
+      }
+    },
     {
       "id": 3603,
       "ts": "2026-12-18T04:02:04.121598+00:00",
@@ -4734,7 +4839,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T04:16:09.389565+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Binance 1-minute high price threshold rule, clear and verifiable.",
@@ -4800,7 +4905,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T04:16:09.389565+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT high candles through Dec 31, 11:59 PM ET.",
@@ -5059,7 +5164,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T04:16:11.326299+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag verlangt, dass eine Binance 1-Minuten-Kerze für BTC/USDT im Zeitraum vom 14. bis 20. Dezember einen Höchstpreis von mindestens $48.000 erreicht.",
@@ -5196,7 +5301,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T04:16:11.326299+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle high reaching or exceeding $48,000 before the end of December 20, 2026.",
@@ -5276,104 +5381,6 @@
           "Nicolás Maduro Seeks to Dismiss U.S. Charges, Claims Immunity - Law Commentary",
           "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case"
         ]
-      }
-    },
-    {
-      "id": 3581,
-      "ts": "2026-12-18T00:46:45.477950+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.3880",
-      "p_blind": "0.3500",
-      "p_blended": "0.3718",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0172",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T01:31:12.010973+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on final domestic 3-day opening weekend figures from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.25,
-        "bull_case": "Early massive international and domestic advance ticket sales and record-breaking Day 1 numbers indicate unprecedented hype, pointing toward a historic opening weekend near or above $360m.",
-        "bear_case": "A $360m–$400m domestic opening weekend would shatter all-time domestic records (surpassing Avengers: Endgame's $357m), making the 360m-400m range an extraordinarily high hurdle despite strong early reports.",
-        "summary_de": "Frühzeitige Rekordzahlen und starke Vorverkäufe deuten auf ein historisch hohes Einspielergebnis hin, wobei ein inländisches Startwochenende von 360 bis 400 Millionen US-Dollar aufgrund der extremen Bestmarken von Endgame jedoch sehr ambitioniert bleibt.",
-        "news_used": [
-          "Avengers: Doomsday Already Breaking Box Office Records After Just 1 Day - ComicBook.com",
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Avengers: Doomsday Breaks 5-Year Hollywood Box Office Record Before US Debut - Comic Book Resources",
-          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
-          "'Avengers: Doomsday' crosses USD 100 million at international box office on opening day despite poor revi - The Times of India",
-          "Major Doomsday Box Office Record Slips Away After Updated Projections - ComicBook.com"
-        ]
-      }
-    },
-    {
-      "id": 3580,
-      "ts": "2026-12-18T00:46:43.609161+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8320",
-      "p_blind": "0.0500",
-      "p_blended": "0.3058",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.5198",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T04:01:16.896782+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on official government recognition or UN listing as head of state on December 31, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Maduro has maintained domestic military control despite immense international pressure and contested elections.",
-        "bear_case": "Recent news headlines indicate ongoing U.S. criminal proceedings and describe him as the 'former Venezuelan leader', showing that his regime has likely fallen or lost official power by late 2026.",
-        "summary_de": "Aktuelle Berichte und juristische Verfahren deuten darauf hin, dass Nicolás Maduro bereits als ehemaliger Machthaber gilt und Ende 2026 nicht mehr im Amt sein wird.",
-        "news_used": [
-          "International coalition of lawyers groups urges US court to dismiss case against Nicolás Maduro and Cilia Flores - Struggle-La Lucha",
-          "Former Venezuelan leader Nicolás Maduro and his wife request dismissal based on sovereign immunity - CBS News",
-          "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution - The Washington Post",
-          "Nicolás Maduro Seeks to Dismiss U.S. Charges, Claims Immunity - Law Commentary",
-          "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
-          "Nicolás Maduro case: The ex-Venezuelan president has sovereign immunity and criminal charges against him should be dropped, defense says - N"
-        ]
-      }
-    },
-    {
-      "id": 3579,
-      "ts": "2026-12-18T00:32:06.755838+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0990",
-      "p_blind": "0.0100",
-      "p_blended": "0.0486",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0584",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T01:31:10.623107+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires US-initiated kinetic strike impacting ground territory of Cuba by Dec 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "An unexpected escalation or geopolitical crisis could prompt sudden kinetic action.",
-        "bear_case": "There is no ongoing military conflict, diplomatic tension, or active preparation for hostilities between the US and Cuba.",
-        "summary_de": "Ein US-Militärschlag gegen Kuba innerhalb der verbleibenden zwei Wochen ist historisch und aktuell extrem unwahrscheinlich, da keinerlei geopolitische Krisen oder Vorbereitungen vorliegen.",
-        "news_used": []
       }
     }
   ],
@@ -6531,6 +6538,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2923,
+      "ts": "2026-12-18T04:17:28.288198+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1114,
+      "candidates_found": 70,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 81.5,
+      "errors": []
+    },
+    {
       "id": 2922,
       "ts": "2026-12-18T04:02:04.128785+00:00",
       "dry_run": 0,
@@ -6759,20 +6778,6 @@
       "trades_executed": 0,
       "duration_sec": 64.54,
       "errors": []
-    },
-    {
-      "id": 2903,
-      "ts": "2026-12-17T22:02:20.912045+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1137,
-      "candidates_found": 72,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 76.07,
-      "errors": [
-        "Forecaster error for 0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
