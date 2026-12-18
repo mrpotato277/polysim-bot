@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:46:49.140073+00:00",
+  "generated_at": "2026-12-18T03:02:14.882452+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.221,
     "brier_market_score": 0.1795,
     "brier_unique_markets": 250,
-    "total_forecasts": 3594,
+    "total_forecasts": 3596,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "politics": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-11T03:00:00+00:00",
-      "equity": 10141.08,
-      "cash": 10141.08,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-11T04:00:00+00:00",
       "equity": 10144.19,
@@ -202,13 +196,6 @@
       "equity": 10113.04,
       "cash": 10113.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T06:46:42.014439+00:00",
-      "equity": 10123.06,
-      "cash": 9897.06,
-      "deployed_pct": 2.23,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T07:00:00+00:00",
@@ -4542,6 +4529,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T03:02:14.359310+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4556,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3596,
+      "ts": "2026-12-18T03:02:14.357035+00:00",
+      "market_id": "0x01fee1cce52be924730cca9a7f9af535d3000000000000000000000000000000",
+      "question": "Will Bitcoin reach $60,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0435",
+      "p_blind": "0.0400",
+      "p_blended": "0.0424",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0016",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT high candles through Dec 31, 11:59 PM ET.",
+        "base_rate": 0.08,
+        "bull_case": "Bitcoin historically exhibits massive upside volatility and sudden short squeezes capable of rapid 35% rallies within a couple of weeks during crypto bull runs.",
+        "bear_case": "BTC is currently trading around $44,620, requiring a massive +34.5% surge in less than two weeks with no major bullish catalysts or momentum present.",
+        "summary_de": "Bitcoin müsste innerhalb von knapp zwei Wochen um über 34 Prozent steigen, was bei dem aktuellen Kurs von rund 44.620 USD und fehlenden bullischen Impulsen höchst unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,620.90 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $60,000.00: +34.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 14.1d (1-sigma move = +/-16.7%, distance = 1.78 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3595,
+      "ts": "2026-12-18T03:02:12.294345+00:00",
+      "market_id": "0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.3435",
+      "p_blind": "0.1200",
+      "p_blended": "0.2086",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1272",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
+        "base_rate": 0.15,
+        "bull_case": "Massive global hype and strong early international numbers indicate unprecedented demand that could push domestic weekend grosses to historic highs around $340M–$360M.",
+        "bear_case": "An opening weekend of $340M–$360M would shatter all-time domestic records (surpassing Avengers: Endgame's $357M), making it an extreme outlier and statistically unlikely compared to standard projections of $200M–$300M.",
+        "summary_de": "Ein inländisches Startwochenende im Bereich von 340 bis 360 Millionen US-Dollar würde den bisherigen Rekord von Endgame übertreffen, weshalb diese extrem hohe Spanne historisch unwahrscheinlich ist.",
+        "news_used": [
+          "Avengers: Doomsday tops Korea box office with 1.05 million admissions - Chosunbiz",
+          "Avengers Doomsday Box Office Collection Day 1 Live Updates: Robert Downey Jr film earns over Rs 155 cr in India - The Indian Express",
+          "'Dunesday' draws crowds to cinemas for epic box office battle - Reuters",
+          "Avengers Doomsday box office collection day 1: MCU film defies bad reviews to mint ₹131 crore, beats Baahubali 2, Dhurandhar 2 on their home",
+          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk"
+        ]
+      }
+    },
     {
       "id": 3594,
       "ts": "2026-12-18T02:46:48.819108+00:00",
@@ -4615,7 +4673,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T03:01:06.262658+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Pete Hegseth ceases to be Secretary of Defense by December 31, 2027 (or announced by then).",
@@ -5271,7 +5329,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-18T00:01:03.354008+00:00",
+      "last_checked_ts": "2026-12-18T03:01:08.881411+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle high/low up to Dec 31, 2026, 11:59 PM ET.",
@@ -5312,69 +5370,6 @@
         "summary_de": "Ethereum handelt derzeit bei rund 1448 USD und müsste innerhalb der verbleibenden Tage des Zeitfensters um etwa 10,5 Prozent steigen, um die 1600-USD-Marke auf Binance zu erreichen. Angesichts der hohen Volatilität und Fat Tails ist dies zwar möglich, aber angesichts des aktuellen Abstands eher unwahrscheinlich.",
         "news_used": [],
         "market_data": "ETH/USD live spot (Kraken): $1,447.97 (24h range: $1,351.00 - $1,508.91, 30d realized annualized vol: ~78%).\nDistance from live spot to $1,600.00: +10.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.2d (1-sigma move = +/-7.4%, distance = 1.36 sigma): Gaussian one-touch ('dip/reach/hit') "
-      }
-    },
-    {
-      "id": 3571,
-      "ts": "2026-12-17T23:31:58.255116+00:00",
-      "market_id": "0x1651654cff5bf93ed63b4f9cc15f6edb8527cfb8ebedf34e6bf20f8001d00b09",
-      "question": "Marine Le Pen French presidential odds leader on December 31?",
-      "category": "politics",
-      "end_date": "2026-12-31T17:00:00+00:00",
-      "market_price": "0.8365",
-      "p_blind": "0.5000",
-      "p_blended": "0.7731",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0719",
-      "strategy_type": "news_lag",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T01:31:11.515785+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Relies on a specific third-party aggregator (PredictionMarketOdds.com) and exact hourly odds values at a specific ET time window.",
-        "base_rate": 0.45,
-        "bull_case": "Marine Le Pen has consistently polled near the top for the 2027 French presidential election and frequently leads betting markets.",
-        "bear_case": "Competitors like Gabriel Attal, Édouard Philippe, or other rising figures could surge in odds by late December, or judicial/political developments could affect her standing.",
-        "summary_de": "Marine Le Pen gehört traditionell zu den Favoriten bei den französischen Präsidentschaftswetten, allerdings bleibt der genaue Ausgang von tagesaktuellen Quotenänderungen bis Jahresende abhängig.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3570,
-      "ts": "2026-12-17T23:31:56.970253+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1480",
-      "p_blind": "0.1800",
-      "p_blended": "0.1595",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0115",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T00:30:56.124169+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the officially recognized head of state of Venezuela on Dec 31, 2026, relying on government or UN protocol status.",
-        "base_rate": 0.15,
-        "bull_case": "Delcy Rodríguez wields significant executive power and handles key internal and external state functions, making her a potential successor or acting head if the current leadership structure shifts.",
-        "bear_case": "Nicolás Maduro remains firmly in control of the executive branch and security apparatus, and opposition figures or alternative insiders like Diosdado Cabello also compete for influence, keeping the probability of her formally holding the presidency low by the end of 2026.",
-        "summary_de": "Obwohl Delcy Rodríguez eine zentrale Rolle im venezolanischen Machtapparat einnimmt, bleibt Nicolás Maduro der offizielle Staatschef, weshalb eine Ablösung bis Jahresende 2026 eher unwahrscheinlich ist.",
-        "news_used": [
-          "Trump, Machado are on 'completely opposite paths' on Venezuelan oil and democracy - WLRN",
-          "EU Keeps Venezuela Sanctions in Place as Spain Delays Decision on Delcy Rodríguez - Latin Times",
-          "Venezuela frees at least 225 prisoners, rights group says - Reuters",
-          "Delcy Rodríguez Rejects EU Pressure and Pledges UK-Held Gold to Venezuelan Workers - Orinoco Tribune",
-          "The EU extends sanctions on Delcy Rodríguez for three weeks pending the new Feijóo Government in Spain - El Constitucional",
-          "The PSOE points to Feijóo as the only EU leader who defends imposing sanctions on Delcy Rodríguez - Demócrata"
-        ]
       }
     }
   ],
@@ -6532,6 +6527,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2919,
+      "ts": "2026-12-18T03:02:14.360408+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1123,
+      "candidates_found": 76,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.6,
+      "errors": []
+    },
+    {
       "id": 2918,
       "ts": "2026-12-18T02:46:48.820850+00:00",
       "dry_run": 0,
@@ -6761,18 +6768,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 85.22,
-      "errors": []
-    },
-    {
-      "id": 2899,
-      "ts": "2026-12-17T20:47:09.095803+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1104,
-      "candidates_found": 56,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 82.99,
       "errors": []
     }
   ]
