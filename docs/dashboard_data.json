@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:47:08.878492+00:00",
+  "generated_at": "2026-12-18T11:02:15.067508+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 254,
-    "total_forecasts": 3662,
+    "total_forecasts": 3665,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "politics": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-11T11:00:00+00:00",
-      "equity": 10137.25,
-      "cash": 10137.25,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-11T12:00:00+00:00",
       "equity": 10125.96,
@@ -196,13 +190,6 @@
       "equity": 10062.33,
       "cash": 10062.33,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T13:46:42.839316+00:00",
-      "equity": 10050.09,
-      "cash": 9897.06,
-      "deployed_pct": 1.52,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T14:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T11:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-18T11:02:14.702811+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,102 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3665,
+      "ts": "2026-12-18T11:02:14.699564+00:00",
+      "market_id": "0x9858a10c1e101d12aa68cb2e7952e6151bb4ea7e0652aec5187a723811561bd4",
+      "question": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-05T04:59:00+00:00",
+      "market_price": "0.1505",
+      "p_blind": "0.2000",
+      "p_blended": "0.1626",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0206",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly depends on Nasdaq Private Market (NPM) valuation data published by January 1, 2027.",
+        "base_rate": 0.15,
+        "bull_case": "Rapid AI scaling, surging enterprise demand, and massive late-stage funding rounds could propel private market valuation past $2.25T.",
+        "bear_case": "A $2.25T valuation requires unprecedented growth from late 2024/2025 levels within a tight timeframe, and private market transactions may not reach this threshold before December 31, 2026.",
+        "summary_de": "Anthropic müsste im privaten Markt bis Ende 2026 eine Bewertung von 2,25 Billionen US-Dollar erreichen, was trotz starken Wachstums eine extrem hohe Hürde darstellt.",
+        "news_used": [
+          "UEFA Champions League: 2027 Champion: Como (Polymarket) - Quantisnow"
+        ]
+      }
+    },
+    {
+      "id": 3664,
+      "ts": "2026-12-18T11:02:11.607873+00:00",
+      "market_id": "0x01d1e7bb86f96fd575248361e44965b7a4000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0750",
+      "p_blind": "0.0300",
+      "p_blended": "0.0576",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0204",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance 1-minute candle Low prices for ETH/USDT during December.",
+        "base_rate": 0.05,
+        "bull_case": "High macro volatility and a weak broader crypto market could trigger a sudden flash crash down to $1,000 within the remaining days of December.",
+        "bear_case": "ETH currently trades around $1,439, requiring a ~30.5% drop in a short timeframe, and downward momentum has not yet breached key support near current levels.",
+        "summary_de": "Ethereum müsste im Dezember noch um über 30 Prozent fallen, um die Marke von 1.000 USD zu erreichen, was bei der aktuellen Volatilität unwahrscheinlich, aber angesichts von Krypto-Fat-Tails nicht ausgeschlossen ist.",
+        "news_used": [
+          "Ethereum Price Below $1,400: Is ETH Heading to $1,000 or $2,000? - SunCrypto"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,439.15 (24h range: $1,413.09 - $1,508.91, 30d realized annualized vol: ~77%).\nDistance from live spot to $1,000.00: -30.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.7d (1-sigma move = +/-15.0%, distance = 2.43 sigma): Gaussian one-touch ('dip/reach/hit'"
+      }
+    },
+    {
+      "id": 3663,
+      "ts": "2026-12-18T11:02:06.920897+00:00",
+      "market_id": "0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.2380",
+      "p_blind": "0.2200",
+      "p_blended": "0.2299",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0261",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on The Numbers domestic 3-day opening weekend figure, or Box Office Mojo as fallback.",
+        "base_rate": 0.15,
+        "bull_case": "An all-time record preview gross of $72M+ and massive global performance heavily point toward an unprecedented opening weekend scale that could land inside or above the $340m-$360m bracket.",
+        "bear_case": "A $72M preview suggests a massive front-loaded opening weekend that could easily exceed $360m, pushing it out of the specific 340m-360m range.",
+        "summary_de": "Der historische Vorschau-Rekord von über 72 Millionen US-Dollar deutet auf ein extrem starkes Einspielergebnis hin, wobei das genaue Wochenendfenster von 340 bis 360 Millionen von einer möglichen Frontlastigkeit bedroht ist.",
+        "news_used": [
+          "Avengers: Doomsday hits $500 million as it drops to lowest-rated MCU movie ever - Digital Spy",
+          "Avengers Doomsday's Rs 43 Cr Hindi Net Beats 7 of Bollywood's Top 10 Openers of 2026 - Sacnilk",
+          "‘Avengers: Doomsday’ Smashes $100 Million USD Overseas on Day One - Hypebeast",
+          "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+ - Deadline",
+          "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
+          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook"
+        ]
+      }
+    },
     {
       "id": 3662,
       "ts": "2026-12-18T10:47:08.479081+00:00",
@@ -5043,7 +5139,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T11:01:07.889780+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the final 3-day domestic opening weekend box office figure from The Numbers or Box Office Mojo.",
@@ -5289,108 +5385,6 @@
           "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
           "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook"
         ]
-      }
-    },
-    {
-      "id": 3640,
-      "ts": "2026-12-18T08:31:58.907694+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.6075",
-      "p_blind": "0.1200",
-      "p_blended": "0.3457",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.2529",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T10:45:49.970212+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "Massive global opening and strong hype could push domestic box office toward the upper end of historical blockbuster ranges, landing in the 360m-400m bracket.",
-        "bear_case": "Recent forecasts dropped by 10% in North America and high-end Marvel openings rarely exceed $350m domestically, with Endgame's record being $357m.",
-        "summary_de": "Trotz starker internationaler Zahlen und hohem Hype liegt das inländische Eröffnungswochenende historisch gesehen fast immer unter 360 Millionen, selbst für Rekordfilme wie Endgame.",
-        "news_used": [
-          "Dune 3 vs. Avengers: Doomsday: Can Dunesday Deliver the Biggest Box Office Weekend in Hollywood History? - High On Films",
-          "‘Avengers: Doomsday’ Smashes $100 Million USD Overseas on Day One - Hypebeast",
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Avengers: Doomsday China Box Office: Crashes 64% On Day 2 Despite Scoring 2nd Biggest Post-COVID Thursday For CBMs - Koimoi",
-          "Avengers: Doomsday box office silences the fatigue talk - Gulf News",
-          "Avengers Doomsday's Box Office Forecasts Drop by 10% in North America and 43% in China Despite 84% Audience Score - Sacnilk"
-        ]
-      }
-    },
-    {
-      "id": 3639,
-      "ts": "2026-12-18T08:31:56.342967+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8445",
-      "p_blind": "0.7800",
-      "p_blended": "0.8166",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0304",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T09:31:15.808660+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on official head of state status on Dec 31, 2026, relying on government or UN recognition.",
-        "base_rate": 0.75,
-        "bull_case": "Maduro has maintained control of the state apparatus and security forces despite international pressure and disputed elections, cementing his de facto power.",
-        "bear_case": "Internal instability, severe economic crisis, or unexpected external interventions could abruptly depose him before the deadline.",
-        "summary_de": "Trotz internationaler Drucks und anhaltender Vorwürfe hat Nicolás Maduro den Staatsapparat fest im Griff, was eine Fortführung seiner Herrschaft bis Ende 2026 wahrscheinlich macht.",
-        "news_used": [
-          "Venezuelan President Maduro, wife move to dismiss US charges on immunity - The Assam Tribune",
-          "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution - The Washington Post",
-          "Nicolas Maduro again asks court to dismiss US charges - Inner East Review",
-          "| Kyabram Free Press - Kyabram Free Press",
-          "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity - Al Jazeera",
-          "International coalition of lawyers groups urges US court to dismiss case against Nicolás Maduro and Cilia Flores - Struggle-La Lucha"
-        ]
-      }
-    },
-    {
-      "id": 3638,
-      "ts": "2026-12-18T08:31:54.637938+00:00",
-      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $35,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.2200",
-      "p_blended": "0.1609",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0309",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T09:31:16.559920+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary condition based on Binance 1-minute BTC/USDT low candle hitting or dropping below $35,000 before month-end.",
-        "base_rate": 0.18,
-        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, and a sharp macro shock or cascading liquidation event could easily shave over 20 percent off spot within the remaining days of December.",
-        "bear_case": "Bitcoin is currently trading near $44,600, requiring a massive ~21.5% drop in less than two weeks without any immediate bearish catalysts driving such a severe drawdown.",
-        "summary_de": "Bitcoin handelt stabil über 44.000 USD, wodurch ein plötzlicher Rücksetzer auf 35.000 USD in den verbleibenden Dezembertagen trotz Krypto-Volatilität ein unwahrscheinliches, wenngleich durch Fat-Tails mögliches Ereignis bleibt.",
-        "news_used": [
-          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io",
-          "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says - Bitcoin News"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,599.20 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -21.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.9d (1-sigma move = +/-16.5%, distance = 1.47 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6548,6 +6542,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2945,
+      "ts": "2026-12-18T11:02:14.703627+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1130,
+      "candidates_found": 63,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.96,
+      "errors": []
+    },
+    {
       "id": 2944,
       "ts": "2026-12-18T10:47:08.492140+00:00",
       "dry_run": 0,
@@ -6775,18 +6781,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 61.42,
-      "errors": []
-    },
-    {
-      "id": 2925,
-      "ts": "2026-12-18T04:46:54.659255+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1138,
-      "candidates_found": 73,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 74.9,
       "errors": []
     }
   ]
