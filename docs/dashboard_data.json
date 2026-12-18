@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:46:40.687200+00:00",
+  "generated_at": "2026-12-18T00:02:16.598331+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2194,
     "brier_market_score": 0.1802,
     "brier_unique_markets": 249,
-    "total_forecasts": 3574,
+    "total_forecasts": 3576,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "politics": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-11T00:00:00+00:00",
-      "equity": 10158.05,
-      "cash": 10158.05,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-11T01:00:00+00:00",
       "equity": 10141.51,
@@ -202,13 +196,6 @@
       "equity": 10104.28,
       "cash": 10104.28,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T03:46:50.460345+00:00",
-      "equity": 10106.82,
-      "cash": 9897.06,
-      "deployed_pct": 2.08,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T04:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T00:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-18T00:02:16.177824+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3576,
+      "ts": "2026-12-18T00:02:16.169408+00:00",
+      "market_id": "0x0176200eaf1e8f48a5c98675493b64fac0000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $38,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0560",
+      "p_blind": "0.0500",
+      "p_blended": "0.0542",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0068",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low candles between December 14 and December 20, 2026.",
+        "base_rate": 0.04,
+        "bull_case": "Crypto markets exhibit heavy fat tails and flash crashes, meaning a sudden 15.3% drop over the remaining days of the window is non-zero probability given high 30-day realized volatility (~85%).",
+        "bear_case": "Bitcoin is currently trading safely above $44,800, requiring a significant multi-sigma downward shock within a very short timeframe to reach $38,000.",
+        "summary_de": "Da Bitcoin aktuell bei rund 44.850 USD handelt, ist ein Rücksetzer auf 38.000 USD innerhalb der verbleibenden Frist ein historisch eher unwahrscheinliches Ereignis, wenngleich Krypto-Volatilität ein solches Fat-Tail-Szenario nicht völlig ausschließt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,858.20 (24h range: $43,810.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $38,000.00: -15.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.2d (1-sigma move = +/-8.0%, distance = 2.08 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 3575,
+      "ts": "2026-12-18T00:02:14.551950+00:00",
+      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.3860",
+      "p_blind": "0.2800",
+      "p_blended": "0.3394",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0566",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves on domestic 3-day opening weekend via The Numbers or Box Office Mojo by January 20, 2027.",
+        "base_rate": 0.2,
+        "bull_case": "Massive global opening day and record-breaking advance bookings suggest domestic demand could reach the upper tier of historical blockbuster openings, hitting the 360m-400m range.",
+        "bear_case": "Recent updated projections and reports of mixed/poor early reviews indicate front-loaded demand might fall short of an ultra-high 360m+ domestic opening weekend.",
+        "summary_de": "Trotz starker internationaler Startzahlen und Rekord-Vorverkäufe deuten aktualisierte Projektionen darauf hin, dass ein inländisches Einspielergebnis zwischen 360 und 400 Millionen Dollar eine sehr hohe, aber erreichbare Hürde darstellt.",
+        "news_used": [
+          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
+          "Avengers: Doomsday Box Office Collection Day 1 - Sacnilk",
+          "'Avengers: Doomsday' crosses USD 100 million at international box office on opening day despite poor revi - The Times of India",
+          "Avengers: Doomsday Breaks 5-Year Hollywood Box Office Record Before US Debut - Comic Book Resources",
+          "Major Doomsday Box Office Record Slips Away After Updated Projections - ComicBook.com",
+          "Avengers: Doomsday Has Already Made Box Office History With Record-Breaking Opening - ComingSoon.net"
+        ]
+      }
+    },
     {
       "id": 3574,
       "ts": "2026-12-17T23:46:40.305007+00:00",
@@ -4614,7 +4678,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T00:01:03.354008+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle high/low up to Dec 31, 2026, 11:59 PM ET.",
@@ -4645,7 +4709,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T00:01:05.485733+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based strictly on Binance ETH/USDT 1-minute candle High price during Dec 14-20, 2026.",
@@ -5315,69 +5379,6 @@
           "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
           "Avengers: Doomsday Box Office Records: Every Record It Has Broken - Sacnilk"
         ]
-      }
-    },
-    {
-      "id": 3551,
-      "ts": "2026-12-17T21:02:27.621649+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.3165",
-      "p_blind": "0.2800",
-      "p_blended": "0.3000",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0270",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T22:30:58.400308+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on final domestic 3-day opening weekend figure from The Numbers or Box Office Mojo by January 20, 2027.",
-        "base_rate": 0.2,
-        "bull_case": "Massive international pre-sales and opening day figures show unprecedented hype, pushing domestic tracking toward the high end of the 360m-400m range.",
-        "bear_case": "While huge, $360m-$400m for a domestic 3-day weekend is extremely rare (only Endgame has crossed 350m), meaning projections could fall short of this ultra-high bracket.",
-        "summary_de": "Der Film zeigt starke internationale Startzahlen, aber ein US-Eröffnungswochenende zwischen 360m und 400m bleibt historisch extrem selten und ist daher weiterhin ambitioniert.",
-        "news_used": [
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day - Variety",
-          "Box Office: ‘Avengers: Doomsday’ Tops $125 Million Overseas Amid Signs of Post-Opening Weekend Peril - The Outside Scoop | Scott Mendelson",
-          "‘Avengers: Doomsday’ posts $101.3m international opening day box office led by China, UK record - Screen Daily",
-          "Avengers: Doomsday Breaks 5-Year Hollywood Box Office Record Before US Debut - Comic Book Resources",
-          "Avengers Doomsday creates history at India box office, Robert Downey Jr's film earns Rs 155.75 Crore... - Moneycontrol.com"
-        ]
-      }
-    },
-    {
-      "id": 3550,
-      "ts": "2026-12-17T20:47:09.088924+00:00",
-      "market_id": "0x9858a10c1e101d12aa68cb2e7952e6151bb4ea7e0652aec5187a723811561bd4",
-      "question": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-      "category": "technology",
-      "end_date": "2027-01-05T04:59:00+00:00",
-      "market_price": "0.1680",
-      "p_blind": "0.1200",
-      "p_blended": "0.1534",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0326",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-17T23:45:45.086441+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends strictly on the Nasdaq Private Market (NPM) reported price before Dec 31, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Explosive growth in AI demand and enterprise adoption could drive secondary private market valuations past the $2.25T threshold.",
-        "bear_case": "A valuation of $2.25T represents an extremely high hurdle given current macro conditions and private market liquidity constraints.",
-        "summary_de": "Eine Bewertung von 2,25 Billionen US-Dollar im privaten Markt bis Ende 2026 ist angesichts der aktuellen wirtschaftlichen Rahmenbedingungen und der hohen Hürde sehr unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6535,6 +6536,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2910,
+      "ts": "2026-12-18T00:02:16.179113+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 84,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.31,
+      "errors": []
+    },
+    {
       "id": 2909,
       "ts": "2026-12-17T23:46:40.320785+00:00",
       "dry_run": 0,
@@ -6762,18 +6775,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 108.57,
-      "errors": []
-    },
-    {
-      "id": 2890,
-      "ts": "2026-12-17T18:32:07.488374+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1137,
-      "candidates_found": 65,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 72.98,
       "errors": []
     }
   ]
