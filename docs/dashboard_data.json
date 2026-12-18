@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:47:05.067045+00:00",
+  "generated_at": "2026-12-18T09:02:39.178645+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 254,
-    "total_forecasts": 3645,
+    "total_forecasts": 3650,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "politics": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-11T09:00:00+00:00",
-      "equity": 10110.69,
-      "cash": 10110.69,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-11T10:00:00+00:00",
       "equity": 10117.53,
@@ -202,13 +196,6 @@
       "equity": 10076.51,
       "cash": 10076.51,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T12:16:37.327398+00:00",
-      "equity": 10077.09,
-      "cash": 9897.06,
-      "deployed_pct": 1.79,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T12:31:56.425739+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T09:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-18T09:02:38.750445+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,176 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3650,
+      "ts": "2026-12-18T09:02:38.743472+00:00",
+      "market_id": "0x01b6a57828b2687b3e9e53bc0a26c3edde000000000000000000000000000000",
+      "question": "Will Bitcoin reach $48,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.4200",
+      "p_blended": "0.1785",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle High price during the target week. Standard exchange feed.",
+        "base_rate": 0.35,
+        "bull_case": "BTC has recently bounced past $45,000 and high volatility (~85% annualized) means a rapid +7.6% surge to touch $48,000 over the remaining days of the window is well within fat-tail probabilities.",
+        "bear_case": "Current spot is around $44,628 and the remaining time until December 20 is very short, requiring a sharp momentum reversal without immediate major catalysts.",
+        "summary_de": "Bitcoin wird trotz starker Volatilität und jüngster Erholung voraussichtlich knapp unter der Marke von 48.000 US-Dollar bleiben, bevor das Zeitfenster schließt.",
+        "news_used": [
+          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,628.20 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $48,000.00: +7.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.8d (1-sigma move = +/-7.5%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3649,
+      "ts": "2026-12-18T09:02:37.391641+00:00",
+      "market_id": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0465",
+      "p_blind": "0.0800",
+      "p_blended": "0.0572",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "medium",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires direct military force exchange, excluding cyberattacks, airspace violations, warning shots, and interceptions of munitions targeting third parties.",
+        "base_rate": 0.15,
+        "bull_case": "Continued escalation in Ukraine, ongoing proximity incidents in the Baltic region, and heightened intelligence warnings from states like Denmark increase the risk of an accidental or intentional direct tactical engagement before the end of the year.",
+        "bear_case": "Both NATO and Russia have maintained strict deterrence postures to avoid direct conventional escalation and a broader war, successfully managing past close calls below the threshold of direct kinetic engagement.",
+        "summary_de": "Trotz erhöhter geopolitischer Spannungen und Geheimdienstwarnungen vor Zwischenfällen im Ostseeraum bleibt ein direkter, gewaltsamer Zusammenstoß zwischen NATO und Russland vor Fristende unwahrscheinlich, da beide Seiten eine direkte Eskalation vermeiden wollen.",
+        "news_used": [
+          "Denmark Warns the Baltic Is the Likeliest Flashpoint Between Russia and NATO - Latin Times",
+          "Denmark's Military Intelligence Service: Russia could clash with NATO - cna.al",
+          "Danish Intelligence Warns the Baltic Sea Faces the Highest Risk of a Russian Clash With NATO - UNITED24 Media",
+          "Denmark’s military intelligence warns of the greatest risk of a clash between Russia and NATO in the Baltic - Demócrata"
+        ]
+      }
+    },
+    {
+      "id": 3648,
+      "ts": "2026-12-18T09:02:35.602014+00:00",
+      "market_id": "0xbd8f87f5a0b904443a273cd14e723461649c7f430e537235c1e38b2aff96b9f6",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
+      "category": "culture",
+      "end_date": "2026-12-20T12:00:00+00:00",
+      "market_price": "0.0530",
+      "p_blind": "0.5800",
+      "p_blended": "0.1990",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the final 3-day domestic opening weekend box office figure from The Numbers or Box Office Mojo.",
+        "base_rate": 0.25,
+        "bull_case": "The movie has shattered records with a massive $72M+ preview night, putting an opening weekend well above $300M squarely in reach.",
+        "bear_case": "Domestic forecasts recently dropped by 10% in North America, suggesting front-loaded previews might not scale linearly into a $300M-$340M range or could push higher towards $350M+.",
+        "summary_de": "Nach einem Rekord-Preview-Ergebnis von über 72 Millionen US-Dollar steuert Avengers: Doomsday auf ein massives Eröffnungswochenende zu, das sich im anvisierten Bereich von 300 bis 340 Millionen bewegen könnte.",
+        "news_used": [
+          "Dune 3 vs. Avengers: Doomsday: Can Dunesday Deliver the Biggest Box Office Weekend in Hollywood History? - High On Films",
+          "Avengers: Doomsday box office silences the fatigue talk - Gulf News",
+          "Avengers Doomsday's Box Office Forecasts Drop by 10% in North America and 43% in China Despite 84% Audience Score - Sacnilk",
+          "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+ - Deadline",
+          "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
+          "Avengers Doomsday Box Office Day 1: 131.50 Crore Nett - Howl.Link"
+        ]
+      }
+    },
+    {
+      "id": 3647,
+      "ts": "2026-12-18T09:02:30.453344+00:00",
+      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1050",
+      "p_blind": "0.3200",
+      "p_blended": "0.1622",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank with style control off on December 31, 2026, at 12:00 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Google maintains massive compute and R&D advantages, consistently pushing state-of-the-art multimodal updates like Gemini variants that can capture the #1 Chatbot Arena spot by late December 2026.",
+        "bear_case": "Competitors like OpenAI (ChatGPT) or Anthropic frequently outpace Google on human preference evaluations, keeping Google's top model at #2 or #3 as indicated by recent market odds.",
+        "summary_de": "Trotz starker Gemini-Modellupdates liegt Google in den aktuellen Marktprognosen und im Chatbot Arena-Ranking häufig hinter OpenAI, was die Wahrscheinlichkeit für den ersten Platz zum Jahresende dämpft.",
+        "news_used": [
+          "Undercovered Dozen: Google, Alexandria Real Estate, ServiceNow And More - Seeking Alpha",
+          "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
+          "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA - MarkTechPost",
+          "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI",
+          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
+          "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access - ZDNET"
+        ]
+      }
+    },
+    {
+      "id": 3646,
+      "ts": "2026-12-18T09:02:18.827507+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4095",
+      "p_blind": "0.4500",
+      "p_blended": "0.4246",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0156",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag löst basierend auf Binance BTC/USDT 1-Minuten-Kerzen aus; klare Kriterien ohne Mehrdeutigkeiten.",
+        "base_rate": 0.5,
+        "bull_case": "Bitcoin handelt bei ca. 44.600 USD und ist nur rund 10,4% von der 40.000-USD-Marke entfernt. Bei hoher Krypto-Volatilität (~85%) und potenziellem Abwärtsdruck durch makroökonomische Faktoren oder Marktliquidationen ist ein kurzer Dip über die verbleibenden Tage bis Jahresende gut möglich.",
+        "bear_case": "Der Kurs müsste in den verbleibenden Tagen des Jahres 2026 exakt auf oder unter 40.000 USD fallen, während der aktuelle Spotpreis stabil über 44.000 USD verweilt und sich der Zeithorizont rasch schließt.",
+        "summary_de": "Angesichts der hohen Volatilität und der geringen Distanz von rund zehn Prozent zur Marke von 40.000 US-Dollar besteht eine realistische Chance auf einen temporären Dip vor Jahresende 2026.",
+        "news_used": [
+          "Kalshi markets put a 46% chance on Bitcoin reac... - Pluang",
+          "Prediction markets assign Bitcoin a 48% chance of hitting $25,000 before $100,000 through December 2027. - Pluang",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative",
+          "Bitcoin Below $30,000 Could Mean a 'Path to Zero,' Cryptoquant CEO Says - Bitcoin News",
+          "CryptoQuant CEO Flags $40,000 as Bitcoin's Likely Floor, $30,000 as Worst Case - BigGo Finance",
+          "Bitcoin Bottom at $40K or $30K? CryptoQuant Weighs In - Coindoo"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,628.20 (24h range: $44,275.70 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -10.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.8d (1-sigma move = +/-16.5%, distance = 0.66 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3645,
       "ts": "2026-12-18T08:47:04.748072+00:00",
@@ -5226,174 +5396,6 @@
           "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day - IMDb",
           "Avengers: Doomsday earns $101.3 million overseas on its first day — Variety - UA.NEWS",
           "Box Office: ‘Avengers: Doomsday’ Tops $125 Million Overseas Amid Signs of Post-Opening Weekend Peril - The Outside Scoop | Scott Mendelson"
-        ]
-      }
-    },
-    {
-      "id": 3625,
-      "ts": "2026-12-18T06:16:34.821500+00:00",
-      "market_id": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000100",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.0780",
-      "p_blind": "0.3200",
-      "p_blended": "0.1531",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T08:30:56.621967+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on domestic 3-day opening weekend box office data from The Numbers or Box Office Mojo.",
-        "base_rate": 0.15,
-        "bull_case": "The movie has broken all-time preview records in the U.S. with over $72M, signalling massive demand that could easily push total 3-day weekend numbers into the extreme higher brackets of 400m-415m.",
-        "bear_case": "A $72M+ preview suggests a massive front-loaded opening weekend that could potentially exceed 415M entirely, pushing it out of the specific 400m-415m bracket into a higher tier.",
-        "summary_de": "Nach einem historischen Vorschau-Rekord von über 72 Millionen US-Dollar steuert Avengers: Doomsday auf ein massives Eröffnungswochenende zu, wobei das genaue Einspielergebnis im Bereich von 400 bis 415 Millionen liegen könnte.",
-        "news_used": [
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Avengers Doomsday India box office Day 1: Marvel's film beats Baahubali 2 - India Today",
-          "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update - Yahoo",
-          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook",
-          "Avengers: Doomsday Box Office Collection Day 1: Film Becomes Hollywood's Biggest Opener In India With Rs 131 Crore Despite Backlash - NDTV",
-          "Avengers: Doomsday box office collection day 1: Marvel film storms past Rs 150 crore in India despite mixe - The Economic Times"
-        ]
-      }
-    },
-    {
-      "id": 3624,
-      "ts": "2026-12-18T06:16:33.299627+00:00",
-      "market_id": "0x50d4c559fd4a04a20c2945fd7d9d7b560b89077c37cc479213c6d7c293c839fd",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.2885",
-      "p_blind": "0.2200",
-      "p_blended": "0.2551",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0439",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T08:30:54.603612+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers or Box Office Mojo final domestic opening weekend figure by Jan 20, 2027.",
-        "base_rate": 0.15,
-        "bull_case": "A massive $72M+ U.S. preview record points toward an extraordinary opening weekend that could easily land in the 340m-360m range.",
-        "bear_case": "A $72M preview suggests total 3-day opening weekend figures will likely shatter expectations and land significantly higher than 360m (e.g., 380m-420m+), overshooting the bracket.",
-        "summary_de": "Trotz des Rekordstarts mit über 72 Millionen US-Dollar an Vorschau-Einnahmen deutet das Momentum darauf hin, dass das Gesamtergebnis das Zielband von 340 bis 360 Millionen wahrscheinlich nach oben durchbrechen wird.",
-        "news_used": [
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Avengers Doomsday India box office Day 1: Marvel's film beats Baahubali 2 - India Today",
-          "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update - Yahoo",
-          "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
-          "'Avengers: Doomsday' has crossed $101M at the international box office in its first two days. Read more below. - Facebook",
-          "Avengers: Doomsday Box Office Collection Day 1: Film Becomes Hollywood's Biggest Opener In India With Rs 131 Crore Despite Backlash - NDTV"
-        ]
-      }
-    },
-    {
-      "id": 3623,
-      "ts": "2026-12-18T05:46:30.966018+00:00",
-      "market_id": "0x1651654cff5bf93ed63b4f9cc15f6edb8527cfb8ebedf34e6bf20f8001d00b09",
-      "question": "Marine Le Pen French presidential odds leader on December 31?",
-      "category": "politics",
-      "end_date": "2026-12-31T17:00:00+00:00",
-      "market_price": "0.8480",
-      "p_blind": "0.4500",
-      "p_blended": "0.7757",
-      "confidence": "0.5500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0773",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T07:15:46.711177+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on PredictionMarketOdds.com hourly odds values for the French Presidential Election 2027 ending at 12:00 PM ET on Dec 31, 2026.",
-        "base_rate": 0.45,
-        "bull_case": "Marine Le Pen has consistently polled as a frontrunner or leader in early French presidential election aggregates, making her a frequent favorite in prediction markets.",
-        "bear_case": "Competitors from the center or right, such as Gabriel Attal or Édouard Philippe, could surge in odds by late 2026, or legal challenges/coalition shifts could hurt her standing.",
-        "summary_de": "Marine Le Pen gehört historisch zu den stärksten Kandidatinnen in den Umfragen für die französische Präsidentschaftswahl, doch Konkurrenten könnten sie bis Ende 2026 überholen.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3622,
-      "ts": "2026-12-18T05:46:28.268384+00:00",
-      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3650",
-      "p_blind": "0.9500",
-      "p_blended": "0.7293",
-      "confidence": "0.9000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.3693",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T06:31:16.018319+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on the number of reported affair partners by Dec 31, 2026. The count starts at three (Alice Huang, Kimberly Powell, Reuters employee) and increases with each additional reported person.",
-        "base_rate": 0.85,
-        "bull_case": "Recent news from BBC, The Hill, and CNN within the last 48 hours reports that Jensen Huang admitted to additional sexual encounters/affairs with foreign nationals in closed hearings or government probes, pushing the total well past the threshold of four.",
-        "bear_case": "The recent reports might conflate previously known individuals or not formally name a distinct 4th separate individual under the strict rules of distinct reported persons.",
-        "summary_de": "Aktuelle Medienberichte über zusätzliche Eingeständnisse von Jensen Huang in geschlossenen Anhörungen machen das Erreichen von mindestens vier gemeldeten Affären äußerst wahrscheinlich.",
-        "news_used": [
-          "Adult Film Star Chantal Danielle's Final Social Media Post Revealed Following Her Mysterious Death at 31 - RadarOnline",
-          "House Democrat probes FBI, DOJ over Nvidia CEO’s alleged affair with Chinese asset - Crypto Briefing",
-          "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded - CNN",
-          "Nvidia's Jensen Huang admitted more sexual encounters with foreigners in closed hearing - BBC",
-          "Jensen Huang reveals more affairs with foreign nationals: Report - The Hill",
-          "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount - Decrypt"
-        ]
-      }
-    },
-    {
-      "id": 3621,
-      "ts": "2026-12-18T05:32:20.297395+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1480",
-      "p_blind": "0.4000",
-      "p_blended": "0.2163",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0693",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T06:31:17.255443+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the officially recognized head of state of Venezuela on Dec 31, 2026, relying on government announcements or UN protocol.",
-        "base_rate": 0.3,
-        "bull_case": "Recent news shows Delcy Rodríguez issuing presidential pardons, consolidating domestic power, and acting as a central executive figure amidst ongoing political shifts.",
-        "bear_case": "The political landscape in Venezuela remains volatile with significant international pressure, potential opposition moves, and uncertainty regarding the official succession or regime stability.",
-        "summary_de": "Delcy Rodríguez zeigt zwar zunehmende exekutive Präsenz, aber die politische Stabilität Venezuelas bis Ende 2026 bleibt unsicheren Faktoren und internationalem Druck ausgesetzt.",
-        "news_used": [
-          "Trump, Machado are on 'completely opposite paths' on Venezuelan oil and democracy - WLRN",
-          "EU Keeps Venezuela Sanctions in Place as Spain Delays Decision on Delcy Rodríguez - Latin Times",
-          "Venezuela frees at least 225 prisoners, rights group says - Reuters",
-          "Venezuela: Rodríguez Issues Presidential Pardons, Calls for National Reconciliation - Venezuelanalysis",
-          "Delcy Rodríguez Rejects EU Pressure and Pledges UK-Held Gold to Venezuelan Workers - Orinoco Tribune",
-          "The EU extends sanctions on Delcy Rodríguez for three weeks pending the new Feijóo Government in Spain - El Constitucional"
         ]
       }
     }
@@ -6552,6 +6554,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2939,
+      "ts": "2026-12-18T09:02:38.751222+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1115,
+      "candidates_found": 63,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 92.54,
+      "errors": []
+    },
+    {
       "id": 2938,
       "ts": "2026-12-18T08:47:04.752202+00:00",
       "dry_run": 0,
@@ -6779,18 +6793,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.82,
-      "errors": []
-    },
-    {
-      "id": 2919,
-      "ts": "2026-12-18T03:02:14.360408+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1123,
-      "candidates_found": 76,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.6,
       "errors": []
     }
   ]
