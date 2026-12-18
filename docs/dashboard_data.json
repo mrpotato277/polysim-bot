@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:33:07.197136+00:00",
+  "generated_at": "2026-12-18T16:47:35.065827+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 254,
-    "total_forecasts": 3697,
+    "total_forecasts": 3700,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10063.5,
       "cash": 10063.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T18:32:07.726989+00:00",
-      "equity": 10081.37,
-      "cash": 9897.06,
-      "deployed_pct": 1.83,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T18:46:57.996944+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T16:47:34.704502+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,110 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3700,
+      "ts": "2026-12-18T16:47:34.699974+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.5630",
+      "p_blind": "0.7200",
+      "p_blended": "0.6283",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0653",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low prices before January 1, 2027.",
+        "base_rate": 0.65,
+        "bull_case": "Recent news highlights strong downward pressure, heavy ETF outflows, and a recent touch/slide near $42,500, indicating high volatility and susceptibility to further tests of the level.",
+        "bear_case": "Current spot price has rebounded above $45,000, leaving a buffer of nearly 7% with less than two weeks remaining in December, reducing the probability of another sharp flash crash.",
+        "summary_de": "Bitcoin wird nahe 45.600 USD gehandelt, hat aber in den letzten Tagen bereits Tiefststände nahe 42.500 USD berührt, was die Wahrscheinlichkeit eines erneuten Tests vor Monatsende erhöht.",
+        "news_used": [
+          "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000 - TradingView",
+          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News",
+          "Bitcoin Price Today: BTC Slides Toward $42,500 as ETF Outflows Near $780 Million and Liquidations Top $480 Million - BBN Times",
+          "Strategy’s MSTR Plummets to Near 3-Year Low as Bitcoin Paper Losses Mount - CryptoPotato",
+          "Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - TradingView"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,653.30 (24h range: $43,772.80 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,500.00: -6.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.5d (1-sigma move = +/-16.4%, distance = 0.44 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 3699,
+      "ts": "2026-12-18T16:47:26.128087+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1465",
+      "p_blind": "0.0100",
+      "p_blended": "0.0647",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0933",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires verifiable U.S.-initiated missile, drone, or air strike on Cuban soil by Dec 31, 2026; definitions are clear.",
+        "base_rate": 0.01,
+        "bull_case": "Unexpected escalation or geopolitical crisis between the U.S. and Cuba could prompt sudden kinetic action.",
+        "bear_case": "There is no active military conflict or pretext for a U.S. strike on Cuba, and relations, while strained, remain far below the threshold of direct military intervention.",
+        "summary_de": "Ein US-Militärschlag gegen Kuba bis Ende des Jahres ist angesichts fehlender Konflikte und diplomatischer Präzedenzfälle extrem unwahrscheinlich.",
+        "news_used": [
+          "Russian strike sets wooden Ukrainian church ablaze",
+          "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+          "Ruto commissions Olkaria I upgrade as capacity rises to 63MW - 5050 Markets",
+          "Omollo backs Ruto’s re-election, citing Homa Bay projects - 5050 Markets",
+          "Zuckerberg and Chan announce birth of son Leo - 5050 Markets",
+          "Gachagua plans Luo Nyanza visit as 2027 campaign takes shape - 5050 Markets"
+        ]
+      }
+    },
+    {
+      "id": 3698,
+      "ts": "2026-12-18T16:47:23.751185+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3095",
+      "p_blind": "0.4200",
+      "p_blended": "0.3494",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0454",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute BTC/USDT low price candles up to December 31, 2026, 23:59 ET.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin remains highly volatile with a 30-day annualized vol near 85%, and live spot at $45,653 is only 12.4% away from the $40,000 threshold with roughly two weeks remaining until expiry, leaving ample room for a sudden flush or macro shock.",
+        "bear_case": "With only a fortnight left in 2026 and BTC holding above $43.7k in the last 24 hours, the required 12.4% drop in a short time window makes it less probable unless a major liquidity event hits before the New Year.",
+        "summary_de": "Da der Bitcoin-Kurs nahe bei 45.653 USD liegt und nur noch zwei Wochen im Jahr 2026 verbleiben, ist ein Rücksetzer auf 40.000 USD bei einer hohen annualisierten Volatilität durchaus möglich, aber zeitlich stark eingegrenzt.",
+        "news_used": [
+          "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' - Decrypt",
+          "Will Bitcoin Price Crash to $40K by the End of 2026? Here’s Why - CoinGape",
+          "The Coin Toss: Kalshi Traders See 48% Odds of Bitcoin Hitting $25K Before $100K - Bitcoin News",
+          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,653.30 (24h range: $43,772.80 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.5d (1-sigma move = +/-16.4%, distance = 0.80 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3697,
       "ts": "2026-12-18T16:33:06.762763+00:00",
@@ -4673,7 +4777,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T16:45:54.777054+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify the Tomatometer score at the Monday following release; current data already reports the exact critic score.",
@@ -4869,7 +4973,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T16:45:58.312087+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a mutually agreed ceasefire going into effect by Dec 31, 2026, lasting continuously for at least 10 calendar days.",
@@ -4962,7 +5066,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T16:45:55.610419+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear definition of a US-initiated strike on Cuban soil by December 31, 2026.",
@@ -5032,7 +5136,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T16:45:55.610419+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires credible reporting of a US-initiated strike on Cuban soil by Dec 31, 2026.",
@@ -5134,7 +5238,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T16:45:55.610419+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verified US military drone, missile, or air strike impacting Cuban soil by December 31, 2026.",
@@ -5269,97 +5373,6 @@
         "news_used": [
           "Beal Conjecture Solved? OpenAI's Proof Claim Explained - Fello AI",
           "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News"
-        ]
-      }
-    },
-    {
-      "id": 3675,
-      "ts": "2026-12-18T12:47:34.509703+00:00",
-      "market_id": "0x719da011baed5f543e28d07c9ce08dc8d0ea946b64f9a4609176b1c969bd4a45",
-      "question": "Houthis capture Taiz city by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1000",
-      "p_blind": "0.0200",
-      "p_blended": "0.0623",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T16:01:07.628693+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution explicitly requires primary military control over Al-Qahira Castle in Taiz city by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.05,
-        "bull_case": "Sudden military collapse or breakthrough of government-held lines in Taiz could allow Houthi forces to capture the strategic Al-Qahira Castle before the deadline.",
-        "bear_case": "Taiz has remained largely divided and contested for years with static frontlines, and no major offensive has succeeded in capturing Al-Qahira Castle recently.",
-        "summary_de": "Da die Frontlinien in Taiz seit Jahren stabil sind und keine aktuellen Berichte auf eine bevorstehende Houthi-Offensive auf die Al-Qahira-Festung hindeuten, ist ein Eintreffen bis Jahresende unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3674,
-      "ts": "2026-12-18T12:47:31.531724+00:00",
-      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
-      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0765",
-      "p_blind": "0.0200",
-      "p_blended": "0.0514",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0256",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T16:01:06.471946+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln sind eindeutig und beziehen sich präzise auf die 1-Minuten-Kerzen des Binance ETH/USDT-Paares bis zum 31. Dezember 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Ein extremer Krypto-Bärenmarkt oder ein plötzlicher Liquiditätsschock im Gesamtmarkt könnten Ethereum innerhalb des Zeitfensters bis auf 1.000 US-Dollar drücken.",
-        "bear_case": "Ethereum notiert aktuell bei rund 1.436 US-Dollar und zeigt sich trotz hoher Volatilität stabil genug, um einen Rücksetzer von über 30 % in den verbleibenden Tagen des Jahres 2026 zu vermeiden.",
-        "summary_de": "Ethereum müsste in den letzten Tagen des Jahres 2026 nochmals um mehr als 30 Prozent fallen, um die Marke von 1.000 US-Dollar auf Binance zu berühren, was angesichts der aktuellen Kursnähe und des engen Zeitfensters unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "ETH/USD live spot (Kraken): $1,436.80 (24h range: $1,413.09 - $1,508.91, 30d realized annualized vol: ~77%).\nDistance from live spot to $1,000.00: -30.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.7d (1-sigma move = +/-14.9%, distance = 2.43 sigma): Gaussian one-touch ('dip/reach/hit'"
-      }
-    },
-    {
-      "id": 3673,
-      "ts": "2026-12-18T12:47:20.624353+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1950",
-      "p_blind": "0.3800",
-      "p_blended": "0.2529",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0629",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T15:01:07.196446+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Chatbot Arena leaderboard rank on Dec 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic continues aggressive hardware scaling and potential 'Fable Next' developments position them to lead or tie for top Chatbot Arena rank.",
-        "bear_case": "Competitors like OpenAI (e.g., GPT-6.3 Astra) and Google maintain dominant positioning on the LMSYS leaderboard with high Elo scores.",
-        "summary_de": "Trotz starker Investitionen und positiver Analystenstimmen bleibt OpenAI auf dem Chatbot Arena Leaderboard ein harter Konkurrent um den ersten Platz.",
-        "news_used": [
-          "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive - Analytics India Magazine",
-          "'Anthropic Is Going to Lead the Way,' Says Citi's Heath Terry. The Stock Just Climbed 4% as Piper Sandler Joins the Bulls With a $170 Target",
-          "Best AI odds: ChatGPT jumps to 58% as Google's Gemini falls to third - Kalshi News",
-          "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
-          "Anthropic Stock Jumps Nearly 4% on ‘Fable Next’ Rumors - Yahoo Finance"
         ]
       }
     }
@@ -6518,6 +6531,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2963,
+      "ts": "2026-12-18T16:47:34.705406+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1118,
+      "candidates_found": 64,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 101.55,
+      "errors": []
+    },
+    {
       "id": 2962,
       "ts": "2026-12-18T16:33:06.767468+00:00",
       "dry_run": 0,
@@ -6748,18 +6773,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 81.61,
-      "errors": []
-    },
-    {
-      "id": 2943,
-      "ts": "2026-12-18T10:32:06.385111+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1100,
-      "candidates_found": 81,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 73.96,
       "errors": []
     }
   ]
