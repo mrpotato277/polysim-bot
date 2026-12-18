@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:17:10.644940+00:00",
+  "generated_at": "2026-12-18T10:32:07.569818+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.218,
     "brier_market_score": 0.1769,
     "brier_unique_markets": 254,
-    "total_forecasts": 3657,
+    "total_forecasts": 3658,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -196,13 +196,6 @@
       "equity": 10062.33,
       "cash": 10062.33,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-12T13:16:56.305605+00:00",
-      "equity": 10056.11,
-      "cash": 9897.06,
-      "deployed_pct": 1.58,
-      "source": "bot"
     },
     {
       "ts": "2026-12-12T13:32:03.012514+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-18T10:32:06.384403+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3658,
+      "ts": "2026-12-18T10:32:06.311628+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4510",
+      "p_blind": "0.5200",
+      "p_blended": "0.4758",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0248",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1m candle low price during December 2026. Clear and verifiable resolution source.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin is currently trading around $44,250 with roughly 14 days remaining in December, requiring less than a 10% drop to touch $40,000. High crypto volatility and potential ETF outflows or cascading liquidations could easily trigger a flash dip.",
+        "bear_case": "Bitcoin has rebounded above $45K recently and strong support around $40K with crowded short positions may prevent a break, leaving sufficient time buffer as the month nears its end.",
+        "summary_de": "Bitcoin handelt bei rund 44.250 US-Dollar und benötigt einen Rücksetzer von knapp zehn Prozent, um im verbleibenden Dezember die Marke von 40.000 US-Dollar zu erreichen, was bei der hohen Krypto-Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin's $40,000 Floor: Analyst Says Shorts Are Too Crowded to Break It - BigGo Finance",
+          "Bitcoin trades above $45,000 as US spot ETFs se... - Pluang",
+          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News",
+          "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
+          "A trader just placed a $16K bet on Bitcoin dipping to $40,000 by Dec. 31, 2026 - Quiver Quantitative"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,263.90 (24h range: $44,160.30 - $46,455.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -9.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.8d (1-sigma move = +/-16.5%, distance = 0.62 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 3657,
       "ts": "2026-12-18T10:17:10.231244+00:00",
@@ -4815,7 +4850,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T10:30:55.135482+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle High price during the target week. Standard exchange feed.",
@@ -5043,7 +5078,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T10:30:55.501066+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires US-initiated missile, drone, or air strike on the soil of Cuba by December 31, 2026. Interceptions do not count.",
@@ -5316,7 +5351,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-18T10:30:55.501066+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires physical missile, drone, or air strike on Cuban soil by the US before the end of the year.",
@@ -5364,41 +5399,6 @@
           "EU Keeps Venezuela Sanctions in Place as Spain Delays Decision on Delcy Rodríguez - Latin Times",
           "Venezuela frees at least 225 prisoners, rights group says - Reuters",
           "Venezuela: Rodríguez Issues Presidential Pardons, Calls for National Reconciliation - Venezuelanalysis"
-        ]
-      }
-    },
-    {
-      "id": 3633,
-      "ts": "2026-12-18T07:16:36.437665+00:00",
-      "market_id": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-      "category": "culture",
-      "end_date": "2026-12-20T12:00:00+00:00",
-      "market_price": "0.5920",
-      "p_blind": "0.2800",
-      "p_blended": "0.4476",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1380",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on The Numbers domestic opening weekend table, fallback to Box Office Mojo.",
-        "base_rate": 0.2,
-        "bull_case": "The movie just conquered an all-time preview record with $72M+, pointing toward a massive historic opening weekend that could potentially reach or exceed the 360m-400m range.",
-        "bear_case": "A 360m to 400m domestic opening weekend would shatter all previous records (surpassing Endgame's $357M), making it an extreme statistical outlier even for a massive Marvel event.",
-        "summary_de": "Trotz Rekord-Previews von über 72 Millionen US-Dollar liegt ein inländisches Startwochenende zwischen 360 und 400 Millionen US-Dollar weit über allen bisherigen historischen Bestmarken.",
-        "news_used": [
-          "Avengers: Doomsday Box Office Collection, Advance Booking & Records — Live - Sacnilk",
-          "Avengers: Doomsday China Box Office: Crashes 64% On Day 2 Despite Scoring 2nd Biggest Post-COVID Thursday For CBMs - Koimoi",
-          "Avengers Doomsday India box office Day 1: Marvel's film beats Baahubali 2 - India Today",
-          "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+ - Deadline",
-          "Avengers: Doomsday Budget & Box Office Collection Day 1 India Worldwide - Bollymoviereviewz",
-          "Avengers: Doomsday box office collection Day 1: Robert Downey Jr's film earns Rs 131 crore in India, breaks... - Firstpost"
         ]
       }
     }
@@ -6557,6 +6557,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2943,
+      "ts": "2026-12-18T10:32:06.385111+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1100,
+      "candidates_found": 81,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 73.96,
+      "errors": []
+    },
+    {
       "id": 2942,
       "ts": "2026-12-18T10:17:10.237344+00:00",
       "dry_run": 0,
@@ -6784,18 +6796,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.97,
-      "errors": []
-    },
-    {
-      "id": 2923,
-      "ts": "2026-12-18T04:17:28.288198+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1114,
-      "candidates_found": 70,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.5,
       "errors": []
     }
   ]
