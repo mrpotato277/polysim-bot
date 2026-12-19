@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:02:46.513490+00:00",
+  "generated_at": "2026-12-19T19:32:04.451257+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10292.5,
-    "reconciled_equity_usd": 10292.5,
+    "equity_usd": 10293.39,
+    "reconciled_equity_usd": 10293.39,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 4.44,
-    "deployed_pct": 0.04,
-    "total_pnl_usd": 292.5,
-    "total_pnl_pct": 2.92,
-    "unrealized_pnl_usd": -216.0,
+    "positions_value_usd": 5.33,
+    "deployed_pct": 0.05,
+    "total_pnl_usd": 293.39,
+    "total_pnl_pct": 2.93,
+    "unrealized_pnl_usd": -215.11,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2131,
     "brier_market_score": 0.1704,
     "brier_unique_markets": 269,
-    "total_forecasts": 3871,
+    "total_forecasts": 3873,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 4.44
+    "other": 5.33
   },
   "equity_curve": [
     {
@@ -190,13 +190,6 @@
       "equity": 10012.71,
       "cash": 10012.71,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T21:32:07.430847+00:00",
-      "equity": 10006.88,
-      "cash": 9897.06,
-      "deployed_pct": 1.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T22:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T19:32:04.064900+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0025,
-      "current_value": 4.44,
-      "unrealized_pnl": -216.0,
+      "current_price": 0.003,
+      "current_value": 5.33,
+      "unrealized_pnl": -215.11,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3873,
+      "ts": "2026-12-19T19:32:04.042421+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3875",
+      "p_blind": "0.5800",
+      "p_blended": "0.4560",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0720",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices through December 31, 2026.",
+        "base_rate": 0.53,
+        "bull_case": "Mit high volatility (87% annualized) and recent market drops dipping below $43,000, a further 9.6% drop to $42,500 within the next 12 days is well within historical 1-sigma probability bounds.",
+        "bear_case": "Bitcoin currently trades near $47,008 and selling urgency has notably decreased according to on-chain metrics, meaning downward momentum could stall before reaching the $42,500 threshold.",
+        "summary_de": "Angesichts der hohen impliziten Volatilität und der kürzlichen Kursbewegung im Dezember ist eine Berührung der Marke von 42.500 US-Dollar bis Monatsende wahrscheinlich.",
+        "news_used": [
+          "Bitcoin Below $40,000 in 2026? Manifold Odds Fall to 21% After BTC Came Within $782 of the Trigger - shattered.io",
+          "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000 - TradingView"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,008.40 (24h range: $45,422.00 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $42,500.00: -9.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.4d (1-sigma move = +/-16.0%, distance = 0.63 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 3872,
+      "ts": "2026-12-19T19:32:02.453749+00:00",
+      "market_id": "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8",
+      "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1370",
+      "p_blind": "0.1500",
+      "p_blended": "0.1432",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0122",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires a formal decree or announcement by the Russian State regarding a new compulsory mobilization framework or expansion by Dec 31, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Rising personnel losses in Ukraine and potential attrition could force the Kremlin to resort to a second official wave of mobilization despite political risks.",
+        "bear_case": "The Russian leadership has heavily relied on covert mobilization, high financial incentives for contract soldiers (volunteer recruitment), and avoiding unpopular official drafts.",
+        "summary_de": "Trotz hoher Verluste zieht es die russische Führung vor, die Rekrutierung über finanzielle Anreize und verdeckte Mobilisierung zu steuern, um innenpolitische Unruhen durch einen offiziellen Masseneinberufungsdekret zu vermeiden.",
+        "news_used": [
+          "Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says - The Kyiv Indep",
+          "EPL: 2027 Champion: Brentford (Polymarket): chart and data - Quantisnow"
+        ]
+      }
+    },
     {
       "id": 3871,
       "ts": "2026-12-19T19:02:46.093867+00:00",
@@ -4641,7 +4704,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T19:30:58.395601+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard cricket test match outcome resolution rules apply with clear winner or draw handling.",
@@ -5279,70 +5342,6 @@
           "Johnson: Huang’s additional affairs ‘alarming,’ ‘of great concern’ - The Hill",
           "You Probably Haven’t Heard Much About This Other Jensen Huang Scandal. But It Matters, Too. - Slate"
         ]
-      }
-    },
-    {
-      "id": 3848,
-      "ts": "2026-12-19T16:01:57.093629+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.0100",
-      "p_blended": "0.0541",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0659",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T17:01:09.986501+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires US-initiated strike on Cuban soil by December 31, 2026, based on credible reports.",
-        "base_rate": 0.01,
-        "bull_case": "An unexpected escalation or geopolitical crisis could prompt unprecedented military action against Cuba.",
-        "bear_case": "Historically, U.S. relations with Cuba do not involve active military strikes, and there are no current indicators or crises suggesting an imminent attack within the remaining days of 2026.",
-        "summary_de": "Ein US-Militärschlag gegen Kuba ist historisch extrem unwahrscheinlich und es gibt keinerlei aktuelle Hinweise auf eine bevorstehende Eskalation bis Jahresende.",
-        "news_used": [
-          "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-          "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-          "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
-          "Grade 10 Elimu scholarship applications close December 24 - 5050 Markets",
-          "Kisumu Safari Train returns with Kibera departures - 5050 Markets"
-        ]
-      }
-    },
-    {
-      "id": 3847,
-      "ts": "2026-12-19T15:46:35.072061+00:00",
-      "market_id": "0x012eb39f9f25571de1be714144a69c31f6000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $32,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0400",
-      "p_blind": "0.0400",
-      "p_blended": "0.0400",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T16:15:50.065397+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT through 11:59 PM ET on December 31, 2026.",
-        "base_rate": 0.08,
-        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, meaning a 31% drop within roughly two weeks remains entirely possible during high-volatility events or sudden liquidations.",
-        "bear_case": "Bitcoin is currently trading near $47,338, requiring a massive and rapid 31.3% correction in less than two weeks, which is statistically improbable without an unprecedented systemic shock.",
-        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers um über 31 Prozent einbrechen, was trotz hoher Krypto-Volatilität statistisch unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,337.90 (24h range: $44,917.20 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $32,500.00: -31.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.6d (1-sigma move = +/-16.1%, distance = 2.33 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6500,6 +6499,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3051,
+      "ts": "2026-12-19T19:32:04.066046+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 59,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 67.29,
+      "errors": []
+    },
+    {
       "id": 3050,
       "ts": "2026-12-19T19:02:46.095856+00:00",
       "dry_run": 0,
@@ -6725,18 +6736,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 74.29,
-      "errors": []
-    },
-    {
-      "id": 3031,
-      "ts": "2026-12-19T13:32:25.684914+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1140,
-      "candidates_found": 60,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 78.28,
       "errors": []
     }
   ]
