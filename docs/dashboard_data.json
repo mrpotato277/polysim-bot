@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:47:09.780317+00:00",
+  "generated_at": "2026-12-19T12:01:52.196076+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.215,
     "brier_market_score": 0.1721,
     "brier_unique_markets": 266,
-    "total_forecasts": 3821,
+    "total_forecasts": 3822,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-12T12:00:00+00:00",
-      "equity": 10076.51,
-      "cash": 10076.51,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-12T13:00:00+00:00",
       "equity": 10062.33,
@@ -196,13 +190,6 @@
       "equity": 10005.75,
       "cash": 10005.75,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T14:01:57.247268+00:00",
-      "equity": 10005.75,
-      "cash": 9897.06,
-      "deployed_pct": 1.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T14:16:32.613007+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T12:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-19T12:01:51.932995+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,37 @@
   ],
   "recent_forecasts": [
     {
+      "id": 3822,
+      "ts": "2026-12-19T12:01:51.928577+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.4200",
+      "p_blended": "0.2363",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0563",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on Binance BTC/USDT 1-minute high prices before the end of the month.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin trades near $47,125 with high volatility (~87% annualized), requiring a +16.7% move to hit $55,000, which is well within historical 12-day tail risk bounds.",
+        "bear_case": "Only about 12 days remain in December, and a ~17% upside surge requires significant market momentum that may not materialize given current consolidation.",
+        "summary_de": "Bitcoin handelt nahe 47.125 USD und benötigt einen Anstieg von rund 16,7 Prozent in den verbleibenden Tagen des Dezembers, was angesichts der hohen Volatilität im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Claude AI Bitcoin Price Prediction: $55,000 by End of 2027 - Cryptonews"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,125.50 (24h range: $43,772.80 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $55,000.00: +16.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.7d (1-sigma move = +/-16.2%, distance = 0.96 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
       "id": 3821,
       "ts": "2026-12-19T11:47:09.366054+00:00",
       "market_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000001300",
@@ -4579,7 +4610,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T12:01:03.953809+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based on the specific xtracker.polymarket.com post counter for @elonmusk over a precise timestamp window (Dec 15 12:00 PM ET to Dec 22 12:00 PM ET).",
@@ -5312,41 +5343,6 @@
           "Why some AI buyers trust Anthropic more than OpenAI - TechTarget",
           "Anthropic & OpenAI: This Week's Top Five Stories in AI - AI Magazine",
           "Scale's PSI Bench: best AI agent passes 52% of real-life personal tasks - MLQ.ai"
-        ]
-      }
-    },
-    {
-      "id": 3797,
-      "ts": "2026-12-19T07:31:54.282042+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1215",
-      "p_blind": "0.0100",
-      "p_blended": "0.0563",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0667",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T11:01:08.841750+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verified US military air strike, drone strike, or missile strike physically impacting Cuban territory by December 31.",
-        "base_rate": 0.01,
-        "bull_case": "An unprovoked sudden escalation or crisis could theoretically prompt a rapid military response.",
-        "bear_case": "No active military conflict exists between the US and Cuba, and diplomatic tensions do not warrant an imminent kinetic strike within days.",
-        "summary_de": "Ein US-Luft- oder Raketenangriff auf Kuba bis zum Jahresende ist ohne akuten militärischen Konflikt äußerst unwahrscheinlich.",
-        "news_used": [
-          "Grade 10 Elimu scholarship applications close December 24 - 5050 Markets",
-          "Lottery Board appoints Martin Talian as chief executive - 5050 Markets",
-          "Wanga backs Ruto as Gachagua warns Luo community over Nairobi seats - 5050 Markets",
-          "TIFA survey finds broad-based support below 2025 peaks in four regions - 5050 Markets",
-          "Omollo backs Ruto re-election with Homa Bay project figures - 5050 Markets",
-          "Ruto commissions Olkaria I upgrade as capacity rises to 63MW - 5050 Markets"
         ]
       }
     }
@@ -6505,6 +6501,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3026,
+      "ts": "2026-12-19T12:01:51.933807+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1150,
+      "candidates_found": 56,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 49.51,
+      "errors": []
+    },
+    {
       "id": 3025,
       "ts": "2026-12-19T11:47:09.372442+00:00",
       "dry_run": 0,
@@ -6730,18 +6738,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 71.56,
-      "errors": []
-    },
-    {
-      "id": 3006,
-      "ts": "2026-12-19T05:46:29.309745+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1209,
-      "candidates_found": 55,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 50.69,
       "errors": []
     }
   ]
