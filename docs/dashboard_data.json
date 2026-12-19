@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:17:13.969103+00:00",
+  "generated_at": "2026-12-19T17:02:05.684736+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2143,
     "brier_market_score": 0.1715,
     "brier_unique_markets": 267,
-    "total_forecasts": 3850,
+    "total_forecasts": 3852,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-12T17:00:00+00:00",
-      "equity": 10050.3,
-      "cash": 10050.3,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-12T18:00:00+00:00",
       "equity": 10063.5,
@@ -196,13 +190,6 @@
       "equity": 10008.27,
       "cash": 10008.27,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T19:03:56.590892+00:00",
-      "equity": 10008.27,
-      "cash": 9897.06,
-      "deployed_pct": 1.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T19:16:59.129576+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T17:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-19T17:02:05.363613+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,63 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3852,
+      "ts": "2026-12-19T17:02:05.359982+00:00",
+      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
+      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-26T04:59:00+00:00",
+      "market_price": "0.7450",
+      "p_blind": "0.8200",
+      "p_blended": "0.7676",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0276",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by US-initiated direct air or missile strikes impacting Iran before Dec 25, 2026, 11:59 PM IST.",
+        "base_rate": 0.85,
+        "bull_case": "A stable deterrent posture and lack of active escalation suggest no imminent direct US strikes within the next week.",
+        "bear_case": "Sudden geopolitical flashpoints or proxy escalations could provoke a direct kinetic response from the US on short notice.",
+        "summary_de": "Da keine akuten Eskalationen vorliegen, ist ein anhaltender Waffenstillstand bis zum Fristende wahrscheinlicher, trotz des inhärenten geopolitischen Risikos.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 3851,
+      "ts": "2026-12-19T17:02:03.339439+00:00",
+      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $35,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0650",
+      "p_blind": "0.0900",
+      "p_blended": "0.0716",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based strictly on Binance 1-minute BTC/USDT low prices through the end of the month.",
+        "base_rate": 0.08,
+        "bull_case": "High crypto volatility and fat tails mean sudden macro shocks, liquidations, or exchange wicks could trigger a 25.8% drop within the remaining days of December.",
+        "bear_case": "Bitcoin is currently trading near $47,169, requiring a severe ~26% crash in less than two weeks without any obvious catalyst driving such an extreme move.",
+        "summary_de": "Ein Kurssturz von fast 26 Prozent auf 35.000 US-Dollar innerhalb weniger Tage ist angesichts des aktuellen Spotpreises von rund 47.169 US-Dollar und fehlender makroökonomischer Schocks unwahrscheinlich, bleibt aber durch Krypto-Volatilität und Fat Tails im Bereich des Möglichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,169.00 (24h range: $45,168.70 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $35,000.00: -25.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.5d (1-sigma move = +/-16.1%, distance = 1.86 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3850,
       "ts": "2026-12-19T16:17:13.553800+00:00",
@@ -4647,7 +4704,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T17:01:09.986501+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires US-initiated strike on Cuban soil by December 31, 2026, based on credible reports.",
@@ -4924,7 +4981,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T17:01:11.069228+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official or consensus-confirmed mutual ceasefire to go into effect and hold continuously for 10 days by Dec 31, 2026.",
@@ -5019,7 +5076,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T17:01:09.986501+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Kriterien definieren klar einen militärischen US-Angriff auf kubanischem Territorium bis zum Jahresende.",
@@ -5149,7 +5206,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-19T14:16:03.394228+00:00",
+      "last_checked_ts": "2026-12-19T17:01:11.069228+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen für einen Waffenstillstand sind klar definiert (mindestens 10 Tage ununterbrochene Gültigkeit bis zum Fristende).",
@@ -5289,72 +5346,6 @@
         "summary_de": "Bitcoin liegt derzeit bei etwa 47.187 USD und benötigt einen schnellen Anstieg von rund 22 Prozent bis Monatsende, was angesichts der verbleibenden Zeit und der Volatilität zwar möglich, aber unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $47,187.90 (24h range: $43,772.80 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $57,500.00: +21.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.7d (1-sigma move = +/-16.2%, distance = 1.22 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3827,
-      "ts": "2026-12-19T13:01:46.959775+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1405",
-      "p_blind": "0.3000",
-      "p_blended": "0.1879",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0479",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T16:01:05.030674+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the officially recognized head of state of Venezuela on Dec 31, 2026, relying primarily on official government status or UN protocol if disputed.",
-        "base_rate": 0.35,
-        "bull_case": "As a key regime figure currently consolidating power and managing international legal exposure, Delcy Rodríguez is well-positioned to succeed or maintain top leadership if the existing power structure persists through 2026.",
-        "bear_case": "Venezuelan politics remain highly volatile under external pressure from the US and internal factionalism, making sudden leadership transitions or military interventions highly plausible before the end of 2026.",
-        "summary_de": "Obwohl Delcy Rodríguez eine zentrale Figur im venezolanischen Machtgefüge bleibt, ist die politische Stabilität des Regimes bis Ende 2026 angesichts interner Machtkämpfe und des internationalen Drucks zu ungewiss für eine höhere Prognose.",
-        "news_used": [
-          "Team Trump’s careful handling of Venezuela is paying off - New York Post",
-          "Venezuela’s Delcy Rodríguez Gets Immunity in Ex-Prisoners’ Suit - Bloomberg"
-        ]
-      }
-    },
-    {
-      "id": 3826,
-      "ts": "2026-12-19T12:46:44.856980+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.3800",
-      "p_blended": "0.2341",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0641",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T15:01:04.346302+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Chatbot Arena LLM Leaderboard rank on Dec 31, 2026, 12:00 PM ET with style control off.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic has consistently maintained top-tier model performance with Claude 3.5 and subsequent iterations, and strong momentum in enterprise adoption could translate to continued leadership on Chatbot Arena.",
-        "bear_case": "Competition from OpenAI, Google, and open-source models is extremely fierce, making top spot retention volatile and difficult to sustain over long horizons.",
-        "summary_de": "Anthropic konkurriert in einem hart umkämpften KI-Markt, wobei die Marktführerschaft im Chatbot Arena Ranking stark volatil und schwer vorhersehbar bleibt.",
-        "news_used": [
-          "Expanding our safeguards on AI research - Anthropic",
-          "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
-          "Why some AI buyers trust Anthropic more than OpenAI - TechTarget",
-          "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues - Yahoo Finance",
-          "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It's Up 48% in a Month - 24/7 Wall St.",
-          "Anthropic & OpenAI: This Week's Top Five Stories in AI - AI Magazine"
-        ]
       }
     }
   ],
@@ -6512,6 +6503,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3042,
+      "ts": "2026-12-19T17:02:05.364927+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1152,
+      "candidates_found": 69,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.87,
+      "errors": []
+    },
+    {
       "id": 3041,
       "ts": "2026-12-19T16:17:13.563844+00:00",
       "dry_run": 0,
@@ -6737,18 +6740,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 86.51,
-      "errors": []
-    },
-    {
-      "id": 3022,
-      "ts": "2026-12-19T11:02:19.944686+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1135,
-      "candidates_found": 52,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.39,
       "errors": []
     }
   ]
