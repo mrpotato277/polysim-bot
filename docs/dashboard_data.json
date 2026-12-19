@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:17:03.407440+00:00",
+  "generated_at": "2026-12-19T05:31:59.695550+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.213,
     "brier_market_score": 0.171,
     "brier_unique_markets": 264,
-    "total_forecasts": 3786,
+    "total_forecasts": 3787,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10040.84,
       "cash": 10040.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T07:17:02.953007+00:00",
-      "equity": 10041.04,
-      "cash": 9897.06,
-      "deployed_pct": 1.43,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T07:31:51.112272+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T05:31:59.244525+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3787,
+      "ts": "2026-12-19T05:31:59.241154+00:00",
+      "market_id": "0xfe1c00ef5583143875abb67bef9254a7e1a2afeb48ff83926c3c61ff947a927d",
+      "question": "Will Solana dip to $50 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2350",
+      "p_blind": "0.3000",
+      "p_blended": "0.2519",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0169",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute candle 'Low' prices for SOL/USDT before the deadline.",
+        "base_rate": 0.35,
+        "bull_case": "High crypto volatility and a live spot price near $60 mean a 16.7% drop is well within reach during a sharp market correction or liquidity cascade before year-end.",
+        "bear_case": "With less than two weeks left in 2026 and current spot at $60, a move down to $50 requires a swift crash without much time remaining for downside continuation.",
+        "summary_de": "Solana handelt nahe 60 USD, sodass ein Rücksetzer auf 50 USD vor Jahresende bei hoher Krypto-Volatilität durchaus möglich, aber zeitlich knapp ist.",
+        "news_used": [
+          "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+          "Solana co-founder eyes quantum-resistant block finality in Q1 2027"
+        ],
+        "market_data": "SOL/USD live spot (Kraken): $60.00 (24h range: $54.61 - $60.08, 30d realized annualized vol: ~85%).\nDistance from live spot to $50.00: -16.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.0d (1-sigma move = +/-16.1%, distance = 1.13 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
+      }
+    },
     {
       "id": 3786,
       "ts": "2026-12-19T05:17:03.011827+00:00",
@@ -5328,39 +5360,6 @@
           "Prediction: Where Could Bitcoin End 2026? - The Globe and Mail"
         ],
         "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $60,000.00: +27.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 1.50 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3762,
-      "ts": "2026-12-19T02:02:09.436370+00:00",
-      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2025",
-      "p_blind": "0.3800",
-      "p_blended": "0.2614",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0594",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T03:45:45.967697+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle Low price touching or dropping below $40,000 before December 31, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin is currently trading around $46,900, requiring a drop of only about 14.7% to reach $40,000, which is well within standard crypto volatility over a multi-month window given high historical annualized volatility.",
-        "bear_case": "Macro conditions and institutional adoption have established strong higher lows, keeping BTC above $43,000 even during recent pullbacks, and dropping to $40,000 would require a significant liquidation cascade that has not materialized.",
-        "summary_de": "Da Bitcoin aktuell bei rund 46.900 US-Dollar notiert, ist ein Rücksetzer um knapp 15 Prozent bis Jahresende 2026 bei der historischen Krypto-Volatilität durchaus plausibel, wenn auch nicht garantiert.",
-        "news_used": [
-          "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' - Decrypt",
-          "Robinhood stock analysis: good fundamentals, but technicals point to a drop to $50 - Invezz",
-          "Kalshi markets put a 46% chance on Bitcoin reac... - Pluang"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -14.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6518,6 +6517,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3005,
+      "ts": "2026-12-19T05:31:59.245162+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1138,
+      "candidates_found": 51,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 64.72,
+      "errors": []
+    },
+    {
       "id": 3004,
       "ts": "2026-12-19T05:17:03.018429+00:00",
       "dry_run": 0,
@@ -6743,18 +6754,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 63.38,
-      "errors": []
-    },
-    {
-      "id": 2985,
-      "ts": "2026-12-18T22:46:59.293854+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1240,
-      "candidates_found": 55,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.92,
       "errors": []
     }
   ]
