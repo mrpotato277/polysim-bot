@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:01:57.804460+00:00",
+  "generated_at": "2026-12-19T15:16:58.337561+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10292.5,
-    "reconciled_equity_usd": 10292.5,
+    "equity_usd": 10293.39,
+    "reconciled_equity_usd": 10293.39,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 4.44,
-    "deployed_pct": 0.04,
-    "total_pnl_usd": 292.5,
-    "total_pnl_pct": 2.92,
-    "unrealized_pnl_usd": -216.0,
+    "positions_value_usd": 5.33,
+    "deployed_pct": 0.05,
+    "total_pnl_usd": 293.39,
+    "total_pnl_pct": 2.93,
+    "unrealized_pnl_usd": -215.11,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2143,
     "brier_market_score": 0.1715,
     "brier_unique_markets": 267,
-    "total_forecasts": 3841,
+    "total_forecasts": 3842,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 4.44
+    "other": 5.33
   },
   "equity_curve": [
     {
@@ -190,13 +190,6 @@
       "equity": 10004.34,
       "cash": 10004.34,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T17:32:11.975036+00:00",
-      "equity": 10006.49,
-      "cash": 9897.06,
-      "deployed_pct": 1.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T17:46:59.343192+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T15:16:57.936014+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0025,
-      "current_value": 4.44,
-      "unrealized_pnl": -216.0,
+      "current_price": 0.003,
+      "current_value": 5.33,
+      "unrealized_pnl": -215.11,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3842,
+      "ts": "2026-12-19T15:16:57.933405+00:00",
+      "market_id": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
+      "question": "Pete Hegseth out as Secretary of Defense by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0485",
+      "p_blind": "0.0200",
+      "p_blended": "0.0381",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0109",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify resignation or removal announced before Dec 31 triggers YES.",
+        "base_rate": 0.05,
+        "bull_case": "Early cabinet volatility or unexpected scandals could lead to a rapid departure before the end of the year.",
+        "bear_case": "Cabinet members rarely resign or get fired within weeks of appointment barring extreme unforeseen crises.",
+        "summary_de": "Die Wahrscheinlichkeit eines Rücktritts oder einer Entlassung kurz nach Amtsantritt ist historisch sehr gering, weshalb ein Verbleib im Amt bis Jahresende am wahrscheinlichsten ist.",
+        "news_used": []
+      }
+    },
     {
       "id": 3841,
       "ts": "2026-12-19T15:01:57.545149+00:00",
@@ -5316,35 +5344,6 @@
         "summary_de": "Da Bitcoin bereits bei rund 47.148 USD und damit nur 0.7% unter dem Zielwert von 47.500 USD notiert, ist ein Erreichen des Preises vor Monatsende bei der üblichen Krypto-Volatilität hochgradig wahrscheinlich.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $47,147.90 (24h range: $43,772.80 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $47,500.00: +0.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.7d (1-sigma move = +/-16.2%, distance = 0.05 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3817,
-      "ts": "2026-12-19T11:17:23.321088+00:00",
-      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $42,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.3695",
-      "p_blind": "0.4800",
-      "p_blended": "0.3982",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0292",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T13:00:56.458850+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on Binance BTC/USDT 1-minute candle Low price hitting or dropping below $42,500 before December 31, 11:59 PM ET.",
-        "base_rate": 0.52,
-        "bull_case": "Bitcoin is trading around $47,147 with high volatility (87% annualized), meaning a drop of ~9.9% is well within reach given historical crypto fat-tail behavior and recent low 24h touches down to $43,772.",
-        "bear_case": "Bitcoin has already recovered significantly from recent lows, and with only about 12.5 days left in December, the current distance of ~9.9% requires a sharp correction that may not materialize without a major negative catalyst.",
-        "summary_de": "Angesichts der hohen Volatilität von Bitcoin und dem aktuellen Spot-Preis von rund 47.147 US-Dollar ist ein Rücksetzer um knapp 10 % bis Jahresende durchaus möglich, wenn auch statistisch in der verbleibenden Zeit etwas weniger wahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,147.90 (24h range: $43,772.80 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $42,500.00: -9.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.7d (1-sigma move = +/-16.2%, distance = 0.64 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6502,6 +6501,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3037,
+      "ts": "2026-12-19T15:16:57.936838+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1138,
+      "candidates_found": 61,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 73.19,
+      "errors": []
+    },
+    {
       "id": 3036,
       "ts": "2026-12-19T15:01:57.551271+00:00",
       "dry_run": 0,
@@ -6727,18 +6738,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.49,
-      "errors": []
-    },
-    {
-      "id": 3017,
-      "ts": "2026-12-19T09:01:55.836581+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1097,
-      "candidates_found": 61,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 54.41,
       "errors": []
     }
   ]
