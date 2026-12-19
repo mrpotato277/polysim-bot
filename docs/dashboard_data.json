@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:32:00.039125+00:00",
+  "generated_at": "2026-12-19T17:47:00.272359+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1762,
-    "brier_resolved_count": 2428,
-    "brier_blind_score": 0.2143,
-    "brier_market_score": 0.1715,
-    "brier_unique_markets": 267,
-    "total_forecasts": 3858,
+    "brier_score": 0.1756,
+    "brier_resolved_count": 2431,
+    "brier_blind_score": 0.2137,
+    "brier_market_score": 0.1709,
+    "brier_unique_markets": 268,
+    "total_forecasts": 3861,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10008.27,
       "cash": 10008.27,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T19:46:54.314230+00:00",
-      "equity": 10012.16,
-      "cash": 9897.06,
-      "deployed_pct": 1.15,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T20:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T17:46:59.876567+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,102 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3861,
+      "ts": "2026-12-19T17:46:59.842031+00:00",
+      "market_id": "0x01150b4a6279bae6f5e0d23a3aa752568f000000000000000000000000000000",
+      "question": "Will Solana dip to $40 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0445",
+      "p_blind": "0.0200",
+      "p_blended": "0.0350",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary outcome depends cleanly on Binance SOL/USDT 1-minute candle low prices during December 2026.",
+        "base_rate": 0.02,
+        "bull_case": "Severe crypto market-wide flash crash or cascading liquidations could theoretically drag Solana down over 32% to touch $40 before month-end.",
+        "bear_case": "Solana currently trades around $59.41, requiring a drop of nearly 33% in less than two weeks, which exceeds typical short-term volatility expectations given current market stability.",
+        "summary_de": "Solana müsste in den verbleibenden Tagen des Dezembers noch um fast 33 Prozent fallen, um die Marke von 40 US-Dollar zu erreichen, was angesichts der aktuellen Marktdaten unwahrscheinlich ist.",
+        "news_used": [
+          "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
+        ],
+        "market_data": "SOL/USD live spot (Kraken): $59.41 (24h range: $57.03 - $60.66, 30d realized annualized vol: ~85%).\nDistance from live spot to $40.00: -32.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.5d (1-sigma move = +/-15.6%, distance = 2.53 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
+      }
+    },
+    {
+      "id": 3860,
+      "ts": "2026-12-19T17:46:57.889948+00:00",
+      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
+      "question": "Will Variational launch a token by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4130",
+      "p_blind": "0.2000",
+      "p_blended": "0.3459",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0781",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Token muss aktiv, öffentlich übertragbar und handelbar sein; reine Ankündigungen reichen nicht aus.",
+        "base_rate": 0.35,
+        "bull_case": "Variational hat als Protokoll im Bereich Derivate stark an Zugkraft gewonnen, was einen Token-Launch zur Dezentralisierung und Anreizstruktur bis Jahresende wahrscheinlich macht.",
+        "bear_case": "Bis Mitte Dezember 2026 gibt es keine konkrete offizielle Ankündigung eines Token-TGE, und das Zeitfenster bis zum Jahresende ist sehr kurz.",
+        "summary_de": "Da kurz vor dem Fristende keine offiziellen Ankündigungen oder Anzeichen für einen aktiven Token-Launch vorliegen, ist die Wahrscheinlichkeit eines erfolgreichen TGE bis zum Jahresende gering.",
+        "news_used": [
+          "Dota 2: GamerLegion vs Team Nemesis (BO3)... - Quantisnow"
+        ]
+      }
+    },
+    {
+      "id": 3859,
+      "ts": "2026-12-19T17:46:56.363140+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1225",
+      "p_blind": "0.0100",
+      "p_blended": "0.0567",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0733",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires credible reporting of a US-initiated strike on Cuban soil by December 31, 2026.",
+        "base_rate": 0.01,
+        "bull_case": "Sudden extreme escalation in US-Cuba tensions could lead to unexpected military action.",
+        "bear_case": "There is no diplomatic or military precedent or ongoing conflict suggesting a US military strike on Cuba within the next two weeks.",
+        "summary_de": "Ein US-Militärschlag auf Kuba bis zum Jahresende ist extrem unwahrscheinlich, da es keine aktuellen Anzeichen für eine solche Eskalation gibt.",
+        "news_used": [
+          "Gaza family mourns mother and daughter killed in Israeli strike",
+          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
+          "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+          "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+          "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+          "Grade 10 Elimu scholarship applications close December 24 - 5050 Markets"
+        ]
+      }
+    },
     {
       "id": 3858,
       "ts": "2026-12-19T17:31:59.771330+00:00",
@@ -5237,103 +5333,6 @@
           "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
           "CDC warns COVID-19 hospitalizations could surpass 10,000 in the week before Christmas as a new variant spreads - Latin Times"
         ]
-      }
-    },
-    {
-      "id": 3836,
-      "ts": "2026-12-19T14:32:11.294882+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1155",
-      "p_blind": "0.0100",
-      "p_blended": "0.0534",
-      "confidence": "0.9900",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0666",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T17:01:09.986501+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Kriterien definieren klar einen militärischen US-Angriff auf kubanischem Territorium bis zum Jahresende.",
-        "base_rate": 0.01,
-        "bull_case": "Plötzliche und unerwartete militärische Eskalation zwischen den USA und Kuba.",
-        "bear_case": "Keinerlei diplomatische Spannungen oder militärische Vorbereitungen deuten auf einen kurz bevorstehenden US-Angriff auf Kuba hin.",
-        "summary_de": "Ein US-Militärangriff auf Kuba innerhalb der nächsten Tage ist ohne historische Präzedenz und akute Krisenanzeichen äußerst unwahrscheinlich.",
-        "news_used": [
-          "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-          "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
-          "Grade 10 Elimu scholarship applications close December 24 - 5050 Markets",
-          "Kisumu Safari Train returns with Kibera departures - 5050 Markets",
-          "Lottery Board appoints Martin Talian as chief executive - 5050 Markets"
-        ]
-      }
-    },
-    {
-      "id": 3835,
-      "ts": "2026-12-19T14:17:17.316375+00:00",
-      "market_id": "0x855546ae96e1720bb182356e0f21061dc606a7455895c18832a6c0edf5245bda",
-      "question": "Will Bitcoin reach $60,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0635",
-      "p_blind": "0.1800",
-      "p_blended": "0.0971",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T15:30:55.782169+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies unambiguously on Binance 1-minute BTC/USDT High/Low candles up to Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "Bitcoin historically exhibits extreme tail-risk upside volatility, meaning a ~27% rally to reach $60,000 within a roughly two-week window is entirely feasible given high crypto volatility.",
-        "bear_case": "Bitcoin is currently trading below $50,000 following a brutal December, leaving very little time (under 13 days) to cover a nearly 27% gap without a major positive market catalyst.",
-        "summary_de": "Bitcoin handelt derzeit unter 50.000 US-Dollar und ein Anstieg um fast 27 Prozent innerhalb von weniger als zwei Wochen ist trotz historischer Volatilität statistisch unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss? - 24/7 Wall St.",
-          "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
-          "Prediction: Where Could Bitcoin End 2026? - The Globe and Mail"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,285.60 (24h range: $44,054.10 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $60,000.00: +26.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.6d (1-sigma move = +/-16.2%, distance = 1.47 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3834,
-      "ts": "2026-12-19T14:17:14.735099+00:00",
-      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2000",
-      "p_blind": "0.2800",
-      "p_blended": "0.2202",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0202",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T15:45:44.868359+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Directly relies on Binance BTC/USDT 1-minute candle Low prices matching or falling below $40,000 before the end of December 31, 2026 ET.",
-        "base_rate": 0.35,
-        "bull_case": "Bitcoin historically experiences deep corrections and flash crashes of 15% or more regularly, and with nearly two weeks left in December 2026 and high volatility, a sudden liquidity sweep or macro shock could push the Binance 1-minute low down to $40,000.",
-        "bear_case": "Bitcoin is currently trading safely above $47,000 with only about two weeks remaining until the deadline, meaning a drop to $40,000 requires a rapid ~15.4% correction in a very short window without current major bearish catalysts.",
-        "summary_de": "Da Bitcoin aktuell bei rund 47.285 USD und damit mehr als 15 Prozent über der Marke von 40.000 USD notiert, ist die Wahrscheinlichkeit eines Absturzes innerhalb der verbleibenden zwei Wochen des Jahres 2026 bei hoher historischer Volatilität moderat, aber angesichts des engen Zeitfensters geringer als die Gegenposition.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,285.60 (24h range: $44,054.10 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $40,000.00: -15.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.6d (1-sigma move = +/-16.2%, distance = 1.04 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6491,6 +6490,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3045,
+      "ts": "2026-12-19T17:46:59.877302+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1136,
+      "candidates_found": 57,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 76.73,
+      "errors": []
+    },
+    {
       "id": 3044,
       "ts": "2026-12-19T17:31:59.778143+00:00",
       "dry_run": 0,
@@ -6716,18 +6727,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 49.51,
-      "errors": []
-    },
-    {
-      "id": 3025,
-      "ts": "2026-12-19T11:47:09.372442+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1233,
-      "candidates_found": 57,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.07,
       "errors": []
     }
   ]
