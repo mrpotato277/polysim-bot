@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:32:00.038825+00:00",
+  "generated_at": "2026-12-19T02:02:12.978928+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.213,
     "brier_market_score": 0.171,
     "brier_unique_markets": 264,
-    "total_forecasts": 3761,
+    "total_forecasts": 3764,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-12T02:00:00+00:00",
-      "equity": 10114.78,
-      "cash": 10114.78,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-12T03:00:00+00:00",
       "equity": 10104.28,
@@ -196,13 +190,6 @@
       "equity": 10067.14,
       "cash": 10067.14,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T04:16:59.234735+00:00",
-      "equity": 10060.92,
-      "cash": 9897.06,
-      "deployed_pct": 1.63,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T04:32:09.250638+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T02:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-19T02:02:12.625171+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,101 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3764,
+      "ts": "2026-12-19T02:02:12.618242+00:00",
+      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $37,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1335",
+      "p_blind": "0.1800",
+      "p_blended": "0.1452",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0122",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined by Binance 1m BTC/USDT low price reaching or dropping below $37,500 within December 2026.",
+        "base_rate": 0.22,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (approx 86% annualized), making a sudden 20% flash crash or cascading liquidation event over the remaining days of December feasible.",
+        "bear_case": "Bitcoin currently trades near $46,900, meaning a drop to $37,500 requires a steep 20% decline in less than two weeks without any immediate macroeconomic catalysts supporting such a move.",
+        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers noch um rund 20 Prozent fallen, um die Marke von 37.500 US-Dollar zu erreichen, was angesichts der aktuellen Volatilität zwar möglich, aber statistisch eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $37,500.00: -20.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 1.36 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3763,
+      "ts": "2026-12-19T02:02:11.296632+00:00",
+      "market_id": "0x855546ae96e1720bb182356e0f21061dc606a7455895c18832a6c0edf5245bda",
+      "question": "Will Bitcoin reach $60,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0500",
+      "p_blind": "0.1600",
+      "p_blended": "0.0818",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Auflösung erfolgt eindeutig über Binance BTC/USDT 1-Minuten-Kerzen bis zum 31. Dezember 2026, 23:59 Uhr ET.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin weist eine historisch hohe Volatilität auf (über 85% annualisiert), was einen plötzlichen Kurssprung von knapp 28% auf 60.000 USD innerhalb der verbleibenden knapp zwei Wochen durch Short-Squeezes oder plötzliche Makro-Impulse mathematisch möglich macht.",
+        "bear_case": "Bitcoin handelt aktuell unter 47.000 USD und durchläuft einen schwachen Dezember. Für einen Anstieg um fast 30% in weniger als 14 Tagen fehlt derzeit ein akuter, starker Katalysator, und die Wahrscheinlichkeit eines solchen Ausreißers in der verbleibenden kurzen Frist ist statistisch gering.",
+        "summary_de": "Angesichts des aktuellen Kurses unter 47.000 USD und der kurzen verbleibenden Zeit bis Jahresende ist ein Anstieg auf 60.000 USD trotz hoher Krypto-Volatilität unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss? - 24/7 Wall St.",
+          "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
+          "Prediction: Where Could Bitcoin End 2026? - The Globe and Mail"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $60,000.00: +27.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 1.50 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3762,
+      "ts": "2026-12-19T02:02:09.436370+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2025",
+      "p_blind": "0.3800",
+      "p_blended": "0.2614",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0594",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle Low price touching or dropping below $40,000 before December 31, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin is currently trading around $46,900, requiring a drop of only about 14.7% to reach $40,000, which is well within standard crypto volatility over a multi-month window given high historical annualized volatility.",
+        "bear_case": "Macro conditions and institutional adoption have established strong higher lows, keeping BTC above $43,000 even during recent pullbacks, and dropping to $40,000 would require a significant liquidation cascade that has not materialized.",
+        "summary_de": "Da Bitcoin aktuell bei rund 46.900 US-Dollar notiert, ist ein Rücksetzer um knapp 15 Prozent bis Jahresende 2026 bei der historischen Krypto-Volatilität durchaus plausibel, wenn auch nicht garantiert.",
+        "news_used": [
+          "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' - Decrypt",
+          "Robinhood stock analysis: good fundamentals, but technicals point to a drop to $50 - Invezz",
+          "Kalshi markets put a 46% chance on Bitcoin reac... - Pluang"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $40,000.00: -14.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3761,
       "ts": "2026-12-19T00:46:44.675121+00:00",
@@ -4704,7 +4799,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T02:01:05.230339+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal commencement of a military offensive intended to establish control over Cuban land territory by December 31, 2026.",
@@ -5117,7 +5212,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-18T23:00:58.702379+00:00",
+      "last_checked_ts": "2026-12-19T02:01:06.041704+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on Binance 1-minute SOL/USDT Low price candles through the end of the year, standard and objective.",
@@ -5180,7 +5275,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T02:01:03.833376+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the CDC official measles case counter for 2026, ending December 31, 2026.",
@@ -5246,7 +5341,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-18T22:45:47.033996+00:00",
+      "last_checked_ts": "2026-12-19T02:01:05.230339+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual commencement of a military offensive intended to establish control over Cuban land territory by December 31, 2026.",
@@ -5262,105 +5357,6 @@
           "Is Trump Planning to Invade Cuba? Havana Prepares for US Attack: Reports | Firstpost America | N18G - Firstpost",
           "The morning after an American invasion of Cuba - www.lvivherald.com"
         ]
-      }
-    },
-    {
-      "id": 3739,
-      "ts": "2026-12-18T22:16:54.335930+00:00",
-      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
-      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8240",
-      "p_blind": "0.8500",
-      "p_blended": "0.8377",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0237",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T22:45:45.724073+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official CDC measles case counter for 2026, ending December 31, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Recent news reports indicate that US measles cases are closing in on the 10,000 threshold with days left in the year.",
-        "bear_case": "Historical baseline measles outbreaks in the U.S. rarely reach 10,000 cases annually, and final CDC tallies may fall just short of the mark.",
-        "summary_de": "Aktuelle Berichte zeigen, dass die Masernfälle in den USA kurz vor dem Erreichen der Marke von 10.000 stehen, wodurch ein Eintreten des Ja-Ergebnisses sehr wahrscheinlich ist.",
-        "news_used": [
-          "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NewsBreak: Local News & Alerts",
-          "House votes to approve Chinese car ban, sends to Trump - NBC News",
-          "CDC warns COVID-19 hospitalizations could surpass 10,000 in the week before Christmas as a new variant spreads - Latin Times"
-        ]
-      }
-    },
-    {
-      "id": 3738,
-      "ts": "2026-12-18T22:16:49.180592+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1585",
-      "p_blind": "0.0100",
-      "p_blended": "0.0686",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1054",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T01:15:51.912268+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag verlangt einen konkreten US-Militärschlag (Drohne, Rakete, Luftangriff) auf kubanisches Territorium bis zum 31. Dezember.",
-        "base_rate": 0.01,
-        "bull_case": "Ein extrem unwahrscheinlicher plötzlicher US-Militäreinsatz in Kuba vor Jahresende.",
-        "bear_case": "Es gibt keine diplomatischen oder militärischen Anzeichen für eine US-Intervention oder Angriffe auf Kuba, weshalb ein Schlag extrem unwahrscheinlich ist.",
-        "summary_de": "Es gibt keinerlei Hinweise oder Berichte über US-Militärschläge auf Kuba, weshalb ein Eintreten des Szenarios bis Jahresende praktisch ausgeschlossen ist.",
-        "news_used": [
-          "Wanga backs Ruto as Gachagua warns Luo community over Nairobi seats - 5050 Markets",
-          "TIFA survey finds broad-based support below 2025 peaks in four regions - 5050 Markets",
-          "Omollo backs Ruto re-election with Homa Bay project figures - 5050 Markets",
-          "Protesters rally outside Israeli Embassy in Kathmandu",
-          "Russian strike sets wooden Ukrainian church ablaze",
-          "Ruto commissions Olkaria I upgrade as capacity rises to 63MW - 5050 Markets"
-        ]
-      }
-    },
-    {
-      "id": 3737,
-      "ts": "2026-12-18T22:16:47.752303+00:00",
-      "market_id": "0x01e12104652ad7bc135375ba0fb28d3198000000000000000000000000000000",
-      "question": "Will Bitcoin reach $50,000 December 14-20?",
-      "category": "crypto",
-      "end_date": "2026-12-21T05:00:00+00:00",
-      "market_price": "0.0420",
-      "p_blind": "0.2200",
-      "p_blended": "0.0835",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T22:45:46.369638+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is strictly determined by Binance BTC/USDT 1-minute candle High price during December 14-20, ending Dec 20 at 11:59 PM ET.",
-        "base_rate": 0.25,
-        "bull_case": "BTC is currently around $45,900 and rising; high volatility (86% annualized) and momentum following the recent rebound could fuel a rapid ~9% spike to $50k within the remaining timeframe.",
-        "bear_case": "A ~9% move in under 3 days requires sustained strong upward pressure, whereas current spot is still far below $50,000 and upside may stall near resistance levels before the deadline.",
-        "summary_de": "Trotz hoher Volatilität und eines jüngsten Kursanstiegs ist ein Sprung um knapp neun Prozent auf 50.000 US-Dollar in der verbleibenden kurzen Frist eher unwahrscheinlich.",
-        "news_used": [
-          "Will Crypto Recover in 2027? BTC’s $50K Test - Markets.com",
-          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,915.70 (24h range: $43,772.80 - $46,178.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $50,000.00: +8.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-6.8%, distance = 1.26 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6518,6 +6514,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2995,
+      "ts": "2026-12-19T02:02:12.626495+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1107,
+      "candidates_found": 74,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.37,
+      "errors": []
+    },
+    {
       "id": 2994,
       "ts": "2026-12-19T01:31:59.653126+00:00",
       "dry_run": 0,
@@ -6745,18 +6753,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.73,
-      "errors": []
-    },
-    {
-      "id": 2975,
-      "ts": "2026-12-18T20:17:23.279368+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1132,
-      "candidates_found": 52,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 95.09,
       "errors": []
     }
   ]
