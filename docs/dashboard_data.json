@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:02:21.419752+00:00",
+  "generated_at": "2026-12-19T14:17:17.779873+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2143,
     "brier_market_score": 0.1715,
     "brier_unique_markets": 267,
-    "total_forecasts": 3832,
+    "total_forecasts": 3835,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 9997.34,
       "cash": 9997.34,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T16:31:48.416984+00:00",
-      "equity": 10003.56,
-      "cash": 9897.06,
-      "deployed_pct": 1.06,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T16:47:02.722643+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T14:17:17.322421+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,101 @@
   ],
   "recent_forecasts": [
     {
+      "id": 3835,
+      "ts": "2026-12-19T14:17:17.316375+00:00",
+      "market_id": "0x855546ae96e1720bb182356e0f21061dc606a7455895c18832a6c0edf5245bda",
+      "question": "Will Bitcoin reach $60,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0635",
+      "p_blind": "0.1800",
+      "p_blended": "0.0971",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies unambiguously on Binance 1-minute BTC/USDT High/Low candles up to Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin historically exhibits extreme tail-risk upside volatility, meaning a ~27% rally to reach $60,000 within a roughly two-week window is entirely feasible given high crypto volatility.",
+        "bear_case": "Bitcoin is currently trading below $50,000 following a brutal December, leaving very little time (under 13 days) to cover a nearly 27% gap without a major positive market catalyst.",
+        "summary_de": "Bitcoin handelt derzeit unter 50.000 US-Dollar und ein Anstieg um fast 27 Prozent innerhalb von weniger als zwei Wochen ist trotz historischer Volatilität statistisch unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss? - 24/7 Wall St.",
+          "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
+          "Prediction: Where Could Bitcoin End 2026? - The Globe and Mail"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,285.60 (24h range: $44,054.10 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $60,000.00: +26.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.6d (1-sigma move = +/-16.2%, distance = 1.47 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3834,
+      "ts": "2026-12-19T14:17:14.735099+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2000",
+      "p_blind": "0.2800",
+      "p_blended": "0.2202",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0202",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Directly relies on Binance BTC/USDT 1-minute candle Low prices matching or falling below $40,000 before the end of December 31, 2026 ET.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin historically experiences deep corrections and flash crashes of 15% or more regularly, and with nearly two weeks left in December 2026 and high volatility, a sudden liquidity sweep or macro shock could push the Binance 1-minute low down to $40,000.",
+        "bear_case": "Bitcoin is currently trading safely above $47,000 with only about two weeks remaining until the deadline, meaning a drop to $40,000 requires a rapid ~15.4% correction in a very short window without current major bearish catalysts.",
+        "summary_de": "Da Bitcoin aktuell bei rund 47.285 USD und damit mehr als 15 Prozent über der Marke von 40.000 USD notiert, ist die Wahrscheinlichkeit eines Absturzes innerhalb der verbleibenden zwei Wochen des Jahres 2026 bei hoher historischer Volatilität moderat, aber angesichts des engen Zeitfensters geringer als die Gegenposition.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,285.60 (24h range: $44,054.10 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $40,000.00: -15.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.6d (1-sigma move = +/-16.2%, distance = 1.04 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3833,
+      "ts": "2026-12-19T14:17:12.995176+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3445",
+      "p_blind": "0.3500",
+      "p_blended": "0.3466",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0026",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if any Binance 1-minute candle for BTC/USDT has a Low <= $42,500 before the deadline.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin has recently experienced sharp drops near $43,000 and high volatility (approx 87% annualized), leaving enough time before January 1 to test $42,500 amid macro shocks or profit-taking.",
+        "bear_case": "BTC has rebounded past $45,000 and trades around $47,285, requiring a swift 10.1% retracement in less than half a month against strong current upside momentum.",
+        "summary_de": "Trotz hoher Volatilität im Kryptomarkt handelt Bitcoin aktuell stabil über 47.000 USD, wodurch ein Rücksetzer auf 42.500 USD in der verbleibenden Zeit des Monats weniger wahrscheinlich ist.",
+        "news_used": [
+          "Analyst Predicts Bitcoin May Consolidate Around $40,000 - ForkLog",
+          "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000 - TradingView",
+          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,285.60 (24h range: $44,054.10 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $42,500.00: -10.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.6d (1-sigma move = +/-16.2%, distance = 0.66 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
       "id": 3832,
       "ts": "2026-12-19T14:02:20.893320+00:00",
       "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
@@ -4579,7 +4674,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-19T14:16:03.394228+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen für einen Waffenstillstand sind klar definiert (mindestens 10 Tage ununterbrochene Gültigkeit bis zum Fristende).",
@@ -5207,7 +5302,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-19T11:16:02.633080+00:00",
+      "last_checked_ts": "2026-12-19T14:16:03.394228+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a mutually agreed ceasefire in effect by Dec 31, 2026, lasting continuously for at least 10 calendar days.",
@@ -5247,106 +5342,6 @@
         "bear_case": "Russia actively seeks to avoid direct military conflict with NATO and the EU to prevent a wider war, making a direct state-on-state kinetic strike unlikely despite ongoing tensions.",
         "summary_de": "Ein direkter russischer Militärschlag gegen ein EU-Land bleibt trotz hoher Spannungen unwahrscheinlich, da Moskau eine direkte Konfrontation mit der NATO vermeidet.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3810,
-      "ts": "2026-12-19T09:16:59.796234+00:00",
-      "market_id": "0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781",
-      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0865",
-      "p_blind": "0.0300",
-      "p_blended": "0.0632",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0238",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T12:45:43.437907+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Bedingungen definieren eindeutig, dass eine Ankündigung oder der effektive Verlust des Amtes als Präsident von Kuba bis zum 31. Dezember zum 'Ja'-Ergebnis führt.",
-        "base_rate": 0.05,
-        "bull_case": "Unerwartete gesundheitliche Probleme oder eine rasche politische Intervention im krisengeschüttelten Kuba könnten zu einem plötzlichen Sturz oder Rücktritt führen.",
-        "bear_case": "Es gibt keine aktuellen Berichte oder Signale für einen bevorstehenden Machtwechsel, und das kubanische Regime hält den Apparat weiterhin fest unter Kontrolle.",
-        "summary_de": "Mangels aktueller Krisenanzeichen oder Gerüchte über einen bevorstehenden Rücktritt ist ein Abgang von Miguel Díaz-Canel bis Jahresende extrem unwahrscheinlich.",
-        "news_used": [
-          "Dota 2: GamerLegion vs Team Nemesis (BO3)... - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 3809,
-      "ts": "2026-12-19T09:16:58.200420+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8520",
-      "p_blind": "0.0100",
-      "p_blended": "0.1285",
-      "confidence": "0.9500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.7212",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T13:16:03.468819+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on official head of state status or UN protocol listings on December 31, 2026 at 12 PM ET.",
-        "base_rate": 0.1,
-        "bull_case": "Despite intense domestic and international opposition, authoritarian regimes can sometimes manage to retain power through entrenched security forces and control of state apparatus.",
-        "bear_case": "Recent news headlines confirm that Nicolás Maduro has been removed from power (e.g., references to a Maduro raid/capture operation and conviction of soldiers involved in his removal), indicating he is no longer the leader of Venezuela.",
-        "summary_de": "Aktuelle Berichte über seine Entmachtung und Festnahme belegen, dass Nicolás Maduro nicht mehr als Staatsoberhaupt von Venezuela im Amt ist.",
-        "news_used": [
-          "Maduro kidnap team soldier bet $400,000 on Venezuelan president's removal - The Mirror",
-          "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud - Gizmodo",
-          "US soldier who helped capture Nicolas Maduro guilty of wire fraud after betting over $400k on his removal - Sky News",
-          "US Soldier Convicted of Wire Fraud in Venezuela Bet - Ratopati",
-          "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster - BBC",
-          "Why a Cuba operation may not be as clean as the Venezuela raid - Yahoo News Singapore"
-        ]
-      }
-    },
-    {
-      "id": 3808,
-      "ts": "2026-12-19T09:16:56.515026+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1130",
-      "p_blind": "0.0100",
-      "p_blended": "0.0546",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0694",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T14:01:10.139743+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires credibly reported US-initiated drone, missile, or air strike on Cuban soil by Dec 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions could theoretically trigger a rapid military response.",
-        "bear_case": "No ongoing military conflict or imminent escalation between the US and Cuba; a strike within the next two weeks is historically unprecedented and highly improbable.",
-        "summary_de": "Ein US-Militärschlag gegen Kuba bis Ende des Jahres ist historisch beispiellos und angesichts der aktuellen diplomatischen und sicherheitspolitischen Lage extrem unwahrscheinlich.",
-        "news_used": [
-          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
-          "Grade 10 Elimu scholarship applications close December 24 - 5050 Markets",
-          "Kisumu Safari Train returns with Kibera departures - 5050 Markets",
-          "Lottery Board appoints Martin Talian as chief executive - 5050 Markets",
-          "Wanga backs Ruto as Gachagua warns Luo community over Nairobi seats - 5050 Markets",
-          "TIFA survey finds broad-based support below 2025 peaks in four regions - 5050 Markets"
-        ]
       }
     }
   ],
@@ -6504,6 +6499,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3033,
+      "ts": "2026-12-19T14:17:17.322832+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 54,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 76.25,
+      "errors": []
+    },
+    {
       "id": 3032,
       "ts": "2026-12-19T14:02:20.931892+00:00",
       "dry_run": 0,
@@ -6729,18 +6736,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 82.22,
-      "errors": []
-    },
-    {
-      "id": 3013,
-      "ts": "2026-12-19T07:46:43.224834+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1101,
-      "candidates_found": 56,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 56.94,
       "errors": []
     }
   ]
