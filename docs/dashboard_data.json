@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:02:01.294620+00:00",
+  "generated_at": "2026-12-19T23:31:47.286535+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2123,
     "brier_market_score": 0.1698,
     "brier_unique_markets": 270,
-    "total_forecasts": 3894,
+    "total_forecasts": 3895,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10007.47,
       "cash": 10007.47,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T01:02:08.280062+00:00",
-      "equity": 10007.47,
-      "cash": 9897.06,
-      "deployed_pct": 1.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T01:16:31.895060+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.03,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T23:31:47.023877+00:00",
+      "equity": 10291.62,
+      "cash": 10288.06,
+      "deployed_pct": 0.03,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3895,
+      "ts": "2026-12-19T23:31:46.911845+00:00",
+      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0545",
+      "p_blind": "0.0400",
+      "p_blended": "0.0498",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0052",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on Binance 1-minute candle Low for BTC/USDT <= $35,000 before December 31, 2026, 23:59 ET.",
+        "base_rate": 0.08,
+        "bull_case": "High macro volatility and crypto fat tails mean severe flash crashes or black swan events could trigger a 25% drop to $35,000 before the end of 2026.",
+        "bear_case": "Bitcoin is currently trading around $47,000, and with only a couple of weeks left until the deadline, a 25% drawdown requires an abrupt and severe selloff without historical support backing it.",
+        "summary_de": "Mit dem aktuellen Bitcoin-Preis nahe 47.000 USD und dem sehr nahen Fristende ist ein Rücksetzer um über 25% auf 35.000 USD äußerst unwahrscheinlich, wenn auch durch Krypto-Volatilität nicht völlig ausgeschlossen.",
+        "news_used": [
+          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,098.90 (24h range: $45,647.30 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $35,000.00: -25.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.2d (1-sigma move = +/-15.9%, distance = 1.87 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 3894,
       "ts": "2026-12-19T22:31:49.604766+00:00",
@@ -5330,37 +5361,6 @@
           "Claude AI Bitcoin Price Prediction: $55,000 by End of 2027 - Cryptonews"
         ],
         "market_data": "BTC/USD live spot (Kraken): $46,897.70 (24h range: $45,422.00 - $47,445.40, 30d realized annualized vol: ~86%).\nDistance from live spot to $55,000.00: +17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.4d (1-sigma move = +/-15.9%, distance = 1.00 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3870,
-      "ts": "2026-12-19T19:02:44.363194+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1415",
-      "p_blind": "0.4000",
-      "p_blended": "0.2143",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0733",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T21:45:51.696536+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official head of state on Dec 31, 2026, using official government sources or UN protocol list as fallback.",
-        "base_rate": 0.35,
-        "bull_case": "As current key power player and Vice President, Delcy Rodríguez is well-positioned to assume or maintain the presidency amid ongoing regime transitions or power consolidation.",
-        "bear_case": "Nicolas Maduro or another military/regime figure may retain the formal head of state title, or unexpected political shifts could elevate an alternative opposition or military leader.",
-        "summary_de": "Delcy Rodríguez hat als Vizepräsidentin realistische Chancen, zum Jahresende 2026 als Staatsoberhaupt amtlich zu sein, jedoch bleibt die politische Stabilität Venezuelas hochgradig ungewiss.",
-        "news_used": [
-          "Team Trump’s careful handling of Venezuela is paying off - New York Post",
-          "Venezuela’s Delcy Rodríguez Gets Immunity in Ex-Prisoners’ Suit - Bloomberg"
-        ]
       }
     }
   ],
@@ -6518,6 +6518,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3064,
+      "ts": "2026-12-19T23:31:47.024609+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1139,
+      "candidates_found": 63,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.17,
+      "errors": []
+    },
+    {
       "id": 3063,
       "ts": "2026-12-19T23:02:00.614733+00:00",
       "dry_run": 0,
@@ -6743,18 +6755,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 76.73,
-      "errors": []
-    },
-    {
-      "id": 3044,
-      "ts": "2026-12-19T17:31:59.778143+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1132,
-      "candidates_found": 75,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 55.17,
       "errors": []
     }
   ]
