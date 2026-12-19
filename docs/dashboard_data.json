@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:17:00.358914+00:00",
+  "generated_at": "2026-12-19T08:31:52.329287+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2146,
     "brier_market_score": 0.1727,
     "brier_unique_markets": 265,
-    "total_forecasts": 3806,
+    "total_forecasts": 3807,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10025.3,
       "cash": 10025.3,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T10:31:53.028711+00:00",
-      "equity": 10037.74,
-      "cash": 9897.06,
-      "deployed_pct": 1.4,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T10:46:35.838608+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T08:31:51.953300+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,39 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3807,
+      "ts": "2026-12-19T08:31:51.929361+00:00",
+      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
+      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8615",
+      "p_blind": "0.7800",
+      "p_blended": "0.8330",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0410",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on the official CDC measles case counter for 2026 data up to Dec 31, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Recent reports indicate US measles cases are closing in on 10,000 late in the year, driven by rising transmission and outbreaks.",
+        "bear_case": "Historically, US measles cases rarely exceed several thousand per year, and final data verification might keep the official CDC count just below 10,000.",
+        "summary_de": "Aktuelle Medienberichte deuten darauf hin, dass die Masernfälle in den USA gegen Ende 2026 kurz vor der Marke von 10.000 stehen, wodurch ein Überschreiten dieser Schwelle im offiziellen CDC-Zähler sehr wahrscheinlich ist.",
+        "news_used": [
+          "US CDC begins work on strategy to eliminate measles amid rising cases - India News Network",
+          "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NewsBreak: Local News & Alerts",
+          "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
+          "CDC warns COVID-19 hospitalizations could surpass 10,000 in the week before Christmas as a new variant spreads - Latin Times"
+        ]
+      }
+    },
     {
       "id": 3806,
       "ts": "2026-12-19T08:16:59.981366+00:00",
@@ -5331,38 +5364,6 @@
           "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
           "CDC warns COVID-19 hospitalizations could surpass 10,000 in the week before Christmas as a new variant spreads - Latin Times"
         ]
-      }
-    },
-    {
-      "id": 3782,
-      "ts": "2026-12-19T05:02:18.253356+00:00",
-      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $42,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4075",
-      "p_blind": "0.5200",
-      "p_blended": "0.4476",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0466",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T06:30:59.329412+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution rules based on Binance 1-minute BTC/USDT low prices through December 31, 2026.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin's high annualized volatility (~86%) and recent dips toward $43,000 leave a -9.3% drop well within reach during the remaining 12+ days of December.",
-        "bear_case": "Current spot price has rebounded above $45,000, and market momentum currently points away from revisiting the sub-$43,000 region before year-end.",
-        "summary_de": "Aufgrund der hohen historischen Volatilität von Bitcoin und dem noch moderaten Abstand von rund 9 Prozent zum Zielwert ist ein Rücksetzer auf 42.500 Dollar im verbleibenden Dezember durchaus wahrscheinlich.",
-        "news_used": [
-          "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000 - TradingView",
-          "Bitcoin price rebounds above $45K as ETF outflows top $1 billion: Is $40K next? - Crypto News"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,863.00 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $42,500.00: -9.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.0d (1-sigma move = +/-16.3%, distance = 0.60 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6520,6 +6521,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3016,
+      "ts": "2026-12-19T08:31:51.954415+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1135,
+      "candidates_found": 60,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.04,
+      "errors": []
+    },
+    {
       "id": 3015,
       "ts": "2026-12-19T08:16:59.985881+00:00",
       "dry_run": 0,
@@ -6745,18 +6758,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.21,
-      "errors": []
-    },
-    {
-      "id": 2996,
-      "ts": "2026-12-19T02:17:08.470029+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1161,
-      "candidates_found": 63,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 77.77,
       "errors": []
     }
   ]
