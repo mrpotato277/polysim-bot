@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:17:08.914204+00:00",
+  "generated_at": "2026-12-19T02:31:49.804778+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.213,
     "brier_market_score": 0.171,
     "brier_unique_markets": 264,
-    "total_forecasts": 3766,
+    "total_forecasts": 3768,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10067.14,
       "cash": 10067.14,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T04:46:29.596211+00:00",
-      "equity": 10060.72,
-      "cash": 9897.06,
-      "deployed_pct": 1.63,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T05:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T02:31:49.536271+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3768,
+      "ts": "2026-12-19T02:31:49.519684+00:00",
+      "market_id": "0x0194a25c2d4de6300ce86da290a13aaa77000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $44,000 December 14-20?",
+      "category": "crypto",
+      "end_date": "2026-12-21T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.4200",
+      "p_blended": "0.1989",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low prices through 11:59 PM ET on December 20, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin experienced recent volatility and a 24h low near $43,772, which is already below $44,000, meaning the low threshold might have already been breached or remains easily within range during high-frequency intraday swings.",
+        "bear_case": "Current spot price is recovering around $46,887, and if the 24h low already occurred before market creation or outside the specified date range, further upward momentum makes a re-dip to $44,000 less likely before the deadline.",
+        "summary_de": "Da der aktuelle Bitcoin-Preis bei etwa 46.800 USD liegt und die Volatilität hoch ist, besteht eine moderate Wahrscheinlichkeit für einen Rücksetzer unter die Marke von 44.000 USD im angegebenen Zeitraum.",
+        "news_used": [
+          "Bitcoin $48K Polymarket Odds Jump 24 Points in a Day as BTC Rebounds Past $45,000 - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,887.70 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $44,000.00: -6.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.1d (1-sigma move = +/-6.6%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 3767,
+      "ts": "2026-12-19T02:31:47.752870+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.2950",
+      "p_blind": "0.7500",
+      "p_blended": "0.4678",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1778",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly state the count starts at three (Alice Huang, Kimberly Powell, Reuters employee) and increases for each additional reported affair by December 31, 2026.",
+        "base_rate": 0.4,
+        "bull_case": "Recent news headlines indicate ongoing investigations and reports from outlets like Reuters regarding additional affairs with foreigners/other individuals, pushing the count to 4 or more before the year ends.",
+        "bear_case": "The current reported individuals may overlap with existing counts, or no further distinct individuals will be formally reported by major media outlets before the tight December 31 deadline.",
+        "summary_de": "Aktuelle Medienberichte und parlamentarische Untersuchungen zu weiteren Affären von Jensen Huang lassen ein Erreichen der Marke von vier Personen vor Jahresende sehr wahrscheinlich erscheinen.",
+        "news_used": [
+          "House Democrat probes FBI, DOJ over Nvidia CEO’s alleged affair with Chinese asset - Crypto Briefing",
+          "Raskin launches probe into FBI handling of Huang affair - The Hill",
+          "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded - CNN",
+          "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters"
+        ]
+      }
+    },
     {
       "id": 3766,
       "ts": "2026-12-19T02:17:08.452316+00:00",
@@ -5294,70 +5358,6 @@
           "Solana co-founder eyes quantum-resistant block finality in Q1 2027"
         ],
         "market_data": "SOL/USD live spot (Kraken): $57.92 (24h range: $54.61 - $58.47, 30d realized annualized vol: ~84%).\nDistance from live spot to $50.00: -13.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.3d (1-sigma move = +/-16.0%, distance = 0.92 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
-      }
-    },
-    {
-      "id": 3743,
-      "ts": "2026-12-18T22:46:56.031177+00:00",
-      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0950",
-      "p_blind": "0.3200",
-      "p_blended": "0.1371",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-18T23:45:58.922492+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary resolution based strictly on Binance BTC/USDT 1-minute candle high/low up to Dec 31, 2026, 23:59 ET.",
-        "base_rate": 0.45,
-        "bull_case": "Bitcoin has high volatility (~86% annualized) and needs a ~19.8% rally from current levels (~$45,911) over roughly two weeks, which is well within historical fat-tail crypto swing capabilities.",
-        "bear_case": "Time remaining is short (less than two weeks), and current spot price is significantly below $55,000, requiring a sharp and rapid momentum reversal that may not materialize without a major unexpected catalyst.",
-        "summary_de": "Bitcoin liegt aktuell rund zwanzig Prozent unter der Marke von 55.000 US-Dollar, und die verbleibende Zeit bis zum Jahresende ist sehr kurz, obwohl die hohe Volatilität eine kleine Chance auf einen raschen Ausbruch lässt.",
-        "news_used": [
-          "Claude AI Bitcoin Price Prediction: $55,000 by End of 2027 - Cryptonews"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,911.90 (24h range: $43,772.80 - $46,178.20, 30d realized annualized vol: ~86%).\nDistance from live spot to $55,000.00: +19.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.3d (1-sigma move = +/-16.3%, distance = 1.10 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3742,
-      "ts": "2026-12-18T22:46:54.197704+00:00",
-      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
-      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8230",
-      "p_blind": "0.8500",
-      "p_blended": "0.8372",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0202",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T02:01:03.833376+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the CDC official measles case counter for 2026, ending December 31, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Recent news headlines and CDC reports indicate that measles cases in the U.S. in 2026 are actively closing in on the 10,000 threshold with days remaining in the year.",
-        "bear_case": "Historically, U.S. measles outbreaks rarely approach 10,000 cases annually since elimination, and final verification may lag or stay just below the milestone.",
-        "summary_de": "Aktuelle Berichte und CDC-Daten zeigen, dass die Masernfälle in den USA im Jahr 2026 kurz vor dem Erreichen oder Überschreiten der Schwelle von 10.000 Fällen stehen.",
-        "news_used": [
-          "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NewsBreak: Local News & Alerts",
-          "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
-          "House votes to approve Chinese car ban, sends to Trump - NBC News",
-          "CDC warns COVID-19 hospitalizations could surpass 10,000 in the week before Christmas as a new variant spreads - Latin Times"
-        ]
       }
     }
   ],
@@ -6515,6 +6515,18 @@
   ],
   "recent_runs": [
     {
+      "id": 2997,
+      "ts": "2026-12-19T02:31:49.537105+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1176,
+      "candidates_found": 71,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.21,
+      "errors": []
+    },
+    {
       "id": 2996,
       "ts": "2026-12-19T02:17:08.470029+00:00",
       "dry_run": 0,
@@ -6741,20 +6753,6 @@
       "trades_executed": 0,
       "duration_sec": 68.4,
       "errors": []
-    },
-    {
-      "id": 2977,
-      "ts": "2026-12-18T20:47:16.218287+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1125,
-      "candidates_found": 69,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 77.63,
-      "errors": [
-        "Forecaster error for 0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
