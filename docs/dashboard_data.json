@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:31:59.695550+00:00",
+  "generated_at": "2026-12-19T05:46:29.653889+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.213,
     "brier_market_score": 0.171,
     "brier_unique_markets": 264,
-    "total_forecasts": 3787,
+    "total_forecasts": 3788,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -190,13 +190,6 @@
       "equity": 10040.84,
       "cash": 10040.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-13T07:31:51.112272+00:00",
-      "equity": 10031.71,
-      "cash": 9897.06,
-      "deployed_pct": 1.34,
-      "source": "bot"
     },
     {
       "ts": "2026-12-13T07:46:29.165271+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-19T05:46:29.308776+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3788,
+      "ts": "2026-12-19T05:46:29.296405+00:00",
+      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
+      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8540",
+      "p_blind": "0.0100",
+      "p_blended": "0.1293",
+      "confidence": "0.9500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.7224",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends strictly on who officially holds the position of head of state of Venezuela on Dec 31, 2026, or UN protocol listing.",
+        "base_rate": 0.05,
+        "bull_case": "Despite strong international pressure and past incidents, some authoritarian regimes manage to cling to power unexpectedly.",
+        "bear_case": "Recent news headlines and military operations strongly indicate that Nicolás Maduro has already been ousted and is facing legal/sovereign issues, meaning he is no longer in power.",
+        "summary_de": "Aktuelle Berichte bestätigen, dass Nicolás Maduro bereits gestürzt wurde und nicht mehr als Staatsoberhaupt von Venezuela im Amt ist.",
+        "news_used": [
+          "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud - Gizmodo",
+          "US soldier who helped capture Nicolas Maduro guilty of wire fraud after betting over $400k on his removal - Sky News",
+          "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster - BBC",
+          "Ousted Venezuelan President Maduro, wife invoke sovereign immunity - Daily Excelsior",
+          "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges - NBC News",
+          "US soldier who made Polymarket bets on Maduro’s capture is convicted of wire fraud but acquitted of misusing classified info - CNN"
+        ]
+      }
+    },
     {
       "id": 3787,
       "ts": "2026-12-19T05:31:59.241154+00:00",
@@ -5327,39 +5362,6 @@
         "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers noch um rund 20 Prozent fallen, um die Marke von 37.500 US-Dollar zu erreichen, was angesichts der aktuellen Volatilität zwar möglich, aber statistisch eher unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $37,500.00: -20.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 1.36 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3763,
-      "ts": "2026-12-19T02:02:11.296632+00:00",
-      "market_id": "0x855546ae96e1720bb182356e0f21061dc606a7455895c18832a6c0edf5245bda",
-      "question": "Will Bitcoin reach $60,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0500",
-      "p_blind": "0.1600",
-      "p_blended": "0.0818",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T03:30:56.794610+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Auflösung erfolgt eindeutig über Binance BTC/USDT 1-Minuten-Kerzen bis zum 31. Dezember 2026, 23:59 Uhr ET.",
-        "base_rate": 0.25,
-        "bull_case": "Bitcoin weist eine historisch hohe Volatilität auf (über 85% annualisiert), was einen plötzlichen Kurssprung von knapp 28% auf 60.000 USD innerhalb der verbleibenden knapp zwei Wochen durch Short-Squeezes oder plötzliche Makro-Impulse mathematisch möglich macht.",
-        "bear_case": "Bitcoin handelt aktuell unter 47.000 USD und durchläuft einen schwachen Dezember. Für einen Anstieg um fast 30% in weniger als 14 Tagen fehlt derzeit ein akuter, starker Katalysator, und die Wahrscheinlichkeit eines solchen Ausreißers in der verbleibenden kurzen Frist ist statistisch gering.",
-        "summary_de": "Angesichts des aktuellen Kurses unter 47.000 USD und der kurzen verbleibenden Zeit bis Jahresende ist ein Anstieg auf 60.000 USD trotz hoher Krypto-Volatilität unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss? - 24/7 Wall St.",
-          "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
-          "Prediction: Where Could Bitcoin End 2026? - The Globe and Mail"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,902.20 (24h range: $43,772.80 - $47,230.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $60,000.00: +27.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 13.1d (1-sigma move = +/-16.4%, distance = 1.50 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6517,6 +6519,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3006,
+      "ts": "2026-12-19T05:46:29.309745+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1209,
+      "candidates_found": 55,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 50.69,
+      "errors": []
+    },
+    {
       "id": 3005,
       "ts": "2026-12-19T05:31:59.245162+00:00",
       "dry_run": 0,
@@ -6742,18 +6756,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 55.51,
-      "errors": []
-    },
-    {
-      "id": 2986,
-      "ts": "2026-12-18T23:02:01.106361+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1140,
-      "candidates_found": 64,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 63.38,
       "errors": []
     }
   ]
