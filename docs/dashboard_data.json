@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:02:17.829115+00:00",
+  "generated_at": "2026-12-20T00:16:59.610561+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2123,
     "brier_market_score": 0.1698,
     "brier_unique_markets": 270,
-    "total_forecasts": 3902,
+    "total_forecasts": 3904,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -184,13 +184,6 @@
       "equity": 10007.47,
       "cash": 10007.47,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T01:46:49.131368+00:00",
-      "equity": 10004.16,
-      "cash": 9897.06,
-      "deployed_pct": 1.07,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T02:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.03,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T00:16:59.180571+00:00",
+      "equity": 10291.62,
+      "cash": 10288.06,
+      "deployed_pct": 0.03,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,74 @@
   ],
   "recent_forecasts": [
     {
+      "id": 3904,
+      "ts": "2026-12-20T00:16:59.165062+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1205",
+      "p_blind": "0.0200",
+      "p_blended": "0.0455",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0785",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear definitions of US-initiated strikes hitting Cuban terrestrial soil by the specified date.",
+        "base_rate": 0.01,
+        "bull_case": "Escalating rhetoric between Washington and Havana, with Cuba's leader warning of conflict and US-Cuba tensions rising sharply.",
+        "bear_case": "A full military strike on Cuban soil remains an extreme, unprecedented escalation without a preceding major casus belli, and the timeframe is extremely short (less than two weeks).",
+        "summary_de": "Trotz steigender diplomatischer Spannungen und Kriegsrhetorik zwischen Washington und Havanna bleibt ein direkter US-Luftschlag auf kubanischem Boden vor Jahresende extrem unwahrscheinlich.",
+        "news_used": [
+          "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+          "Oburu Oginga installed as Luo community patron and spokesperson - 5050 Markets",
+          "Three survivors rescued after US boat strike in Pacific",
+          "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets"
+        ]
+      }
+    },
+    {
+      "id": 3903,
+      "ts": "2026-12-20T00:16:57.371769+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3930",
+      "p_blind": "0.5200",
+      "p_blended": "0.4380",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0490",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low price through Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.55,
+        "bull_case": "Bitcoin's high volatility (~85% annualized) means a ~9.3% drop from current levels (~$46,860) to $42,500 over the remaining ~11.2 days is well within historical 1-sigma touch probabilities.",
+        "bear_case": "Current spot price is comfortably above $42,500 with recent rebound momentum pushing BTC past $47,000, reducing the immediate likelihood of a sudden flash crash before month-end.",
+        "summary_de": "Angesichts der hohen Volatilität von Bitcoin ist ein Rücksetzer um rund 9 Prozent bis Jahresende durchaus wahrscheinlich, obwohl der Kurs derzeit komfortabel über der Marke von 42.500 Dollar notiert.",
+        "news_used": [
+          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io",
+          "Bitcoin Below $40,000 in 2026? Manifold Odds Fall to 21% After BTC Came Within $782 of the Trigger - shattered.io",
+          "SSD Prices: 0-5% Q1 Dip Forecast, HDDs Still Rising - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,860.00 (24h range: $45,676.20 - $47,445.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,500.00: -9.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.2d (1-sigma move = +/-15.6%, distance = 0.63 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 3902,
       "ts": "2026-12-20T00:02:17.476613+00:00",
       "market_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000001400",
@@ -4579,7 +4647,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T00:15:46.707682+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auswertung erfolgt über den offiziellen Polymarket-Tracker für @elonmusk im definierten Zeitraum inklusive Haupt-Posts, Quote-Posts und Reposts ohne reine Antworten.",
@@ -4728,7 +4796,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T00:15:49.384491+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based strictly on Binance BTC/USDT 1-minute candle high price meeting or exceeding $47,500 before end of month.",
@@ -4789,7 +4857,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T00:15:49.056110+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on Binance 1-minute candle Low for BTC/USDT <= $35,000 before December 31, 2026, 23:59 ET.",
@@ -4925,7 +4993,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T00:15:47.169862+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln sind klar: Rücktritt, Amtsenthebung oder Tod vor Ablauf des 31. Dezember 2026 bedeuten 'Yes'.",
@@ -5150,7 +5218,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T00:15:47.346739+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Nasdaq Private Market (NPM) reported price data before January 1, 2027.",
@@ -5279,69 +5347,6 @@
         "summary_de": "Trotz hoher Krypto-Volatilität ist ein Rücksetzer um mehr als 20 Prozent in den verbleibenden Tagen des Monats Dezember statistisch unwahrscheinlich.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,983.40 (24h range: $45,422.00 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $37,500.00: -20.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.4d (1-sigma move = +/-15.9%, distance = 1.42 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3879,
-      "ts": "2026-12-19T20:16:51.774720+00:00",
-      "market_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000000f00",
-      "question": "Will Elon Musk post 300-319 tweets from December 15 to December 22, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-22T17:00:00+00:00",
-      "market_price": "0.1150",
-      "p_blind": "0.1200",
-      "p_blended": "0.1163",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T23:01:06.403250+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based on the official Polymarket xtracker tool counting main feed posts, quote posts, and reposts within the exact timeframe.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk frequently increases his activity spikes during certain weeks, potentially falling into the 300-319 range over a 7-day period.",
-        "bear_case": "Musk's normal weekly volume often deviates significantly from this specific narrow bin, making hitting exactly 300-319 statistically unlikely.",
-        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk in diesem genauen Zeitraum exakt 300 bis 319 Beiträge verfasst, ist aufgrund der hohen Volatilität seiner Aktivität eher gering.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3878,
-      "ts": "2026-12-19T20:16:50.371485+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1200",
-      "p_blind": "0.0100",
-      "p_blended": "0.0558",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0702",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T22:15:47.097065+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear definitions for drone, missile, or air strikes impacting Cuban soil by December 31.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions could theoretically trigger a rapid military response.",
-        "bear_case": "No diplomatic or military indicators suggest an imminent US military strike on Cuba, and the timeframe of less than two weeks makes such an unprecedented event extremely unlikely.",
-        "summary_de": "Ein US-Militärschlag gegen Kuba bis zum Jahresende ist angesichts fehlender Indikatoren und des extrem kurzen Zeitfensters nahezu ausgeschlossen.",
-        "news_used": [
-          "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
-          "Gaza family mourns mother and daughter killed in Israeli strike",
-          "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-          "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-          "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers"
-        ]
       }
     }
   ],
@@ -6499,6 +6504,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3067,
+      "ts": "2026-12-20T00:16:59.181219+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1127,
+      "candidates_found": 64,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 74.35,
+      "errors": []
+    },
+    {
       "id": 3066,
       "ts": "2026-12-20T00:02:17.479425+00:00",
       "dry_run": 0,
@@ -6724,18 +6741,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 68.89,
-      "errors": []
-    },
-    {
-      "id": 3047,
-      "ts": "2026-12-19T18:16:52.975803+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1206,
-      "candidates_found": 68,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.84,
       "errors": []
     }
   ]
