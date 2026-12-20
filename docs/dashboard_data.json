@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:46:55.807820+00:00",
+  "generated_at": "2026-12-20T18:02:26.628449+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2178,
     "brier_market_score": 0.1721,
     "brier_unique_markets": 275,
-    "total_forecasts": 4000,
+    "total_forecasts": 4002,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 5.33
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-13T18:00:00+00:00",
-      "equity": 10012.71,
-      "cash": 10012.71,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-13T19:00:00+00:00",
       "equity": 10008.27,
@@ -178,13 +172,6 @@
       "equity": 10009.97,
       "cash": 10009.97,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T17:17:43.156436+00:00",
-      "equity": 10007.84,
-      "cash": 9897.06,
-      "deployed_pct": 1.11,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T17:32:26.178610+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T18:00:00+00:00",
+      "equity": 10293.39,
+      "cash": 10293.39,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-20T18:02:26.204843+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,68 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4002,
+      "ts": "2026-12-20T18:02:26.199456+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.8745",
+      "p_blind": "0.9200",
+      "p_blended": "0.8898",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0178",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln basieren eindeutig auf dem 1-Minuten-Kerzen-Hoch des Binance BTC/USDT-Paares bis zum 31. Dezember 23:59 Uhr ET.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin handelt nahe dem Ziel von $47.500 (aktueller Spot ca. $46.652 mit einem 24h-Hoch von $47.445), sodass nur ein minimaler Aufwärtsimpuls von rund 1,8% nötig ist, um die Marke in den verbleibenden Tagen zu berühren.",
+        "bear_case": "Trotz geringem Abstand besteht bei niedriger Volatilität oder einer Abwärtskorrektur das Risiko, dass die Marke im verbleibenden Dezember nicht mehr erreicht wird.",
+        "summary_de": "Da der Bitcoin-Kurs bereits nahe an der Marke von 47.500 US-Dollar notiert und nur ein minimaler Anstieg erforderlich ist, ist ein Erreichen dieses Höchststands vor Monatsende sehr wahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,652.90 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +1.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.5d (1-sigma move = +/-15.1%, distance = 0.12 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4001,
+      "ts": "2026-12-20T18:02:24.601447+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1235",
+      "p_blind": "0.0200",
+      "p_blended": "0.0500",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0780",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires credible reporting of a US-initiated strike on Cuban soil by December 31, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Recent heightened rhetoric and speculation regarding potential US military action under the Trump administration indicate elevated tensions.",
+        "bear_case": "Despite speculative reporting and diplomatic warnings, an actual kinetic US military strike on Cuban soil remains an extreme and unprecedented escalation with very low historical probability.",
+        "summary_de": "Trotz medialer Spekulationen und starker rhetorischer Spannungen bleibt ein tatsächlicher militärischer US-Luft- oder Drohnenangriff auf Kuba bis Ende des Jahres historisch und politisch extrem unwahrscheinlich.",
+        "news_used": [
+          "Cuba ‘ready for dialogue’, ambassador to UN says",
+          "Cuba warns against US invasion: Will Trump topple its communist government?",
+          "Rubio clears way for proceedings against 4,400 Somali refugees - 5050 Markets",
+          "NTSA targets one million licensed boda boda riders by end of 2027 - 5050 Markets"
+        ]
+      }
+    },
     {
       "id": 4000,
       "ts": "2026-12-20T17:46:55.464351+00:00",
@@ -4928,7 +4990,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T18:01:15.883461+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag verlangt eine tatsächliche militärische Bodenoffensive zur Kontrolle von Territorium bis zum 31. Dezember 2026. Rhetorik reicht nicht aus.",
@@ -5101,7 +5163,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T18:01:15.883461+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag verlangt eine tatsächliche militärische Bodenoffensive zur Kontrolle von Territorium bis zum 31. Dezember 2026.",
@@ -5303,67 +5365,6 @@
         "summary_de": "Da nur noch wenige Tage bis zum Fristende verbleiben und aktuell keine Anzeichen für einen akuten Bruch vorliegen, ist eine Fortführung des Waffenstillstands am wahrscheinlichsten.",
         "news_used": [
           "Rhetoric vs reality: Israel’s new PR offensive"
-        ]
-      }
-    },
-    {
-      "id": 3977,
-      "ts": "2026-12-20T14:02:08.471859+00:00",
-      "market_id": "0xc187a8fd86c704cc78be5cf239bfbbb947f36e83b20a092d2a4b27d1865494cb",
-      "question": "Israel x Iran ceasefire continues through December 23?",
-      "category": "geopolitics",
-      "end_date": "2026-12-24T04:59:00+00:00",
-      "market_price": "0.9480",
-      "p_blind": "0.8800",
-      "p_blended": "0.9336",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T16:45:52.357891+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires no qualifying air or surface-to-surface missile strikes between Israel and Iran through Dec 23, 11:59 PM IRST.",
-        "base_rate": 0.85,
-        "bull_case": "Existing fragile understandings or de-escalation pressures have held up without recent direct strikes, and we are already close to the December 23 deadline.",
-        "bear_case": "High volatility in the region means a sudden retaliatory strike or miscalculation could occur at any moment before the expiration.",
-        "summary_de": "Da der Waffenstillstand bisher hält und nur noch wenige Tage bis zum Fristende verbleiben, ist ein Fortbestehen ohne direkte Raketen- oder Luftangriffe das wahrscheinlichste Szenario.",
-        "news_used": [
-          "Rhetoric vs reality: Israel’s new PR offensive"
-        ]
-      }
-    },
-    {
-      "id": 3976,
-      "ts": "2026-12-20T13:47:06.532114+00:00",
-      "market_id": "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8",
-      "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1720",
-      "p_blind": "0.2000",
-      "p_blended": "0.1796",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0126",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T17:30:55.842573+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract requires a formal, explicit announcement of a new compulsory military mobilization or expansion by December 31, 2026. Informal or hidden drafts do not count unless officially decreed.",
-        "base_rate": 0.25,
-        "bull_case": "Severe personnel shortages, mounting casualties, and high attrition rates in Ukraine could force Putin's hand to formally announce a new wave of mobilization before the end of 2026.",
-        "bear_case": "The Russian government has preferred 'hidden' mobilization, financial incentives for contract soldiers (volunteer recruitment), and avoiding political fallout from a formal nationwide draft decree.",
-        "summary_de": "Trotz hoher Verluste setzt Russland bisher bevorzugt auf verdeckte Mobilisierung und finanzielle Anreize für Freiwillige, um politische Unruhen durch ein offizielles Dekret zu vermeiden.",
-        "news_used": [
-          "Russia's 'hidden' draft: Forced mobilization already underway, monthly losses could reach 100,000 in 2027, drone chief says - The Kyiv Indep",
-          "EPL: 2027 Champion: Brentford (Polymarket): chart and data - Quantisnow"
         ]
       }
     }
@@ -6522,6 +6523,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3123,
+      "ts": "2026-12-20T18:02:26.205323+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1138,
+      "candidates_found": 54,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 73.49,
+      "errors": []
+    },
+    {
       "id": 3122,
       "ts": "2026-12-20T17:46:55.467605+00:00",
       "dry_run": 0,
@@ -6747,18 +6760,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 50.11,
-      "errors": []
-    },
-    {
-      "id": 3103,
-      "ts": "2026-12-20T12:16:44.638042+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1091,
-      "candidates_found": 58,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 49.69,
       "errors": []
     }
   ]
