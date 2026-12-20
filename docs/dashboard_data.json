@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:02:25.626856+00:00",
+  "generated_at": "2026-12-20T19:31:57.158131+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2178,
     "brier_market_score": 0.1721,
     "brier_unique_markets": 275,
-    "total_forecasts": 4009,
+    "total_forecasts": 4013,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 10007.05,
       "cash": 10007.05,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T18:32:30.796423+00:00",
-      "equity": 10011.55,
-      "cash": 9897.06,
-      "deployed_pct": 1.14,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T18:46:44.954901+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T19:31:56.725878+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,127 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4013,
+      "ts": "2026-12-20T19:31:56.724100+00:00",
+      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3800",
+      "p_blended": "0.2299",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0499",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance 1-minute candle high/low for BTC/USDT through Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin has about 11 days remaining and needs an approximately 17.5% upward move from current spot (~$46.8k) to hit $55k, well within historical 11-day crypto volatility ranges.",
+        "bear_case": "With only 11 days left in the year, momentum is currently subdued, and a 17.5% rally requires a strong catalyst or sudden liquidity surge that may not materialize in the holiday period.",
+        "summary_de": "Bitcoin müsste in den verbleibenden elf Tagen des Jahres 2026 um rund 17,5 Prozent steigen, was angesichts der historischen Volatilität möglich, aber mangels aktueller Kurstreiber unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,818.30 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $55,000.00: +17.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.4d (1-sigma move = +/-15.1%, distance = 1.07 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4012,
+      "ts": "2026-12-20T19:31:53.720089+00:00",
+      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0430",
+      "p_blind": "0.0200",
+      "p_blended": "0.0339",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0101",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute candle Low prices for ETH/USDT up to December 31, 2026, 23:59 ET.",
+        "base_rate": 0.05,
+        "bull_case": "Extreme crypto flash crashes, macroeconomic liquidity shocks, or cascading exchange liquidations could briefly push ETH down 35% from current spot levels.",
+        "bear_case": "ETH is currently trading around $1,551 with only about 11 days remaining until the deadline, requiring a rapid ~35% drop in a very short window which is statistically improbable given current volatility.",
+        "summary_de": "Ethereum müsste in den verbleibenden Tagen des Jahres 2026 um rund 35 Prozent auf 1000 US-Dollar abstürzen, was angesichts des aktuellen Preisniveaus und der Restlaufzeit statistisch sehr unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,551.03 (24h range: $1,481.01 - $1,582.49, 30d realized annualized vol: ~76%).\nDistance from live spot to $1,000.00: -35.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.4d (1-sigma move = +/-13.4%, distance = 3.26 sigma): Gaussian one-touch ('dip/reach/hit'"
+      }
+    },
+    {
+      "id": 4011,
+      "ts": "2026-12-20T19:31:50.326226+00:00",
+      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1305",
+      "p_blind": "0.1800",
+      "p_blended": "0.1429",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0129",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends strictly on official head of state status on December 31, 2026, relying on government information or UN protocol if ambiguous.",
+        "base_rate": 0.2,
+        "bull_case": "As a key figure in the regime and current Vice President, Delcy Rodríguez could be positioned to succeed Nicolás Maduro if a transition or succession occurs.",
+        "bear_case": "Nicolás Maduro remains firmly in control of the executive apparatus, and historical persistence suggests long-standing authoritarian incumbents retain power unless sudden structural shocks occur.",
+        "summary_de": "Obwohl Delcy Rodríguez eine wichtige politische Figur in Venezuela ist, bleibt Nicolás Maduro der Amtsinhaber, weshalb ein Führungswechsel bis Ende 2026 weniger wahrscheinlich ist.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4010,
+      "ts": "2026-12-20T19:31:47.829630+00:00",
+      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
+      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8640",
+      "p_blind": "0.0100",
+      "p_blended": "0.2495",
+      "confidence": "0.9500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.6175",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends on official head of state status or UN protocol lists at Dec 31, 2026, 12 PM ET.",
+        "base_rate": 0.15,
+        "bull_case": "Maduro has historically retained power despite international pressure, legal challenges, and deep political crises.",
+        "bear_case": "Recent news headlines indicate Maduro has been ousted and is facing criminal proceedings/trial, meaning he is no longer in power.",
+        "summary_de": "Aktuelle Berichte bestätigen, dass Nicolás Maduro gestürzt wurde und sich in US-Gerichtsverfahren befindet, weshalb er Ende 2026 nicht mehr Staatsoberhaupt von Venezuela ist.",
+        "news_used": [
+          "Why did the US back immunity for Delcy Rodríguez but oppose it for Maduro? - Antigua News",
+          "International Coalition of Lawyers Groups Urges US Court to Dismiss Case Against Nicolás Maduro - Orinoco Tribune",
+          "President Maduro, Legal Battle in US, and Venezuela’s ‘Political Judo’ - Orinoco Tribune",
+          "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster - France 24",
+          "Maduro kidnap team soldier bet $400,000 on Venezuelan president's removal - The Mirror",
+          "Ousted Venezuelan leader Nicolas Maduro will stand trial June 1, 2027 - ABC News - Breaking News, Latest News and Videos"
+        ]
+      }
+    },
     {
       "id": 4009,
       "ts": "2026-12-20T19:02:25.188026+00:00",
@@ -5106,7 +5227,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T19:30:58.162324+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank with style control off on Dec 31, 2026, 12:00 PM ET.",
@@ -5141,7 +5262,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T19:30:56.664255+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Bedingungen beziehen sich klar auf Binance 1-Minuten-Kerzen des BTC/USDT Paares.",
@@ -5218,144 +5339,6 @@
           "\"Hell on earth\": Cuba is preparing for an American attack - vreme.com",
           "'Hell on Earth': Cuba answers Trump's threats of military action - NZ Herald",
           "Cuban president warns of ‘Hell on Earth’ if US invades - Al Jazeera"
-        ]
-      }
-    },
-    {
-      "id": 3988,
-      "ts": "2026-12-20T16:02:09.248951+00:00",
-      "market_id": "0x01fe4093c47e93bb5a293d2bb14ec2f063000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $45,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.7850",
-      "p_blind": "0.8800",
-      "p_blended": "0.8390",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0590",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T18:30:59.549898+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Bestimmt durch Binance BTC/USDT 1-Minuten-Kerzen-Low bis zum Monatsende. Klare Datenquelle.",
-        "base_rate": 0.85,
-        "bull_case": "Nachrichten und Live-Daten zeigen bereits Tendenzen unter 45.000 USD infolge makroökonomischer Ereignisse (z.B. Fed/Zinserhöhungen), und die hohe Volatilität im Dezember macht einen kurzzeitigen erneuten Test dieses Niveaus sehr wahrscheinlich.",
-        "bear_case": "Bitcoin hat sich zuletzt wieder über 46.000 USD stabilisiert und hält sich trotz makroökonomischem Gegenwind robust in der aktuellen Handelsspanne.",
-        "summary_de": "Da Bitcoin bereits unter 45.000 USD gefallen ist und die verbleibende Zeit im Dezember bei hoher Volatilität einen erneuten Test begünstigt, ist ein Ja-Ergebnis hoch wahrscheinlich.",
-        "news_used": [
-          "Bitcoin Slips Below $45,000 as Fed Hike Hits Crypto - TechnoSports Media Group",
-          "Bitcoin climbs back above $47,000 as ether jumps nearly 10% - MLQ.ai",
-          "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,342.00 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $45,000.00: -2.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.5d (1-sigma move = +/-15.2%, distance = 0.19 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 3987,
-      "ts": "2026-12-20T16:02:07.625859+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1750",
-      "p_blind": "0.4000",
-      "p_blended": "0.2394",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0694",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T18:30:59.211053+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic's consistent engineering focus on safety, reasoning, and coding capabilities (e.g., Claude 3.5 and successor architectures) could position them at the absolute top of the LMSYS Chatbot Arena by late 2026.",
-        "bear_case": "OpenAI, Google (DeepMind), and open-source competitors maintain massive compute advantages and aggressive release cycles, making holding the #1 spot against intense competition difficult.",
-        "summary_de": "Anthropic hat starke Chancen auf den Spitzenplatz im Chatbot-Arena-Ranking Ende 2026, steht jedoch in einem extrem hart umkämpften Markt gegen Google und OpenAI.",
-        "news_used": [
-          "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy - Yahoo Finance",
-          "Why Anthropic wants to pull the ladder up behind it - Kingy AI",
-          "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-          "Expanding our safeguards on AI research - Anthropic",
-          "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
-          "Why some AI buyers trust Anthropic more than OpenAI - TechTarget"
-        ]
-      }
-    },
-    {
-      "id": 3986,
-      "ts": "2026-12-20T16:02:05.780029+00:00",
-      "market_id": "0x01c699032be667e79505470a1754e4dc55000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $50,000 on December 22?",
-      "category": "crypto",
-      "end_date": "2026-12-22T17:00:00+00:00",
-      "market_price": "0.0860",
-      "p_blind": "0.1200",
-      "p_blended": "0.0987",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T18:45:47.866122+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the Binance BTC/USDT 1-minute candle at 12:00 ET on December 22, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Bitcoin has rebounded past $47,000 and market momentum with potential Santa Rally hopes targets $50,000.",
-        "bear_case": "Bitcoin is currently trading around $46,342, requiring a ~7.9% move in under 48 hours, which exceeds normal short-term expected volatility despite crypto fat tails.",
-        "summary_de": "Bitcoin handelt derzeit bei rund 46.342 USD und müsste innerhalb von knapp zwei Tagen um knapp 8 % steigen, um die Marke von 50.000 USD bis zum Stichtag zu überschreiten.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Bitcoin Rebounds Past $47,000 as Traders Eye Santa Rally Toward $50,000 - BigGo Finance",
-          "Bitcoin Price Tops $47K as Santa Claus Rally Hopes Eye $50K - CoinMarketCap",
-          "Bitcoin Targets $50,000 as Ali Charts Identifies Critical Price Level - Kriptofoni",
-          "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,342.00 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +7.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.0d (1-sigma move = +/-6.4%, distance = 1.19 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 3985,
-      "ts": "2026-12-20T15:46:46.939611+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1290",
-      "p_blind": "0.0300",
-      "p_blended": "0.0604",
-      "confidence": "0.8500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0686",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T17:30:55.096030+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market clearly requires a US-initiated strike on Cuban soil by December 31, 2026/January 1, 2027 based on credible reports.",
-        "base_rate": 0.02,
-        "bull_case": "Rising political rhetoric from the incoming or current US administration regarding Cuba, combined with recent media reports of potential military action, raises tail-risk of sudden escalation.",
-        "bear_case": "A direct military strike on Cuba by the US would be an unprecedented escalation with massive geopolitical fallout, and despite harsh rhetoric, actual kinetic strikes within a 10-day window remain extremely unlikely.",
-        "summary_de": "Trotz aktueller politischer Spannungen und Kriegsrhetorik bleibt ein tatsächlicher militärischer US-Angriff auf Kuba innerhalb der extrem kurzen verbleibenden Frist äußerst unwahrscheinlich.",
-        "news_used": [
-          "Cuba warns against US invasion: Will Trump topple its communist government?",
-          "Rubio clears way for proceedings against 4,400 Somali refugees - 5050 Markets",
-          "NTSA targets one million licensed boda boda riders by end of 2027 - 5050 Markets",
-          "Oburu Oginga installed as Luo community patron and spokesperson - 5050 Markets",
-          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
-          "Kisumu Safari Train returns with Kibera departures - 5050 Markets"
         ]
       }
     }
@@ -6514,6 +6497,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3128,
+      "ts": "2026-12-20T19:31:56.726775+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1144,
+      "candidates_found": 51,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.88,
+      "errors": []
+    },
+    {
       "id": 3127,
       "ts": "2026-12-20T19:02:25.202709+00:00",
       "dry_run": 0,
@@ -6739,18 +6734,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.11,
-      "errors": []
-    },
-    {
-      "id": 3108,
-      "ts": "2026-12-20T13:47:06.547862+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1165,
-      "candidates_found": 59,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 78.31,
       "errors": []
     }
   ]
