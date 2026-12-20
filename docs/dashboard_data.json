@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:16:39.388072+00:00",
+  "generated_at": "2026-12-20T23:47:29.057750+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2165,
     "brier_market_score": 0.171,
     "brier_unique_markets": 277,
-    "total_forecasts": 4030,
+    "total_forecasts": 4034,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -178,13 +178,6 @@
       "equity": 10009.13,
       "cash": 10009.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T23:02:19.284453+00:00",
-      "equity": 10009.12,
-      "cash": 9897.06,
-      "deployed_pct": 1.12,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T23:17:29.339065+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T23:47:28.541596+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,131 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4034,
+      "ts": "2026-12-20T23:47:28.540129+00:00",
+      "market_id": "0x01150b4a6279bae6f5e0d23a3aa752568f000000000000000000000000000000",
+      "question": "Will Solana dip to $40 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0415",
+      "p_blind": "0.0150",
+      "p_blended": "0.0306",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0114",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance 1-minute candles for SOL/USDT in December.",
+        "base_rate": 0.05,
+        "bull_case": "Severe sudden crypto flash crash or major liquidation cascade could drop SOL by 32.5% in the remaining days of December.",
+        "bear_case": "SOL is currently trading near $59.29, requiring a massive ~32.5% drop in a short timeframe, and volatility is currently insufficient to bridge that gap easily.",
+        "summary_de": "Solana müsste in den verbleibenden Tagen des Dezembers noch um über 32 Prozent fallen, was angesichts des aktuellen Kursniveaus und der verbleibenden Zeit statistisch sehr unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "SOL/USD live spot (Kraken): $59.29 (24h range: $58.34 - $61.52, 30d realized annualized vol: ~83%).\nDistance from live spot to $40.00: -32.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.2d (1-sigma move = +/-14.6%, distance = 2.69 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
+      }
+    },
+    {
+      "id": 4033,
+      "ts": "2026-12-20T23:47:25.406597+00:00",
+      "market_id": "0x01bfbe30b86be161cec1cc035bac1b0872000000000000000000000000000000",
+      "question": "Will Ethereum dip to $1,300 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2025",
+      "p_blind": "0.2800",
+      "p_blended": "0.2222",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0212",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance 1-minute candle Low prices for ETH/USDT through the end of December 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Ethereum is currently trading around $1,538, requiring a 15.5% drop over the remaining 11 days of December. High crypto volatility and potential market-wide flash crashes or liquidations could easily trigger a sweep down to $1,300.",
+        "bear_case": "With only 11 days left in the month, a 15.5% drop requires a significant downward impulse. Current support around $1,481 and stabilizing sentiment suggest it may hold above $1,300 for the remainder of the period.",
+        "summary_de": "Ethereum handelt derzeit bei rund 1.538 USD, sodass ein Rückgang auf 1.300 USD einen Kursverlust von etwa 15,5% in den verbleibenden elf Tagen des Dezembers erfordert. Angesichts der hohen Kryptovolatilität und möglicher Liquidationskaskaden besteht eine spürbare, wenngleich moderate Wahrscheinlichkeit für einen solchen Rücksetzer.",
+        "news_used": [
+          "Analyst Maartunn Says Retail Doubts ETH's Bounce as Longs Fall From 74% - Crypto Daily",
+          "ETH Holds 51% of Tokenized Assets, but BlackRock's Mitchnick Backs Stablecoins - Crypto Daily"
+        ],
+        "market_data": "ETH/USD live spot (Kraken): $1,538.04 (24h range: $1,481.01 - $1,582.49, 30d realized annualized vol: ~76%).\nDistance from live spot to $1,300.00: -15.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.2d (1-sigma move = +/-13.4%, distance = 1.26 sigma): Gaussian one-touch ('dip/reach/hit'"
+      }
+    },
+    {
+      "id": 4032,
+      "ts": "2026-12-20T23:47:21.165829+00:00",
+      "market_id": "0x2952817b1f49f7658ab3c1730fcc38a8a2fa67ca002651821870a60ee2084c1b",
+      "question": "Miguel Díaz-Canel out as President of Cuba by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0925",
+      "p_blind": "0.0500",
+      "p_blended": "0.0783",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if Díaz-Canel ceases to be President or if resignation/removal is announced by Dec 31, 2026.",
+        "base_rate": 0.08,
+        "bull_case": "Cuba's severe economic crisis, persistent civil unrest, and potential health issues or internal regime reshuffling could force his departure or resignation before the year ends.",
+        "bear_case": "Díaz-Canel remains firmly backed by the Cuban Communist Party and military apparatus, and historical precedent shows authoritarian leaders in Cuba rarely step down voluntarily outside of death or orchestrated transitions that maintain regime continuity.",
+        "summary_de": "Trotz schwerer Wirtschaftskrisen in Kuba bleibt das Regime stabil, und es gibt keine konkreten Anzeichen für einen bevorstehenden Rücktritt oder Sturz von Díaz-Canel vor Jahresende.",
+        "news_used": [
+          "Vance calls out hecklers as he's booed at conservative conference"
+        ]
+      }
+    },
+    {
+      "id": 4031,
+      "ts": "2026-12-20T23:47:17.147009+00:00",
+      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.4000",
+      "p_blended": "0.2323",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0523",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET with style control off.",
+        "base_rate": 0.35,
+        "bull_case": "Anthropic's iterative release cadence (such as upcoming Opus iterations) frequently challenges or tops the Chatbot Arena leaderboard, showing strong coding, reasoning, and conversational capabilities.",
+        "bear_case": "Competitors like OpenAI, Google (DeepMind), and open-source ecosystems iterate aggressively and frequently leapfrog proprietary models right around major milestone dates.",
+        "summary_de": "Anthropic hat realistische Chancen auf den Spitzenplatz der Chatbot Arena zum Jahresende, konkurriert jedoch hart mit OpenAI und Google.",
+        "news_used": [
+          "Anthropic Blocks 5 AI-Training Areas in Next Opus Model - shattered.io",
+          "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy - Yahoo Finance",
+          "Why Anthropic wants to pull the ladder up behind it - Kingy AI",
+          "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+          "Expanding our safeguards on AI research - Anthropic"
+        ]
+      }
+    },
     {
       "id": 4030,
       "ts": "2026-12-20T23:16:39.052009+00:00",
@@ -5079,7 +5204,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-20T20:31:00.560835+00:00",
+      "last_checked_ts": "2026-12-20T23:46:08.579733+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a formal announcement of a new compulsory mobilization or expansion under/outside the Sep 2022 framework by Dec 31, 2026, 11:59 PM ET.",
@@ -5212,126 +5337,6 @@
           "Maduro kidnap team soldier bet $400,000 on Venezuelan president's removal - The Mirror",
           "Ousted Venezuelan leader Nicolas Maduro will stand trial June 1, 2027 - ABC News - Breaking News, Latest News and Videos"
         ]
-      }
-    },
-    {
-      "id": 4009,
-      "ts": "2026-12-20T19:02:25.188026+00:00",
-      "market_id": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.9250",
-      "p_blind": "0.9200",
-      "p_blended": "0.9236",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T20:45:45.914045+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by the absence of qualifying military actions (air strikes, surface-to-surface missile strikes, drones directly impacting the other country) through December 31, 11:59 PM IRST.",
-        "base_rate": 0.85,
-        "bull_case": "The existing ceasefire arrangements have held successfully through most of December with no major escalations reported in the final days.",
-        "bear_case": "A sudden miscalculation, proxy escalation, or intelligence-driven pre-emptive strike could occur within the final days or hours before the midnight IRST deadline.",
-        "summary_de": "Da kurz vor dem Fristende keine Berichte über militärische Angriffe vorliegen, hält der Waffenstillstand voraussichtlich bis zum Jahresende.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4008,
-      "ts": "2026-12-20T19:02:23.556468+00:00",
-      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0465",
-      "p_blind": "0.0100",
-      "p_blended": "0.0193",
-      "confidence": "0.9500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0287",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T21:01:02.590348+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal military offensive and territorial control by Dec 31, 2026, which is unambiguous.",
-        "base_rate": 0.01,
-        "bull_case": "Trump's aggressive rhetoric and predictions of a dramatic shift in Cuba raise fears of an unprecedented military escalation.",
-        "bear_case": "An invasion of Cuba would be a massive violation of international law with immense geopolitical and military costs, and key US senators see no indication of such intent.",
-        "summary_de": "Trotz aktueller diplomatischer Spannungen und Kriegsrhetorik ist eine tatsächliche militärische Invasion der USA in Kuba extrem unwahrscheinlich.",
-        "news_used": [
-          "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says - The National",
-          "US senator sees 'no indication' Trump interested in invading Cuba - Anadolu Ajansı",
-          "Cuba warns against US invasion: Will Trump topple its communist government? - Al Jazeera",
-          "Cuba's President Warns of 'Hell on Earth' if Attacked After Trump Predicts 'Dramatic' Shift in Cuba - International Business Times UK",
-          "Cuban Leader Vows Defense Against Potential U.S. Attack - Newsradio 600 KOGO",
-          "\"Hell on earth\": Cuba is preparing for an American attack - vreme.com"
-        ]
-      }
-    },
-    {
-      "id": 4007,
-      "ts": "2026-12-20T18:46:37.834383+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3720",
-      "p_blind": "0.1500",
-      "p_blended": "0.2978",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0912",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T21:01:03.264340+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official token launch with active, public transferability and tradability by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Variational has been scaling its perpetual DEX and margin trading protocol throughout 2024-2026, making a governance or utility token launch a logical step for decentralization and incentives before the end of 2026.",
-        "bear_case": "There is no verified announcement or active rollout of a tradeable token as of late December 2026, and protocol development may prioritize mainnet features over tokenomics.",
-        "summary_de": "Da bis kurz vor Jahresende 2026 keine offiziellen Ankündigungen oder Beweise für einen aktiven Token-Launch von Variational vorliegen, ist ein Eintritt von 'Yes' unwahrscheinlich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4006,
-      "ts": "2026-12-20T18:32:02.821963+00:00",
-      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $37,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.1185",
-      "p_blind": "0.1600",
-      "p_blended": "0.1296",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T20:45:46.299421+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Klare Binance BTC/USDT 1-Minuten-Kerzen-Definition bis zum Monatsende.",
-        "base_rate": 0.18,
-        "bull_case": "Kryptomärkte zeigen starke Volatilität (30d Vola ~85%), und ein plötzlicher Flash-Crash oder Makroschock könnte den Abstand von knapp 20% innerhalb der verbleibenden Tage bis zum Jahresende noch überwinden.",
-        "bear_case": "Der Bitcoin-Spotpreis liegt aktuell bei ca. 46.688 USD, sodass ein Rücksetzer auf 37.500 USD einen extremen Rückgang von fast 20% in weniger als zwei Wochen erfordern würde, was statistisch unwahrscheinlich ist.",
-        "summary_de": "Ein Rücksetzer von fast 20% auf 37.500 USD innerhalb von elf Tagen ist aufgrund der aktuellen Volatilität zwar nicht völlig ausgeschlossen, bleibt aber statistisch unwahrscheinlich.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,687.80 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $37,500.00: -19.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.4d (1-sigma move = +/-15.1%, distance = 1.45 sigma): Gaussian one-touch ('dip/reach/"
       }
     }
   ],
@@ -6489,6 +6494,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3141,
+      "ts": "2026-12-20T23:47:28.542045+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1171,
+      "candidates_found": 58,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 83.97,
+      "errors": []
+    },
+    {
       "id": 3140,
       "ts": "2026-12-20T23:16:39.075160+00:00",
       "dry_run": 0,
@@ -6714,18 +6731,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.3,
-      "errors": []
-    },
-    {
-      "id": 3121,
-      "ts": "2026-12-20T17:31:51.575558+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1140,
-      "candidates_found": 48,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.82,
       "errors": []
     }
   ]
