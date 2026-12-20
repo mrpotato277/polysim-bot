@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:32:02.573727+00:00",
+  "generated_at": "2026-12-20T20:46:40.518000+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2178,
     "brier_market_score": 0.1721,
     "brier_unique_markets": 275,
-    "total_forecasts": 4016,
+    "total_forecasts": 4018,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -178,13 +178,6 @@
       "equity": 10001.99,
       "cash": 10001.99,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T20:02:36.326996+00:00",
-      "equity": 10001.99,
-      "cash": 9897.06,
-      "deployed_pct": 1.05,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T20:17:17.412501+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T20:46:40.240597+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4018,
+      "ts": "2026-12-20T20:46:40.228958+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.8840",
+      "p_blind": "0.8800",
+      "p_blended": "0.8820",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if Binance 1-minute BTC/USDT High hits or exceeds $47,500 before the end of December. Clear technical standard.",
+        "base_rate": 0.8,
+        "bull_case": "Bitcoin is trading just 1.7% away from the $47,500 threshold with 11 days remaining in December, backed by high volatility and recent short squeezes.",
+        "bear_case": "Macro headwinds or a sudden corrective downturn could prevent BTC from making the final ~1.7% push upwards before the end of the month.",
+        "summary_de": "Bitcoin handelt nahe der Schwelle von 47.500 US-Dollar und angesichts der hohen Volatilität ist eine kurzfristige Berührung dieses Kurses bis Monatsende sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,713.40 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +1.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.3d (1-sigma move = +/-15.0%, distance = 0.11 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4017,
+      "ts": "2026-12-20T20:46:37.690821+00:00",
+      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.8500",
+      "p_blended": "0.4936",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.3564",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official head of state of Venezuela on Dec 31, 2026, referencing official government or UN recognition.",
+        "base_rate": 0.3,
+        "bull_case": "Recent news headlines indicate Delcy Rodríguez is acting as President and participating in official head-of-state duties following Maduro's departure or incapacitation.",
+        "bear_case": "Political instability in Venezuela remains extreme, and unexpected leadership shifts or international interventions could displace her before the deadline.",
+        "summary_de": "Aktuelle Berichte deuten darauf hin, dass Delcy Rodríguez als amtierende Präsidentin fungiert und voraussichtlich zum Stichtag die offizielle Führung innehaben wird.",
+        "news_used": [
+          "Acting President Delcy Rodríguez Inaugurates Restored Simón Bolívar Birthplace - Orinoco Tribune",
+          "Why did the US back immunity for Delcy Rodríguez but oppose it for Maduro? - Antigua News",
+          "Team Trump’s careful handling of Venezuela is paying off - New York Post"
+        ]
+      }
+    },
     {
       "id": 4016,
       "ts": "2026-12-20T20:32:02.130969+00:00",
@@ -4613,7 +4676,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T20:45:44.965567+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as US-initiated air or surface-to-surface missile strikes impacting Iran by Dec 25, 2026 23:59 IRST.",
@@ -4793,7 +4856,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T20:45:45.914045+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by the absence of qualifying military actions (air strikes, surface-to-surface missile strikes, drones directly impacting the other country) through December 31, 11:59 PM IRST.",
@@ -4884,7 +4947,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T20:45:46.299421+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Klare Binance BTC/USDT 1-Minuten-Kerzen-Definition bis zum Monatsende.",
@@ -5194,7 +5257,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-20T17:45:47.253652+00:00",
+      "last_checked_ts": "2026-12-20T20:45:44.692982+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance 1-minute candle Low for SOL/USDT <= $40 by December 31, 2026, 23:59 ET.",
@@ -5267,75 +5330,6 @@
         "summary_de": "Bitcoin müsste innerhalb von weniger als zwei Wochen um knapp 23 Prozent steigen, was angesichts der aktuellen Volatilität zwar im Bereich des Möglichen liegt, aber statistisch unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,827.50 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $57,500.00: +22.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.5d (1-sigma move = +/-15.1%, distance = 1.36 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3993,
-      "ts": "2026-12-20T17:02:28.379712+00:00",
-      "market_id": "0x019710afd590841559061d898afd2fc163000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $52,000 on December 23?",
-      "category": "crypto",
-      "end_date": "2026-12-23T17:00:00+00:00",
-      "market_price": "0.0720",
-      "p_blind": "0.1200",
-      "p_blended": "0.0890",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T20:31:00.822784+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle close at 12:00 ET on December 23, 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Bitcoin has a historical precedent for strong holiday rallies and high volatility, allowing a rapid ~11% surge in three days if momentum sparks.",
-        "bear_case": "Bitcoin is trading around $46,827, requiring an 11% increase in just 3 days to exceed $52,000, which exceeds standard 3-day expected volatility bounds.",
-        "summary_de": "Bitcoin liegt derzeit deutlich unter der Marke von 52.000 US-Dollar, und ein so starker Anstieg innerhalb von nur drei Tagen ist statistisch unwahrscheinlich.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Bitcoin Flashes Rare Signal That Preceded 2018 26% Christmas Rally - TradingView",
-          "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - BeInCrypto",
-          "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,827.50 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $52,000.00: +11.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.0d (1-sigma move = +/-7.7%, distance = 1.36 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 3992,
-      "ts": "2026-12-20T16:47:01.061876+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7470",
-      "p_blind": "0.4800",
-      "p_blended": "0.6642",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0828",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T19:30:58.162324+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank with style control off on Dec 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI continues to release state-of-the-art flagship and real-time models like GPT-Live-1.2, maintaining a strong pipeline of competitive releases.",
-        "bear_case": "Intense competition from Anthropic, Google, and open-source alternatives makes holding the top Chatbot Arena rank difficult and highly volatile.",
-        "summary_de": "OpenAI konkurriert hart mit Anthropic und Google um den ersten Platz im Chatbot Arena Leaderboard, wobei die Marktführerschaft bis Ende Dezember 2026 völlig offen bleibt.",
-        "news_used": [
-          "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
-          "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-          "AI Models Discontinued in 2026: The Running List - Fello AI",
-          "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week - CNET",
-          "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News",
-          "Why some AI buyers trust Anthropic more than OpenAI - TechTarget"
-        ]
       }
     }
   ],
@@ -6493,6 +6487,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3132,
+      "ts": "2026-12-20T20:46:40.241332+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1152,
+      "candidates_found": 65,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.61,
+      "errors": []
+    },
+    {
       "id": 3131,
       "ts": "2026-12-20T20:32:02.146598+00:00",
       "dry_run": 0,
@@ -6718,18 +6724,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.64,
-      "errors": []
-    },
-    {
-      "id": 3112,
-      "ts": "2026-12-20T15:02:23.016660+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1144,
-      "candidates_found": 58,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 80.51,
       "errors": []
     }
   ]
