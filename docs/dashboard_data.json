@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:02:27.814057+00:00",
+  "generated_at": "2026-12-20T22:32:18.573601+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2165,
     "brier_market_score": 0.171,
     "brier_unique_markets": 277,
-    "total_forecasts": 4025,
+    "total_forecasts": 4026,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 10006.84,
       "cash": 10006.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T21:32:29.629654+00:00",
-      "equity": 10007.04,
-      "cash": 9897.06,
-      "deployed_pct": 1.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T21:47:09.199185+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T22:32:18.169122+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,34 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4026,
+      "ts": "2026-12-20T22:32:18.162419+00:00",
+      "market_id": "0x115374e9cb26f7c375f35cdfec08167024dbfc5a20f339806d81236ed25ab781",
+      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0845",
+      "p_blind": "0.0400",
+      "p_blended": "0.0676",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0194",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if Díaz-Canel ceases to be President, resigns, or is removed by Dec 31, 2026 (ET).",
+        "base_rate": 0.05,
+        "bull_case": "Severe economic crises and internal pressure in Cuba could precipitate an unexpected sudden ouster or resignation before the end of the year.",
+        "bear_case": "Díaz-Canel remains firmly backed by the regime apparatus, and historical stability of the Cuban leadership points to continuity through the end of December.",
+        "summary_de": "Trotz schwerer wirtschaftlicher Krisen in Kuba gibt es keine akuten Anzeichen für einen Sturz oder Rücktritt von Miguel Díaz-Canel vor Jahresende, weshalb die Wahrscheinlichkeit für ein 'Ja' sehr gering ist.",
+        "news_used": []
+      }
+    },
     {
       "id": 4025,
       "ts": "2026-12-20T22:02:27.351986+00:00",
@@ -4797,7 +4825,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T22:31:01.613458+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves YES if Binance 1-minute BTC/USDT High hits or exceeds $47,500 before the end of December. Clear technical standard.",
@@ -4953,7 +4981,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T22:30:59.926452+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle high/low for BTC/USDT through Dec 31, 2026, 11:59 PM ET.",
@@ -5194,7 +5222,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-20T19:01:09.239749+00:00",
+      "last_checked_ts": "2026-12-20T22:31:01.150431+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary outcome dependent strictly on Binance BTC/USDT 1-minute candle lows prior to Dec 31, 2026.",
@@ -5287,7 +5315,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-20T19:01:09.650003+00:00",
+      "last_checked_ts": "2026-12-20T22:31:01.613458+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln basieren eindeutig auf dem 1-Minuten-Kerzen-Hoch des Binance BTC/USDT-Paares bis zum 31. Dezember 23:59 Uhr ET.",
@@ -5297,39 +5325,6 @@
         "summary_de": "Da der Bitcoin-Kurs bereits nahe an der Marke von 47.500 US-Dollar notiert und nur ein minimaler Anstieg erforderlich ist, ist ein Erreichen dieses Höchststands vor Monatsende sehr wahrscheinlich.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,652.90 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +1.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.5d (1-sigma move = +/-15.1%, distance = 0.12 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4001,
-      "ts": "2026-12-20T18:02:24.601447+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1235",
-      "p_blind": "0.0200",
-      "p_blended": "0.0500",
-      "confidence": "0.8000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0780",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T20:30:59.777832+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires credible reporting of a US-initiated strike on Cuban soil by December 31, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Recent heightened rhetoric and speculation regarding potential US military action under the Trump administration indicate elevated tensions.",
-        "bear_case": "Despite speculative reporting and diplomatic warnings, an actual kinetic US military strike on Cuban soil remains an extreme and unprecedented escalation with very low historical probability.",
-        "summary_de": "Trotz medialer Spekulationen und starker rhetorischer Spannungen bleibt ein tatsächlicher militärischer US-Luft- oder Drohnenangriff auf Kuba bis Ende des Jahres historisch und politisch extrem unwahrscheinlich.",
-        "news_used": [
-          "Cuba ‘ready for dialogue’, ambassador to UN says",
-          "Cuba warns against US invasion: Will Trump topple its communist government?",
-          "Rubio clears way for proceedings against 4,400 Somali refugees - 5050 Markets",
-          "NTSA targets one million licensed boda boda riders by end of 2027 - 5050 Markets"
-        ]
       }
     }
   ],
@@ -6487,6 +6482,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3137,
+      "ts": "2026-12-20T22:32:18.169819+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1140,
+      "candidates_found": 67,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 80.47,
+      "errors": []
+    },
+    {
       "id": 3136,
       "ts": "2026-12-20T22:02:27.354233+00:00",
       "dry_run": 0,
@@ -6712,18 +6719,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.47,
-      "errors": []
-    },
-    {
-      "id": 3117,
-      "ts": "2026-12-20T16:17:05.472992+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1189,
-      "candidates_found": 54,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 74.57,
       "errors": []
     }
   ]
