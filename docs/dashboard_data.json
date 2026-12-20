@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:46:45.038680+00:00",
+  "generated_at": "2026-12-20T03:02:24.741737+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2115,
     "brier_market_score": 0.1692,
     "brier_unique_markets": 271,
-    "total_forecasts": 3918,
+    "total_forecasts": 3919,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 5.33
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-13T03:00:00+00:00",
-      "equity": 10070.44,
-      "cash": 10070.44,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-13T04:00:00+00:00",
       "equity": 10067.14,
@@ -190,13 +184,6 @@
       "equity": 10012.5,
       "cash": 10012.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T04:17:25.951117+00:00",
-      "equity": 10012.11,
-      "cash": 9897.06,
-      "deployed_pct": 1.15,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T04:46:55.744267+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T03:00:00+00:00",
+      "equity": 10293.39,
+      "cash": 10293.39,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-20T03:02:24.315299+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,39 @@
   ],
   "recent_forecasts": [
     {
+      "id": 3919,
+      "ts": "2026-12-20T03:02:24.300715+00:00",
+      "market_id": "0x01fe4093c47e93bb5a293d2bb14ec2f063000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.7400",
+      "p_blind": "0.8200",
+      "p_blended": "0.7753",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0353",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if Binance 1-minute BTC/USDT low is <= $45,000 before Dec 31, 2026 at 11:59 PM ET.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin was recently near or below $45,000 (around $45k reported 33h ago), and crypto volatility routinely delivers a 3.4% dip within an 11-day window.",
+        "bear_case": "Bitcoin has climbed back above $47,000, and if macroeconomic conditions stabilize, it might hold above $45,000 for the remainder of December.",
+        "summary_de": "Da Bitcoin erst kürzlich in die Nähe von 45.000 US-Dollar gefallen ist und die verbleibende Volatilität im Dezember einen Rücksetzer von rund 3,4 Prozent sehr wahrscheinlich macht, ist ein weiteres Erreichen dieses Tiefpunkts im Dezember hochgradig plausibel.",
+        "news_used": [
+          "Bitcoin climbs back above $47,000 as ether jumps nearly 10% - MLQ.ai",
+          "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+          "Ether Reclaims Second Spot Amid ETF Inflows and Bitcoin Dip - The Cryptonomist"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,575.90 (24h range: $46,546.50 - $47,445.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $45,000.00: -3.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.1d (1-sigma move = +/-15.5%, distance = 0.22 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 3918,
       "ts": "2026-12-20T02:46:44.706875+00:00",
       "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
@@ -4579,7 +4612,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T03:01:13.123503+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank with style control off on December 31, 2026 at 12:00 PM ET.",
@@ -4988,7 +5021,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T03:01:09.985222+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the tracked Post Counter on xtracker.polymarket.com for the specified window.",
@@ -5306,41 +5339,6 @@
           "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,098.90 (24h range: $45,647.30 - $47,445.40, 30d realized annualized vol: ~87%).\nDistance from live spot to $35,000.00: -25.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.2d (1-sigma move = +/-15.9%, distance = 1.87 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3894,
-      "ts": "2026-12-19T22:31:49.604766+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8440",
-      "p_blind": "0.0100",
-      "p_blended": "0.2336",
-      "confidence": "0.9500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.6104",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T01:15:46.697307+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on official head of state status on Dec 31, 2026, or UN protocol if disputed.",
-        "base_rate": 0.05,
-        "bull_case": "Maduro has historically survived multiple international removal efforts and pressure campaigns.",
-        "bear_case": "Recent news headlines indicate Maduro has already been captured or removed by US forces, making him no longer the leader.",
-        "summary_de": "Aktuelle Berichte und Nachrichten über die Festsetzung von Maduro durch US-Mräfte machen es extrem unwahrscheinlich, dass er Ende 2026 noch offiziell an der Macht ist.",
-        "news_used": [
-          "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster - France 24",
-          "Maduro kidnap team soldier bet $400,000 on Venezuelan president's removal - The Mirror",
-          "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud - Gizmodo",
-          "US soldier who helped capture Nicolas Maduro guilty of wire fraud after betting over $400k on his removal - Sky News",
-          "US Soldier Convicted of Wire Fraud in Venezuela Bet - Ratopati",
-          "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal - BBC"
-        ]
       }
     }
   ],
@@ -6498,6 +6496,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3075,
+      "ts": "2026-12-20T03:02:24.317230+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1126,
+      "candidates_found": 62,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.81,
+      "errors": []
+    },
+    {
       "id": 3074,
       "ts": "2026-12-20T02:46:44.710324+00:00",
       "dry_run": 0,
@@ -6723,18 +6733,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.27,
-      "errors": []
-    },
-    {
-      "id": 3055,
-      "ts": "2026-12-19T20:31:56.893841+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1143,
-      "candidates_found": 69,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 66.39,
       "errors": []
     }
   ]
