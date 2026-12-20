@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:31:54.529510+00:00",
+  "generated_at": "2026-12-20T21:47:00.512160+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1776,
-    "brier_resolved_count": 2452,
-    "brier_blind_score": 0.2178,
-    "brier_market_score": 0.1721,
-    "brier_unique_markets": 275,
-    "total_forecasts": 4021,
+    "brier_score": 0.1764,
+    "brier_resolved_count": 2458,
+    "brier_blind_score": 0.2165,
+    "brier_market_score": 0.171,
+    "brier_unique_markets": 277,
+    "total_forecasts": 4024,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -178,13 +178,6 @@
       "equity": 10006.84,
       "cash": 10006.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T21:02:11.669611+00:00",
-      "equity": 10006.84,
-      "cash": 9897.06,
-      "deployed_pct": 1.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T21:17:07.562800+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T21:47:00.183985+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,101 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4024,
+      "ts": "2026-12-20T21:47:00.178859+00:00",
+      "market_id": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
+      "question": "Pete Hegseth out as Secretary of Defense by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0445",
+      "p_blind": "0.0500",
+      "p_blended": "0.0461",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify resignation or removal announced before the deadline triggers YES.",
+        "base_rate": 0.15,
+        "bull_case": "High-profile cabinet members can face rapid pressure, controversy, or policy disagreements leading to sudden departure.",
+        "bear_case": "Cabinet secretaries rarely depart within their first weeks or months unless severe scandal forces an immediate exit, and no major negative catalysts are active right now.",
+        "summary_de": "Da keine akuten Krisen oder Rücktrittsforderungen vorliegen, ist ein Ausscheiden bis Jahresende unwahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4023,
+      "ts": "2026-12-20T21:46:57.938829+00:00",
+      "market_id": "0x01fe4093c47e93bb5a293d2bb14ec2f063000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.7750",
+      "p_blind": "0.8800",
+      "p_blended": "0.8243",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0543",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on Binance BTC/USDT 1-minute candle lows prior to the end of December.",
+        "base_rate": 0.85,
+        "bull_case": "Crypto markets exhibit high intraday volatility with fat tails, and Bitcoin has recently traded near these levels, meaning a 2.9% downward spike over the remaining 11 days is statistically very probable.",
+        "bear_case": "Bitcoin has stabilized above $46,000 following recent macroeconomic pressures, and upward momentum or strong support levels could prevent a retest of the $45,000 threshold before month-end.",
+        "summary_de": "Angesichts der hohen Volatilität und des geringen Abstands zum aktuellen Kurs ist ein Rücksetzer auf 45.000 Dollar vor Monatsende sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+          "Bitcoin Slips Below $45,000 as Fed Hike Hits Crypto - TechnoSports Media Group",
+          "Bitcoin climbs back above $47,000 as ether jumps nearly 10% - MLQ.ai",
+          "HOOD Stock Rises 1.29% as Bitcoin Retreats - JournalArta"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,339.80 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $45,000.00: -2.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.3d (1-sigma move = +/-15.0%, distance = 0.20 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4022,
+      "ts": "2026-12-20T21:46:56.525405+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2505",
+      "p_blind": "0.3200",
+      "p_blended": "0.2777",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0277",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution rules based on Binance 1-minute candle Low price for BTC/USDT.",
+        "base_rate": 0.35,
+        "bull_case": "High volatility and fat tails in crypto can easily trigger a 13.7% flash crash or downside wick before December 31, especially amid market corrections.",
+        "bear_case": "Bitcoin has rebounded past $47,000, and with only roughly 11 days left in 2026, the distance to $40,000 requires a significant shock, keeping the probability modest.",
+        "summary_de": "Da der Bitcoin-Kurs derzeit über 46.000 US-Dollar handelt und nur noch wenige Tage bis Jahresende verbleiben, ist ein Rücksetzer auf 40.000 US-Dollar zwar durch Krypto-Volatilität möglich, aber unwahrscheinlich.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io",
+          "Bitcoin Below $40,000 in 2026? Manifold Odds Fall to 21% After BTC Came Within $782 of the Trigger - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,339.80 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -13.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.3d (1-sigma move = +/-15.0%, distance = 0.98 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
       "id": 4021,
       "ts": "2026-12-20T21:31:54.268076+00:00",
       "market_id": "0xa7874544b2e08b9b0291f22568d4d8499d00afb15d39397ca8201d0e68cf3196",
@@ -4579,7 +4674,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T21:46:04.180736+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify ranking by domestic 3-day opening weekend gross using The Numbers or Box Office Mojo, resolving by Jan 31, 2027.",
@@ -5235,104 +5330,6 @@
         "bear_case": "Rapid supply scaling, hardware efficiency gains, or macro tech spending pullbacks may have depressed B200 rental rates below $8.40.",
         "summary_de": "Der B200-Mietpreisindex für Dezember 2026 bewegt sich nahe der Schwelle von 8,40 USD, wobei Angebot und Nachfrage für diese GPU-Klasse zu diesem Zeitpunkt ausgeglichen sein dürften.",
         "news_used": []
-      }
-    },
-    {
-      "id": 3999,
-      "ts": "2026-12-20T17:46:54.355237+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0585",
-      "p_blind": "0.0400",
-      "p_blended": "0.0522",
-      "confidence": "0.8500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0068",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T19:01:09.239749+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly by Binance BTC/USDT 1-minute candle Low prices up to December 31, 2026.",
-        "base_rate": 0.08,
-        "bull_case": "Crypto volatility remains exceptionally high with heavy fat tails, meaning a flash crash or liquidity cascade could rapidly bridge the 25% gap to $35,000 before the end of December 2026.",
-        "bear_case": "Bitcoin is currently trading near $46,767 with only roughly 11.5 days remaining in the contract period, requiring a massive and sudden drop well beyond standard short-term volatility expectations.",
-        "summary_de": "Da Bitcoin aktuell bei rund 46.767 US-Dollar notiert und nur noch wenige Tage bis zum Fristende verbleiben, ist ein Absturz um über 25 % auf 35.000 US-Dollar statistisch sehr unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $46,767.10 (24h range: $45,900.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -25.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.5d (1-sigma move = +/-15.1%, distance = 1.92 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 3998,
-      "ts": "2026-12-20T17:46:52.548241+00:00",
-      "market_id": "0x01bfbe30b86be161cec1cc035bac1b0872000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,300 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2035",
-      "p_blind": "0.2400",
-      "p_blended": "0.2128",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0098",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T19:01:10.045902+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance 1-minute candle Low prices for ETH/USDT up to December 31, 2026, 23:59 ET.",
-        "base_rate": 0.25,
-        "bull_case": "Ethereum is currently trading around $1,548 and requires a drop of roughly 16.1% to reach $1,300 with 11.5 days remaining. Given crypto's high volatility (~76% annualized), sharp market drawdowns or cascading liquidations could easily trigger a 16% flash wick before the end of December.",
-        "bear_case": "A 16.1% drop in under 12 days requires a significant macro shock or localized crypto sell-off, whereas current price action is holding above $1,480 and retail/long sentiment is stabilizing.",
-        "summary_de": "Angesichts der hohen impliziten Volatilität von Ethereum ist ein Rücksetzer um rund 16 Prozent auf 1.300 US-Dollar innerhalb der verbleibenden Tage im Dezember im Rahmen historischer Extrembewegungen durchaus möglich.",
-        "news_used": [
-          "Analyst Maartunn Says Retail Doubts ETH's Bounce as Longs Fall From 74% - Crypto Daily",
-          "ETH Holds 51% of Tokenized Assets, but BlackRock's Mitchnick Backs Stablecoins - Crypto Daily"
-        ],
-        "market_data": "ETH/USD live spot (Kraken): $1,548.80 (24h range: $1,481.01 - $1,582.49, 30d realized annualized vol: ~76%).\nDistance from live spot to $1,300.00: -16.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.5d (1-sigma move = +/-13.5%, distance = 1.30 sigma): Gaussian one-touch ('dip/reach/hit'"
-      }
-    },
-    {
-      "id": 3997,
-      "ts": "2026-12-20T17:46:51.059528+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.3800",
-      "p_blended": "0.2562",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0762",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T18:30:59.211053+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely by the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET with style control off.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic's iterative safety and training focus on models like Opus could yield superior reasoning capabilities that edge out competitors on LMSYS Chatbot Arena just before the deadline.",
-        "bear_case": "OpenAI, Google, and open-weights developers maintain high-frequency release cadences and massive compute advantages, frequently holding the top spots on LMSYS.",
-        "summary_de": "Anthropic konkurriert hart an der Spitze der LMSYS Chatbot Arena, aber OpenAI und Google bleiben starke Favoriten für den ersten Platz zum Jahresende 2026.",
-        "news_used": [
-          "Anthropic Blocks 5 AI-Training Areas in Next Opus Model - shattered.io",
-          "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy - Yahoo Finance",
-          "Why Anthropic wants to pull the ladder up behind it - Kingy AI",
-          "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-          "Expanding our safeguards on AI research - Anthropic",
-          "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News"
-        ]
       }
     }
   ],
@@ -6490,6 +6487,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3135,
+      "ts": "2026-12-20T21:47:00.184377+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1101,
+      "candidates_found": 59,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 56.95,
+      "errors": []
+    },
+    {
       "id": 3134,
       "ts": "2026-12-20T21:31:54.283102+00:00",
       "dry_run": 0,
@@ -6715,18 +6724,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.65,
-      "errors": []
-    },
-    {
-      "id": 3115,
-      "ts": "2026-12-20T15:46:46.950872+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1130,
-      "candidates_found": 59,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 69.06,
       "errors": []
     }
   ]
