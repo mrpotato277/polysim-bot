@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:16:40.184582+00:00",
+  "generated_at": "2026-12-20T01:32:00.113907+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2123,
     "brier_market_score": 0.1698,
     "brier_unique_markets": 270,
-    "total_forecasts": 3910,
+    "total_forecasts": 3913,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -184,13 +184,6 @@
       "equity": 10000.45,
       "cash": 10000.45,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-14T02:31:57.306923+00:00",
-      "equity": 9999.67,
-      "cash": 9897.06,
-      "deployed_pct": 1.03,
-      "source": "bot"
     },
     {
       "ts": "2026-12-14T02:46:40.942848+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-20T01:31:59.671176+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,108 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 3913,
+      "ts": "2026-12-20T01:31:59.650675+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.5450",
+      "p_blind": "0.6800",
+      "p_blended": "0.5978",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0578",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any Binance 1-minute candle high for BTC/USDT reaches or exceeds $50,000 before the deadline.",
+        "base_rate": 0.65,
+        "bull_case": "Bitcoin is currently around $46,931 and needs an upside move of only about 6.5% to hit $50,000, with high crypto volatility making a brief touch plausible over the remaining days of December.",
+        "bear_case": "BTC is trading below $50,000 and momentum may stall or drop if macroeconomic headwinds or lack of fresh catalysts prevent a push to the $50k threshold before year-end.",
+        "summary_de": "Bitcoin handelt nahe der Marke von 47.000 USD und benötigt nur einen moderaten Anstieg von rund 6,5 Prozent, um im Dezember die Schwelle von 50.000 USD zu erreichen.",
+        "news_used": [
+          "Bitcoin’s Gold Value Remains Below Its 2017 Peak as Schiff’s Calls Revisit - www.tokenpost.com",
+          "Peter Schiff Bitcoin predictions: his calls checked - CryptoTicker.io",
+          "Bitcoin Eyes $50K as Bullish Pattern Emerges: Here’s What Traders Need to Watch - TradingView",
+          "Bitcoin Targets $50,000 as Ali Charts Identifies Critical Price Level - Kriptofoni",
+          "How Much Ethereum or Solana Would You Need to Have $50,000 at Their Highs? - 24/7 Wall St.",
+          "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St."
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,931.40 (24h range: $46,546.50 - $47,445.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +6.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.1d (1-sigma move = +/-15.6%, distance = 0.41 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 3912,
+      "ts": "2026-12-20T01:31:58.154256+00:00",
+      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $37,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1245",
+      "p_blind": "0.1600",
+      "p_blended": "0.1376",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0166",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle low prices during December.",
+        "base_rate": 0.18,
+        "bull_case": "Crypto markets exhibit fat tails and high volatility (approx 85% annualized), meaning a sudden flash crash of 20% within the remaining days of December is well within historical tail risk.",
+        "bear_case": "Bitcoin is currently trading near $46,900, requiring a drop of over 20% in less than two weeks, while current news and price action show stabilization around the $40K-$46K zone.",
+        "summary_de": "Bitcoin handelt stabil nahe 46.900 USD, wodurch ein extremer Rücksetzer auf 37.500 USD in den verbleibenden Dezembertagen trotz hoher Krypto-Volatilität ein eher unwahrscheinliches Szenario bleibt.",
+        "news_used": [
+          "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' - Decrypt"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,931.40 (24h range: $46,546.50 - $47,445.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $37,500.00: -20.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 12.1d (1-sigma move = +/-15.6%, distance = 1.44 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 3911,
+      "ts": "2026-12-20T01:31:56.275536+00:00",
+      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0575",
+      "p_blind": "0.4000",
+      "p_blended": "0.1220",
+      "confidence": "0.6000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Google maintains a high pace of release with advanced Gemini iterations (such as Gemini 4), which could capture the top Chatbot Arena rank by the end of December 2026.",
+        "bear_case": "Competition from OpenAI, Anthropic, and open-source alternatives remains fierce, and Google has frequently shared or lost the top spot on the leaderboard in the past.",
+        "summary_de": "Google hat gute Chancen mit fortgeschrittenen Gemini-Modellen, konkurriert jedoch stark mit OpenAI und Anthropic an der Spitze der Chatbot Arena.",
+        "news_used": [
+          "Google unveils Nano Banana 3, its latest AI image generation model - Mashable",
+          "Gemini 4 Models Compared: Which One Do You Get? - Fello AI",
+          "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
+          "AI Models Discontinued in 2026: The Running List - Fello AI",
+          "Top Google DeepMind Researcher Resigns With Warning of an ‘AI Chernobyl’ - International Business Times",
+          "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety - CBS News"
+        ]
+      }
+    },
     {
       "id": 3910,
       "ts": "2026-12-20T01:16:39.911597+00:00",
@@ -4641,7 +4743,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-20T01:30:54.442044+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official announcement from an eligible AI lab by Dec 31, 2026.",
@@ -5250,96 +5352,6 @@
           "Should the U.S. Invade Cuba? - Smerconish.com",
           "Cuba Warns US Invasion Would Be ‘Heinous International Crime’ After Reported Trump Ultimatum - Common Dreams",
           "Is the US preparing to invade Cuba? Inside the Pentagon's secret talks - Ynetnews"
-        ]
-      }
-    },
-    {
-      "id": 3888,
-      "ts": "2026-12-19T21:32:06.291856+00:00",
-      "market_id": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
-      "question": "Pete Hegseth out as Secretary of Defense by December 31?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0490",
-      "p_blind": "0.0800",
-      "p_blended": "0.0567",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T00:01:08.980993+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves YES if Hegseth ceases to be SecDef or resignation/removal is announced by Dec 31, 2026/Jan 1, 2027.",
-        "base_rate": 0.15,
-        "bull_case": "High-profile Cabinet positions under incoming or current administrations face volatility, and unexpected scandals or policy clashes could force a sudden departure before year-end.",
-        "bear_case": "Cabinet officials rarely leave within their first weeks or months unless severe scandal breaks, and no immediate indicators suggest an imminent departure before the very tight year-end deadline.",
-        "summary_de": "Da keine aktuellen Berichte über einen bevorstehenden Rücktritt vorliegen und Kabinettsmitglieder selten innerhalb so kurzer Zeit ausscheiden, ist die Wahrscheinlichkeit für ein 'Ja' sehr gering.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3887,
-      "ts": "2026-12-19T21:32:05.160046+00:00",
-      "market_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000000e00",
-      "question": "Will Elon Musk post 280-299 tweets from December 15 to December 22, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-22T17:00:00+00:00",
-      "market_price": "0.0845",
-      "p_blind": "0.1200",
-      "p_blended": "0.0932",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-20T00:45:52.281156+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on the Polymarket Xtracker metric between Dec 15 12:00 PM ET and Dec 22 12:00 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk's posting frequency occasionally lands in the moderate 280-300 range over a 7-day period if he has a busy news week.",
-        "bear_case": "Musk often posts far more than 300 times (frequently 400+) or significantly less depending on his workload and travel schedule, making a narrow 20-tweet bin statistically unlikely.",
-        "summary_de": "Da Elon Musks wöchentliches Tweet-Volumen extrem volatil ist und selten exakt in dieses schmale 20-Tweet-Fenster fällt, ist die Wahrscheinlichkeit für das Eintreten des YES-Ergebnisses gering.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 3886,
-      "ts": "2026-12-19T21:32:03.636835+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1260",
-      "p_blind": "0.0100",
-      "p_blended": "0.0319",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1071",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-19T22:15:47.097065+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verified physical US strike on Cuban territory by December 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Rising political rhetoric and heightened tensions could unexpectedly escalate into a sudden kinetic engagement before the end of the year.",
-        "bear_case": "Despite heated diplomatic rhetoric, a direct US military strike on Cuba remains an extreme and unprecedented escalation with virtually no historical precedent in recent decades.",
-        "summary_de": "Trotz steigender diplomatischer Spannungen und Rhetorik ist ein direkter US-Luft- oder Raketenangriff auf Kuba bis Jahresende extrem unwahrscheinlich.",
-        "news_used": [
-          "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-          "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-          "Gaza family mourns mother and daughter killed in Israeli strike",
-          "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-          "Russian strike kills a child in Ukraine’s Zaporizhzhia"
         ]
       }
     }
@@ -6498,6 +6510,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3070,
+      "ts": "2026-12-20T01:31:59.671904+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1136,
+      "candidates_found": 59,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.74,
+      "errors": []
+    },
+    {
       "id": 3069,
       "ts": "2026-12-20T01:16:39.914981+00:00",
       "dry_run": 0,
@@ -6723,18 +6747,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 67.29,
-      "errors": []
-    },
-    {
-      "id": 3050,
-      "ts": "2026-12-19T19:02:46.095856+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1142,
-      "candidates_found": 55,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 83.31,
       "errors": []
     }
   ]
