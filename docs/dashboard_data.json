@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:17:02.660668+00:00",
+  "generated_at": "2026-12-21T11:32:17.606351+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2134,
     "brier_market_score": 0.1658,
     "brier_unique_markets": 286,
-    "total_forecasts": 4115,
+    "total_forecasts": 4117,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 10016.52,
       "cash": 10016.52,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T10:32:27.262273+00:00",
-      "equity": 10018.09,
-      "cash": 9897.06,
-      "deployed_pct": 1.21,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T10:47:12.541630+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T11:32:17.211974+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,73 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4117,
+      "ts": "2026-12-21T11:32:17.202640+00:00",
+      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $35,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.1000",
+      "p_blended": "0.0969",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low price reaching or falling below $35,000 by Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.12,
+        "bull_case": "High crypto volatility (~85% annualized) and historical flash crashes mean a sudden 22% drop from current levels ($44.9k) is entirely plausible within the remaining 10 days of December.",
+        "bear_case": "Bitcoin has rebounded past $47,000 recently and currently trades near $44,943; a 22.1% drawdown in just over a week without a major macro shock is statistically unlikely.",
+        "summary_de": "Bitcoin handelt derzeit stabil um 44.900 USD, weshalb ein starker Rücksetzer um über 22% auf 35.000 USD innerhalb der verbleibenden Tage im Dezember trotz hoher Volatilität unwahrscheinlich bleibt.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,943.60 (24h range: $44,920.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -22.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.7d (1-sigma move = +/-14.6%, distance = 1.72 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4116,
+      "ts": "2026-12-21T11:32:15.307078+00:00",
+      "market_id": "0xb7080f5016e21ab105cd0ce9a06995e0456264aa6d05e11eae02bc036cc520a7",
+      "question": "AI labs announce 3 Millennium solutions in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1195",
+      "p_blind": "0.6500",
+      "p_blended": "0.2894",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "medium",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official announcements by eligible AI labs of exactly 3 distinct Millennium Prize problem solutions by December 31, 2026; verification of peer review or official status might be ambiguous.",
+        "base_rate": 0.05,
+        "bull_case": "Recent breaking headlines indicate OpenAI and other labs have rapidly claimed solutions to multiple Millennium problems like Birch and Swinnerton-Dyer and others.",
+        "bear_case": "Claims of solutions to Millennium problems by AI labs often face skepticism, lack formal verification, or might fail strict criteria before the end of the year.",
+        "summary_de": "Aktuelle Berichte über angebliche Durchbrüche von KI-Laboren bei Millennium-Problemen erhöhen die Wahrscheinlichkeit, allerdings bleibt die formelle Verifzierbarkeit solcher Ankündigungen unsicher.",
+        "news_used": [
+          "Another Millennium Problem Solved by AI - Vietnam.vn",
+          "All the drama around AI’s takeover of mathematics - The Verge",
+          "P vs NP proven equal or unequal by end of 2027? Odds and Predictions - MLQ.ai",
+          "OpenAI Claims Solution to 60-Year-Old Millennium Prize Math Problem - Dosya Haber",
+          "OpenAI’s Birch and Swinnerton-Dyer proof clears an MIT mathematician’s Lean check - Martin Cid Magazine",
+          "Polymarket Odds Today: Serbia PM, Doomsday, NFL Week 16 - RG.org"
+        ]
+      }
+    },
     {
       "id": 4115,
       "ts": "2026-12-21T11:17:02.309194+00:00",
@@ -4929,7 +4996,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T11:31:02.473168+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Klares Binance 1-Minuten-Kerzen-Low im Dezember 2026 entscheidet.",
@@ -5295,62 +5362,6 @@
           "Senate unanimously passes AI chip control laws amid Nvidia scandal - NewsBreak: Local News & Alerts",
           "US Senate passes chip export restrictions in wake of Nvidia scandal - Longbridge"
         ]
-      }
-    },
-    {
-      "id": 4092,
-      "ts": "2026-12-21T07:17:34.322986+00:00",
-      "market_id": "0x920c28752e96c005444ca2d0d087399ffecdb96a7413865a47e6d4536ae4bb73",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.5000",
-      "p_blended": "0.2537",
-      "confidence": "0.3000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0537",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T08:45:47.691743+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Settlement relies on finalized daily Ornn OCPI-B200 index values for December 2026 as published on data.ornn.com.",
-        "base_rate": 0.5,
-        "bull_case": "High persistent demand for NVIDIA Blackwell B200 GPUs and AI compute could maintain rental prices above $8.40 throughout December 2026.",
-        "bear_case": "Rapid supply expansion, efficiency gains, and alternative hardware deployment could drive down B200 rental prices below $8.40.",
-        "summary_de": "Es gibt keine aktuellen Nachrichten oder historischen Präzedenzfälle, die eine klare Abweichung von einer ausgeglichenen Wahrscheinlichkeit für den durchschnittlichen B200-Mietpreis im Dezember 2026 rechtfertigen.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4091,
-      "ts": "2026-12-21T07:17:32.412187+00:00",
-      "market_id": "0x011114dbf2f6d6966f9ca0d6275f3e209a000000000000000000000000000000",
-      "question": "Will the price of XRP be above $0.70 on December 26?",
-      "category": "crypto",
-      "end_date": "2026-12-26T17:00:00+00:00",
-      "market_price": "0.8850",
-      "p_blind": "0.5500",
-      "p_blended": "0.8272",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T10:45:46.044903+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle for XRP/USDT at 12:00 ET on December 26, 2026.",
-        "base_rate": 0.5,
-        "bull_case": "XRP maintains strong upward momentum and general crypto market conditions remain favorable leading up to late December.",
-        "bear_case": "Potential macro headwinds or crypto market downturns could pull XRP price below the $0.70 threshold before expiration.",
-        "summary_de": "Die Prognose basiert auf der Wahrscheinlichkeit, dass XRP basierend auf den aktuellen Markttrends und der Preisvolatilität zum Stichtag über der Marke von 0,70 USD notiert.",
-        "news_used": []
       }
     }
   ],
@@ -6508,6 +6519,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3181,
+      "ts": "2026-12-21T11:32:17.212653+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1109,
+      "candidates_found": 62,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 77.85,
+      "errors": []
+    },
+    {
       "id": 3180,
       "ts": "2026-12-21T11:17:02.311851+00:00",
       "dry_run": 0,
@@ -6737,18 +6760,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.66,
-      "errors": []
-    },
-    {
-      "id": 3161,
-      "ts": "2026-12-21T05:46:49.305736+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1119,
-      "candidates_found": 57,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.49,
       "errors": []
     }
   ]
