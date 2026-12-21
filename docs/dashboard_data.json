@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:02:38.911283+00:00",
+  "generated_at": "2026-12-21T09:16:43.131740+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2167,
     "brier_market_score": 0.1692,
     "brier_unique_markets": 280,
-    "total_forecasts": 4102,
+    "total_forecasts": 4103,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 10015.05,
       "cash": 10015.05,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T08:32:25.418339+00:00",
-      "equity": 10015.64,
-      "cash": 9897.06,
-      "deployed_pct": 1.18,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T08:47:29.125437+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T09:16:42.791467+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,36 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4103,
+      "ts": "2026-12-21T09:16:42.776910+00:00",
+      "market_id": "0x01e2a0e1f2ea9f28fe33b26baedb833510000000000000000000000000000000",
+      "question": "Will the price of XRP be above $0.70 on December 23?",
+      "category": "crypto",
+      "end_date": "2026-12-23T17:00:00+00:00",
+      "market_price": "0.9255",
+      "p_blind": "0.5000",
+      "p_blended": "0.8664",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.0496",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends strictly on the Binance XRP/USDT 1-minute candle close at 12:00 ET on December 23, 2026.",
+        "base_rate": 0.5,
+        "bull_case": "XRP momentum leading up to late December could push the price well above the $0.70 threshold on Binance.",
+        "bear_case": "Crypto market volatility and downside corrections could leave XRP trading below $0.70 by the target minute.",
+        "summary_de": "Der Ausgang hängt von der exakten Binance-Notierung von XRP/USDT zum Stichtag ab, wobei die Marktvolatilität eine Prognose in beide Richtungen offenlässt.",
+        "news_used": [
+          "Here’s How High XRP Price Could Go This Week - CaptainAltcoin"
+        ]
+      }
+    },
     {
       "id": 4102,
       "ts": "2026-12-21T09:02:38.397722+00:00",
@@ -4841,7 +4871,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T09:15:44.221679+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance 1-minute candle Low price for SOL/USDT reaching or falling below $40 before December 31, 2026, 23:59 ET.",
@@ -4989,7 +5019,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T09:15:45.815315+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by the absence of qualifying military actions (air strikes, surface-to-surface missile strikes, or direct drone attacks between Israel and Iran) through December 31, 11:59 PM IRST.",
@@ -5316,38 +5346,6 @@
           "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
           "Kisumu Safari Train returns with Kibera departures - 5050 Markets"
         ]
-      }
-    },
-    {
-      "id": 4078,
-      "ts": "2026-12-21T06:01:58.415866+00:00",
-      "market_id": "0x01bfbe30b86be161cec1cc035bac1b0872000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,300 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2465",
-      "p_blind": "0.3200",
-      "p_blended": "0.2650",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0210",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T07:31:05.989323+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based strictly on Binance ETH/USDT 1-minute candle Low price through the end of December 2026.",
-        "base_rate": 0.28,
-        "bull_case": "Ethereum is currently trading around $1,511 and needs a 14% drop over the remaining 10 days of December, which is well within reach given high crypto volatility (~75% annualized) and potential market-wide flash crashes.",
-        "bear_case": "A 14% downward spike in 10 days requires significant macro shocks or liquidation cascades, and current price action is holding above $1,480 support levels.",
-        "summary_de": "Ethereum handelt derzeit bei rund 1.511 US-Dollar und ein Rückgang um 14% auf 1.300 US-Dollar innerhalb der verbleibenden zehn Tage im Dezember ist angesichts der hohen Krypto-Volatilität durchaus möglich.",
-        "news_used": [
-          "Analyst Maartunn Says Retail Doubts ETH's Bounce as Longs Fall From 74% - Crypto Daily",
-          "ETH Holds 51% of Tokenized Assets, but BlackRock's Mitchnick Backs Stablecoins - Crypto Daily"
-        ],
-        "market_data": "ETH/USD live spot (Kraken): $1,511.58 (24h range: $1,481.01 - $1,582.49, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,300.00: -14.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.0d (1-sigma move = +/-13.0%, distance = 1.16 sigma): Gaussian one-touch ('dip/reach/hit'"
       }
     }
   ],
@@ -6505,6 +6503,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3173,
+      "ts": "2026-12-21T09:16:42.792218+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1205,
+      "candidates_found": 58,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.29,
+      "errors": []
+    },
+    {
       "id": 3172,
       "ts": "2026-12-21T09:02:38.403817+00:00",
       "dry_run": 0,
@@ -6730,18 +6740,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.99,
-      "errors": []
-    },
-    {
-      "id": 3153,
-      "ts": "2026-12-21T03:32:29.013807+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1155,
-      "candidates_found": 51,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 89.69,
       "errors": []
     }
   ]
