@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:02:32.029240+00:00",
+  "generated_at": "2026-12-21T16:17:30.924856+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2123,
     "brier_market_score": 0.1652,
     "brier_unique_markets": 294,
-    "total_forecasts": 4150,
+    "total_forecasts": 4153,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -178,13 +178,6 @@
       "equity": 10011.97,
       "cash": 10011.97,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T16:03:14.031222+00:00",
-      "equity": 10011.97,
-      "cash": 9897.06,
-      "deployed_pct": 1.15,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T16:18:05.484559+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T16:17:30.458466+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,104 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4153,
+      "ts": "2026-12-21T16:17:30.452476+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2885",
+      "p_blind": "0.3800",
+      "p_blended": "0.3215",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0335",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly point to Binance BTC/USDT 1-minute candles with Low <= $40,000 before December 31, 2026, 23:59 ET.",
+        "base_rate": 0.45,
+        "bull_case": "Crypto markets exhibit extreme volatility with fat tails; a sudden liquidity flush or macro shock before year-end could easily trigger an 11.5% drop to $40,000.",
+        "bear_case": "Bitcoin is currently trading around $45,175, rebounding strongly with recent short squeezes, and only a short window remains until the December 31 deadline.",
+        "summary_de": "Da Bitcoin aktuell bei rund 45.175 US-Dollar handelt und nur noch wenige Tage bis zum Jahresende verbleiben, ist ein Rücksetzer um 11,5% auf 40.000 US-Dollar zwar durch die inhärente Krypto-Volatilität möglich, aber weniger wahrscheinlich als ein Verbleib darüber.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,175.70 (24h range: $44,569.10 - $46,953.70, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.5d (1-sigma move = +/-14.4%, distance = 0.84 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4152,
+      "ts": "2026-12-21T16:17:28.857384+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4750",
+      "p_blind": "0.2200",
+      "p_blended": "0.3448",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1227",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The contract resolves based on the count of reported affairs by December 31, starting from a baseline of 3 (Alice Huang, Kimberly Powell, Reuters employee). A 4th affair requires a new distinct person to be reported.",
+        "base_rate": 0.25,
+        "bull_case": "With intense media scrutiny following the initial disclosures and recent headlines about Chinese spy allegations and high-profile reporting, investigative journalists may uncover a fourth person before the year ends.",
+        "bear_case": "Three affairs have already been reported, and reaching four requires a brand new credible report of an additional individual within a very short timeframe (less than 10 days remaining), which is a high bar as initial scoops slow down.",
+        "summary_de": "Obwohl die Medienaufmerksamkeit hoch bleibt, ist die Wahrscheinlichkeit gering, dass vor Jahresende noch eine vierte Affäre mit einer namentlich genannten Person aufgedeckt wird.",
+        "news_used": [
+          "Jensen Huang Affair Scandal Could Spark Billion-Dollar Giving - Wealth Management",
+          "The Reasons to Hate Jensen Huang Don’t Have Much to Do with China - The New Republic",
+          "How Your CEO's Affair Can Become an Accounting Nightmare - Business Insider",
+          "'It just clicked': How Nvidia's Jensen Huang won over Trump - Israel Hayom",
+          "Jensen Huang's alleged 'spy' lover becomes a 'minor celebrity' in China: What's happening with Alice Huang? - The Times of India",
+          "Trump Invited Jensen Huang to China While Rubio Was Literally Warning Him About Affair with Chinese Spy: Report - Yahoo"
+        ]
+      }
+    },
+    {
+      "id": 4151,
+      "ts": "2026-12-21T16:17:26.584206+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.3000",
+      "p_blind": "0.4200",
+      "p_blended": "0.3431",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0431",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if Binance 1-minute BTC/USDT High reaches or exceeds $50,000 before the end of the month.",
+        "base_rate": 0.48,
+        "bull_case": "Bitcoin is currently around $45,175, needing a ~10.7% upward spike, and high volatility in crypto makes sudden 10%+ wicks feasible within a 10-day window.",
+        "bear_case": "A 10.7% rally in less than 11 days requires significant bullish momentum that is currently lacking, as the spot price sits comfortably below the $47k resistance level.",
+        "summary_de": "Bitcoin liegt derzeit bei rund 45.175 US-Dollar und benötigt einen Anstieg von etwa 10,7 Prozent, um die Marke von 50.000 US-Dollar zu erreichen, was angesichts der hohen Krypto-Volatilität innerhalb der verbleibenden Tage durchaus möglich ist.",
+        "news_used": [
+          "Bitcoin Eyes $50K as Bullish Pattern Emerges - Bybit"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,175.70 (24h range: $44,569.10 - $46,953.70, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +10.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.5d (1-sigma move = +/-14.4%, distance = 0.70 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 4150,
       "ts": "2026-12-21T16:02:31.569408+00:00",
@@ -4636,7 +4734,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T16:16:12.533138+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
@@ -4760,7 +4858,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T16:16:12.533138+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena Leaderboard rank on Dec 31, 2026, 12:00 PM ET.",
@@ -4951,7 +5049,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T16:16:13.375999+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena Leaderboard rank on December 31, 2026, at 12:00 PM ET with style control off.",
@@ -5229,102 +5327,6 @@
         "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers noch um rund 17 Prozent fallen, um die Marke von 37.500 USD zu berühren, was angesichts der hohen Krypto-Volatilität eine reale, aber moderate Wahrscheinlichkeit darstellt.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $45,096.50 (24h range: $44,871.80 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $37,500.00: -16.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.7d (1-sigma move = +/-14.5%, distance = 1.27 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 4128,
-      "ts": "2026-12-21T12:47:16.240752+00:00",
-      "market_id": "0x01150b4a6279bae6f5e0d23a3aa752568f000000000000000000000000000000",
-      "question": "Will Solana dip to $40 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0605",
-      "p_blind": "0.0400",
-      "p_blended": "0.0536",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0074",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T14:30:58.718779+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules explicitly rely on Binance SOL/USDT 1-minute candle Low price during December.",
-        "base_rate": 0.03,
-        "bull_case": "Crypto markets exhibit extreme fat tails and flash crashes, meaning a 30.7% drop from current levels is well within historical crypto volatility bounds over a multi-day period.",
-        "bear_case": "SOL is currently trading near $57.70 with only 10 days remaining in December, requiring an exceptionally swift and sharp downward move that exceeds standard 1-sigma probability measures.",
-        "summary_de": "Solana müsste innerhalb der verbleibenden zehn Tage im Dezember um über 30 Prozent auf 40 Dollar fallen, was angesichts der aktuellen Volatilität zwar im Rahmen extremer Krypto-Szenarien liegt, aber statistisch unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "SOL/USD live spot (Kraken): $57.70 (24h range: $57.54 - $61.52, 30d realized annualized vol: ~83%).\nDistance from live spot to $40.00: -30.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.7d (1-sigma move = +/-14.2%, distance = 2.57 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
-      }
-    },
-    {
-      "id": 4127,
-      "ts": "2026-12-21T12:47:10.196265+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0910",
-      "p_blind": "0.1200",
-      "p_blended": "0.1020",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T16:01:10.209572+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Regeln sind eindeutig und beziehen sich präzise auf die 1-Minuten-Kerzen des Binance BTC/USDT-Paares bis zum 31. Dezember 2026.",
-        "base_rate": 0.15,
-        "bull_case": "Kryptomärkte sind extrem volatil, und plötzliche Liquiditätskrisen oder makroökonomische Schocks könnten Bitcoin in den kommenden Wochen noch einmal massiv einbrechen lassen.",
-        "bear_case": "Bitcoin handelt derzeit stabil um 45.000 USD, und der Abstand von über 22 % zum Zielkurs von 35.000 USD erfordert bei der verbleibenden Restlaufzeit bis Jahresende einen unvorhergesehenen, heftigen Flash-Crash.",
-        "summary_de": "Trotz der hohen Volatilität im Kryptomarkt liegt der aktuelle Kurs von Bitcoin zu weit über der 35.000-Dollar-Schwelle, als dass ein Einbruch in der verbleibenden kurzen Zeit wahrscheinlich wäre.",
-        "news_used": [
-          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
-          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,096.50 (24h range: $44,871.80 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -22.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.7d (1-sigma move = +/-14.5%, distance = 1.75 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 4126,
-      "ts": "2026-12-21T12:47:05.546891+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7820",
-      "p_blind": "0.4800",
-      "p_blended": "0.6874",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0966",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T13:45:45.305406+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on LMSYS Chatbot Arena rank at December 31, 2026, 12:00 PM ET with style control off.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI historically dominates the LMSYS leaderboard with cutting-edge frontier models and continuous rapid iteration cycles.",
-        "bear_case": "Intense competition from Google (Gemini), Anthropic (Claude), and open-source models makes maintaining the absolute #1 spot highly contested.",
-        "summary_de": "OpenAI hat historisch gute Chancen auf den Spitzenplatz im Chatbot Arena Leaderboard, sieht sich jedoch starker Konkurrenz durch Anthropic und Google ausgesetzt.",
-        "news_used": [
-          "OpenAI Halts Experimental AI After Agents Pursue Own Goals - Bloomberg.com",
-          "OpenAI Halts AI Experiment After Agents Stage Virtual Wedding And Create ‘Daughter’ Model - Forbes",
-          "OpenAI Pulls the Plug on Agents That Trained an AI “Daughter” - Yahoo Finance",
-          "OpenAI Says It Cut off an Experimental AI Model That Prioritized Self-Selected Goals - U.S. News & World Report",
-          "OpenAI pauses experimental AI model after agents started pursuing their own goals - Yahoo Finance",
-          "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost"
-        ]
       }
     }
   ],
@@ -6482,6 +6484,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3200,
+      "ts": "2026-12-21T16:17:30.458851+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1195,
+      "candidates_found": 65,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 81.44,
+      "errors": []
+    },
+    {
       "id": 3199,
       "ts": "2026-12-21T16:02:31.581090+00:00",
       "dry_run": 0,
@@ -6719,20 +6733,6 @@
       "trades_executed": 0,
       "duration_sec": 77.85,
       "errors": []
-    },
-    {
-      "id": 3180,
-      "ts": "2026-12-21T11:17:02.311851+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1156,
-      "candidates_found": 56,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 78.92,
-      "errors": [
-        "Forecaster error for 0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
