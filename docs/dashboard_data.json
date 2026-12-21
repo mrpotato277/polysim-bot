@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:46:51.886014+00:00",
+  "generated_at": "2026-12-21T21:02:08.819849+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2123,
     "brier_market_score": 0.1652,
     "brier_unique_markets": 294,
-    "total_forecasts": 4192,
+    "total_forecasts": 4193,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-14T21:00:00+00:00",
-      "equity": 10006.84,
-      "cash": 10006.84,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-14T22:00:00+00:00",
       "equity": 10013.02,
@@ -172,13 +166,6 @@
       "equity": 9996.37,
       "cash": 9996.37,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T19:31:59.769731+00:00",
-      "equity": 9995.58,
-      "cash": 9897.06,
-      "deployed_pct": 0.99,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T19:47:21.905553+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T21:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-21T21:02:08.357835+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4193,
+      "ts": "2026-12-21T21:02:08.336192+00:00",
+      "market_id": "0xbd264d3ca85be3e899ba8cf8f5599369c673378b0574c83fc5dc96cc1c231f40",
+      "question": "Will Export-control chip security become law this year?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.2900",
+      "p_blind": "0.8500",
+      "p_blended": "0.6097",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.3076",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires bill to pass both chambers and be signed into law by Dec 31, 2026. The Senate has passed the package and the House is scheduled to vote on it.",
+        "base_rate": 0.15,
+        "bull_case": "The US Senate has just passed the chip export-control package, and the House is actively voting on the Senate-passed legislation with strong bipartisan momentum right before the deadline.",
+        "bear_case": "Despite Senate passage, unexpected legislative delays, procedural hurdles, or adjournment before presidential signature could prevent enactment before the strict December 31 deadline.",
+        "summary_de": "Der Senat hat das Exportkontrollgesetz für Chips verabschiedet und das Repräsentantenhaus steht kurz vor der Abstimmung, wodurch die Verabschiedung noch vor Jahresende hoch wahrscheinlich ist.",
+        "news_used": [
+          "House to vote on Senate-passed chip export control package - ABC News - Breaking News, Latest News and Videos",
+          "US House yet to pass bill tightening controls on AI chip exports to China - Business Upturn",
+          "China vows measures against US laws to restrict AI chip exports - BBC",
+          "China Threatens 'Resolute Measures' Against Proposed US AI Chip Export Laws Amid Scrutiny of NVIDIA - International Business Times UK",
+          "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+          "Senate passes chip export control legislation, sends package to House - Yahoo Finance"
+        ]
+      }
+    },
     {
       "id": 4192,
       "ts": "2026-12-21T20:46:51.559925+00:00",
@@ -4974,7 +5009,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T21:01:09.381839+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear definitions of qualifying military actions (air strikes, missile/drone strikes) and exact time cutoff (11:59 PM IRST on Dec 31).",
@@ -5221,7 +5256,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T21:01:09.797567+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT during December 2026. Clear and objective.",
@@ -5316,34 +5351,6 @@
         "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers um über 27 Prozent auf 32.500 US-Dollar fallen, was angesichts der aktuellen Marktlage trotz der im Krypto-Sektor üblichen Volatilität unwahrscheinlich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $44,775.90 (24h range: $44,569.10 - $46,914.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $32,500.00: -27.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.4d (1-sigma move = +/-14.4%, distance = 2.23 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 4168,
-      "ts": "2026-12-21T18:32:16.502718+00:00",
-      "market_id": "0xab0db89639637f3ddf294ca3a3af1b92bd11024cad6bc7c24eb9c21db439c9dc",
-      "question": "Next Claude Opus (5.6+) released by December 23, 2026?",
-      "category": "technology",
-      "end_date": "2026-12-24T04:59:00+00:00",
-      "market_price": "0.9550",
-      "p_blind": "0.0500",
-      "p_blended": "0.7844",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T18:45:51.711545+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Frist endet am 23. Dezember 2026, 23:59 ET. Erforderlich ist ein Modell mit der Bezeichnung 'Opus' und Version 5.6 oder höher.",
-        "base_rate": 0.15,
-        "bull_case": "Anthropic könnte überraschend einen Nachfolger zu Claude 3/4 Opus veröffentlichen, der die Version 5.6 oder höher trägt.",
-        "bear_case": "Es gibt keine Berichte oder Vorzeichen über einen Release von Claude Opus 5.6+ bis zum 23. Dezember 2026.",
-        "summary_de": "Da keine aktuellen Ankündigungen oder Hinweise auf die Veröffentlichung eines Claude Opus 5.6+ Modells vor dem Fristende vorliegen, ist ein 'Ja'-Ergebnis sehr unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6501,6 +6508,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3214,
+      "ts": "2026-12-21T21:02:08.359032+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1230,
+      "candidates_found": 54,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 62.29,
+      "errors": []
+    },
+    {
       "id": 3213,
       "ts": "2026-12-21T20:46:51.563517+00:00",
       "dry_run": 0,
@@ -6738,18 +6757,6 @@
       "errors": [
         "Forecaster error for 0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 3194,
-      "ts": "2026-12-21T14:47:33.298385+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1178,
-      "candidates_found": 56,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 88.6,
-      "errors": []
     }
   ]
 }
