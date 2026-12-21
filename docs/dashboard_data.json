@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:32:35.229891+00:00",
+  "generated_at": "2026-12-21T22:46:42.532123+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1709,
-    "brier_resolved_count": 2561,
-    "brier_blind_score": 0.2123,
-    "brier_market_score": 0.1652,
-    "brier_unique_markets": 294,
-    "total_forecasts": 4209,
+    "brier_score": 0.1705,
+    "brier_resolved_count": 2568,
+    "brier_blind_score": 0.2117,
+    "brier_market_score": 0.1647,
+    "brier_unique_markets": 295,
+    "total_forecasts": 4211,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 9979.13,
       "cash": 9979.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T21:02:17.677984+00:00",
-      "equity": 9979.13,
-      "cash": 9897.06,
-      "deployed_pct": 0.82,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T21:17:00.470484+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T22:46:42.250928+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4211,
+      "ts": "2026-12-21T22:46:42.248832+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2700",
+      "p_blind": "0.4200",
+      "p_blended": "0.3081",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0381",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance 1-minute candle High prices for BTC/USDT through 11:59 PM ET on December 31, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin is at approximately $45,080 with roughly 10 days remaining in December, requiring a ~11% upward spike to hit $50,000, which is well within historical monthly volatility ranges for crypto.",
+        "bear_case": "With less than two weeks left in the month, momentum is subdued, and a significant macroeconomic catalyst or sudden whale-driven liquidity sweep would be needed to bridge the 11% gap.",
+        "summary_de": "Bitcoin handelt derzeit um 45.080 USD und benötigt bis Monatsende einen Anstieg von rund elf Prozent, um die Marke von 50.000 USD zu erreichen, was bei hoher Krypto-Volatilität durchaus möglich, aber in der verbleibenden Zeit von zehn Tagen sportlich ist.",
+        "news_used": [
+          "Prediction markets put Bitcoin’s odds of reachi... - Pluang"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,080.10 (24h range: $44,422.60 - $46,435.70, 30d realized annualized vol: ~85%).\nDistance from live spot to $50,000.00: +10.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.3d (1-sigma move = +/-14.2%, distance = 0.73 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4210,
+      "ts": "2026-12-21T22:46:38.553283+00:00",
+      "market_id": "0xbd264d3ca85be3e899ba8cf8f5599369c673378b0574c83fc5dc96cc1c231f40",
+      "question": "Will Export-control chip security become law this year?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3650",
+      "p_blind": "0.9500",
+      "p_blended": "0.8002",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.4178",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Bedingungen erfordern, dass die Gesetzgebung bis zum 31. Dezember 2026 vom Kongress verabschiedet und unterzeichnet wird. Die aktuellen Nachrichten bestätigen die Verabschiedung im Senat und die bevorstehende/erfolgte Abstimmung im Haus.",
+        "base_rate": 0.15,
+        "bull_case": "Aktuelle Nachrichtenberichte von BBC, NPR und CBS News bestätigen, dass der US-Kongress im Zuge eines Skandals gerade neue Exportbeschränkungen und Sicherheitsmechanismen für KI-Chips verabschiedet hat.",
+        "bear_case": "Es besteht ein geringes Risiko, dass die formelle Unterzeichnung durch den Präsidenten oder die formale Registrierung auf Congress.gov bis Mitternacht am Stichtag nicht mehr abgeschlossen wird.",
+        "summary_de": "Aktuelle Berichte bestätigen, dass der US-Kongress Gesetze zur Exportkontrolle von KI-Chips und Sicherheitsmechanismen im Eilverfahren verabschiedet hat, womit die Bedingungen des Marktes erfüllt sein dürften.",
+        "news_used": [
+          "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "Two political journalists on what the next year could hold for President Trump",
+          "Congress approves legislation tightening AI export controls in wake of Nvidia scandal - CBS News",
+          "House to vote on Senate-passed chip export control package - ABC News - Breaking News, Latest News and Videos",
+          "China vows measures against US laws to restrict AI chip exports - BBC",
+          "Senate passes chip export control legislation, House vote set for Monday - Yahoo Finance"
+        ]
+      }
+    },
     {
       "id": 4209,
       "ts": "2026-12-21T22:32:34.577579+00:00",
@@ -4609,7 +4675,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:44.508812+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly depends on Binance BTC/USDT 1-minute candle Low prices being <= $40,000 before December 31, 2026, 23:59 ET.",
@@ -4670,7 +4736,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:45.588053+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -4734,7 +4800,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:45.357214+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract explicitly counts the number of reported affairs based on established news reports by Dec 31, currently starting at 3.",
@@ -4926,7 +4992,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:45.588053+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank with style control off on Dec 31, 2026, at 12:00 PM ET.",
@@ -4961,7 +5027,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:45.357214+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The contract resolves based on the number of reported affairs by December 31, 2026, starting from a baseline of three.",
@@ -5066,7 +5132,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:45.588053+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on the Chatbot Arena LLM Leaderboard rank on Dec 31, 2026, 12:00 PM ET, with style control off.",
@@ -5165,7 +5231,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T22:45:45.357214+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on the distinct count of reported affairs by December 31. Current count is 3, needing 1 more.",
@@ -5317,71 +5383,6 @@
           "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,533.90 (24h range: $44,422.60 - $46,792.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +6.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.4d (1-sigma move = +/-14.4%, distance = 0.45 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4186,
-      "ts": "2026-12-21T20:17:11.719459+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6275",
-      "p_blind": "0.4800",
-      "p_blended": "0.5668",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1092",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on Dec 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI continues to release frontier models like GPT-Ada and advanced preview versions through programs like Voyager, maintaining a strong position at the top of the Chatbot Arena.",
-        "bear_case": "Competition from Google, Anthropic, and open-source alternatives is fierce, and another lab may hold the #1 spot on the Chatbot Arena leaderboard at the exact snapshot time.",
-        "summary_de": "OpenAI konkurriert hart an der Spitze der Chatbot-Arena, aber die Konkurrenz durch andere KI-Labore lässt den Ausgang bis zum Stichtag völlig offen.",
-        "news_used": [
-          "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
-          "OpenAI stops experiment after AIs start planning a wedding and writing poetry - Mashable",
-          "OpenAI Launches Voyager Program With GPT-Ada AI Model, but Regular ChatGPT Users Cannot Touch It - Android Headlines",
-          "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "OpenAI Shuts Down Experiment After Two Agents “Got Married” and Trained AI Model They Called Their “Daughter” on Poetry - Gadget Review",
-          "OpenAI launches Voyager partner program, giving some organizations early access to its top models - Yahoo Finance"
-        ]
-      }
-    },
-    {
-      "id": 4185,
-      "ts": "2026-12-21T20:02:27.377774+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.4405",
-      "p_blind": "0.7200",
-      "p_blended": "0.5192",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0862",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T21:16:11.611264+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Token must be actively and publicly transferable and tradable by December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.5,
-        "bull_case": "Derivatives protocol momentum and market speculation strongly point towards a token generation event before the end of 2026.",
-        "bear_case": "Regulatory hurdles or shifting roadmap priorities could delay the actual on-chain launch and transferability of the token beyond the deadline.",
-        "summary_de": "Da sich das Jahr dem Ende zuneigt und die Marktaktivität rund um Variational hoch ist, bleibt eine Token-Einführung bis Jahresende wahrscheinlich, sofern keine unvorhergesehenen Verzögerungen auftreten.",
-        "news_used": [
-          "Polymarket Odds Today: Variational Token, Satoshi, NHL Picks - RG.org"
-        ]
       }
     }
   ],
@@ -6539,6 +6540,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3220,
+      "ts": "2026-12-21T22:46:42.251843+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1159,
+      "candidates_found": 61,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 58.79,
+      "errors": []
+    },
+    {
       "id": 3219,
       "ts": "2026-12-21T22:32:34.684309+00:00",
       "dry_run": 0,
@@ -6768,18 +6781,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.51,
-      "errors": []
-    },
-    {
-      "id": 3200,
-      "ts": "2026-12-21T16:17:30.458851+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1195,
-      "candidates_found": 65,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.44,
       "errors": []
     }
   ]
