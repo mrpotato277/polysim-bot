@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:46:42.532123+00:00",
+  "generated_at": "2026-12-21T23:17:12.542033+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2117,
     "brier_market_score": 0.1647,
     "brier_unique_markets": 295,
-    "total_forecasts": 4211,
+    "total_forecasts": 4212,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-14T23:00:00+00:00",
-      "equity": 10009.13,
-      "cash": 10009.13,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-15T00:00:00+00:00",
       "equity": 10003.46,
@@ -172,13 +166,6 @@
       "equity": 9979.13,
       "cash": 9979.13,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T21:17:00.470484+00:00",
-      "equity": 9980.52,
-      "cash": 9897.06,
-      "deployed_pct": 0.83,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T21:32:13.229517+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T23:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-21T23:17:12.168111+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,41 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4212,
+      "ts": "2026-12-21T23:17:12.151982+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5650",
+      "p_blind": "0.3500",
+      "p_blended": "0.4631",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1069",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly set the starting count at three (Alice Huang, Kimberly Powell, and the unnamed Reuters employee) and increase by one for each additional reported affair before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.2,
+        "bull_case": "Media scrutiny remains intense with year-end notes and continuing coverage, creating a high probability that investigative journalists uncover or publish one more name before the deadline.",
+        "bear_case": "Three affairs have already been reported, but uncovering a fourth specific individual requires new investigative reporting within a very narrow window before year-end, and recent headlines focus on apologies rather than new names.",
+        "summary_de": "Da bereits drei Affären gemeldet wurden, besteht eine moderate Wahrscheinlichkeit, dass vor Ablauf der Frist ein vierter Name durch investigative Medien aufgedeckt wird.",
+        "news_used": [
+          "Nvidia CEO Jensen Huang Apologizes to Staff in Holiday Letter - Gizmodo",
+          "Jensen Huang Tells Nvidia Employees He Let Them Down In Year-End Note - Forbes",
+          "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’ - NBC News",
+          "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ - The New York Times",
+          "Jensen Huang Affair Scandal Could Spark Billion-Dollar Giving - Wealth Management",
+          "How Your CEO's Affair Can Become an Accounting Nightmare - Business Insider"
+        ]
+      }
+    },
     {
       "id": 4211,
       "ts": "2026-12-21T22:46:42.248832+00:00",
@@ -4771,7 +4806,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T23:15:53.342375+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance BTC/USDT 1-minute candle low price during December 2026. Standard spot market rules apply.",
@@ -4933,7 +4968,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T23:15:53.714078+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Markt misst den arithmetischen Mittelwert des Ornn OCPI-B200 Index für Dezember 2026 basierend auf den offiziellen täglichen Werten von data.ornn.com.",
@@ -5350,39 +5385,6 @@
           "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,533.90 (24h range: $44,422.60 - $46,792.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,500.00: -4.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.4d (1-sigma move = +/-14.4%, distance = 0.33 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4187,
-      "ts": "2026-12-21T20:32:04.385193+00:00",
-      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
-      "question": "Will Bitcoin reach $47,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.5200",
-      "p_blind": "0.6200",
-      "p_blended": "0.5695",
-      "confidence": "0.7500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0535",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T22:31:08.695896+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binary contract tracks Binance 1-minute high candles for BTC/USDT through the end of December 2026.",
-        "base_rate": 0.65,
-        "bull_case": "Bitcoin has already reached a near miss of $47,437 recently and high volatility (~85% annualized) provides ample opportunity for a 6.7% upward spike over the remaining 10 days of December.",
-        "bear_case": "Current spot is around $44,533 with downward pressure and analyst warnings of drops below $44,000, meaning reaching $47,500 requires a swift macro or liquidative reversal.",
-        "summary_de": "Trotz jüngst knapper Verfehlungen und aktueller Kursrücksetzer bietet die hohe Volatilität von Bitcoin eine realistische Chance, die Marke von 47.500 US-Dollar noch im laufenden Monat zu erreichen.",
-        "news_used": [
-          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
-          "Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog",
-          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $44,533.90 (24h range: $44,422.60 - $46,792.80, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +6.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.4d (1-sigma move = +/-14.4%, distance = 0.45 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6540,6 +6542,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3221,
+      "ts": "2026-12-21T23:17:12.168855+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1130,
+      "candidates_found": 68,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 83.07,
+      "errors": []
+    },
+    {
       "id": 3220,
       "ts": "2026-12-21T22:46:42.251843+00:00",
       "dry_run": 0,
@@ -6769,18 +6783,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 77.7,
-      "errors": []
-    },
-    {
-      "id": 3201,
-      "ts": "2026-12-21T16:31:53.128042+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1197,
-      "candidates_found": 65,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 56.51,
       "errors": []
     }
   ]
