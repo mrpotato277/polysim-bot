@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:16:43.131740+00:00",
+  "generated_at": "2026-12-21T09:46:57.329607+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2167,
     "brier_market_score": 0.1692,
     "brier_unique_markets": 280,
-    "total_forecasts": 4103,
+    "total_forecasts": 4104,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 10015.05,
       "cash": 10015.05,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T08:47:29.125437+00:00",
-      "equity": 10016.42,
-      "cash": 9897.06,
-      "deployed_pct": 1.19,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T09:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T09:46:56.956480+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4104,
+      "ts": "2026-12-21T09:46:56.948429+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2925",
+      "p_blind": "0.3500",
+      "p_blended": "0.3078",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0178",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Klares Binance 1-Minuten-Kerzen-Low im Dezember 2026 entscheidet.",
+        "base_rate": 0.38,
+        "bull_case": "Kryptomärkte weisen fat tails und hohe Volatilität auf (~85% annualisiert), was einen plötzlichen Rücksetzer um 11,8% innerhalb der verbleibenden Tage im Dezember durchaus möglich macht.",
+        "bear_case": "Bitcoin handelt derzeit stabil um 45.364 USD; ein Rückgang auf 40.000 USD erfordert einen signifikanten Abverkauf ohne unmittelbare makroökonomische Schocks in den letzten Dezembertagen.",
+        "summary_de": "Trotz hoher historischer Volatilität von Bitcoin ist ein Rücksetzer um fast 12 Prozent in den verbleibenden Tagen des Dezembers angesichts des aktuellen Preisniveaus von über 45.000 USD eher unwahrscheinlich, bleibt aber durch Krypto-Fat-Tails möglich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,364.10 (24h range: $45,161.80 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.8d (1-sigma move = +/-14.6%, distance = 0.86 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 4103,
       "ts": "2026-12-21T09:16:42.776910+00:00",
@@ -4640,7 +4669,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T09:45:52.515081+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual military offensive intended to establish control over Cuban land territory by December 31, 2026.",
@@ -5112,7 +5141,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T09:45:52.515081+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal military offensive to establish control over Cuban land territory by December 31, 2026.",
@@ -5211,7 +5240,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T09:45:50.740986+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute candle Low for BTC/USDT during December.",
@@ -5312,40 +5341,6 @@
         "summary_de": "Da Solana bei knapp 59 US-Dollar gehandelt wird und nur noch wenige Tage im Dezember verbleiben, ist ein plötzlicher Absturz auf 40 US-Dollar statistisch sehr unwahrscheinlich.",
         "news_used": [],
         "market_data": "SOL/USD live spot (Kraken): $59.21 (24h range: $58.34 - $61.52, 30d realized annualized vol: ~83%).\nDistance from live spot to $40.00: -32.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.9d (1-sigma move = +/-14.3%, distance = 2.74 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
-      }
-    },
-    {
-      "id": 4079,
-      "ts": "2026-12-21T06:16:39.421627+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1115",
-      "p_blind": "0.0100",
-      "p_blended": "0.0529",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0591",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T09:01:17.922855+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires US-initiated kinetic strike (drone, missile, air) impacting Cuban soil by Dec 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions resulting in targeted military operations.",
-        "bear_case": "No ongoing military conflict or diplomatic hostility reaches the threshold of a kinetic strike on Cuban territory within the next 10 days.",
-        "summary_de": "Ein US-amerikanischer Militärschlag gegen Kuba bis Ende 2026 ist extrem unwahrscheinlich, da es aktuell keine Anzeichen für eine derartige Eskalation gibt.",
-        "news_used": [
-          "Grade 10 placement reports conflict on school totals and appeal dates - 5050 Markets",
-          "Rubio clears way for proceedings against 4,400 Somali refugees - 5050 Markets",
-          "NTSA targets one million licensed boda boda riders by end of 2027 - 5050 Markets",
-          "Kisumu Safari Train returns, with Nairobi boarding shifted to Kibera - 5050 Markets",
-          "Kisumu Safari Train returns with Kibera departures - 5050 Markets"
-        ]
       }
     }
   ],
@@ -6503,6 +6498,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3174,
+      "ts": "2026-12-21T09:46:56.957294+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1108,
+      "candidates_found": 53,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 68.42,
+      "errors": []
+    },
+    {
       "id": 3173,
       "ts": "2026-12-21T09:16:42.792218+00:00",
       "dry_run": 0,
@@ -6728,18 +6735,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 54.99,
-      "errors": []
-    },
-    {
-      "id": 3154,
-      "ts": "2026-12-21T04:02:01.338326+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 62,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 53.99,
       "errors": []
     }
   ]
