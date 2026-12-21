@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:32:29.453931+00:00",
+  "generated_at": "2026-12-21T04:02:01.615912+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2174,
     "brier_market_score": 0.1698,
     "brier_unique_markets": 279,
-    "total_forecasts": 4064,
+    "total_forecasts": 4067,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-14T04:00:00+00:00",
-      "equity": 10012.5,
-      "cash": 10012.5,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-14T05:00:00+00:00",
       "equity": 9997.15,
@@ -172,13 +166,6 @@
       "equity": 9985.14,
       "cash": 9985.14,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T02:46:57.995574+00:00",
-      "equity": 9989.64,
-      "cash": 9897.06,
-      "deployed_pct": 0.93,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T03:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T04:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-21T04:02:01.337879+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,107 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4067,
+      "ts": "2026-12-21T04:02:01.334315+00:00",
+      "market_id": "0x01fe4093c47e93bb5a293d2bb14ec2f063000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.8850",
+      "p_blind": "0.8800",
+      "p_blended": "0.8830",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln beziehen sich präzise auf Binance 1-Minuten-Kerzen (BTC/USDT) bis zum 31. Dezember 23:59 Uhr ET.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin handelt nahe $45.500 und ist weniger als 1,5% von der $45.000-Marke entfernt; eine anhaltende Volatilität in Kombination mit einer kürzlichen Short-Squeeze-Dynamik macht einen kurzen Dip sehr wahrscheinlich.",
+        "bear_case": "Bitcoin konnte sich kürzlich stabilisieren und über $47.000 erholen, was darauf hindeutet, dass der Verkaufsdruck nachlassen und die Marke von $45.000 für den Rest des Monats halten könnte.",
+        "summary_de": "Da der Bitcoin-Kurs aktuell nur knapp über 45.000 US-Dollar notiert und die historische Volatilität hoch ist, erscheint ein kurzfristiger Rücksetzer unter diese Marke im verbleibenden Dezember sehr wahrscheinlich.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+          "Bitcoin Slips Below $45,000 as Fed Hike Hits Crypto - TechnoSports Media Group",
+          "Bitcoin climbs back above $47,000 as ether jumps nearly 10% - MLQ.ai"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,569.50 (24h range: $45,488.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $45,000.00: -1.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.0d (1-sigma move = +/-14.7%, distance = 0.09 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4066,
+      "ts": "2026-12-21T04:01:59.679857+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2745",
+      "p_blind": "0.2800",
+      "p_blended": "0.2767",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0027",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition depends on Binance BTC/USDT 1-minute candle low hitting $40,000 or below before December 31, 2026, 23:59 ET.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin experiences high volatility with frequent sharp corrections, and a 12.2% drop from current levels is well within normal crypto drawdown parameters given an annualized volatility of ~85% over the remaining timeframe.",
+        "bear_case": "BTC has rebounded past $47,000 recently and remains distant from the $40,000 threshold, with strong buyer support keeping prices well above the strike as the end of the year approaches.",
+        "summary_de": "Obwohl Bitcoin kurz vor dem Jahressende noch volatil ist und ein Rücksetzer um rund zwölf Prozent möglich bleibt, spricht die aktuelle Erholung über 47.000 US-Dollar gegen eine Berührung der Marke von 40.000 US-Dollar.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+          "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io",
+          "Bitcoin Below $40,000 in 2026? Manifold Odds Fall to 21% After BTC Came Within $782 of the Trigger - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,569.50 (24h range: $45,488.00 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 11.0d (1-sigma move = +/-14.7%, distance = 0.89 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4065,
+      "ts": "2026-12-21T04:01:57.385664+00:00",
+      "market_id": "0x02cdc1e00827e89e53fc1fc64ff3da3179000300000000000000000000000000",
+      "question": "Will Australia win?",
+      "category": "sports",
+      "end_date": "2026-12-24T00:30:00+00:00",
+      "market_price": "0.2700",
+      "p_blind": "0.6000",
+      "p_blended": "0.4149",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1248",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Das Marktresolvieren hängt vom offiziellen Gewinner des Testspiels ab, inklusive eventueller Tiebreaks oder offizieller Spielwertungen.",
+        "base_rate": 0.65,
+        "bull_case": "Australien hat historisch starke Heimvorteile und führt oder steht kurz vor dem Sieg im zweiten Test gegen Neuseeland.",
+        "bear_case": "Neuseeland kämpft am letzten Tag (Tag 5) um den Sieg und Australiens Verletzungssorgen (Starc, Kuhnemann) schwächen das Team.",
+        "summary_de": "Da das Testspiel am fünften Tag kurz vor dem Ende steht und aktuelle Berichte über den Spielstand sowie australische Verletzungen vorliegen, bleibt Australien trotz personeller Sorgen der leichte Favorit.",
+        "news_used": [
+          "Recent Match Report - Australia vs New Zealand, New Zealand tour of Australia, 2nd Test | ESPN.com - ESPN",
+          "Matthew Hayden blames Green for Starc injury amid Australia’s mounting crisis - The Guardian",
+          "Matthew Fisher’s double-strike jolts Australia as New Zealand eyes a first win in 15 years - Toronto Star",
+          "Australia v New Zealand: second men’s Test, day five – live - The Guardian",
+          "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India - Cricinfo",
+          "'This is a Test match': Ricky Ponting slams substitute fielder for wearing training cap during AUS vs NZ - The Times of India"
+        ]
+      }
+    },
     {
       "id": 4064,
       "ts": "2026-12-21T03:32:29.008625+00:00",
@@ -4930,7 +5031,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T04:01:08.576930+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal military offensive and land invasion of Cuba by December 31, 2026, well defined by consensus reporting.",
@@ -5256,99 +5357,6 @@
         "bear_case": "Reaching a $2.25T private valuation by late 2026 requires unprecedented growth even compared to top-tier AI peers, making it a high hurdle under typical market conditions.",
         "summary_de": "Eine Bewertung von 2,25 Billionen US-Dollar bis Ende 2026 stellt eine extrem hohe Hürde dar, die selbst bei starkem Wachstum im KI-Sektor unwahrscheinlich übertroffen wird.",
         "news_used": []
-      }
-    },
-    {
-      "id": 4042,
-      "ts": "2026-12-21T01:02:27.788004+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.4005",
-      "p_blind": "0.0500",
-      "p_blended": "0.2322",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1768",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official launch and active tradability of a token by the deadline; announcements alone are insufficient.",
-        "base_rate": 0.35,
-        "bull_case": "Perpetual DEXs and margin protocols often launch tokens to incentivize liquidity and decentralize governance as they scale.",
-        "bear_case": "No concrete token generation event (TGE) has been announced or executed with only ten days remaining in 2026.",
-        "summary_de": "Da bis kurz vor Jahresende 2026 keine offiziellen Ankündigungen oder Anzeichen für einen Token-Launch von Variational vorliegen, ist die Wahrscheinlichkeit für einen erfolgreichen Start extrem gering.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4041,
-      "ts": "2026-12-21T01:02:26.464819+00:00",
-      "market_id": "0x480f132a5f47bcc32ec8642cb25f773a486954947d77d23aea328daf24cd6c39",
-      "question": "AI lab announces Hodge Conjecture solution in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1030",
-      "p_blind": "0.0200",
-      "p_blended": "0.0646",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0514",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T01:31:04.546943+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal announcement by an eligible AI lab of a complete Hodge Conjecture solution by the end of 2026; partial results or external announcements do not count.",
-        "base_rate": 0.05,
-        "bull_case": "Rapid advancements in automated theorem proving and LLM reasoning capabilities increase the probability that an elite AI lab makes a breakthrough on a Millennium Prize Problem before the deadline.",
-        "bear_case": "The Hodge Conjecture is an extremely deep problem in algebraic geometry that has resisted elite human mathematicians for decades; solving it completely is beyond current state-of-the-art AI capabilities.",
-        "summary_de": "Trotz jüngster Medienberichte über KI und Millennium-Probleme ist eine vollständige und offizielle Lösung der Hodge-Vermutung durch ein KI-Labor bis Ende 2026 extrem unwahrscheinlich.",
-        "news_used": [
-          "Did AI Solve a $1 Million Math Problem? What the Millennium Problems Are - Around Prague",
-          "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? - Phys.org"
-        ]
-      }
-    },
-    {
-      "id": 4040,
-      "ts": "2026-12-21T01:02:24.245906+00:00",
-      "market_id": "0x19cc5d324bef1f664dac619461636d44e21378f1178fb880f113d98c1576710b",
-      "question": "AI labs announce 2 Millennium solutions in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7770",
-      "p_blind": "0.8500",
-      "p_blended": "0.8084",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0434",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T01:31:03.897637+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market resolves based on formal announcements by eligible AI labs of solutions to qualifying Millennium Prize problems by December 31, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Recent news headlines indicate OpenAI has claimed solutions for multiple Millennium Prize problems, such as the Birch and Swinnerton-Dyer conjecture, meeting the threshold of 2 solutions announced in 2026.",
-        "bear_case": "Announcements by AI labs may be unverified, lack peer-reviewed validation, or fail to meet the strict criteria specified by the market rules before the deadline.",
-        "summary_de": "Aktuelle Berichte deuten darauf hin, dass OpenAI Lösungen für mehrere Millenniums-Probleme angekündigt hat, womit die Bedingung von zwei Lösungen im Jahr 2026 wahrscheinlich erfüllt ist.",
-        "news_used": [
-          "OpenAI Claims Solution to 60-Year-Old Millennium Prize Math Problem - Dosya Haber",
-          "OpenAI’s Birch and Swinnerton-Dyer proof clears an MIT mathematician’s Lean check - Martin Cid Magazine",
-          "Polymarket Odds Today: Serbia PM, Doomsday, NFL Week 16 - RG.org",
-          "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics - The Verge",
-          "OpenAI Claims Proof Of The Birch And Swinnerton-Dyer Rank Conjecture, A $1 Million Millennium Prize Problem - OfficeChai"
-        ]
       }
     }
   ],
@@ -6506,6 +6514,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3154,
+      "ts": "2026-12-21T04:02:01.338326+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1145,
+      "candidates_found": 62,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 53.99,
+      "errors": []
+    },
+    {
       "id": 3153,
       "ts": "2026-12-21T03:32:29.013807+00:00",
       "dry_run": 0,
@@ -6733,18 +6753,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.95,
-      "errors": []
-    },
-    {
-      "id": 3134,
-      "ts": "2026-12-20T21:31:54.283102+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1143,
-      "candidates_found": 47,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.69,
       "errors": []
     }
   ]
