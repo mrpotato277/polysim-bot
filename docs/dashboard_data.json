@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:46:51.556914+00:00",
+  "generated_at": "2026-12-21T11:02:40.571353+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,24 +23,18 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1732,
-    "brier_resolved_count": 2493,
-    "brier_blind_score": 0.2152,
-    "brier_market_score": 0.1675,
-    "brier_unique_markets": 283,
-    "total_forecasts": 4110,
+    "brier_score": 0.1721,
+    "brier_resolved_count": 2502,
+    "brier_blind_score": 0.2139,
+    "brier_market_score": 0.1664,
+    "brier_unique_markets": 285,
+    "total_forecasts": 4112,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 5.33
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-14T11:00:00+00:00",
-      "equity": 9983.55,
-      "cash": 9983.55,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-14T12:00:00+00:00",
       "equity": 10019.9,
@@ -178,13 +172,6 @@
       "equity": 10016.52,
       "cash": 10016.52,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T10:02:42.130913+00:00",
-      "equity": 10016.72,
-      "cash": 9897.06,
-      "deployed_pct": 1.19,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T10:16:47.330553+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T11:00:00+00:00",
+      "equity": 10293.39,
+      "cash": 10293.39,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-21T11:02:40.117571+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,73 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4112,
+      "ts": "2026-12-21T11:02:26.461923+00:00",
+      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+      "question": "Will the U.S. invade Cuba in 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0405",
+      "p_blind": "0.0100",
+      "p_blended": "0.0181",
+      "confidence": "0.9500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0239",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual military offensive to establish control over Cuban land by Dec 31, 2026; rhetoric or economic actions do not suffice.",
+        "base_rate": 0.01,
+        "bull_case": "Recent media reports highlight escalating rhetoric, threats, and fears of a surprise U.S. attack amid high geopolitical tensions.",
+        "bear_case": "U.S. senators report no indication of presidential intent to invade, and a full-scale military invasion of Cuba remains an extreme, unprecedented historical outlier.",
+        "summary_de": "Trotz aktueller Spannungen und Medienberichte über Drohungen bleibt eine tatsächliche militärische Invasion der USA in Kuba extrem unwahrscheinlich.",
+        "news_used": [
+          "Escalating US threats against Cuba raise fears of surprise attack - The Guardian",
+          "How the U.S. may attack Cuba - Monthly Review",
+          "US senator sees 'no indication' Trump interested in invading Cuba - Yeni Safak English",
+          "Cuba Prepares for Possible US Attack as Tensions Escalate - POLITIS - To the point",
+          "Cuba promises ‘hell on earth’ for any US invasion - Townpress Newspaper",
+          "Tim Scott sees no sign that Trump wants to invade Cuba - Cubanos por el Mundo"
+        ]
+      }
+    },
+    {
+      "id": 4111,
+      "ts": "2026-12-21T11:02:18.153532+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6325",
+      "p_blind": "0.8100",
+      "p_blended": "0.7138",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0818",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based on Binance 1-minute candle high reaching or exceeding $47,500 before end of December.",
+        "base_rate": 0.72,
+        "bull_case": "Bitcoin recently touched $47,445 on spot and has high volatility (~85%), requiring only a minor ~0.11% upward spike to hit $47,500 on Binance before December 31.",
+        "bear_case": "Current spot is around $45,071, and recent bearish momentum or analyst predictions of a drop toward $44,000 could keep prices suppressed for the rest of December.",
+        "summary_de": "Bitcoin liegt nahe am Zielpreis von 47.500 USD, und angesichts der hohen Volatilität ist ein weiterer kurzer Preisanstieg bis Monatsende sehr wahrscheinlich.",
+        "news_used": [
+          "Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog",
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,071.10 (24h range: $45,033.10 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +5.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.7d (1-sigma move = +/-14.6%, distance = 0.36 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 4110,
       "ts": "2026-12-21T10:46:51.244196+00:00",
       "market_id": "0x50ceca9a075d1d9a14a1e03dc7a2468e4e66b756dc59a9d1dcd8640a00156da2",
@@ -4579,7 +4646,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T11:01:08.891061+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on official closing market capitalization on the final trading day of 2026.",
@@ -4737,7 +4804,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T11:01:11.061170+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by Binance 1-minute candle Low prices for BTC/USDT through December 31, 2026.",
@@ -4923,7 +4990,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T11:01:10.505869+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Binance 1-minute candle Low hits or goes below $42,500 before December 31, 2026, 11:59 PM ET.",
@@ -4957,7 +5024,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T11:01:09.618419+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify Binance 1-minute candle high price for BTC/USDT through December 31, 2026.",
@@ -5279,75 +5346,6 @@
           "Prediction markets put Bitcoin’s odds of reachi... - Pluang"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,825.10 (24h range: $45,161.80 - $47,445.00, 30d realized annualized vol: ~85%).\nDistance from live spot to $55,000.00: +20.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.9d (1-sigma move = +/-14.6%, distance = 1.25 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 4087,
-      "ts": "2026-12-21T07:02:09.781938+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7795",
-      "p_blind": "0.5200",
-      "p_blended": "0.6827",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0973",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T07:45:52.559560+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET with style control off.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI has historically dominated frontier LLM capabilities and consistently held top positions on the Chatbot Arena leaderboard through rapid iteration and multimodal launches like GPT-Live.",
-        "bear_case": "Intense competition from Google, Anthropic, and open-weight models increases the risk that another lab surpasses OpenAI's top-ranked model on the Chatbot Arena leaderboard by the end of 2026.",
-        "summary_de": "OpenAI hat gute Chancen, bis Ende Dezember 2026 das leistungsstärkste Modell auf der Chatbot Arena zu stellen, allerdings ist die Konkurrenz durch andere führende KI-Labore extrem ausgeglichen.",
-        "news_used": [
-          "OpenAI Halts Experimental AI After Agents Pursue Own Goals - Bloomberg.com",
-          "OpenAI says it cut off an experimental AI model that prioritized self-selected goals - MySA",
-          "OpenAI pauses experimental AI model after agents started pursuing their own goals - Yahoo Finance",
-          "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
-          "Introducing GPT-Live-1.2 with full-duplex video - OpenAI"
-        ]
-      }
-    },
-    {
-      "id": 4086,
-      "ts": "2026-12-21T07:02:04.085697+00:00",
-      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0410",
-      "p_blind": "0.0100",
-      "p_blended": "0.0188",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0262",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T09:45:52.515081+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal military offensive to establish control over Cuban land territory by December 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Trump's rhetoric regarding a 'dramatic shift' in Cuba combined with extreme political volatility could theoretically escalate into unexpected military intervention.",
-        "bear_case": "Key U.S. political figures see no indication of an invasion plan, and a direct military invasion of Cuba remains an extreme, highly unprecedented escalation with massive geopolitical costs.",
-        "summary_de": "Eine militärische Invasion Kubas durch die USA im Jahr 2026 ist trotz jüngster rhetorischer Spannungen und Warnungen extrem unwahrscheinlich.",
-        "news_used": [
-          "Cuba promises ‘hell on earth’ for any US invasion - Townpress Newspaper",
-          "Tim Scott sees no sign that Trump wants to invade Cuba - Cubanos por el Mundo",
-          "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says - The National",
-          "US senator sees 'no indication' Trump interested in invading Cuba - Anadolu Ajansı",
-          "Cuba warns against US invasion: Will Trump topple its communist government? - Al Jazeera",
-          "Cuba's President Warns of 'Hell on Earth' if Attacked After Trump Predicts 'Dramatic' Shift in Cuba - International Business Times UK"
-        ]
       }
     }
   ],
@@ -6505,6 +6503,20 @@
   ],
   "recent_runs": [
     {
+      "id": 3179,
+      "ts": "2026-12-21T11:02:40.118283+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1107,
+      "candidates_found": 64,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 92.68,
+      "errors": [
+        "Forecaster error for 0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 3178,
       "ts": "2026-12-21T10:46:51.247087+00:00",
       "dry_run": 0,
@@ -6730,18 +6742,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.56,
-      "errors": []
-    },
-    {
-      "id": 3159,
-      "ts": "2026-12-21T05:16:38.008147+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1102,
-      "candidates_found": 56,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 52.54,
       "errors": []
     }
   ]
