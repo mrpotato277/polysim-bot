@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:32:14.198049+00:00",
+  "generated_at": "2026-12-21T20:46:51.886014+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2123,
     "brier_market_score": 0.1652,
     "brier_unique_markets": 294,
-    "total_forecasts": 4189,
+    "total_forecasts": 4192,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -172,13 +172,6 @@
       "equity": 9996.37,
       "cash": 9996.37,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T19:17:02.439314+00:00",
-      "equity": 9995.98,
-      "cash": 9897.06,
-      "deployed_pct": 0.99,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T19:31:59.769731+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T20:46:51.562385+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,105 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4192,
+      "ts": "2026-12-21T20:46:51.559925+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.2800",
+      "p_blended": "0.1508",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any 1-minute Binance BTC/USDT high candle reaches or exceeds $52,500 before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Cryptocurrency markets feature high volatility (~85% annualized), and a rapid 17.6% rally within the remaining days of December is well within historical fat-tail move parameters.",
+        "bear_case": "Bitcoin is currently trading around $44,640, requiring a substantial upward spike in a short timeframe, and downward or sideways momentum could easily prevent reaching the $52,500 threshold.",
+        "summary_de": "Bitcoin müsste bis Ende Dezember ausgehend vom aktuellen Spotpreis von rund 44.640 US-Dollar noch um etwa 17,6 Prozent steigen, was angesichts der verbleibenden Zeit und der aktuellen Marktvolatilität zwar möglich, aber weniger wahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,640.20 (24h range: $44,422.60 - $46,735.40, 30d realized annualized vol: ~85%).\nDistance from live spot to $52,500.00: +17.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.3d (1-sigma move = +/-14.3%, distance = 1.13 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4191,
+      "ts": "2026-12-21T20:46:49.807604+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5700",
+      "p_blind": "0.5500",
+      "p_blended": "0.5607",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0093",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The market resolves based on the distinct count of reported affairs by December 31. Current count is 3, needing 1 more.",
+        "base_rate": 0.4,
+        "bull_case": "Recent major breaking news regarding a Chinese spy sex scandal and multiple ongoing investigations increase the probability that a fourth distinct affair or individual will be officially named or reported before the year-end deadline.",
+        "bear_case": "Despite ongoing media scrutiny and new apologies from Jensen Huang, investigative reporting has not yet explicitly named a fourth individual beyond Alice Huang, Kimberly Powell, and the unnamed Reuters employee.",
+        "summary_de": "Trotz neuer Medienberichte und anhaltender Skandale gibt es noch keine definitive namentliche Nennung einer vierten Affäre, obwohl der Druck durch fortlaufende Enthüllungen steigt.",
+        "news_used": [
+          "Nvidia CEO Jensen Huang apologizes to staff again after Chinese spy sex scandal: 'I let you down' - New York Post",
+          "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’ - NBC News",
+          "Nvidia’s Huang Tells Employees ‘I Let You Down’ - The New York Times",
+          "Jensen Huang Affair Scandal Could Spark Billion-Dollar Giving - Wealth Management",
+          "The Reasons to Hate Jensen Huang Don’t Have Much to Do with China - The New Republic",
+          "How Your CEO's Affair Can Become an Accounting Nightmare - Business Insider"
+        ]
+      }
+    },
+    {
+      "id": 4190,
+      "ts": "2026-12-21T20:46:48.297903+00:00",
+      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3200",
+      "p_blind": "0.4500",
+      "p_blended": "0.3725",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0525",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves strictly based on Chatbot Arena Leaderboard rank on Dec 31, 2026, at 12:00 PM ET.",
+        "base_rate": 0.4,
+        "bull_case": "Anthropic's recent release of Claude Opus 5.6 and Sonnet 5.6 demonstrates rapid capability gains, positioning them strongly to capture the top spot on the Chatbot Arena leaderboard.",
+        "bear_case": "Competition from OpenAI, Google, and open-source models remains fierce, making it difficult to maintain the absolute #1 ranking against frequent counter-releases.",
+        "summary_de": "Anthropic hat kürzlich neue Claude-Modelle veröffentlicht, jedoch bleibt der Wettbewerb um den Spitzenplatz auf dem Chatbot-Arena-Leaderboard bis Ende 2026 äußerst hart.",
+        "news_used": [
+          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+          "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
+          "Bank of America rethinks Anthropic stock ahead of 2027 - Yahoo Finance",
+          "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - T",
+          "Anthropic Rattle: What It Is, What It Proves, Mac Support - Fello AI",
+          "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy - Yahoo Finance"
+        ]
+      }
+    },
     {
       "id": 4189,
       "ts": "2026-12-21T20:32:13.809479+00:00",
@@ -4809,7 +4908,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T20:45:51.107719+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance 1-minute candle lows for SOL/USDT during December.",
@@ -4906,7 +5005,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T20:45:51.107719+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance 1-minute candle Low price for SOL/USDT during December.",
@@ -5151,7 +5250,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T20:45:50.731615+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Es gibt keine Anzeichen für Unklarheiten bei der Datenquelle (Ornn OCPI-B300 Index für Dezember 2026).",
@@ -5245,111 +5344,6 @@
         "bear_case": "Es gibt keine Berichte oder Vorzeichen über einen Release von Claude Opus 5.6+ bis zum 23. Dezember 2026.",
         "summary_de": "Da keine aktuellen Ankündigungen oder Hinweise auf die Veröffentlichung eines Claude Opus 5.6+ Modells vor dem Fristende vorliegen, ist ein 'Ja'-Ergebnis sehr unwahrscheinlich.",
         "news_used": []
-      }
-    },
-    {
-      "id": 4167,
-      "ts": "2026-12-21T18:32:14.977318+00:00",
-      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5350",
-      "p_blind": "0.3500",
-      "p_blended": "0.4512",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0888",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T20:01:15.224379+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules explicitly state the count starts at 3 (Alice Huang, Kimberly Powell, Reuters employee) and increases by 1 for each additional reported affair by Dec 31, 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Media scrutiny remains extremely high with daily headlines, making a 4th reported affair by investigative journalists entirely plausible within the remaining days of December.",
-        "bear_case": "Three affairs have already been heavily covered, but uncovering a verified 4th unique person requires new investigative breakthroughs, and media focus has started shifting toward general corporate and political fallout.",
-        "summary_de": "Trotz anhaltender Medienaufmerksamkeit ist eine vierte namentliche Enthüllung vor Jahresende unwahrscheinlich, da die Berichterstattung sich zunehmend auf allgemeine Folgen verlagert.",
-        "news_used": [
-          "Nvidia CEO’s Alleged Affair Takes Another Twist as AI Firm Goes Missing - Crave Online",
-          "Jensen Huang Affair Scandal Could Spark Billion-Dollar Giving - Wealth Management",
-          "The Reasons to Hate Jensen Huang Don’t Have Much to Do with China - The New Republic",
-          "How Your CEO's Affair Can Become an Accounting Nightmare - Business Insider",
-          "'It just clicked': How Nvidia's Jensen Huang won over Trump - Israel Hayom",
-          "Jensen Huang's alleged 'spy' lover becomes a 'minor celebrity' in China: What's happening with Alice Huang? - The Times of India"
-        ]
-      }
-    },
-    {
-      "id": 4166,
-      "ts": "2026-12-21T18:32:08.679815+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2850",
-      "p_blind": "0.4000",
-      "p_blended": "0.3284",
-      "confidence": "0.5500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0484",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T19:01:15.181330+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly based on Chatbot Arena Leaderboard rank on Dec 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic has consistently maintained top-tier model performance with Claude 3.5 and successor iterations, demonstrating strong reasoning capabilities that frequently contest or lead LMSYS benchmarks.",
-        "bear_case": "Competition from OpenAI, Google, and open-source ecosystems is fierce, and leading the leaderboard at any specific snapshot date is highly volatile.",
-        "summary_de": "Anthropic konkurriert an der Spitze der KI-Modelle, jedoch bleibt die genaue Platzierung im Chatbot-Arena-Ranking Ende Dezember 2026 angesichts des intensiven Wettbewerbs hochgradig volatil und unsicher.",
-        "news_used": [
-          "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Motley Fool",
-          "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - T",
-          "Anthropic Rattle: What It Is, What It Proves, Mac Support - Fello AI",
-          "Anthropic’s New Claude Rules Spark Accusations of AI Hypocrisy - Yahoo Finance",
-          "😺 Anthropic limits Claude’s help building AI (for Others) - The Neuron",
-          "Anthropic Blocks 5 AI-Training Areas in Next Opus Model - shattered.io"
-        ]
-      }
-    },
-    {
-      "id": 4165,
-      "ts": "2026-12-21T18:32:07.171790+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6300",
-      "p_blind": "0.5200",
-      "p_blended": "0.5848",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0502",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T20:01:15.626393+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on Chatbot Arena Leaderboard rank on Dec 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI's historical dominance, recent unreleased model previews like GPT-Ada, and aggressive scaling give them a strong edge to reclaim or maintain the #1 Chatbot Arena spot.",
-        "bear_case": "Intense competition from Google (Gemini series), Anthropic (Claude 3.5/4 variants), and open-weights models could outpace OpenAI by the end of December 2026.",
-        "summary_de": "OpenAI hat gute Chancen, bis Ende Dezember 2026 das führende Modell im Chatbot Arena Leaderboard zu stellen, sieht sich jedoch starker Konkurrenz durch Google und Anthropic ausgesetzt.",
-        "news_used": [
-          "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "OpenAI Shuts Down Experiment After Two Agents “Got Married” and Trained AI Model They Called Their “Daughter” on Poetry - Gadget Review",
-          "OpenAI launches Voyager partner program, giving some organizations early access to its top models - Yahoo Finance",
-          "OpenAI stops experiment after AIs start planning a wedding and writing poetry - Mashable",
-          "OpenAI Launches Voyager Program, Offers Select Companies Access to Unreleased GPT-Ada - CoinGape",
-          "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots - TechCrunch"
-        ]
       }
     }
   ],
@@ -6507,6 +6501,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3213,
+      "ts": "2026-12-21T20:46:51.563517+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1216,
+      "candidates_found": 62,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 62.4,
+      "errors": []
+    },
+    {
       "id": 3212,
       "ts": "2026-12-21T20:32:13.830722+00:00",
       "dry_run": 0,
@@ -6743,18 +6749,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 88.6,
-      "errors": []
-    },
-    {
-      "id": 3193,
-      "ts": "2026-12-21T14:32:00.796255+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1159,
-      "candidates_found": 49,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 65.15,
       "errors": []
     }
   ]
