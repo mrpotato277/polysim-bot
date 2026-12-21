@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:17:34.757589+00:00",
+  "generated_at": "2026-12-21T07:32:15.565514+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2167,
     "brier_market_score": 0.1692,
     "brier_unique_markets": 280,
-    "total_forecasts": 4092,
+    "total_forecasts": 4094,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -178,13 +178,6 @@
       "equity": 10005.66,
       "cash": 10005.66,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T07:02:19.713283+00:00",
-      "equity": 10005.67,
-      "cash": 9897.06,
-      "deployed_pct": 1.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T07:16:50.479272+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-21T07:32:15.091878+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4094,
+      "ts": "2026-12-21T07:32:15.086096+00:00",
+      "market_id": "0x5c2f3ac4fe84f1a399f9f1e05de8e5cf1a5e80e2de32e92c084253972a3e7e67",
+      "question": "Will Solana dip to $40 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0540",
+      "p_blind": "0.0400",
+      "p_blended": "0.0493",
+      "confidence": "0.8500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0097",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle Low price for SOL/USDT reaching or falling below $40 before December 31, 2026, 23:59 ET.",
+        "base_rate": 0.05,
+        "bull_case": "High crypto volatility and potential sudden market-wide deleveraging events could push Solana down roughly 32% from current levels ($59) to hit $40.",
+        "bear_case": "Solana is already trading around $59 and has limited time remaining until the December 31 deadline, requiring a significant sharp crash to breach $40.",
+        "summary_de": "Da Solana aktuell bei rund 59 USD notiert und nur noch sehr wenig Zeit bis zum Jahresende verbleibt, ist ein Einbruch auf 40 USD bei historischer Volatilität eher unwahrscheinlich, aber nicht völlig ausgeschlossen.",
+        "news_used": [],
+        "market_data": "SOL/USD live spot (Kraken): $59.07 (24h range: $58.34 - $61.52, 30d realized annualized vol: ~83%).\nDistance from live spot to $40.00: -32.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.9d (1-sigma move = +/-14.3%, distance = 2.73 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
+      }
+    },
+    {
+      "id": 4093,
+      "ts": "2026-12-21T07:32:13.175682+00:00",
+      "market_id": "0xbd264d3ca85be3e899ba8cf8f5599369c673378b0574c83fc5dc96cc1c231f40",
+      "question": "Will Export-control chip security become law this year?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.4050",
+      "p_blind": "0.7800",
+      "p_blended": "0.5945",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1721",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires passage by both chambers and presidential signature by Dec 31, 2026. Explicitly includes H.R. 3447 or similar bills requiring location-verification security mechanisms.",
+        "base_rate": 0.15,
+        "bull_case": "The Senate has just passed sweeping bipartisan AI export controls targeting China, showing massive legislative momentum and urgency in the waning days of the session.",
+        "bear_case": "Passing both the Senate and the House and getting signed into law before the end of the year leaves very little legislative runway, and the House may fail to take up or pass the Senate's package in time.",
+        "summary_de": "Der US-Senat hat kürzlich neue Ausfuhrkontrollen für KI-Chips verabschiedet, was die Wahrscheinlichkeit eines Gesetzesbeschlusses vor Fristende deutlich erhöht.",
+        "news_used": [
+          "US Chip Crackdown Could Hit Pakistan’s AI Dreams Too - TechJuice",
+          "US Senate approves bipartisan AI export controls amid Nvidia investigation - ETLegalWorld",
+          "US Senate passes tougher AI chip export controls targeting China amid Nvidia controversy - Open Magazine",
+          "Senate passes sweeping AI chip export controls aimed at China, sending package to the House - Social News XYZ",
+          "Senate unanimously passes AI chip control laws amid Nvidia scandal - NewsBreak: Local News & Alerts",
+          "US Senate passes chip export restrictions in wake of Nvidia scandal - Longbridge"
+        ]
+      }
+    },
     {
       "id": 4092,
       "ts": "2026-12-21T07:17:34.322986+00:00",
@@ -4607,7 +4671,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T07:31:02.660084+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1-minute candle for XRP/USDT at 12:00 ET on December 26, 2026.",
@@ -4826,7 +4890,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T07:31:03.698456+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle High/Low data for BTC/USDT through the end of 2026.",
@@ -4914,7 +4978,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T07:31:04.827025+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance BTC/USDT 1-minute candle Low prices.",
@@ -5009,7 +5073,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-21T07:31:05.989323+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based strictly on Binance ETH/USDT 1-minute candle Low price through the end of December 2026.",
@@ -5280,69 +5344,6 @@
           "Boland surprised by NZ's late declaration - Cricinfo",
           "New Zealand eye drought-breaking victory in second Test against Australia - Al Jazeera"
         ]
-      }
-    },
-    {
-      "id": 4069,
-      "ts": "2026-12-21T04:31:44.855761+00:00",
-      "market_id": "0x02cdc1e00827e89e53fc1fc64ff3da3179000300000000000000000000000000",
-      "question": "Will Australia win?",
-      "category": "sports",
-      "end_date": "2026-12-24T00:30:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.5800",
-      "p_blended": "0.2959",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1499",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T05:45:47.434991+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard cricket test match resolution rules apply; market resolves based on the official winner.",
-        "base_rate": 0.65,
-        "bull_case": "Australia historically dominates New Zealand at home and maintains a strong position or high talent ceiling despite injuries.",
-        "bear_case": "New Zealand is putting up a fierce fight on day five of the second Test, with Matthew Fisher taking key wickets and Australia facing mounting injury concerns.",
-        "summary_de": "Australien kämpft im finalen Testspiel gegen ein erstarktes neuseeländisches Team, wobei der Ausgang am fünften Tag extrem offen ist.",
-        "news_used": [
-          "Australia v New Zealand: second men’s Test, day five – live - The Guardian",
-          "Fisher fuels New Zealand belief after Head onslaught - Cricinfo",
-          "Recent Match Report - Australia vs New Zealand, New Zealand tour of Australia, 2nd Test | ESPN.com - ESPN",
-          "Matthew Hayden blames Cam Green for Mitchell Starc injury amid Australia’s mounting crisis - The Guardian",
-          "Matthew Fisher’s double-strike jolts Australia as New Zealand eyes a first win in 15 years - Toronto Star",
-          "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India - Cricinfo"
-        ]
-      }
-    },
-    {
-      "id": 4068,
-      "ts": "2026-12-21T04:16:42.714466+00:00",
-      "market_id": "0xf3b7f542408aee7b835daaaa3a5354d2ef7a6b591233d16f1876b8ef16499224",
-      "question": "Israel x Iran ceasefire continues through December 28?",
-      "category": "geopolitics",
-      "end_date": "2026-12-29T04:59:00+00:00",
-      "market_price": "0.9450",
-      "p_blind": "0.7500",
-      "p_blended": "0.9163",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T05:15:46.763818+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves YES if no qualifying air/missile strike occurs between Israel and Iran through Dec 28, 11:59 PM IRST.",
-        "base_rate": 0.7,
-        "bull_case": "Existing ceasefire arrangements appear to be holding with no major escalation or qualifying airstrikes reported recently.",
-        "bear_case": "Geopolitical tensions in the region remain highly volatile, and a sudden escalation or retaliatory strike could shatter the ceasefire before the deadline.",
-        "summary_de": "Da in den letzten Tagen keine Brüche des Waffenstillstands gemeldet wurden und die Frist nur noch wenige Tage beträgt, ist ein Fortbestehen des Abstands wahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6500,6 +6501,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3168,
+      "ts": "2026-12-21T07:32:15.092583+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1210,
+      "candidates_found": 48,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 73.93,
+      "errors": []
+    },
+    {
       "id": 3167,
       "ts": "2026-12-21T07:17:34.325708+00:00",
       "dry_run": 0,
@@ -6726,20 +6739,6 @@
       "trades_executed": 0,
       "duration_sec": 57.32,
       "errors": []
-    },
-    {
-      "id": 3148,
-      "ts": "2026-12-21T02:02:18.664584+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1208,
-      "candidates_found": 45,
-      "llm_calls": 7,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 79.06,
-      "errors": [
-        "Forecaster error for 0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
