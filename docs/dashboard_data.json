@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:47:06.269476+00:00",
+  "generated_at": "2026-12-22T17:02:32.699088+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2105,
     "brier_market_score": 0.1636,
     "brier_unique_markets": 308,
-    "total_forecasts": 4331,
+    "total_forecasts": 4332,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-15T17:00:00+00:00",
-      "equity": 10003.03,
-      "cash": 10003.03,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-15T18:00:00+00:00",
       "equity": 9995.21,
@@ -172,13 +166,6 @@
       "equity": 9985.2,
       "cash": 9985.2,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T15:02:21.775152+00:00",
-      "equity": 9985.19,
-      "cash": 9897.06,
-      "deployed_pct": 0.88,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T15:18:12.255223+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T17:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-22T17:02:32.161692+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,36 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4332,
+      "ts": "2026-12-22T17:02:32.157872+00:00",
+      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
+      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8530",
+      "p_blind": "0.0200",
+      "p_blended": "0.5369",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.3231",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on the official CDC measles case counter for infections occurring between Jan 1 and Dec 31, 2026.",
+        "base_rate": 0.05,
+        "bull_case": "A severe nationwide outbreak with multiple large-scale clusters in under-vaccinated communities could drive annual cases past the historic 10,000 threshold (similar to pre-elimination era levels or major global resurgences).",
+        "bear_case": "Historically, U.S. measles cases rarely exceed a few thousand per year even during outbreaks (e.g., around 1,200 in 2019), making 10,000 an exceptionally high bar that requires an unprecedented epidemic.",
+        "summary_de": "Historische Fallzahlen in den USA liegen selbst bei größeren Ausbrüchen deutlich unter 10.000, weshalb ein Erreichen dieses Schwellenwerts im Jahr 2026 sehr unwahrscheinlich ist.",
+        "news_used": [
+          "US road back to eliminating measles expected to take years - Chemical & Engineering News"
+        ]
+      }
+    },
     {
       "id": 4331,
       "ts": "2026-12-22T16:47:05.571920+00:00",
@@ -4715,7 +4745,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T17:01:14.542892+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official token launch with active transferability and tradability by the deadline.",
@@ -5338,40 +5368,6 @@
         "bear_case": "Effizienzsteigerungen und technologische Alternativen könnten den Preisdruck erhöhen und den Durchschnitt unter 10,50 USD drücken.",
         "summary_de": "Aufgrund fehlender aktueller Marktdaten und ausgeglichener Wahrscheinlichkeiten für den Dezember-Durchschnitt 2026 wird eine neutrale Einschätzung von 50 Prozent angesetzt.",
         "news_used": []
-      }
-    },
-    {
-      "id": 4307,
-      "ts": "2026-12-22T13:32:31.563353+00:00",
-      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0575",
-      "p_blind": "0.0800",
-      "p_blended": "0.0659",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T15:31:21.783424+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle lows. Clear and objective rules.",
-        "base_rate": 0.15,
-        "bull_case": "High macro volatility and potential cascading liquidations could cause a sharp flash crash down to $35,000 within the remaining days of December 2026.",
-        "bear_case": "Current spot price sits around $45,166, requiring a 22.5% drop in less than 10 days while the trend has been recovering and holding above recent lows.",
-        "summary_de": "Ein Kursrutsch auf 35.000 USD erfordert in den verbleibenden Tagen des Jahres 2026 einen schnellen Einbruch von über 22 Prozent, was angesichts des aktuellen Preisniveaus und der abnehmenden Restlaufzeit unwahrscheinlich ist.",
-        "news_used": [
-          "Where Could Bitcoin End in 2026? - InvestingHaven",
-          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
-          "Manifold Traders Price 'Will Bitcoin Outperform Altcoins in 2026?' at 34% as Cryptography Fears Reshape the Year - shattered.io",
-          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,166.40 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $35,000.00: -22.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.6d (1-sigma move = +/-13.7%, distance = 1.86 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6529,6 +6525,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3285,
+      "ts": "2026-12-22T17:02:32.162662+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1216,
+      "candidates_found": 54,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 80.39,
+      "errors": []
+    },
+    {
       "id": 3284,
       "ts": "2026-12-22T16:47:05.583976+00:00",
       "dry_run": 0,
@@ -6763,18 +6771,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 55.91,
-      "errors": []
-    },
-    {
-      "id": 3265,
-      "ts": "2026-12-22T11:17:00.660273+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1096,
-      "candidates_found": 51,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 77.61,
       "errors": []
     }
   ]
