@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:02:28.573517+00:00",
+  "generated_at": "2026-12-22T09:17:11.371666+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2091,
     "brier_market_score": 0.1632,
     "brier_unique_markets": 303,
-    "total_forecasts": 4276,
+    "total_forecasts": 4278,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9958.72,
       "cash": 9958.72,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T07:32:25.750440+00:00",
-      "equity": 9966.14,
-      "cash": 9897.06,
-      "deployed_pct": 0.69,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T08:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T09:17:10.970252+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,63 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4278,
+      "ts": "2026-12-22T09:17:10.968331+00:00",
+      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
+      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-26T04:59:00+00:00",
+      "market_price": "0.8700",
+      "p_blind": "0.8800",
+      "p_blended": "0.8729",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0029",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify exact qualifying military actions (air/surface-to-surface missile strikes impacting Iran) and explicitly exclude intercepts, naval gunfire, or cyber ops before December 25, 11:59 PM IST.",
+        "base_rate": 0.85,
+        "bull_case": "No major hostilities have broken out recently, and the timeframe for the remaining ceasefire duration is very short (less than 4 days), making a sudden escalation unlikely absent a severe catalyst.",
+        "bear_case": "Unpredictable geopolitical escalations or miscalculations between the US and Iran could trigger an airstrike or missile strike with little warning.",
+        "summary_de": "Da die Frist für den Waffenstillstand nur noch wenige Tage beträgt und keine aktuellen Eskalationen vorliegen, bleibt ein andauernder Waffenstillstand das wahrscheinlichste Szenario.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4277,
+      "ts": "2026-12-22T09:17:04.988131+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2230",
+      "p_blind": "0.4000",
+      "p_blended": "0.2659",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0459",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle Low price during December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin experiences high volatility with 30-day realized volatility around 85%, and a 12.1% drop to $40,000 is well within normal fat-tailed crypto drawdown potential over a multi-day window with nearly 10 days remaining in December.",
+        "bear_case": "Current spot is comfortably above $45,000, and a drop of over 12% requires a sharp capitulation event within a short timeframe without any immediate bearish catalysts in the news.",
+        "summary_de": "Bitcoin wird bei rund 45.500 USD gehandelt, und ein Rücksetzer auf 40.000 USD im verbleibenden Dezember liegt bei hoher historischer Volatilität im Bereich des Möglichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,524.70 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.8d (1-sigma move = +/-13.9%, distance = 0.93 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 4276,
       "ts": "2026-12-22T09:02:28.181896+00:00",
       "market_id": "0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000",
@@ -4579,7 +4636,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T09:15:45.893105+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly based on Binance 1-minute BTC/USDT High candles during December 21-27, 2026.",
@@ -4608,7 +4665,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T09:15:48.303102+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolved based on Binance 1-minute candle High/Low data for BTC/USDT through Dec 31, 2026.",
@@ -5286,70 +5343,6 @@
         "summary_de": "Historisch gesehen verzeichnet die USA selten mehr als ein paar tausend Masernfälle pro Jahr, weshalb das Überschreiten der Schwelle von 10.000 Fällen unwahrscheinlich bleibt.",
         "news_used": [
           "US road back to eliminating measles expected to take years - Chemical & Engineering News"
-        ]
-      }
-    },
-    {
-      "id": 4253,
-      "ts": "2026-12-22T04:46:51.355453+00:00",
-      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2065",
-      "p_blind": "0.3800",
-      "p_blended": "0.2644",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0604",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T07:16:06.093683+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is strictly based on Binance 1-minute BTC/USDT low price candles.",
-        "base_rate": 0.4,
-        "bull_case": "High crypto volatility and standard macro drawdowns could easily push BTC down 12.4% to $40,000 before the end of December 2026.",
-        "bear_case": "Current spot is around $45,642, and recent momentum supported by short squeezes makes a near-term drop to $40k less probable given remaining duration.",
-        "summary_de": "Trotz hoher Volatilität und fat tails im Kryptomarkt liegt Bitcoin derzeit über 45.000 US-Dollar, weshalb ein Rücksetzer auf 40.000 US-Dollar vor Jahresende ein realistisches, aber unwahrscheinlicheres Szenario bleibt.",
-        "news_used": [
-          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,642.70 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.0d (1-sigma move = +/-14.0%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 4252,
-      "ts": "2026-12-22T04:46:41.581736+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3420",
-      "p_blind": "0.4000",
-      "p_blended": "0.3571",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0231",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T08:30:58.057535+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires official public tradability of the token by Dec 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Polymarket betting odds and market chatter indicate heightened anticipation of a token launch before year-end.",
-        "bear_case": "Only a few days remain until the deadline with no official confirmation of active token transferability, and announcements alone do not suffice.",
-        "summary_de": "Trotz steigender Marktspekulationen gibt es kurz vor Jahresende noch keine offiziellen Bestätigungen über eine aktive Handelbarkeit des Tokens.",
-        "news_used": [
-          "Crypto airdrops week 52: StandX and Extended close on New Year's Eve - CryptoTicker.io",
-          "Counter-Strike: FUT Esports vs Natus Vincere (BO3)... - Quantisnow",
-          "Polymarket Odds Today: Variational Token, Satoshi, NHL Picks - RG.org",
-          "Dota 2: GamerLegion vs Team Nemesis (BO3)... - Quantisnow"
         ]
       }
     }
@@ -6508,6 +6501,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3258,
+      "ts": "2026-12-22T09:17:10.970999+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1196,
+      "candidates_found": 58,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 88.0,
+      "errors": []
+    },
+    {
       "id": 3257,
       "ts": "2026-12-22T09:02:28.184856+00:00",
       "dry_run": 0,
@@ -6735,18 +6740,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 78.58,
-      "errors": []
-    },
-    {
-      "id": 3238,
-      "ts": "2026-12-22T03:47:06.606631+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1197,
-      "candidates_found": 70,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 80.4,
       "errors": []
     }
   ]
