@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:16:48.969503+00:00",
+  "generated_at": "2026-12-22T08:32:04.234925+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1696,
-    "brier_resolved_count": 2668,
-    "brier_blind_score": 0.2101,
-    "brier_market_score": 0.1642,
-    "brier_unique_markets": 301,
-    "total_forecasts": 4273,
+    "brier_score": 0.1691,
+    "brier_resolved_count": 2670,
+    "brier_blind_score": 0.2094,
+    "brier_market_score": 0.1637,
+    "brier_unique_markets": 302,
+    "total_forecasts": 4275,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9958.91,
       "cash": 9958.91,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T06:47:12.027426+00:00",
-      "equity": 9958.52,
-      "cash": 9897.06,
-      "deployed_pct": 0.62,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T07:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T08:32:03.852064+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4275,
+      "ts": "2026-12-22T08:32:03.847240+00:00",
+      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0450",
+      "p_blind": "0.2200",
+      "p_blended": "0.0739",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolved based on Binance 1-minute candle High/Low data for BTC/USDT through Dec 31, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "High volatility in crypto can easily bridge a 21.4% gap within a roughly 9-day window given historical fat tails and rapid momentum spikes.",
+        "bear_case": "Bitcoin is currently trading around $45,300 and needs a sharp rally of over 21% in less than 10 days without any major positive catalyst in sight.",
+        "summary_de": "Bitcoin müsste innerhalb von weniger als zehn Tagen um über 21 Prozent steigen, was angesichts des aktuellen Kurses und fehlender Katalysatoren unwahrscheinlich, aber im volatilen Kryptomarkt nicht unmöglich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,299.30 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $55,000.00: +21.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.9d (1-sigma move = +/-13.9%, distance = 1.40 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4274,
+      "ts": "2026-12-22T08:32:02.287247+00:00",
+      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.6845",
+      "p_blind": "0.5200",
+      "p_blended": "0.6221",
+      "confidence": "0.5500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0629",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on Dec 31, 2026 at 12:00 PM ET with style control off.",
+        "base_rate": 0.45,
+        "bull_case": "OpenAI historically leads foundation model development and has massive compute resources to maintain or retake the top LMSYS Arena spot by late 2026.",
+        "bear_case": "Competitors like Anthropic, Google, and open-weights developers are rapidly closing the gap, making the top leaderboard position highly competitive and uncertain.",
+        "summary_de": "Obwohl OpenAI weiterhin zu den führenden KI-Entwicklern gehört, ist der Wettbewerb an der Spitze des Chatbot-Arena-Ranglistenfeldes extrem eng.",
+        "news_used": [
+          "OpenAI: Rogue agents hosted virtual wedding - The Arkansas Democrat-Gazette",
+          "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Philenews",
+          "Best AI models get locked away from most users - TechCentral",
+          "Paying a Monthly Fee Won't Get You the Best AI Anymore: Anthropic Blocks Research, OpenAI Goes Invite-Only - 深潮TechFlow",
+          "OpenAI offers some partners advanced AI models unavailable to public - Yahoo Finance",
+          "An OpenAI Model Took It Upon Itself to Write Poems and Plan a Wedding. Here's What to Know - U.S. News & World Report"
+        ]
+      }
+    },
     {
       "id": 4273,
       "ts": "2026-12-22T08:16:48.669559+00:00",
@@ -4680,7 +4744,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T08:30:54.540323+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify tracking main feed posts, quote posts, and reposts excluding regular replies via xtracker.polymarket.com.",
@@ -4960,7 +5024,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T08:30:58.057535+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires the token to be actively and publicly transferable and tradable by December 31, 2026, not just announced.",
@@ -5054,7 +5118,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T06:01:09.751326+00:00",
+      "last_checked_ts": "2026-12-22T08:30:54.540323+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the tracker at xtracker.polymarket.com counting main feed posts, quote posts, and reposts.",
@@ -5244,7 +5308,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T06:01:11.427495+00:00",
+      "last_checked_ts": "2026-12-22T08:30:58.057535+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official public tradability of the token by Dec 31, 2026, 11:59 PM ET.",
@@ -5290,76 +5354,6 @@
           "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
           "Iraq condemns drone strike amid suspicion of assassination",
           "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians"
-        ]
-      }
-    },
-    {
-      "id": 4250,
-      "ts": "2026-12-22T04:17:19.661263+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2750",
-      "p_blind": "0.4200",
-      "p_blended": "0.3215",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0515",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T06:31:01.949444+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET with style control off.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic recently released Claude Opus 5.6 and Sonnet 5.6, showing strong competitiveness and potentially claiming the top Chatbot Arena spot.",
-        "bear_case": "OpenAI, Google, and open-source competitors are iterating rapidly, and holding the #1 spot on Chatbot Arena against heavy competition remains extremely difficult.",
-        "summary_de": "Anthropic hat kürzlich die Claude 5.6-Modelle veröffentlicht, was ihre Chancen auf den Spitzenplatz im Chatbot Arena-Ranking zum Jahresende erhöht, jedoch bleibt die Konkurrenz durch OpenAI und andere Akteure intensiv.",
-        "news_used": [
-          "Paying a Monthly Fee Won't Get You the Best AI Anymore: Anthropic Blocks Research, OpenAI Goes Invite-Only - 深潮TechFlow",
-          "Anthropic Needs Decades Of High Growth, But Competition Is Rising (NASDAQ:ANT) - Seeking Alpha",
-          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-          "Anthropic unveils new business AI models after safety controversy - Ticker News",
-          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-          "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions - ZDNET"
-        ]
-      }
-    },
-    {
-      "id": 4249,
-      "ts": "2026-12-22T04:17:17.141957+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6840",
-      "p_blind": "0.4200",
-      "p_blended": "0.5775",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1085",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T07:16:07.412278+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on LMSYS Chatbot Arena rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI continues aggressive model rollouts (like recent GPT-Ada and advanced partner models) and maintains its historical edge in Chatbot Arena preference.",
-        "bear_case": "Competitors like Anthropic (with recent Claude 5.6 releases) and open-source alternatives are advancing rapidly, increasing the probability of OpenAI being unseated.",
-        "summary_de": "Trotz neuer OpenAI-Modelle und Partnerschaften ist der Wettbewerb durch Anthropic und andere Konkurrenten extrem intensiv, weshalb OpenAIs Spitzenposition auf der Chatbot Arena keineswegs garantiert ist.",
-        "news_used": [
-          "Paying a Monthly Fee Won't Get You the Best AI Anymore: Anthropic Blocks Research, OpenAI Goes Invite-Only - 深潮TechFlow",
-          "OpenAI offers some partners advanced AI models unavailable to public - Yahoo Finance",
-          "An OpenAI Model Took It Upon Itself to Write Poems and Plan a Wedding. Here's What to Know - U.S. News & World Report",
-          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "OpenAI’s latest GPT-Ada model makes chip design, physics advances - SiliconANGLE"
         ]
       }
     }
@@ -6518,6 +6512,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3255,
+      "ts": "2026-12-22T08:32:03.852763+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1148,
+      "candidates_found": 54,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.89,
+      "errors": []
+    },
+    {
       "id": 3254,
       "ts": "2026-12-22T08:16:48.692243+00:00",
       "dry_run": 0,
@@ -6745,18 +6751,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 63.73,
-      "errors": []
-    },
-    {
-      "id": 3235,
-      "ts": "2026-12-22T03:02:36.961190+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1129,
-      "candidates_found": 56,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 87.27,
       "errors": []
     }
   ]
