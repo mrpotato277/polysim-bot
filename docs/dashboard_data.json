@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:47:00.586714+00:00",
+  "generated_at": "2026-12-22T07:02:28.765796+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10292.5,
-    "reconciled_equity_usd": 10292.5,
+    "equity_usd": 10293.39,
+    "reconciled_equity_usd": 10293.39,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 4.44,
-    "deployed_pct": 0.04,
-    "total_pnl_usd": 292.5,
-    "total_pnl_pct": 2.92,
-    "unrealized_pnl_usd": -216.0,
+    "positions_value_usd": 5.33,
+    "deployed_pct": 0.05,
+    "total_pnl_usd": 293.39,
+    "total_pnl_pct": 2.93,
+    "unrealized_pnl_usd": -215.11,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2108,
     "brier_market_score": 0.1648,
     "brier_unique_markets": 300,
-    "total_forecasts": 4261,
+    "total_forecasts": 4264,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 4.44
+    "other": 5.33
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-15T07:00:00+00:00",
-      "equity": 10005.66,
-      "cash": 10005.66,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-15T08:00:00+00:00",
       "equity": 10015.05,
@@ -172,13 +166,6 @@
       "equity": 9960.67,
       "cash": 9960.67,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T05:16:53.033723+00:00",
-      "equity": 9960.67,
-      "cash": 9897.06,
-      "deployed_pct": 0.64,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T05:32:45.042505+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T07:00:00+00:00",
+      "equity": 10293.39,
+      "cash": 10293.39,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-22T07:02:28.461976+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0025,
-      "current_value": 4.44,
-      "unrealized_pnl": -216.0,
+      "current_price": 0.003,
+      "current_value": 5.33,
+      "unrealized_pnl": -215.11,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,109 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4264,
+      "ts": "2026-12-22T07:02:28.446306+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.5955",
+      "p_blind": "0.7500",
+      "p_blended": "0.6555",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0625",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance 1-minute candle low for BTC/USDT through December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.7,
+        "bull_case": "Bitcoin is trading around $44,750 with high annualized volatility (~84%), meaning a 5% drop to $42,500 over the remaining ~9 days is well within normal intraday volatility and fat-tail risk.",
+        "bear_case": "Recent price stabilization around $46,000-$47,500 and holiday liquidity thinning might reduce aggressive downside liquidation cascades, keeping BTC above $42,500 until year-end.",
+        "summary_de": "Mit einer aktuellen Spot-Notierung bei rund 44.750 USD und einer hohen annualisierten Volatilität ist ein Rücksetzer um 5 % auf 42.500 USD bis Jahresende statistisch sehr wahrscheinlich.",
+        "news_used": [
+          "Wintermute Remains Cautious as Bitcoin Falls Below $48,000 Accumulation Level, Expects Range-Bound Trading Ahead of Holiday - TradingView",
+          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
+          "Bitcoin Price Today: BTC Holds Near $46,500 as ETF Outflows Pause and Extreme Fear Lingers Before Christmas - BBN Times",
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,754.90 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $42,500.00: -5.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.9d (1-sigma move = +/-13.9%, distance = 0.37 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 4263,
+      "ts": "2026-12-22T07:02:24.049582+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.5220",
+      "p_blind": "0.6300",
+      "p_blended": "0.5635",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0415",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves YES if any 1-minute Binance BTC/USDT high reaches or exceeds $47,500 before the deadline.",
+        "base_rate": 0.65,
+        "bull_case": "Bitcoin recently came extremely close at $47,437 and retains high volatility, meaning a quick 6.1% upside spike over the remaining days of December is well within standard crypto fat-tail behavior.",
+        "bear_case": "Current spot price sits around $44,754 with downward momentum and analyst fears of a drop below $44,000, making a push to $47,500 difficult without a major catalyst.",
+        "summary_de": "Bitcoin notiert derzeit knapp unter dem Ziel bei rund 44.750 USD, hat aber angesichts hoher Volatilität und eines kürzlichen Hochs bei 47.437 USD realistische Chancen, die Marke von 47.500 USD noch im Dezember zu erreichen.",
+        "news_used": [
+          "Bitcoin Price Prediction as Strive Buys 40 BTC Amid 2022 Crash Pattern Fears - The Market Periodical",
+          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
+          "Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog",
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,754.90 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $47,500.00: +6.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.9d (1-sigma move = +/-13.9%, distance = 0.43 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 4262,
+      "ts": "2026-12-22T07:02:19.525148+00:00",
+      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.7010",
+      "p_blind": "0.5200",
+      "p_blended": "0.6330",
+      "confidence": "0.5500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0780",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves precisely based on LMSYS Chatbot Arena rank at December 31, 2026, 12:00 PM ET.",
+        "base_rate": 0.5,
+        "bull_case": "OpenAI consistently deploys top-tier frontier models and maintains a strong historic presence at the top of the LMSYS leaderboard, backed by massive compute and frequent preview rollouts.",
+        "bear_case": "Competition from Anthropic, Google, and open-source models is extremely fierce, with rivals frequently leapfrogging OpenAI on blind preference leaderboards.",
+        "summary_de": "OpenAI konkurriert hart an der Spitze der Chatbot Arena, wobei Konkurrenten wie Anthropic kontinuierlich aufschließen und den Ausgang zum Jahresende völlig offen lassen.",
+        "news_used": [
+          "OpenAI Will Give Select Customers Early Access to Unreleased Models - Bloomberg.com",
+          "Paying a Monthly Fee Won't Get You the Best AI Anymore: Anthropic Blocks Research, OpenAI Goes Invite-Only - 深潮TechFlow",
+          "OpenAI offers some partners advanced AI models unavailable to public - Yahoo Finance",
+          "An OpenAI Model Took It Upon Itself to Write Poems and Plan a Wedding. Here's What to Know - U.S. News & World Report",
+          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
+          "OpenAI is loosening restrictions on its models for cybersecurity pros"
+        ]
+      }
+    },
     {
       "id": 4261,
       "ts": "2026-12-22T06:32:16.166506+00:00",
@@ -5223,7 +5326,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T04:01:19.509575+00:00",
+      "last_checked_ts": "2026-12-22T07:01:10.167353+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT low price reaching or falling below $42,500 during December.",
@@ -5256,7 +5359,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T04:01:18.931415+00:00",
+      "last_checked_ts": "2026-12-22T07:01:09.677553+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle High price reaching or exceeding $47,500 by December 31, 2026, 11:59 PM ET.",
@@ -5270,103 +5373,6 @@
           "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,334.30 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +4.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.1d (1-sigma move = +/-14.1%, distance = 0.33 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4239,
-      "ts": "2026-12-22T02:32:36.264233+00:00",
-      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0490",
-      "p_blind": "0.4000",
-      "p_blended": "0.1148",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T04:16:05.446250+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt löst sich eindeutig anhand des Chatbot Arena LLM Leaderboards mit style control off zum Stichtag 31. Dezember 2026, 12:00 PM ET auf.",
-        "base_rate": 0.35,
-        "bull_case": "Google hält mit der Gemini-Modellfamilie (darunter die neuesten Iterationen) stark mit und erzielt regelmäßig Spitzenplätze auf dem Chatbot Arena Leaderboard.",
-        "bear_case": "Konkurrenten wie OpenAI (mit GPT-5/o-Modellen) oder Anthropic (mit Claude) könnten kurz vor Jahresende durch neue Releases an Google vorbeiziehen.",
-        "summary_de": "Google konkurriert an der Spitze der Chatbot Arena, hat aber im Jahresendspurt starke Konkurrenz durch OpenAI und Anthropic, was die Erfolgswahrscheinlichkeit bei rund 40 Prozent hält.",
-        "news_used": [
-          "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? - The Motley Fool",
-          "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model - The Motley Fool",
-          "Another AI employee leaves Google over frontier pacing concerns - TechCrunch",
-          "Top 10 Best AI Video Generators in 2027: The Tools Worth Using After Sora's Shutdown Reshaped the Market - International Business Times Aust",
-          "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing. - The Washington Post",
-          "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost"
-        ]
-      }
-    },
-    {
-      "id": 4238,
-      "ts": "2026-12-22T02:32:26.338744+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1025",
-      "p_blind": "0.4500",
-      "p_blended": "0.1837",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T04:30:55.014737+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on official head of state status or UN protocol lists as of Dec 31, 2026, amid ongoing political volatility and recent US intervention reports.",
-        "base_rate": 0.2,
-        "bull_case": "Recent news indicates US backing of immunity for Delcy Rodríguez following the capture/removal of Maduro, positioning her as a primary figure in a transition or continuity government.",
-        "bear_case": "Venezuelan politics remain extremely fluid and volatile, with opposition forces targeting early 2027 shifts and potential rival factions contesting interim power.",
-        "summary_de": "Nach dem Sturz von Maduro und der US-Unterstützung für die Immunität von Delcy Rodríguez steigen ihre Chancen, Ende 2026 die offizielle Führung in Venezuela innezuhaben, deutlich an, bleibt jedoch hochgradig volatil.",
-        "news_used": [
-          "Greenland's PM says plan made in case he was seized by US",
-          "Venezuela Opposition Sets January 2027 Target for New Supreme Court, Floats Late-Year Vote - Latin Times",
-          "Why did the US back immunity for Delcy Rodríguez but oppose it for Maduro? - Antigua News"
-        ]
-      }
-    },
-    {
-      "id": 4237,
-      "ts": "2026-12-22T02:16:53.173932+00:00",
-      "market_id": "0x50ceca9a075d1d9a14a1e03dc7a2468e4e66b756dc59a9d1dcd8640a00156da2",
-      "question": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
-      "category": "markets",
-      "end_date": "2026-12-31T23:59:00+00:00",
-      "market_price": "0.9355",
-      "p_blind": "0.4500",
-      "p_blended": "0.8735",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T04:01:18.519825+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market capitalization determined by official closing price and total shares on the final trading day of 2026.",
-        "base_rate": 0.4,
-        "bull_case": "Macroeconomic headwinds, cyclical cooling in AI infrastructure spending, or regulatory pressures could cause Nvidia's valuation to pull back below the $4T threshold by year-end 2026.",
-        "bear_case": "Continued dominance in accelerated computing, sustained enterprise AI adoption, and strong cash flows position Nvidia to maintain or exceed a $4T market capitalization.",
-        "summary_de": "Die Wahrscheinlichkeit hängt stark davon ab, ob die anhaltende KI-Nachfrage das enorme Wachstum bis Ende 2026 stützen kann oder ob eine zyklische Abkühlung den Marktwert unter vier Billionen US-Dollar drückt.",
-        "news_used": [
-          "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose - Decrypt"
-        ]
       }
     }
   ],
@@ -6524,6 +6530,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3249,
+      "ts": "2026-12-22T07:02:28.463036+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1101,
+      "candidates_found": 60,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 81.76,
+      "errors": []
+    },
+    {
       "id": 3248,
       "ts": "2026-12-22T06:47:00.308896+00:00",
       "dry_run": 0,
@@ -6751,18 +6769,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 57.88,
-      "errors": []
-    },
-    {
-      "id": 3229,
-      "ts": "2026-12-22T01:32:24.856191+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1136,
-      "candidates_found": 62,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 91.55,
       "errors": []
     }
   ]
