@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:47:00.563076+00:00",
+  "generated_at": "2026-12-22T01:02:28.607788+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,24 +23,18 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1699,
-    "brier_resolved_count": 2570,
-    "brier_blind_score": 0.2113,
-    "brier_market_score": 0.1642,
-    "brier_unique_markets": 296,
-    "total_forecasts": 4224,
+    "brier_score": 0.1716,
+    "brier_resolved_count": 2646,
+    "brier_blind_score": 0.212,
+    "brier_market_score": 0.1663,
+    "brier_unique_markets": 297,
+    "total_forecasts": 4227,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-15T01:00:00+00:00",
-      "equity": 9990.01,
-      "cash": 9990.01,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-15T02:00:00+00:00",
       "equity": 9985.14,
@@ -172,13 +166,6 @@
       "equity": 10878.94,
       "cash": 10878.94,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-15T23:17:02.311639+00:00",
-      "equity": 9957.93,
-      "cash": 9897.06,
-      "deployed_pct": 0.61,
-      "source": "bot"
     },
     {
       "ts": "2026-12-15T23:32:11.109504+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T01:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-22T01:02:28.088846+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,97 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4227,
+      "ts": "2026-12-22T01:02:28.081352+00:00",
+      "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
+      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.7350",
+      "p_blind": "0.9200",
+      "p_blended": "0.8062",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0762",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions are specific to air or surface-to-surface missile strikes impacting Iran by the US; excludes naval gunfire, cyber, and intercepts.",
+        "base_rate": 0.85,
+        "bull_case": "With only about 9 days remaining until December 31, 2026, and no active escalation or breaking news indicating imminent strikes, the current de facto ceasefire is highly likely to hold.",
+        "bear_case": "Geopolitical tensions between the US and Iran remain volatile, and an unprovoked escalation or rapid retaliatory strike could occur within the remaining window.",
+        "summary_de": "Da nur noch wenige Tage bis zum Fristende verbleiben und keine akuten Anzeichen für US-Militärschläge gegen den Iran vorliegen, dürfte der Waffenstillstand halten.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4226,
+      "ts": "2026-12-22T01:02:23.360953+00:00",
+      "market_id": "0x012eb39f9f25571de1be714144a69c31f6000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $32,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0495",
+      "p_blind": "0.0400",
+      "p_blended": "0.0465",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0035",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT through Dec 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit fat tails and sudden flash crashes or macro liquidations could drive a 27.6% drop within the remaining days of December.",
+        "bear_case": "Bitcoin is currently trading near $44,883, requiring a massive ~27.6% drawdown in just a few days without any immediate catalyst or extreme volatility spike.",
+        "summary_de": "Bitcoin müsste innerhalb weniger Tage um fast 28 Prozent fallen, um den Schwellenwert von 32.500 US-Dollar zu erreichen, was angesichts des aktuellen Preisniveaus und der verbleibenden Zeit im Dezember extrem unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,883.10 (24h range: $44,422.60 - $46,198.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $32,500.00: -27.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.2d (1-sigma move = +/-14.1%, distance = 2.29 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
+    {
+      "id": 4225,
+      "ts": "2026-12-22T01:02:20.112385+00:00",
+      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0670",
+      "p_blind": "0.0800",
+      "p_blended": "0.0721",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low prices.",
+        "base_rate": 0.15,
+        "bull_case": "High macro volatility and crypto flash crashes could easily cause a transient 22% drop to $35,000 within the remaining days.",
+        "bear_case": "Current spot is around $44,883 and with only a few days left in December 2026, a sudden 22% crash without immediate macro triggers is statistically unlikely.",
+        "summary_de": "Der Bitcoin-Kurs notiert kurz vor Jahresende noch deutlich über der Marke von 35.000 US-Dollar, weshalb ein plötzlicher Sturz in dieser kurzen Zeit historisch unwahrscheinlich ist.",
+        "news_used": [
+          "Where Could Bitcoin End in 2026? - InvestingHaven",
+          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
+          "Manifold Traders Price 'Will Bitcoin Outperform Altcoins in 2026?' at 34% as Cryptography Fears Reshape the Year - shattered.io",
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $44,883.10 (24h range: $44,422.60 - $46,198.10, 30d realized annualized vol: ~84%).\nDistance from live spot to $35,000.00: -22.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.2d (1-sigma move = +/-14.1%, distance = 1.77 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 4224,
       "ts": "2026-12-22T00:47:00.129095+00:00",
@@ -4646,7 +4737,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T01:01:11.628050+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -4844,7 +4935,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T01:01:11.628050+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on Dec 31, 2026, 12:00 PM ET.",
@@ -5288,97 +5379,6 @@
           "China Warns US It Will Take ‘All Necessary Measures’ to Protect Cuba - Newsweek",
           "How the U.S. may attack Cuba - Monthly Review"
         ]
-      }
-    },
-    {
-      "id": 4202,
-      "ts": "2026-12-21T22:02:50.351489+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.4200",
-      "p_blind": "0.4500",
-      "p_blended": "0.4325",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0125",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Anthropic just launched Claude Opus 5.6 and Sonnet 5.6 right before the deadline, showing top-tier competitive capability that could place them at the absolute top of the Chatbot Arena.",
-        "bear_case": "OpenAI and other competitors frequently leapfrog each other with rapid releases, and holding the #1 rank on Chatbot Arena at an exact timestamp is highly volatile.",
-        "summary_de": "Trotz neuer Modellversionen von Anthropic kurz vor Fristende bleibt der Ausgang auf der Chatbot Arena hart umkämpft und ungewiss.",
-        "news_used": [
-          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-          "Anthropic unveils new business AI models after safety controversy - Ticker News",
-          "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-          "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
-          "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
-          "Bank of America rethinks Anthropic stock ahead of 2027 - Yahoo Finance"
-        ]
-      }
-    },
-    {
-      "id": 4201,
-      "ts": "2026-12-21T21:47:06.851215+00:00",
-      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001400",
-      "question": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-25T17:00:00+00:00",
-      "market_price": "0.0730",
-      "p_blind": "0.1800",
-      "p_blended": "0.0892",
-      "confidence": "0.3500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T22:01:14.955617+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on the Polymarket Xtracker metric for posts, main feeds, quotes, and reposts between specified timestamps, excluding direct replies unless main-feed classed.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk's baseline activity is extremely high, and a weekly total of 400-419 tweets (roughly 50-60 posts per day) falls within his typical historical range of heavy usage.",
-        "bear_case": "The exact tweet count is highly volatile and depends heavily on his schedule, ongoing news events, and whether he significantly scales up or dials back his platform activity during the Christmas week.",
-        "summary_de": "Die Wahrscheinlichkeit basiert auf Elons historischem täglichen Tweet-Volumen, das gelegentlich in diesen Bereich fällt, jedoch ist die genaue Anzahl über eine bestimmte Woche stark schwankend.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4200,
-      "ts": "2026-12-21T21:47:00.906924+00:00",
-      "market_id": "0x920c28752e96c005444ca2d0d087399ffecdb96a7413865a47e6d4536ae4bb73",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1100",
-      "p_blind": "0.5000",
-      "p_blended": "0.1592",
-      "confidence": "0.3000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-21T23:15:53.714078+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt misst den arithmetischen Mittelwert des Ornn OCPI-B200 Index für Dezember 2026 basierend auf den offiziellen täglichen Werten von data.ornn.com.",
-        "base_rate": 0.5,
-        "bull_case": "Anhaltend hohe Nachfrage nach fortschrittlicher KI-Infrastruktur und Compute-Kompensationen könnten die B200-Leihpreise stabil über 8,40 USD halten.",
-        "bear_case": "Technologische Effizienzsteigerungen und ein Überangebot an alternativen GPUs könnten die Mieten im Dezember 2026 unter 8,40 USD drücken.",
-        "summary_de": "Da der Zieldatensatz im Dezember 2026 liegt und kaum aktuelle Marktsignale vorliegen, wird eine neutrale Wahrscheinlichkeit angesetzt.",
-        "news_used": []
       }
     }
   ],
@@ -6536,6 +6536,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3227,
+      "ts": "2026-12-22T01:02:28.089856+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1224,
+      "candidates_found": 65,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 79.43,
+      "errors": []
+    },
+    {
       "id": 3226,
       "ts": "2026-12-22T00:47:00.136958+00:00",
       "dry_run": 0,
@@ -6764,20 +6776,6 @@
       "trades_executed": 0,
       "duration_sec": 79.56,
       "errors": []
-    },
-    {
-      "id": 3207,
-      "ts": "2026-12-21T19:02:42.199598+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1206,
-      "candidates_found": 53,
-      "llm_calls": 8,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 90.31,
-      "errors": [
-        "Forecaster error for 0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
