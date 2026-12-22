@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:46:43.981071+00:00",
+  "generated_at": "2026-12-22T09:02:28.573517+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10293.39,
-    "reconciled_equity_usd": 10293.39,
+    "equity_usd": 10292.5,
+    "reconciled_equity_usd": 10292.5,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 5.33,
-    "deployed_pct": 0.05,
-    "total_pnl_usd": 293.39,
-    "total_pnl_pct": 2.93,
-    "unrealized_pnl_usd": -215.11,
+    "positions_value_usd": 4.44,
+    "deployed_pct": 0.04,
+    "total_pnl_usd": 292.5,
+    "total_pnl_pct": 2.92,
+    "unrealized_pnl_usd": -216.0,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2091,
     "brier_market_score": 0.1632,
     "brier_unique_markets": 303,
-    "total_forecasts": 4275,
+    "total_forecasts": 4276,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 5.33
+    "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-15T09:00:00+00:00",
-      "equity": 10017.0,
-      "cash": 10017.0,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-15T10:00:00+00:00",
       "equity": 10016.52,
@@ -172,13 +166,6 @@
       "equity": 9958.72,
       "cash": 9958.72,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T07:17:03.494640+00:00",
-      "equity": 9966.93,
-      "cash": 9897.06,
-      "deployed_pct": 0.7,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T07:32:25.750440+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.05,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T09:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-22T09:02:28.184419+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.003,
-      "current_value": 5.33,
-      "unrealized_pnl": -215.11,
+      "current_price": 0.0025,
+      "current_value": 4.44,
+      "unrealized_pnl": -216.0,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4276,
+      "ts": "2026-12-22T09:02:28.181896+00:00",
+      "market_id": "0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.0690",
+      "p_blind": "0.2200",
+      "p_blended": "0.0968",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution strictly based on Binance 1-minute BTC/USDT High candles during December 21-27, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "High crypto volatility and potential sudden liquidation spikes or short squeezes could drive a swift 14.3% upward move within the remaining days.",
+        "bear_case": "Bitcoin is currently trading around $45,512, requiring a substantial ~14.3% rally in a short window of less than a week without immediate catalysts.",
+        "summary_de": "Bitcoin liegt derzeit deutlich unter der Marke von 52.000 USD, und ein abrupter Anstieg um über 14 Prozent innerhalb weniger Tage ist angesichts der aktuellen Volatilität eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,512.40 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $52,000.00: +14.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.8d (1-sigma move = +/-10.7%, distance = 1.24 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 4275,
       "ts": "2026-12-22T08:32:03.847240+00:00",
@@ -5058,7 +5087,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T06:30:59.471641+00:00",
+      "last_checked_ts": "2026-12-22T09:01:11.610646+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Der Vertrag misst die Anzahl der Posts auf X via xtracker.polymarket.com im definierten Zeitraum vom 18. bis 25. Dezember 2026.",
@@ -5086,7 +5115,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T06:30:58.838191+00:00",
+      "last_checked_ts": "2026-12-22T09:01:11.421358+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance BTC/USDT 1-minute candle close at 12:00 ET on December 24, 2026.",
@@ -5212,7 +5241,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T06:31:01.949444+00:00",
+      "last_checked_ts": "2026-12-22T09:01:12.729921+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves strictly based on Chatbot Arena leaderboard rank on Dec 31, 2026, at 12:00 PM ET.",
@@ -5321,39 +5350,6 @@
           "Counter-Strike: FUT Esports vs Natus Vincere (BO3)... - Quantisnow",
           "Polymarket Odds Today: Variational Token, Satoshi, NHL Picks - RG.org",
           "Dota 2: GamerLegion vs Team Nemesis (BO3)... - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 4251,
-      "ts": "2026-12-22T04:32:01.020738+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1060",
-      "p_blind": "0.0100",
-      "p_blended": "0.0510",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0550",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T08:01:11.115433+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires credible reporting of a US-initiated strike on Cuban soil by December 31, 2026/2027.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions could theoretically trigger unexpected military actions.",
-        "bear_case": "Historically peaceful relations (despite embargoes) and lack of active military conflict make a US strike on Cuba extremely improbable within a single-week timeframe.",
-        "summary_de": "Ein US-Militärschlag gegen Kuba innerhalb der verbleibenden Tage bis zum Jahresende ist historisch und geopolitisch extrem unwahrscheinlich.",
-        "news_used": [
-          "Parents challenge Grade 10 placements as review deadlines conflict - 5050 Markets Kenya",
-          "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-          "Iraq condemns drone strike amid suspicion of assassination",
-          "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians"
         ]
       }
     }
@@ -6512,6 +6508,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3257,
+      "ts": "2026-12-22T09:02:28.184856+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1129,
+      "candidates_found": 49,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 78.55,
+      "errors": []
+    },
+    {
       "id": 3256,
       "ts": "2026-12-22T08:46:43.588767+00:00",
       "dry_run": 0,
@@ -6739,18 +6747,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 80.4,
-      "errors": []
-    },
-    {
-      "id": 3237,
-      "ts": "2026-12-22T03:32:03.174396+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1187,
-      "candidates_found": 47,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.67,
       "errors": []
     }
   ]
