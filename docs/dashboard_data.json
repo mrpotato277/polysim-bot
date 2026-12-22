@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:17:33.217825+00:00",
+  "generated_at": "2026-12-22T07:32:21.074135+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10292.5,
-    "reconciled_equity_usd": 10292.5,
+    "equity_usd": 10293.39,
+    "reconciled_equity_usd": 10293.39,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 4.44,
-    "deployed_pct": 0.04,
-    "total_pnl_usd": 292.5,
-    "total_pnl_pct": 2.92,
-    "unrealized_pnl_usd": -216.0,
+    "positions_value_usd": 5.33,
+    "deployed_pct": 0.05,
+    "total_pnl_usd": 293.39,
+    "total_pnl_pct": 2.93,
+    "unrealized_pnl_usd": -215.11,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2108,
     "brier_market_score": 0.1648,
     "brier_unique_markets": 300,
-    "total_forecasts": 4267,
+    "total_forecasts": 4269,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 4.44
+    "other": 5.33
   },
   "equity_curve": [
     {
@@ -166,13 +166,6 @@
       "equity": 9960.67,
       "cash": 9960.67,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T05:47:12.252653+00:00",
-      "equity": 9959.3,
-      "cash": 9897.06,
-      "deployed_pct": 0.62,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T06:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T07:32:20.672269+00:00",
+      "equity": 10293.39,
+      "cash": 10288.06,
+      "deployed_pct": 0.05,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0025,
-      "current_value": 4.44,
-      "unrealized_pnl": -216.0,
+      "current_price": 0.003,
+      "current_value": 5.33,
+      "unrealized_pnl": -215.11,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,63 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4269,
+      "ts": "2026-12-22T07:32:20.635828+00:00",
+      "market_id": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $37,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1455",
+      "p_blind": "0.2200",
+      "p_blended": "0.1643",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0193",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during December 2026.",
+        "base_rate": 0.2,
+        "bull_case": "Crypto markets exhibit extreme fat tails and high volatility, making a 16.5% drop entirely plausible within a roughly 10-day window under sudden macro or liquidation pressure.",
+        "bear_case": "Bitcoin is currently trading near $44,900 and would need a rapid, sharp decline of over 16% in less than 10 days, while current momentum and realized volatility suggest such a large drawdown is unlikely without a severe catalyst.",
+        "summary_de": "Da Bitcoin aktuell bei rund 44.900 USD notiert, erfordert ein Rücksetzer auf 37.500 USD einen starken Einbruch von etwa 16,5 Prozent in weniger als zehn Tagen, was trotz hoher Kryptovolatilität eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,919.70 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $37,500.00: -16.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.9d (1-sigma move = +/-13.9%, distance = 1.30 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4268,
+      "ts": "2026-12-22T07:32:18.292345+00:00",
+      "market_id": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
+      "question": "Israel x Iran ceasefire continues through December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.9350",
+      "p_blind": "0.9200",
+      "p_blended": "0.9309",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Defined strictly by the absence of qualifying military actions (air strikes, missile/drone strikes) directly impacting either country through the deadline.",
+        "base_rate": 0.85,
+        "bull_case": "The existing ceasefire framework has held and neither side has initiated airstrikes or missile attacks recently, leaving very little time until the year-end deadline.",
+        "bear_case": "Unpredictable escalations or proxy actions could trigger a direct retaliatory strike at the very last moment, invalidating the ceasefire.",
+        "summary_de": "Da der Waffenstillstand bisher gehalten hat und nur noch wenige Tage bis zum Fristende verbleiben, ist ein Ausbruch direkter Militärschläge kurz vor Jahresende unwahrscheinlich.",
+        "news_used": []
+      }
+    },
     {
       "id": 4267,
       "ts": "2026-12-22T07:17:32.768254+00:00",
@@ -5288,7 +5345,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T04:30:57.485266+00:00",
+      "last_checked_ts": "2026-12-22T07:30:58.965652+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary resolution based strictly on Binance 1-minute candle low prices for BTC/USDT during December.",
@@ -5301,69 +5358,6 @@
           "Bitcoin Near $47,000 as 24% Drop Outpaces Usual Swings - Altcoin Buzz"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,647.00 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.1d (1-sigma move = +/-14.1%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/"
-      }
-    },
-    {
-      "id": 4244,
-      "ts": "2026-12-22T03:02:36.955778+00:00",
-      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
-      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-26T04:59:00+00:00",
-      "market_price": "0.8700",
-      "p_blind": "0.8800",
-      "p_blended": "0.8728",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0028",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T05:01:08.890159+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify exact qualifying military actions (air strikes, surface-to-surface missile strikes impacting Iran) by the US before Dec 25, 2026, 11:59 PM Iran Standard Time.",
-        "base_rate": 0.85,
-        "bull_case": "The ongoing ceasefire has held through most tensions, and with only a few days remaining until the deadline, neither side has an incentive to launch major air or missile strikes barring an unforeseen escalation.",
-        "bear_case": "Geopolitical volatility between the US and Iran remains high, and a sudden miscalculation or proxy escalation could provoke a direct US strike before the deadline.",
-        "summary_de": "Da der Waffenstillstand bisher gehalten hat und nur noch wenige Tage bis zum Fristende verbleiben, ist ein US-Luft- oder Raketenangriff unwahrscheinlich, bleibt aber bei unvorhersehbaren Spannungen möglich.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4243,
-      "ts": "2026-12-22T03:02:31.984856+00:00",
-      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5850",
-      "p_blind": "0.2500",
-      "p_blended": "0.4189",
-      "confidence": "0.7000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.1486",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T07:16:07.030397+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The market tracks reported affairs starting from a base count of three (Alice Huang, Kimberly Powell, unnamed Reuters employee), requiring a 4th distinct reported affair by December 31, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "Media scrutiny on high-profile CEOs involved in multi-affair scandals often uncovers further sources or details as investigations deepen, making a fourth report plausible within weeks.",
-        "bear_case": "The initial wave of investigative reporting peaked in mid-November and has since slowed down to standard holiday letters and apologies, with no new names surfacing in the final weeks of December.",
-        "summary_de": "Da bereits drei Affären gemeldet wurden, ist eine vierte Entdeckung vor Jahresende zwar möglich, angesichts des nachlassenden Nachrichtenflusses zum Jahresende jedoch eher unwahrscheinlich.",
-        "news_used": [
-          "What we know about alleged spy Alice Huang’s husband & the “brains” behind plot - CNN",
-          "Nvidia CEO Jensen Huang Apologizes to Staff in Holiday Letter - Gizmodo",
-          "Jensen Huang Tells Nvidia Employees He Let Them Down In Year-End Note - Forbes",
-          "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-          "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’ - NBC News",
-          "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ - The New York Times"
-        ]
       }
     }
   ],
@@ -6521,6 +6515,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3251,
+      "ts": "2026-12-22T07:32:20.673673+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1087,
+      "candidates_found": 61,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 85.71,
+      "errors": []
+    },
+    {
       "id": 3250,
       "ts": "2026-12-22T07:17:32.773269+00:00",
       "dry_run": 0,
@@ -6748,18 +6754,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 64.33,
-      "errors": []
-    },
-    {
-      "id": 3231,
-      "ts": "2026-12-22T02:02:27.549018+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1233,
-      "candidates_found": 65,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 82.45,
       "errors": []
     }
   ]
