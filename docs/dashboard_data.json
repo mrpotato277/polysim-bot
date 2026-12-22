@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:16:37.748588+00:00",
+  "generated_at": "2026-12-22T10:32:00.215920+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2091,
     "brier_market_score": 0.1632,
     "brier_unique_markets": 303,
-    "total_forecasts": 4282,
+    "total_forecasts": 4283,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9977.48,
       "cash": 9977.48,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T08:46:50.360992+00:00",
-      "equity": 9976.03,
-      "cash": 9897.06,
-      "deployed_pct": 0.79,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T09:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T10:31:59.857039+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,39 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4283,
+      "ts": "2026-12-22T10:31:59.838810+00:00",
+      "market_id": "0x01490a2170f0aae03907bafceb565ab190000000000000000000000000000000",
+      "question": "Will the price of Bitcoin be above $42,000 on December 24?",
+      "category": "crypto",
+      "end_date": "2026-12-24T17:00:00+00:00",
+      "market_price": "0.9300",
+      "p_blind": "0.9100",
+      "p_blended": "0.9204",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on the Binance BTC/USDT 1-minute candle close at 12:00 ET on December 24, 2026.",
+        "base_rate": 0.85,
+        "bull_case": "Bitcoin is currently trading around $45,400, sitting approximately 7.5% above the $42,000 threshold with only two days left until expiration.",
+        "bear_case": "High crypto volatility and potential macroeconomic shocks or sudden geopolitical headlines could trigger a sharp correction of over 7.5% within 48 hours.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über der Marke von 42.000 US-Dollar, sodass bei einer verbleibenden Restlaufzeit von nur zwei Tagen ein starker Abverkauf für ein Nein-Ergebnis nötig wäre.",
+        "news_used": [
+          "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+          "Here’s what happened in crypto today",
+          "Bitcoin falls toward $45K as Iran vows to break US naval blockade"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,395.20 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,000.00: -7.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.3d (1-sigma move = +/-6.7%, distance = 1.16 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 4282,
       "ts": "2026-12-22T10:16:37.431668+00:00",
@@ -5077,7 +5110,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T07:45:59.428923+00:00",
+      "last_checked_ts": "2026-12-22T10:30:57.551123+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on official Binance BTC/USDT 1-minute candle low prices through December 31.",
@@ -5312,41 +5345,6 @@
           "Bitcoin falls toward $45K as Iran vows to break US naval blockade"
         ],
         "market_data": "BTC/USD live spot (Kraken): $44,911.90 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $42,000.00: -6.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.4d (1-sigma move = +/-6.9%, distance = 0.97 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 4258,
-      "ts": "2026-12-22T05:17:19.515250+00:00",
-      "market_id": "0x945175af04664f56268b44a242992edc5819db94f0ec307fbc6b284984ef1737",
-      "question": "Will Elon Musk post 1400+ tweets in December 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.8850",
-      "p_blind": "0.8000",
-      "p_blended": "0.8653",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0147",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T08:30:54.540323+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the tracker at xtracker.polymarket.com counting main feed posts, quote posts, and reposts.",
-        "base_rate": 0.85,
-        "bull_case": "Elon Musk historically maintains an extremely high volume of tweets and reposts per month, frequently exceeding 1,400.",
-        "bear_case": "Musk could reduce his activity or take a break from X during the December holidays.",
-        "summary_de": "Elon Musk postet historisch bedingt konstant genug auf X, um die Marke von 1400 Beiträgen im Dezember zu überschreiten.",
-        "news_used": [
-          "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next - IMDb",
-          "Elon Musk says X is removing likes and reply counts from the feed - Dexerto",
-          "Elon Musk warns of more unpopular changes to X - thecomeback.com",
-          "“Can u leave us alone”: Internet reacts as Elon Musk reveals X’s new update would hide engagement metrics of a post - primetimer.com",
-          "X May Remove Likes, Replies, Reposts and View Counts From Main Feed as Elon Musk Plans Interface Overhaul - https://ascendants.in/",
-          "EXPLAINED | Elon Musk wants to hide likes and reposts on X. Can social media survive without validation? - Open Magazine"
-        ]
       }
     }
   ],
@@ -6504,6 +6502,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3262,
+      "ts": "2026-12-22T10:31:59.857720+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1187,
+      "candidates_found": 54,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.17,
+      "errors": []
+    },
+    {
       "id": 3261,
       "ts": "2026-12-22T10:16:37.450768+00:00",
       "dry_run": 0,
@@ -6731,18 +6741,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 97.61,
-      "errors": []
-    },
-    {
-      "id": 3242,
-      "ts": "2026-12-22T04:46:53.614319+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1196,
-      "candidates_found": 53,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 66.38,
       "errors": []
     }
   ]
