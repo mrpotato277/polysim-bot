@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:16:47.566188+00:00",
+  "generated_at": "2026-12-22T17:34:21.409079+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2105,
     "brier_market_score": 0.1636,
     "brier_unique_markets": 308,
-    "total_forecasts": 4333,
+    "total_forecasts": 4335,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9985.2,
       "cash": 9985.2,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T15:31:53.467161+00:00",
-      "equity": 9984.8,
-      "cash": 9897.06,
-      "deployed_pct": 0.88,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T15:46:44.987994+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T17:34:21.017856+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4335,
+      "ts": "2026-12-22T17:34:21.014425+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2350",
+      "p_blind": "0.4800",
+      "p_blended": "0.2918",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0618",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle high price during December.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin needs an 11.1% gain from current spot ($44,989) to reach $50,000 before January 1, 2027, which is entirely plausible given historical crypto volatility and fat tails over a ~9.5 day window.",
+        "bear_case": "With Bitcoin currently trading around $45,000 and limited time remaining in December, an 11% move requires a substantial and rapid macro catalyst or momentum breakout that may not materialize.",
+        "summary_de": "Bitcoin benötigt einen Preisanstieg von etwa elf Prozent bis Jahresende, was angesichts der hohen Volatilität und der verbleibenden Zeit möglich ist, aber ein signifikanter Impuls erforderlich bleibt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $44,989.60 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $50,000.00: +11.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.5d (1-sigma move = +/-13.6%, distance = 0.78 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4334,
+      "ts": "2026-12-22T17:34:16.348463+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1135",
+      "p_blind": "0.0100",
+      "p_blended": "0.0385",
+      "confidence": "0.9500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.1135",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires official or credible reports of a US-initiated strike (drone, missile, air strike) physically impacting Cuban ground territory before Dec 31, 2026, 23:59 ET.",
+        "base_rate": 0.01,
+        "bull_case": "Escalating geopolitical tensions between the US and Cuba, alongside recent reports of US pressure campaigns (such as fuel blockades), could rapidly escalate into military kinetic action.",
+        "bear_case": "A direct military strike on Cuba would be an unprecedented, high-consequence escalation with massive international repercussions, and there are currently no credible indicators of an impending attack within the remaining few days.",
+        "summary_de": "Ein US-Luft- oder Drohnenangriff auf kubanisches Territorium bis Jahresende ist extrem unwahrscheinlich, da es trotz geopolitischer Spannungen keine entsprechenden militärischen Indikatoren gibt.",
+        "news_used": [
+          "Houthis and Yemen government trade blame after strike kills 17",
+          "Israeli drone strike kills three in central Gaza",
+          "China warns the US over threats to Cuba. What can it do?",
+          "Iran blames US for deadly drone strike in Iraq",
+          "Bodies of Iranians killed in drone strike arrive in Iran"
+        ]
+      }
+    },
     {
       "id": 4333,
       "ts": "2026-12-22T17:16:44.207672+00:00",
@@ -4676,7 +4739,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T17:31:20.090984+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal enactment into law by December 31, 2026; recent news confirms passage through Congress.",
@@ -5303,74 +5366,6 @@
         "summary_de": "Der Bitcoin-Kurs müsste sich in den verbleibenden Tagen des Dezembers extrem stark nach unten bewegen, um die Marke von 32.500 USD zu erreichen, was angesichts des aktuellen Abstands von rund 28 Prozent nur bei einem massiven Marktabsturz realistisch wäre.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $45,112.50 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~84%).\nDistance from live spot to $32,500.00: -28.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.6d (1-sigma move = +/-13.7%, distance = 2.39 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4310,
-      "ts": "2026-12-22T13:47:04.343645+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0900",
-      "p_blind": "0.0100",
-      "p_blended": "0.0336",
-      "confidence": "0.9500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0614",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T16:15:56.892194+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires US-initiated kinetic strike on Cuban soil by Dec 31, 2026. Clear definitions.",
-        "base_rate": 0.01,
-        "bull_case": "Rising tensions and diplomatic warnings regarding a US fuel blockade suggest extreme friction.",
-        "bear_case": "A military strike on Cuba would represent a historic escalation with massive geopolitical fallout, and there is no imminent indicator of kinetic military operations occurring within the next few days.",
-        "summary_de": "Trotz politischer Spannungen und einer US-Kraftstoffblockade ist ein direkter militärischer Luft- oder Drohnenangriff der USA auf kubanisches Territorium bis Jahresende äußerst unwahrscheinlich.",
-        "news_used": [
-          "China warns the US over threats to Cuba. What can it do?",
-          "Iran blames US for deadly drone strike in Iraq",
-          "Bodies of Iranians killed in drone strike arrive in Iran",
-          "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
-        ]
-      }
-    },
-    {
-      "id": 4309,
-      "ts": "2026-12-22T13:46:54.468304+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7400",
-      "p_blind": "0.5200",
-      "p_blended": "0.6548",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0942",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T15:45:47.520116+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly based on Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI consistently deploys cutting-edge architectures and maintains aggressive release cadences to secure the top Chatbot Arena spot.",
-        "bear_case": "Intense competition from Anthropic (e.g., Claude 5.6 series) and leading Chinese labs creates a highly volatile leaderboard where OpenAI's lead is constantly challenged.",
-        "summary_de": "OpenAI konkurriert hart mit Anthropic und anderen Akteuren um die Spitzenposition im Chatbot Arena Leaderboard, wobei die Erfolgswahrscheinlichkeit durch rasche Modellreleases ausgewogen bleibt.",
-        "news_used": [
-          "“Pay $100 Million If You Want the Best Performance” ... OpenAI and Anthropic Show Their True Colors - 매일경제",
-          "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
-          "Anthropic, OpenAI and Chinese labs launch new models as AI race intensifies - Invezz",
-          "We played OpenAI's \"CRITTERZ\" video game. Here's how it stacks up - Axios",
-          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-          "Best AI models get locked away from most users - TechCentral"
-        ]
       }
     }
   ],
@@ -6528,6 +6523,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3287,
+      "ts": "2026-12-22T17:34:21.018250+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1110,
+      "candidates_found": 59,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 185.24,
+      "errors": []
+    },
+    {
       "id": 3286,
       "ts": "2026-12-22T17:16:47.186644+00:00",
       "dry_run": 0,
@@ -6763,20 +6770,6 @@
       "trades_executed": 0,
       "duration_sec": 107.54,
       "errors": []
-    },
-    {
-      "id": 3267,
-      "ts": "2026-12-22T12:02:52.256119+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1189,
-      "candidates_found": 48,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 82.65,
-      "errors": [
-        "Forecaster error for 0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
