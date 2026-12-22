@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:02:37.494623+00:00",
+  "generated_at": "2026-12-22T03:16:52.273173+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2108,
     "brier_market_score": 0.1648,
     "brier_unique_markets": 300,
-    "total_forecasts": 4244,
+    "total_forecasts": 4245,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9964.38,
       "cash": 9964.38,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T01:32:09.861083+00:00",
-      "equity": 9964.78,
-      "cash": 9897.06,
-      "deployed_pct": 0.68,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T01:46:46.293701+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T03:16:51.840166+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4245,
+      "ts": "2026-12-22T03:16:51.818948+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2185",
+      "p_blind": "0.3800",
+      "p_blended": "0.2732",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0552",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute candle low prices for BTC/USDT during December.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin has already dropped over 25% recently to around $45,700, and crypto markets frequently exhibit sharp liquidation cascades that could easily push spot prices down another 12.5% to touch $40,000 before the end of December.",
+        "bear_case": "With only about 9 days left in December and Bitcoin stabilizing near $45,600, a 12.4% drop requires a severe, sudden macro shock or major liquidation event that may not materialize given current holiday-thinned liquidity.",
+        "summary_de": "Bitcoin ist nach jüngsten Rücksetzern bereits in Richtung 45.700 USD gefallen, womit ein weiterer Rücksetzer um 12,4% auf 40.000 USD im Dezember bei hoher Krypto-Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin's 25% Fall Is Far Steeper Than Its Daily Swings - Altcoin Buzz",
+          "Bitcoin Near $47,000 as 24% Drop Outpaces Usual Swings - Altcoin Buzz"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,647.00 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.1d (1-sigma move = +/-14.1%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/"
+      }
+    },
     {
       "id": 4244,
       "ts": "2026-12-22T03:02:36.955778+00:00",
@@ -5337,38 +5369,6 @@
           "‘On a Short Leash’ in AI. Anthropic, OpenAI & Washington. ARD #232 - AI: Reset to Zero",
           "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
           "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC"
-        ]
-      }
-    },
-    {
-      "id": 4220,
-      "ts": "2026-12-22T00:02:16.498488+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0975",
-      "p_blind": "0.0100",
-      "p_blended": "0.0481",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0499",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T02:31:04.626198+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verified US-initiated strike on Cuban soil by December 31, 2026. Clear definitions provided.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions could theoretically prompt a rapid kinetic operation.",
-        "bear_case": "No diplomatic or military indicators suggest an imminent US military strike on Cuba, making it an extremely low-probability event historically and currently.",
-        "summary_de": "Ein US-Militärschlag gegen Kuba bis Jahresende ist extrem unwahrscheinlich, da es keinerlei aktuelle politische oder militärische Indikatoren für eine derartige Eskalation gibt.",
-        "news_used": [
-          "Iraq condemns drone strike amid suspicion of assassination",
-          "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-          "Netanyahu says Israel must strike Iran ‘with or without the US’"
         ]
       }
     }
@@ -6527,6 +6527,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3236,
+      "ts": "2026-12-22T03:16:51.841124+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1116,
+      "candidates_found": 61,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 63.73,
+      "errors": []
+    },
+    {
       "id": 3235,
       "ts": "2026-12-22T03:02:36.961190+00:00",
       "dry_run": 0,
@@ -6754,18 +6766,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 106.99,
-      "errors": []
-    },
-    {
-      "id": 3216,
-      "ts": "2026-12-21T21:47:06.854170+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1106,
-      "candidates_found": 54,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.44,
       "errors": []
     }
   ]
