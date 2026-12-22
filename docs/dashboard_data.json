@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:16:54.795046+00:00",
+  "generated_at": "2026-12-22T21:31:56.019574+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1691,
-    "brier_resolved_count": 2734,
-    "brier_blind_score": 0.2105,
-    "brier_market_score": 0.1636,
-    "brier_unique_markets": 308,
-    "total_forecasts": 4364,
+    "brier_score": 0.1686,
+    "brier_resolved_count": 2735,
+    "brier_blind_score": 0.2098,
+    "brier_market_score": 0.1631,
+    "brier_unique_markets": 309,
+    "total_forecasts": 4368,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9996.93,
       "cash": 9996.93,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T19:32:07.186656+00:00",
-      "equity": 9989.5,
-      "cash": 9897.06,
-      "deployed_pct": 0.93,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T19:47:08.426935+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T21:31:55.709430+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,126 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4368,
+      "ts": "2026-12-22T21:31:55.707082+00:00",
+      "market_id": "0x01870ba75efdeab8adabf717a6c7545c26000000000000000000000000000000",
+      "question": "Will Bitcoin reach $54,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.0995",
+      "p_blind": "0.2800",
+      "p_blended": "0.1366",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves YES if Binance 1-minute BTC/USDT high hits or exceeds $54,000 between Dec 21 and Dec 27.",
+        "base_rate": 0.25,
+        "bull_case": "High crypto volatility (~88% annualized) combined with heavy fat tails allows for a rapid 12.8% upward squeeze to reach $54,000 within the remaining active window.",
+        "bear_case": "Current spot price is significantly below the $54,000 threshold ($47,854), and with limited time left in the date range, the required surge may not materialize.",
+        "summary_de": "Trotz hoher historischer Volatilität und Fat-Tail-Verteilung erfordert das Erreichen von 54.000 US-Dollar einen schnellen Anstieg um knapp 13 Prozent in den verbleibenden Tagen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,854.50 (24h range: $44,595.80 - $47,919.10, 30d realized annualized vol: ~88%).\nDistance from live spot to $54,000.00: +12.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-10.6%, distance = 1.14 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4367,
+      "ts": "2026-12-22T21:31:52.129486+00:00",
+      "market_id": "0x01277136b0fef942721579eab97b5b18b8000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.2800",
+      "p_blended": "0.1521",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary condition based strictly on Binance 1-minute BTC/USDT low price reaching $42,000 or lower between Dec 21 and Dec 27.",
+        "base_rate": 0.25,
+        "bull_case": "Crypto markets are highly volatile with fat tails, and a 12.2% drop from current spot levels ($47,854) over the remaining window is well within historical weekly volatility bounds.",
+        "bear_case": "Current spot price is comfortably above $47,000 with a recent 24-hour low above $44,500, requiring a significant sharp flash crash to breach $42,000 before the Dec 27 deadline.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über der Marke von 42.000 US-Dollar, sodass trotz hoher Volatilität ein Rücksetzer auf diesen Wert in den verbleibenden Tagen weniger wahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,854.50 (24h range: $44,595.80 - $47,919.10, 30d realized annualized vol: ~88%).\nDistance from live spot to $42,000.00: -12.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.3d (1-sigma move = +/-10.6%, distance = 1.23 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4366,
+      "ts": "2026-12-22T21:31:50.512300+00:00",
+      "market_id": "0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000",
+      "question": "Will the Houthis successfully target shipping by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5900",
+      "p_blind": "0.2500",
+      "p_blended": "0.4934",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0966",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag definiert genau, was ein Handelsschiff ist (IMO-Nummer erforderlich) und welche Angriffsarten qualifizieren.",
+        "base_rate": 0.35,
+        "bull_case": "Die Hutis haben in den vergangenen Jahren kontinuierlich Angriffe auf Handelsschiffe im Roten Meer und im Golf von Aden durchgeführt, und ihre operationelle Kapazität für Drohnen- und Raketenangriffe bleibt trotz internationaler Gegenmaßnahmen bestehen.",
+        "bear_case": "Die Intensität der Angriffe hat sich in letzter Zeit verringert, da internationale Seestreitkräfte Präsenz zeigen und Hutsi-Stellungen wiederholt Ziel von Luftangriffen waren, wodurch die Erfolgswahrscheinlichkeit sinkt.",
+        "summary_de": "Trotz historischer Präzedenzfälle und anhaltender Bedrohungen ist die Wahrscheinlichkeit eines erfolgreichen Treffers kurz vor Jahresende aufgrund internationaler Schutzmaßnahmen und reduzierter Aktivitäten moderat gesunken.",
+        "news_used": [
+          "What we know about Ukraine's new ballistic missile"
+        ]
+      }
+    },
+    {
+      "id": 4365,
+      "ts": "2026-12-22T21:31:47.042903+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0950",
+      "p_blind": "0.0100",
+      "p_blended": "0.0472",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0518",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires US-initiated aerial strike physically impacting Cuban ground territory by Dec 31, 2026, cleanly defined.",
+        "base_rate": 0.01,
+        "bull_case": "Sudden escalation in US-Cuba tensions could lead to a rapid preemptive or punitive military action.",
+        "bear_case": "No ongoing armed conflict or active military planning suggests a US kinetic strike on Cuba is extremely improbable within the next few days.",
+        "summary_de": "Ein US-Militärschlag gegen Kuba bis Ende des Jahres ist historisch beispiellos und extrem unwahrscheinlich, da es keine aktiven Feindseligkeiten gibt.",
+        "news_used": [
+          "KeNHA warns of festive traffic on three major highways - 5050 Markets Kenya",
+          "Houthis and Yemen government trade blame after strike kills 17",
+          "Iran blames US for deadly drone strike in Iraq"
+        ]
+      }
+    },
+    {
       "id": 4364,
       "ts": "2026-12-22T21:16:54.465381+00:00",
       "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001600",
@@ -4579,7 +4699,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T21:30:56.434892+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official xtracker.polymarket.com post counter for @elonmusk between Dec 18 and Dec 25, 2026.",
@@ -5217,131 +5337,6 @@
         "news_used": [
           "CDC’s measles elimination plan is short on details but long on time - NBC News",
           "US road back to eliminating measles expected to take years - Chemical & Engineering News"
-        ]
-      }
-    },
-    {
-      "id": 4343,
-      "ts": "2026-12-22T19:02:15.980932+00:00",
-      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001000",
-      "question": "Will Elon Musk post 320-339 tweets from December 18 to December 25, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-25T17:00:00+00:00",
-      "market_price": "0.0900",
-      "p_blind": "0.1200",
-      "p_blended": "0.0973",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T19:15:49.020012+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag nutzt einen automatisierten Tracker für Posts und unterscheidet strikt zwischen Antworten und Haupt-Feeds.",
-        "base_rate": 0.15,
-        "bull_case": "Musk hat in der Vergangenheit extrem hohe Tweet-Frequenzen gezeigt, die in einen wöchentlichen Bereich von 320 bis 339 Posts fallen können.",
-        "bear_case": "Ein spezifisches enges Intervall von nur 20 Posts (320-339) über eine Woche hat eine geringe A-priori-Wahrscheinlichkeit im Vergleich zu den umliegenden Bereichen.",
-        "summary_de": "Das exakte Intervall von 320 bis 339 Tweets ist statistisch schwer zu treffen, obwohl Musks Aktivität auf X generell sehr hoch ist.",
-        "news_used": [
-          "2 SpaceX shares arrive in millions of Trump Accounts for children"
-        ]
-      }
-    },
-    {
-      "id": 4342,
-      "ts": "2026-12-22T18:31:57.328987+00:00",
-      "market_id": "0x945175af04664f56268b44a242992edc5819db94f0ec307fbc6b284984ef1737",
-      "question": "Will Elon Musk post 1400+ tweets in December 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.9150",
-      "p_blind": "0.7500",
-      "p_blended": "0.8856",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "-0.0244",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T19:31:04.419313+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies on the designated Polymarket tracker for posts, quote posts, and reposts on X during December 2026, excluding direct replies.",
-        "base_rate": 0.7,
-        "bull_case": "Elon Musk historically maintains an extremely high posting and reposting volume on X, frequently exceeding 1,400 posts per month (averaging over 45-50 posts per day).",
-        "bear_case": "Musk could significantly reduce his social media activity due to increased corporate responsibilities, personal choices, or changes in his posting habits.",
-        "summary_de": "Elon Musk zeigt historisch eine extrem hohe Posting-Frequenz auf X, weshalb ein Wert von über 1400 Beiträgen im Dezember 2026 sehr wahrscheinlich ist.",
-        "news_used": [
-          "Investors Who Ignored Elon Musk's 2020 'Too High IMO' Tweet Saw Tesla Surge 647% Through 11 Dec - International Business Times UK",
-          "Elon Musk says he is reducing ‘pixel noise’ on X by hiding view counts - BetaNews",
-          "2 SpaceX shares arrive in millions of Trump Accounts for children",
-          "Tesla shares rise after Elon Musk tweets he has found a new Twitter CEO - TechPana",
-          "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next - IMDb",
-          "Elon Musk says X is removing likes and reply counts from the feed - Dexerto"
-        ]
-      }
-    },
-    {
-      "id": 4341,
-      "ts": "2026-12-22T18:31:51.170276+00:00",
-      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001400",
-      "question": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-25T17:00:00+00:00",
-      "market_price": "0.1180",
-      "p_blind": "0.1200",
-      "p_blended": "0.1185",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T20:01:08.060952+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the specific Post Counter figure at xtracker.polymarket.com for main feed posts, quote posts, and reposts between Dec 18 12:00 PM ET and Dec 25 12:00 PM ET.",
-        "base_rate": 0.15,
-        "bull_case": "Elon Musk occasionally has weeks with extraordinarily high engagement and activity where he posts or reposts upwards of 50-60 times per day, landing him in the 400-419 range over a 7-day period.",
-        "bear_case": "A range of 400-419 tweets over 7 days requires an average of roughly 57-60 posts/reposts per day, which is significantly higher than his typical baseline volume even during active weeks.",
-        "summary_de": "Die Zielspanne von 400 bis 419 Tweets in einer Woche erfordert ein extrem hohes durchschnittliches tägliches Volumen von rund 60 Beiträgen, was selbst für Elon Musk über dem normalen Durchschnitt liegt.",
-        "news_used": [
-          "2 SpaceX shares arrive in millions of Trump Accounts for children"
-        ]
-      }
-    },
-    {
-      "id": 4340,
-      "ts": "2026-12-22T18:17:11.499109+00:00",
-      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000000f00",
-      "question": "Will Elon Musk post 300-319 tweets from December 18 to December 25, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-25T17:00:00+00:00",
-      "market_price": "0.0700",
-      "p_blind": "0.0800",
-      "p_blended": "0.0719",
-      "confidence": "0.3000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T20:01:07.954506+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag löst basierend auf dem 'Post Counter' von xtracker.polymarket.com für den Zeitraum vom 18. bis 25. Dezember 2026 aus (inklusive Hauptbeiträge, Zitate und Reposts, aber ohne Antworten).",
-        "base_rate": 0.12,
-        "bull_case": "Elon Musk postet extrem aktiv auf X, was in manchen Wochen zu sehr hohen Post-Zahlen im Bereich von 300+ führen kann.",
-        "bear_case": "Ein Zielbereich von exakt 300 bis 219 (bzw. 300-319) Tweets über exakt 7 Tage erfordert ein sehr enges Intervall; seine typische Posting-Rate variiert stark.",
-        "summary_de": "Die Wahrscheinlichkeit, dass Elon Musk genau in diesem schmalen Bereich von 300 bis 319 Beiträgen landet, ist statistisch gering, da seine Aktivität stark schwankt.",
-        "news_used": [
-          "2 SpaceX shares arrive in millions of Trump Accounts for children"
         ]
       }
     }
@@ -6500,6 +6495,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3301,
+      "ts": "2026-12-22T21:31:55.710391+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1108,
+      "candidates_found": 62,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.35,
+      "errors": []
+    },
+    {
       "id": 3300,
       "ts": "2026-12-22T21:16:54.479596+00:00",
       "dry_run": 0,
@@ -6729,18 +6736,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 103.85,
-      "errors": []
-    },
-    {
-      "id": 3281,
-      "ts": "2026-12-22T16:02:40.082555+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1125,
-      "candidates_found": 54,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 72.42,
       "errors": []
     }
   ]
