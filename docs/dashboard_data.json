@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:16:50.007094+00:00",
+  "generated_at": "2026-12-22T19:32:06.622315+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2105,
     "brier_market_score": 0.1636,
     "brier_unique_markets": 308,
-    "total_forecasts": 4346,
+    "total_forecasts": 4351,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9992.63,
       "cash": 9992.63,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T17:17:25.306495+00:00",
-      "equity": 9992.82,
-      "cash": 9897.06,
-      "deployed_pct": 0.96,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T17:32:35.401575+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T19:32:06.307073+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,165 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4351,
+      "ts": "2026-12-22T19:32:06.305136+00:00",
+      "market_id": "0x01424340de2281109325a43f2161144886000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.2800",
+      "p_blended": "0.1521",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Prüfung erfolgt exklusiv über Binance BTC/USDT 1-Minuten-Kerzen im definierten Zeitraum von Dez 21 bis Dez 27.",
+        "base_rate": 0.3,
+        "bull_case": "Mit einer impliziten Volatilität und einer historischen Einjahres-Volatilität von rund 85% sind plötzliche Liquiditätsabverkäufe und Flash-Crashes im Kryptobereich statistisch häufig genug, um einen Rücksetzer um 11,6% in knapp einer Woche wahrscheinlich zu machen.",
+        "bear_case": "Der Bitcoin-Spotpreis handelt stabil über 45.000 USD und ein Absinken auf 40.000 USD erfordert einen massiven makroökonomischen Schock oder einen spezifischen Long-Squeeze, für den es aktuell keine akuten Katalysatoren gibt.",
+        "summary_de": "Trotz hoher Krypto-Volatilität und Fat-Tails liegt das aktuelle Niveau rund 11,6% über der 40.000-Dollar-Marke, weshalb ein Erreichen dieser Schwelle innerhalb der verbleibenden Tage ein überschaubares, aber realistisches Risiko darstellt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,243.50 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -11.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.4d (1-sigma move = +/-10.3%, distance = 1.20 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4350,
+      "ts": "2026-12-22T19:32:04.816784+00:00",
+      "market_id": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0465",
+      "p_blind": "0.0200",
+      "p_blended": "0.0358",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0112",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution explicitly relies on Binance 1-minute candle Low prices for ETH/USDT up to December 31, 2026, 23:59 ET.",
+        "base_rate": 0.05,
+        "bull_case": "Extreme crypto market fat tails and high volatility could trigger a sudden flash crash or cascading liquidations touching $1,000 before the end of 2026.",
+        "bear_case": "ETH spot is currently around $1,473 with only about 9 days left until the deadline, making a -32.1% drop highly improbable given the limited time frame.",
+        "summary_de": "Angesichts des aktuellen Kurses von rund 1473 USD und einer verbleibenden Laufzeit von weniger als zehn Tagen ist ein plötzlicher Absturz um über 32 Prozent auf 1000 USD extrem unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "ETH/USD live spot (Kraken): $1,473.55 (24h range: $1,445.28 - $1,513.61, 30d realized annualized vol: ~75%).\nDistance from live spot to $1,000.00: -32.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.4d (1-sigma move = +/-12.1%, distance = 3.22 sigma): Gaussian one-touch ('dip/reach/hit')"
+      }
+    },
+    {
+      "id": 4349,
+      "ts": "2026-12-22T19:32:03.568513+00:00",
+      "market_id": "0xf3b7f542408aee7b835daaaa3a5354d2ef7a6b591233d16f1876b8ef16499224",
+      "question": "Israel x Iran ceasefire continues through December 28?",
+      "category": "geopolitics",
+      "end_date": "2026-12-29T04:59:00+00:00",
+      "market_price": "0.9470",
+      "p_blind": "0.6500",
+      "p_blended": "0.8912",
+      "confidence": "0.6000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "-0.0538",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify exact criteria for ceasefire violation: air strikes, surface-to-surface missiles, or drones directly impacting the other country through Dec 28, 11:59 PM IRST.",
+        "base_rate": 0.7,
+        "bull_case": "Recent diplomatic engagement with new Israeli leadership and the US suggests a stabilization effort, keeping hostilities below the threshold of direct air or missile strikes.",
+        "bear_case": "The fragile nature of Middle East ceasefires and high tensions over Iran's nuclear and regional proxies leave a high risk of sudden escalatory strikes before the December 28 deadline.",
+        "summary_de": "Obwohl die Spannungen hoch bleiben, deuten diplomatische Signale und das Fehlen akuter Eskalationen darauf hin, dass der Waffenstillstand bis zum Fristende halten könnte.",
+        "news_used": [
+          "Fifth baby dies from cold as Israel restricts aid to Gaza",
+          "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda"
+        ]
+      }
+    },
+    {
+      "id": 4348,
+      "ts": "2026-12-22T19:31:56.604601+00:00",
+      "market_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.5850",
+      "p_blind": "0.6500",
+      "p_blended": "0.6128",
+      "confidence": "0.6000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0328",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly set the starting count at three (Alice Huang, Kimberly Powell, Reuters employee) as of past reporting, requiring only one additional reported affair by December 31, 2026, 11:59 PM ET for YES.",
+        "base_rate": 0.4,
+        "bull_case": "Media scrutiny remains extremely high with ongoing end-of-year investigative follow-ups and public admissions, significantly increasing the odds that a fourth person or affair comes to light before the deadline.",
+        "bear_case": "The initial wave of investigative reporting peaked in November, and current headlines focus on his apology and return as CEO rather than new unmaskings, leaving the total at three.",
+        "summary_de": "Da bereits drei Affären bekannt sind und die Medienberichterstattung über Jensen Huang anhält, besteht eine gute Wahrscheinlichkeit, dass vor Jahresende noch eine vierte Affäre enthüllt wird.",
+        "news_used": [
+          "Huang says he’s ‘100 percent’ back as Nvidia CEO - The Hill",
+          "Jensen Huang ends Nvidia holiday email with 3 blunt words - Yahoo Finance",
+          "Jensen Huang Says He’s ‘Humbled’ and ‘Ashamed,’ but Is ‘100% Back’ as Nvidia CEO - TheWrap",
+          "'I let you down.' Jensen Huang sends end-of-year note to Nvidia employees - USA Today",
+          "After Admitting Affairs, Jensen Huang Says He Wants To Be A Better Husband And Father: \"I'm Ashamed\" - NDTV",
+          "Huang admits hurting \"the American public\" with affairs - Axios"
+        ]
+      }
+    },
+    {
+      "id": 4347,
+      "ts": "2026-12-22T19:31:54.971377+00:00",
+      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.7165",
+      "p_blind": "0.4800",
+      "p_blended": "0.6181",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "-0.0949",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves strictly based on Chatbot Arena leaderboard rank on Dec 31, 2026, at 12:00 PM ET with style control off.",
+        "base_rate": 0.45,
+        "bull_case": "OpenAI continues to lead frontier scaling, releasing advanced architectures like Ada or new flagship reasoning models that dominate Chatbot Arena.",
+        "bear_case": "Anthropic and top-tier Chinese labs have rapidly closed the capability gap, frequently leapfrogging OpenAI on the LMSYS leaderboard.",
+        "summary_de": "Der Markt hängt vom genauen Chatbot Arena Rang am Jahresende ab, wobei OpenAI und Anthropic in einem extrem engen Rennen um die Spitzenposition stehen.",
+        "news_used": [
+          "Anthropic Revenue Share Hits 45.6% in 2026: The Math - Memeburn",
+          "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers - The Information",
+          "“Pay $100 Million If You Want the Best Performance” ... OpenAI and Anthropic Show Their True Colors - 매일경제",
+          "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
+          "Anthropic, OpenAI and Chinese labs launch new models as AI race intensifies - Invezz",
+          "We played OpenAI's \"Critterz\" video game. Here's how it stacks up - Axios"
+        ]
+      }
+    },
+    {
       "id": 4346,
       "ts": "2026-12-22T19:16:49.321017+00:00",
       "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001500",
@@ -4579,7 +4738,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T19:31:03.834371+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the official xtracker.polymarket.com post counter for the exact timeframe December 18 12:00 PM ET to December 25 2026 12:00 PM ET.",
@@ -4698,7 +4857,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T19:31:04.419313+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies on the designated Polymarket tracker for posts, quote posts, and reposts on X during December 2026, excluding direct replies.",
@@ -5152,7 +5311,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T16:45:49.845445+00:00",
+      "last_checked_ts": "2026-12-22T19:31:05.286466+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual military offensive intended to establish control over Cuban land territory by Dec 31, 2026. Rhetoric or blockades alone do not count.",
@@ -5187,7 +5346,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T17:01:14.542892+00:00",
+      "last_checked_ts": "2026-12-22T19:31:05.814167+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official token launch with active transferability and tradability by the deadline.",
@@ -5201,157 +5360,6 @@
           "Crypto airdrops week 52/2026: StandX, Extended, Grass, JUP - CryptoTicker.io",
           "Polymarket Odds Today: Variational Token, Satoshi, NHL Picks - RG.org",
           "Dota 2: GamerLegion vs Team Nemesis (BO3)... - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 4326,
-      "ts": "2026-12-22T16:02:40.074700+00:00",
-      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2145",
-      "p_blind": "0.3800",
-      "p_blended": "0.2545",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0405",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T18:15:51.066818+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear resolution rules based on Binance BTC/USDT 1-minute candle low prices.",
-        "base_rate": 0.4,
-        "bull_case": "Bitcoin experiences high volatility with a -12.1% buffer remaining, easily reachable via standard crypto drawdowns before December 31, 2026.",
-        "bear_case": "Current spot is well above $40,000 with only about 9.5 days remaining in the tracking period, making a sudden 12% drop less likely given current momentum.",
-        "summary_de": "Da der Bitcoin-Kurs aktuell bei rund 45.480 USD liegt und nur noch wenige Tage verbleiben, ist ein Rücksetzer auf 40.000 USD zwar durch Krypto-Volatilität möglich, aber statistisch weniger wahrscheinlich geworden.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $45,483.60 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.5d (1-sigma move = +/-13.7%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4325,
-      "ts": "2026-12-22T15:46:44.835729+00:00",
-      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.2135",
-      "p_blind": "0.3200",
-      "p_blended": "0.2401",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0271",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T18:46:07.426568+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during December.",
-        "base_rate": 0.35,
-        "bull_case": "Mit einer hohen annualisierten Volatilität von ca. 85 % und einem aktuellen Kurs von rund 45.500 USD sind ein Rücksetzer um ca. 12,1 % und damit das Erreichen der 40.000-USD-Marke innerhalb der verbleibenden Tage durchaus im Bereich statistischer, fettschwänziger Wahrscheinlichkeiten.",
-        "bear_case": "Der Kurs müsste sich in nur wenigen verbleibenden Tagen signifikant nach unten bewegen, während sich Bitcoin aktuell stabil hält und kein akuter makroökonomischer Schock vorliegt.",
-        "summary_de": "Angesichts der hohen Kryptovolatilität und des Abstands von rund 12 Prozent zur Marke von 40.000 USD bei einer verbleibenden Laufzeit von knapp zehn Tagen besteht eine moderate Wahrscheinlichkeit für einen kurzzeitigen Docht nach unten.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $45,504.90 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.6d (1-sigma move = +/-13.7%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4324,
-      "ts": "2026-12-22T15:32:41.806835+00:00",
-      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
-      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-26T04:59:00+00:00",
-      "market_price": "0.9050",
-      "p_blind": "0.9000",
-      "p_blended": "0.9036",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T19:15:49.668214+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Qualifying military action requires specific direct kinetic strikes (air strikes, surface-to-surface missiles, drones impacting Iran) initiated by the US; intercepts, cyber, naval gunfire, or ground actions do not trigger a NO resolution.",
-        "base_rate": 0.85,
-        "bull_case": "No active large-scale US-Iran kinetic exchange is occurring, and absent a sudden escalation, the short 3-day window until December 25 makes a sudden US strike unlikely.",
-        "bear_case": "Geopolitical tensions in the Middle East remain volatile, and an unexpected escalation or proxy flare-up could lead to sudden kinetic retaliation by the US before the deadline.",
-        "summary_de": "Angesichts des kurzen verbleibenden Zeitfensters bis zum 25. Dezember und fehlender akuter Eskalationsanzeichen bleibt der Waffenstillstand mit hoher Wahrscheinlichkeit intakt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4323,
-      "ts": "2026-12-22T15:32:39.857674+00:00",
-      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
-      "question": "Will Bitcoin reach $47,500 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.6100",
-      "p_blind": "0.6800",
-      "p_blended": "0.6371",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0311",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T18:15:49.534101+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute high for BTC/USDT must reach or exceed $47,500 by Dec 31, 2025/2026 UTC, standard spot resolution.",
-        "base_rate": 0.65,
-        "bull_case": "Bitcoin recently traded near $47,437, showing high volatility and proximity to the $47,500 target with 9 days left in December.",
-        "bear_case": "Current spot is around $45,400, requiring a ~4.6% upward surge during a period where leverage is high and downside fears persist.",
-        "summary_de": "Bitcoin handelt nahe 45.400 USD und hat mit hoher Volatilität in den verbleibenden Tagen des Monats eine gute statistische Chance, die Marke von 47.500 USD zu berühren.",
-        "news_used": [
-          "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K - Decrypt",
-          "Bitcoin Price Prediction as Strive Buys 40 BTC Amid 2022 Crash Pattern Fears - The Market Periodical",
-          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
-          "Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $45,399.90 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +4.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.6d (1-sigma move = +/-13.7%, distance = 0.33 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4322,
-      "ts": "2026-12-22T14:46:59.330185+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1060",
-      "p_blind": "0.2000",
-      "p_blended": "0.1343",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T18:30:59.023673+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on the official head of state of Venezuela on Dec 31, 2026, or UN listing if ambiguous.",
-        "base_rate": 0.15,
-        "bull_case": "As a key regime figure and current high-ranking official, Delcy Rodríguez is well-positioned to step in or maintain power if the regime undergoes transitions or structural shocks.",
-        "bear_case": "The political landscape in Venezuela remains highly volatile, with ongoing pressures from opposition groups, international actors, and internal factionalism making her specific retention of the top post uncertain.",
-        "summary_de": "Trotz ihrer engen Einbindung in das Regime bleibt Delcy Rodríguez als offizielle Staatsoberhauptin Ende 2026 angesichts der extremen politischen Instabilität und des Drucks in Venezuela mit erheblichen Unsicherheiten behaftet.",
-        "news_used": [
-          "Greenland's PM says plan made in case he was seized by US",
-          "Venezuela Opposition Sets January 2027 Target for New Supreme Court, Floats Late-Year Vote - Latin Times"
         ]
       }
     }
@@ -6510,6 +6518,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3294,
+      "ts": "2026-12-22T19:32:06.307746+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1159,
+      "candidates_found": 47,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 63.67,
+      "errors": []
+    },
+    {
       "id": 3293,
       "ts": "2026-12-22T19:16:49.344710+00:00",
       "dry_run": 0,
@@ -6742,18 +6762,6 @@
       "errors": [
         "Forecaster error for 0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 3274,
-      "ts": "2026-12-22T13:47:21.126106+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1104,
-      "candidates_found": 58,
-      "llm_calls": 6,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 93.03,
-      "errors": []
     }
   ]
 }
