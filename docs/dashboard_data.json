@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:17:45.708150+00:00",
+  "generated_at": "2026-12-22T12:32:03.769329+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2109,
     "brier_market_score": 0.1656,
     "brier_unique_markets": 304,
-    "total_forecasts": 4298,
+    "total_forecasts": 4299,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9993.62,
       "cash": 9993.62,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T10:47:11.679689+00:00",
-      "equity": 9992.43,
-      "cash": 9897.06,
-      "deployed_pct": 0.95,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T11:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.03,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T12:32:03.344430+00:00",
+      "equity": 10291.62,
+      "cash": 10288.06,
+      "deployed_pct": 0.03,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4299,
+      "ts": "2026-12-22T12:32:03.328563+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0940",
+      "p_blind": "0.0100",
+      "p_blended": "0.0468",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0512",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions are explicit regarding terrestrial impacts of US-initiated kinetic aerial strikes before the end of the year.",
+        "base_rate": 0.01,
+        "bull_case": "Sudden escalation in US-Cuba tensions resulting in targeted kinetic action.",
+        "bear_case": "No historical precedent or active military conflict suggesting an imminent US airstrike on Cuban soil within the remaining days of 2026.",
+        "summary_de": "Ein US-Luftangriff auf Kuba bis Ende 2026 ist äußerst unwahrscheinlich, da es keine historischen Präzedenzfälle oder aktuelle militärische Eskalationen gibt, die ein solches Szenario rechtfertigen würden.",
+        "news_used": [
+          "Bodies of Iranians killed in drone strike arrive in Iran",
+          "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+        ]
+      }
+    },
     {
       "id": 4298,
       "ts": "2026-12-22T12:17:44.900461+00:00",
@@ -5131,7 +5162,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T12:31:01.432835+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires direct Russian armed forces military action (air or missile strike) hitting an EU member state before Dec 31, 2026, explicitly excluding proxies.",
@@ -5326,41 +5357,6 @@
         "summary_de": "Bitcoin müsste innerhalb von weniger als zehn Tagen um über 21 Prozent steigen, was angesichts des aktuellen Kurses und fehlender Katalysatoren unwahrscheinlich, aber im volatilen Kryptomarkt nicht unmöglich ist.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $45,299.30 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $55,000.00: +21.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.9d (1-sigma move = +/-13.9%, distance = 1.40 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4274,
-      "ts": "2026-12-22T08:32:02.287247+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6845",
-      "p_blind": "0.5200",
-      "p_blended": "0.6221",
-      "confidence": "0.5500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0629",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T10:01:00.027924+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on Dec 31, 2026 at 12:00 PM ET with style control off.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI historically leads foundation model development and has massive compute resources to maintain or retake the top LMSYS Arena spot by late 2026.",
-        "bear_case": "Competitors like Anthropic, Google, and open-weights developers are rapidly closing the gap, making the top leaderboard position highly competitive and uncertain.",
-        "summary_de": "Obwohl OpenAI weiterhin zu den führenden KI-Entwicklern gehört, ist der Wettbewerb an der Spitze des Chatbot-Arena-Ranglistenfeldes extrem eng.",
-        "news_used": [
-          "OpenAI: Rogue agents hosted virtual wedding - The Arkansas Democrat-Gazette",
-          "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Philenews",
-          "Best AI models get locked away from most users - TechCentral",
-          "Paying a Monthly Fee Won't Get You the Best AI Anymore: Anthropic Blocks Research, OpenAI Goes Invite-Only - 深潮TechFlow",
-          "OpenAI offers some partners advanced AI models unavailable to public - Yahoo Finance",
-          "An OpenAI Model Took It Upon Itself to Write Poems and Plan a Wedding. Here's What to Know - U.S. News & World Report"
-        ]
       }
     }
   ],
@@ -6518,6 +6514,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3269,
+      "ts": "2026-12-22T12:32:03.345233+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1098,
+      "candidates_found": 54,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 66.16,
+      "errors": []
+    },
+    {
       "id": 3268,
       "ts": "2026-12-22T12:17:44.907269+00:00",
       "dry_run": 0,
@@ -6747,18 +6755,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 89.74,
-      "errors": []
-    },
-    {
-      "id": 3249,
-      "ts": "2026-12-22T07:02:28.463036+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1101,
-      "candidates_found": 60,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 81.76,
       "errors": []
     }
   ]
