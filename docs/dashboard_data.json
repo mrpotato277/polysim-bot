@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:46:45.387714+00:00",
+  "generated_at": "2026-12-22T16:02:40.510061+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2105,
     "brier_market_score": 0.1636,
     "brier_unique_markets": 308,
-    "total_forecasts": 4325,
+    "total_forecasts": 4326,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 4.44
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-15T16:00:00+00:00",
-      "equity": 10011.97,
-      "cash": 10011.97,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-15T17:00:00+00:00",
       "equity": 10003.03,
@@ -172,13 +166,6 @@
       "equity": 9984.61,
       "cash": 9984.61,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T14:02:40.830565+00:00",
-      "equity": 9984.61,
-      "cash": 9897.06,
-      "deployed_pct": 0.88,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T14:17:59.677866+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T16:00:00+00:00",
+      "equity": 10292.5,
+      "cash": 10292.5,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-22T16:02:40.082017+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,35 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4326,
+      "ts": "2026-12-22T16:02:40.074700+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2145",
+      "p_blind": "0.3800",
+      "p_blended": "0.2545",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0405",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Clear resolution rules based on Binance BTC/USDT 1-minute candle low prices.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin experiences high volatility with a -12.1% buffer remaining, easily reachable via standard crypto drawdowns before December 31, 2026.",
+        "bear_case": "Current spot is well above $40,000 with only about 9.5 days remaining in the tracking period, making a sudden 12% drop less likely given current momentum.",
+        "summary_de": "Da der Bitcoin-Kurs aktuell bei rund 45.480 USD liegt und nur noch wenige Tage verbleiben, ist ein Rücksetzer auf 40.000 USD zwar durch Krypto-Volatilität möglich, aber statistisch weniger wahrscheinlich geworden.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $45,483.60 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $40,000.00: -12.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.5d (1-sigma move = +/-13.7%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 4325,
       "ts": "2026-12-22T15:46:44.835729+00:00",
       "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
@@ -4579,7 +4608,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T16:01:30.821514+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during December.",
@@ -5033,7 +5062,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T16:01:32.287061+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Eindeutige Binance 1-Minuten-Kerzen für BTC/USDT bis Monatsende.",
@@ -5339,41 +5368,6 @@
           "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $45,166.80 (24h range: $44,422.60 - $45,854.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $42,500.00: -5.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.7d (1-sigma move = +/-13.7%, distance = 0.44 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4301,
-      "ts": "2026-12-22T12:47:03.595365+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2300",
-      "p_blind": "0.4500",
-      "p_blended": "0.3132",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0832",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T14:30:56.243307+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly by the Chatbot Arena leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Anthropic's recent release momentum (such as Claude 5.6 models) positions them competitively at the top of the Chatbot Arena.",
-        "bear_case": "OpenAI and other competitors continue to release high-performing models that frequently outrank Anthropic at the top spot.",
-        "summary_de": "Anthropic konkurriert stark im Bereich der LLMs mit neuen Modellversionen, aber OpenAI und andere Labore halten ebenfalls Spitzenpositionen im Chatbot Arena.",
-        "news_used": [
-          "Why Anthropic shares are down 3% in premarket trading on Tuesday? - Invezz",
-          "“Pay $100 Million If You Want the Best Performance” ... OpenAI and Anthropic Show Their True Colors - 매일경제",
-          "Anthropic, OpenAI and Chinese labs launch new models as AI race intensifies - Invezz",
-          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance",
-          "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027 - Yahoo Finance",
-          "ANT Stock Extends Slide After Nasdaq-100 Inclusion: Anthropic AI Agents Did 200X More Work In October Than March, Says Beth Kindig - Trading"
-        ]
       }
     }
   ],
@@ -6531,6 +6525,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3281,
+      "ts": "2026-12-22T16:02:40.082555+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1125,
+      "candidates_found": 54,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 72.42,
+      "errors": []
+    },
+    {
       "id": 3280,
       "ts": "2026-12-22T15:46:44.841433+00:00",
       "dry_run": 0,
@@ -6767,18 +6773,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 66.17,
-      "errors": []
-    },
-    {
-      "id": 3261,
-      "ts": "2026-12-22T10:16:37.450768+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1103,
-      "candidates_found": 52,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 53.77,
       "errors": []
     }
   ]
