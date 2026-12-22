@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:16:53.566391+00:00",
+  "generated_at": "2026-12-22T02:32:40.585659+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2113,
     "brier_market_score": 0.1657,
     "brier_unique_markets": 298,
-    "total_forecasts": 4237,
+    "total_forecasts": 4240,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9959.5,
       "cash": 9959.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T00:47:06.455150+00:00",
-      "equity": 9963.41,
-      "cash": 9897.06,
-      "deployed_pct": 0.67,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T01:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T02:32:40.127573+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,106 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4240,
+      "ts": "2026-12-22T02:32:40.108112+00:00",
+      "market_id": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6205",
+      "p_blind": "0.6500",
+      "p_blended": "0.6317",
+      "confidence": "0.7000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0167",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle High price reaching or exceeding $47,500 by December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.74,
+        "bull_case": "Bitcoin has already traded up to $47,437 recently (a near miss), demonstrating that the market is within striking distance of the $47,500 threshold with over a week remaining in December and high volatility (~85% annualized).",
+        "bear_case": "Current spot is around $45,334, requiring a ~4.8% move upwards, and recent analyst predictions suggest downward pressure towards $44,000, which could limit further upside momentum before the year-end deadline.",
+        "summary_de": "Bitcoin notiert aktuell bei rund 45.334 US-Dollar und war mit einem kürzlichen Hoch von 47.437 US-Dollar bereits sehr nah an der Zielmarke, was die Wahrscheinlichkeit eines Erreichens bis Jahresende bei hoher Volatilität stützt.",
+        "news_used": [
+          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
+          "Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog",
+          "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $45,334.30 (24h range: $44,422.60 - $46,047.50, 30d realized annualized vol: ~85%).\nDistance from live spot to $47,500.00: +4.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.1d (1-sigma move = +/-14.1%, distance = 0.33 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4239,
+      "ts": "2026-12-22T02:32:36.264233+00:00",
+      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0490",
+      "p_blind": "0.4000",
+      "p_blended": "0.1148",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Markt löst sich eindeutig anhand des Chatbot Arena LLM Leaderboards mit style control off zum Stichtag 31. Dezember 2026, 12:00 PM ET auf.",
+        "base_rate": 0.35,
+        "bull_case": "Google hält mit der Gemini-Modellfamilie (darunter die neuesten Iterationen) stark mit und erzielt regelmäßig Spitzenplätze auf dem Chatbot Arena Leaderboard.",
+        "bear_case": "Konkurrenten wie OpenAI (mit GPT-5/o-Modellen) oder Anthropic (mit Claude) könnten kurz vor Jahresende durch neue Releases an Google vorbeiziehen.",
+        "summary_de": "Google konkurriert an der Spitze der Chatbot Arena, hat aber im Jahresendspurt starke Konkurrenz durch OpenAI und Anthropic, was die Erfolgswahrscheinlichkeit bei rund 40 Prozent hält.",
+        "news_used": [
+          "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? - The Motley Fool",
+          "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model - The Motley Fool",
+          "Another AI employee leaves Google over frontier pacing concerns - TechCrunch",
+          "Top 10 Best AI Video Generators in 2027: The Tools Worth Using After Sora's Shutdown Reshaped the Market - International Business Times Aust",
+          "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing. - The Washington Post",
+          "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost"
+        ]
+      }
+    },
+    {
+      "id": 4238,
+      "ts": "2026-12-22T02:32:26.338744+00:00",
+      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.1025",
+      "p_blind": "0.4500",
+      "p_blended": "0.1837",
+      "confidence": "0.6000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "medium",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution depends on official head of state status or UN protocol lists as of Dec 31, 2026, amid ongoing political volatility and recent US intervention reports.",
+        "base_rate": 0.2,
+        "bull_case": "Recent news indicates US backing of immunity for Delcy Rodríguez following the capture/removal of Maduro, positioning her as a primary figure in a transition or continuity government.",
+        "bear_case": "Venezuelan politics remain extremely fluid and volatile, with opposition forces targeting early 2027 shifts and potential rival factions contesting interim power.",
+        "summary_de": "Nach dem Sturz von Maduro und der US-Unterstützung für die Immunität von Delcy Rodríguez steigen ihre Chancen, Ende 2026 die offizielle Führung in Venezuela innezuhaben, deutlich an, bleibt jedoch hochgradig volatil.",
+        "news_used": [
+          "Greenland's PM says plan made in case he was seized by US",
+          "Venezuela Opposition Sets January 2027 Target for New Supreme Court, Floats Late-Year Vote - Latin Times",
+          "Why did the US back immunity for Delcy Rodríguez but oppose it for Maduro? - Antigua News"
+        ]
+      }
+    },
     {
       "id": 4237,
       "ts": "2026-12-22T02:16:53.173932+00:00",
@@ -4609,7 +4709,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T02:31:03.692966+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules clearly specify Binance 1-minute candle high price for BTC/USDT between Dec 21-27, 2026.",
@@ -4774,7 +4874,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T02:31:04.803294+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Abrechnung erfolgt präzise über den offiziellen Ornn OCPI-B300 Index für Dezember 2026 gemäß den veröffentlichten Tageswerten.",
@@ -4837,7 +4937,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T02:31:04.626198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verified US military air/drone/missile strike on Cuban soil by Dec 31, 2026.",
@@ -5031,7 +5131,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T02:31:04.626198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verified US military strike on Cuban soil by end of year; unambiguous criteria.",
@@ -5133,7 +5233,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-22T02:31:04.626198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verified US-initiated strike on Cuban soil by December 31, 2026. Clear definitions provided.",
@@ -5276,108 +5376,6 @@
           "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
           "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
           "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail"
-        ]
-      }
-    },
-    {
-      "id": 4215,
-      "ts": "2026-12-21T23:32:09.664055+00:00",
-      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0455",
-      "p_blind": "0.0100",
-      "p_blended": "0.0191",
-      "confidence": "0.9500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0289",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T00:15:47.777569+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal commencement of a military offensive intended to establish control over Cuban territory by Dec 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Escalating rhetoric and heightened tensions from Washington create a theoretical window for drastic military action.",
-        "bear_case": "A full-scale land invasion of Cuba remains an extreme historical anomaly with massive geopolitical, economic, and military costs, making it extremely unlikely despite hostile rhetoric.",
-        "summary_de": "Trotz verstärkter diplomatischer Spannungen und Rhetorik bleibt eine tatsächliche US-Invasion in Kuba im Jahr 2026 historisch beispiellos und extrem unwahrscheinlich.",
-        "news_used": [
-          "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
-          "Escalating US threats against Cuba raise fears of surprise attack - The Guardian",
-          "So, When Does the Smart Prediction-Market Money Think We Invade Cuba? - Jezebel",
-          "Cuba warns US invasion would be ‘hell on earth’ - Modern Ghana",
-          "China Warns US It Will Take ‘All Necessary Measures’ to Protect Cuba - Newsweek",
-          "How the U.S. may attack Cuba - Monthly Review"
-        ]
-      }
-    },
-    {
-      "id": 4214,
-      "ts": "2026-12-21T23:32:04.188794+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3770",
-      "p_blind": "0.2000",
-      "p_blended": "0.3025",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0935",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T00:15:48.357976+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Token muss bis zum 31. Dezember 2026, 23:59 Uhr ET, aktiv und öffentlich handelbar sein; bloße Ankündigungen reichen nicht aus.",
-        "base_rate": 0.35,
-        "bull_case": "Polymarket-Quoten und Marktdiskussionen deuten auf eine hohe Erwartung und Spekulation bezüglich eines bevorstehenden Token-Launches Ende 2026 hin.",
-        "bear_case": "Es gibt bisher keine offizielle und definitive Bestätigung von Variational, dass der Token tatsächlich vor Jahresende aktiv und handelbar sein wird, und die verbleibende Zeit im Dezember 2026 ist extrem kurz.",
-        "summary_de": "Da der Stichtag Ende Dezember 2026 unmittelbar bevorsteht und noch kein aktiver Handel verifiziert ist, ist die Wahrscheinlichkeit eines erfolgreichen Launches in diesem Zeitfenster gering.",
-        "news_used": [
-          "Crypto airdrops week 52/2026: StandX, Extended, Grass, JUP - CryptoTicker.io",
-          "Polymarket Odds Today: Variational Token, Satoshi, NHL Picks - RG.org",
-          "Dota 2: GamerLegion vs Team Nemesis (BO3)... - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 4213,
-      "ts": "2026-12-21T23:32:02.514843+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6600",
-      "p_blind": "0.4500",
-      "p_blended": "0.5745",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0985",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T01:45:49.166774+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves strictly based on LMSYS Chatbot Arena leaderboard rank on Dec 31, 2026, at 12:00 PM ET with style control off.",
-        "base_rate": 0.4,
-        "bull_case": "OpenAI consistently releases frontier models (like GPT-Ada or subsequent flagships) and maintains massive compute and R&D advantages to reclaim or hold the top LMSYS leaderboard position.",
-        "bear_case": "Competition from Anthropic, Google, and open-weights alternatives is fierce, making top spot retention highly volatile and uncertain over a multi-year horizon.",
-        "summary_de": "Obwohl OpenAI weiterhin starke Modelle entwickelt, bleibt der Wettbewerb um den Spitzenplatz auf der LMSYS-Bestenliste extrem intensiv und offen.",
-        "news_used": [
-          "What to Know About an AI Model That Veered From Directions to Create an Agent 'Wedding' - U.S. News & World Report",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "‘On a Short Leash’ in AI. Anthropic, OpenAI & Washington. ARD #232 - AI: Reset to Zero",
-          "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
-          "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
-          "OpenAI opens unreleased GPT-Ada model to select partners through Voyager - BetaNews"
         ]
       }
     }
@@ -6536,6 +6534,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3233,
+      "ts": "2026-12-22T02:32:40.128832+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1109,
+      "candidates_found": 68,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 98.7,
+      "errors": []
+    },
+    {
       "id": 3232,
       "ts": "2026-12-22T02:16:53.189383+00:00",
       "dry_run": 0,
@@ -6763,18 +6773,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.29,
-      "errors": []
-    },
-    {
-      "id": 3213,
-      "ts": "2026-12-21T20:46:51.563517+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1216,
-      "candidates_found": 62,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 62.4,
       "errors": []
     }
   ]
