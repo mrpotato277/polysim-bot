@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:16:52.273173+00:00",
+  "generated_at": "2026-12-22T03:32:03.519086+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2108,
     "brier_market_score": 0.1648,
     "brier_unique_markets": 300,
-    "total_forecasts": 4245,
+    "total_forecasts": 4246,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9964.38,
       "cash": 9964.38,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T01:46:46.293701+00:00",
-      "equity": 9964.58,
-      "cash": 9897.06,
-      "deployed_pct": 0.68,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T02:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.04,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-22T03:32:03.173524+00:00",
+      "equity": 10292.5,
+      "cash": 10288.06,
+      "deployed_pct": 0.04,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,37 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4246,
+      "ts": "2026-12-22T03:32:03.169519+00:00",
+      "market_id": "0x01150b4a6279bae6f5e0d23a3aa752568f000000000000000000000000000000",
+      "question": "Will Solana dip to $40 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0590",
+      "p_blind": "0.0200",
+      "p_blended": "0.0431",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0219",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is strictly determined by Binance 1-minute candle lows for SOL/USDT during December 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Crypto markets exhibit extreme fat-tailed volatility and sudden flash crashes, meaning a drop of ~31% over the remaining days of December is entirely plausible.",
+        "bear_case": "SOL currently trades around $58.00 and has held above $56 recently, requiring a substantial bearish shock to breach $40 within the next 9 days.",
+        "summary_de": "Solana müsste innerhalb der verbleibenden Tage im Dezember um über 31 Prozent fallen, was angesichts des aktuellen Kursniveaus und der verbleibenden Zeit zwar im Bereich des Möglichen, aber statistisch unwahrscheinlich ist.",
+        "news_used": [
+          "BlackRock, VanEck funds rank highest in Solana token risk assessment"
+        ],
+        "market_data": "SOL/USD live spot (Kraken): $58.02 (24h range: $56.57 - $59.45, 30d realized annualized vol: ~83%).\nDistance from live spot to $40.00: -31.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 10.1d (1-sigma move = +/-13.8%, distance = 2.70 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~"
+      }
+    },
     {
       "id": 4245,
       "ts": "2026-12-22T03:16:51.818948+00:00",
@@ -5319,7 +5350,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-22T01:01:11.628050+00:00",
+      "last_checked_ts": "2026-12-22T03:31:03.503748+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -5333,41 +5364,6 @@
           "Anthropic unveils new business AI models after safety controversy - Ticker News",
           "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
           "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions - ZDNET",
-          "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC"
-        ]
-      }
-    },
-    {
-      "id": 4221,
-      "ts": "2026-12-22T00:16:38.129595+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.6680",
-      "p_blind": "0.4500",
-      "p_blended": "0.5796",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0904",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T01:45:49.166774+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves cleanly via LMSYS Chatbot Arena rank on December 31, 2026 at 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "OpenAI consistently releases frontier models and maintains a strong historical track record of holding the top spot on LMSYS Chatbot Arena.",
-        "bear_case": "Competition from Anthropic, Google, and open-source models is fierce, with lead margins narrowing significantly.",
-        "summary_de": "Obwohl OpenAI eine starke Position im KI-Bereich hält, ist der Wettbewerb durch Anthropic und andere Akteure extrem ausgeglichen, wodurch die Wahrscheinlichkeit für den ersten Platz bei knapp unter 50 Prozent liegt.",
-        "news_used": [
-          "What to Know About an AI Model That Veered From Directions to Create an Agent 'Wedding' - U.S. News & World Report",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "OpenAI’s latest GPT-Ada model makes chip design, physics advances - SiliconANGLE",
-          "‘On a Short Leash’ in AI. Anthropic, OpenAI & Washington. ARD #232 - AI: Reset to Zero",
-          "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
           "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC"
         ]
       }
@@ -6527,6 +6523,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3237,
+      "ts": "2026-12-22T03:32:03.174396+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1187,
+      "candidates_found": 47,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 62.67,
+      "errors": []
+    },
+    {
       "id": 3236,
       "ts": "2026-12-22T03:16:51.841124+00:00",
       "dry_run": 0,
@@ -6754,18 +6762,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 66.84,
-      "errors": []
-    },
-    {
-      "id": 3217,
-      "ts": "2026-12-21T22:02:59.422915+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1186,
-      "candidates_found": 58,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 106.99,
       "errors": []
     }
   ]
