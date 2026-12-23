@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:17:13.552781+00:00",
+  "generated_at": "2026-12-23T17:32:23.807456+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2034,
     "brier_market_score": 0.1586,
     "brier_unique_markets": 331,
-    "total_forecasts": 4491,
+    "total_forecasts": 4493,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -154,13 +154,6 @@
       "equity": 10296.75,
       "cash": 10296.75,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T13:17:12.352825+00:00",
-      "equity": 10296.75,
-      "cash": 9897.06,
-      "deployed_pct": 3.88,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T13:32:57.692107+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T17:32:23.352245+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,67 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4493,
+      "ts": "2026-12-23T17:32:23.329917+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2710",
+      "p_blind": "0.5200",
+      "p_blended": "0.3535",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0865",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle low prices through the end of December.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin has established a lower trading range down to $41,000 recently, and high volatility (~88% annualized) combined with holiday thin liquidity creates a high probability of a flash dip toward $42,500 over the remaining days of December.",
+        "bear_case": "Current spot price sits comfortably around $46,800, requiring a drop of over 9% in just a few days, and recent market consolidation suggests strong buying interest near current levels preventing a deep drop.",
+        "summary_de": "Angesichts der hohen Volatilität und eines kürzlich etablierten Handelsbereichs bis zu 41.000 US-Dollar besteht eine moderate Wahrscheinlichkeit, dass Bitcoin vor Monatsende nochmals die Marke von 42.500 US-Dollar berührt.",
+        "news_used": [
+          "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range - Benzinga",
+          "Wintermute Remains Cautious as Bitcoin Falls Below $48,000 Accumulation Level, Expects Range-Bound Trading Ahead of Holiday - TradingView"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,805.30 (24h range: $44,900.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $42,500.00: -9.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.5d (1-sigma move = +/-13.5%, distance = 0.72 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 4492,
+      "ts": "2026-12-23T17:32:16.908643+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4350",
+      "p_blind": "0.6500",
+      "p_blended": "0.4954",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0654",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Binance 1-minute high price check for BTC/USDT before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.62,
+        "bull_case": "Bitcoin is currently trading near $46,805 and has already tested $49,500 recently; it only requires a modest ~6.8% upside move over the remaining days of December to hit the $50,000 mark on a 1-minute Binance candle.",
+        "bear_case": "With less than a week remaining in the month and momentum stalling below $47,000, Bitcoin might fail to clear the final resistance hurdle before the strict December 31 deadline.",
+        "summary_de": "Bitcoin handelt nahe der Marke von 47.000 USD und benötigt nur einen geringen Anstieg von rund sieben Prozent, um die Zielmarke von 50.000 USD auf Binance vor Jahresende zu berühren.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,805.30 (24h range: $44,900.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.5d (1-sigma move = +/-13.5%, distance = 0.49 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 4491,
       "ts": "2026-12-23T17:17:13.083934+00:00",
@@ -4636,7 +4697,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T17:31:01.625829+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Definitions for qualifying military actions are strictly limited to direct air or surface-to-surface missile strikes impacting Iran, excluding cyber, naval, or intercepted munitions.",
@@ -4943,7 +5004,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T17:31:00.965901+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the official CDC measles counter for US cases in 2026.",
@@ -5099,7 +5160,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T17:31:01.967425+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is strictly based on Binance 1-minute BTC/USDT low price reaching or dropping below $42,000 between Dec 21-27, 2026.",
@@ -5267,72 +5328,6 @@
           "Nairobi Water sends free bowsers as Dandora pipeline repairs continue - 5050 Markets Kenya",
           "Czechia's cloudiest December in 31 years: lowlands barely saw the sun - Around Prague",
           "Houthis and Yemen government trade blame after strike kills 17"
-        ]
-      }
-    },
-    {
-      "id": 4468,
-      "ts": "2026-12-23T14:32:09.527641+00:00",
-      "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
-      "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0415",
-      "p_blind": "0.0500",
-      "p_blended": "0.0460",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T17:15:50.641198+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires a mutually agreed ceasefire by Dec 31, 2026, lasting continuously for at least 10 calendar days.",
-        "base_rate": 0.15,
-        "bull_case": "International pressure and severe attrition could force a sudden diplomatic breakthrough and temporary holiday ceasefire before year-end.",
-        "bear_case": "Recent news highlights heavy fighting and severe skepticism from Ukraine, with zero credible indications of a lasting mutually agreed ceasefire going into effect and holding for 10 days by December 31.",
-        "summary_de": "Aktuelle Berichte über anhaltende schwere Angriffe und das Fehlen jeglicher Anzeichen für eine beidseitige Waffenruhe machen einen dauerhaften Waffenstillstand vor Jahresende äußerst unwahrscheinlich.",
-        "news_used": [
-          "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-          "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-          "Ukraine sees no signs Russia is preparing for holiday ceasefire - The New Voice of Ukraine"
-        ]
-      }
-    },
-    {
-      "id": 4467,
-      "ts": "2026-12-23T14:32:07.991033+00:00",
-      "market_id": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8910",
-      "p_blind": "0.0100",
-      "p_blended": "0.1460",
-      "confidence": "0.9500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T16:31:00.872049+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Das Marktresultat hängt vom offiziellen Staatsoberhaupt Venezuelas oder der UN-Anerkennung zum Stichtag ab.",
-        "base_rate": 0.05,
-        "bull_case": "Es gibt minimale theoretische Restchancen, dass das Regime sich unerwartet hält, trotz massiver internationaler und interner Umbrüche.",
-        "bear_case": "Aktuelle Nachrichten und Berichte (u.a. bezüglich US-Aktionen und 'New Management') deuten stark darauf hin, dass Maduro bereits entmachtet oder gefangen genommen wurde und nicht mehr im Amt ist.",
-        "summary_de": "Aktuelle Berichte belegen, dass Nicolás Maduro nicht mehr an der Macht ist, womit eine Fortführung seiner Amtszeit zum Jahresende ausgeschlossen erscheint.",
-        "news_used": [
-          "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times",
-          "Greenland leader unveils he drafted a contingency plan in case Trump captured him like Maduro - EL PAÍS English",
-          "GameChangers 2026: New Management, Same Criminal Order in Venezuela - InSight Crime",
-          "Greenland's government prepared in case the US captured its prime minister - ABC News & Headlines – Australian Broadcasting Corporation",
-          "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro - PBS"
         ]
       }
     }
@@ -6491,6 +6486,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3369,
+      "ts": "2026-12-23T17:32:23.354054+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1129,
+      "candidates_found": 53,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 85.85,
+      "errors": []
+    },
+    {
       "id": 3368,
       "ts": "2026-12-23T17:17:13.087443+00:00",
       "dry_run": 0,
@@ -6720,18 +6727,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 62.03,
-      "errors": []
-    },
-    {
-      "id": 3349,
-      "ts": "2026-12-23T11:16:46.822789+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1135,
-      "candidates_found": 65,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.02,
       "errors": []
     }
   ]
