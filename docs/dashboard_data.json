@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:02:19.816111+00:00",
+  "generated_at": "2026-12-23T18:17:18.270511+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2034,
     "brier_market_score": 0.1586,
     "brier_unique_markets": 331,
-    "total_forecasts": 4496,
+    "total_forecasts": 4498,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -154,13 +154,6 @@
       "equity": 10297.64,
       "cash": 10297.64,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T14:02:09.379384+00:00",
-      "equity": 10297.64,
-      "cash": 9897.06,
-      "deployed_pct": 3.89,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T14:17:19.215465+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T18:17:17.824430+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,73 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4498,
+      "ts": "2026-12-23T18:17:17.808324+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1375",
+      "p_blind": "0.2200",
+      "p_blended": "0.1663",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0323",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Contract resolves based on Binance 1-minute candle low price for BTC/USDT during December 2026. Standard spot market tracking.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin has already shown downside volatility touching near $41,000 recently, and high annualized volatility (~88%) combined with a 14.6% distance leaves open the possibility of a sharp liquidation wick before year-end.",
+        "bear_case": "Current spot price is comfortably above $46,000 with only a week remaining in December, meaning a drop to $40,000 requires a significant and rapid market crash under thin holiday liquidity.",
+        "summary_de": "Bitcoin handelt derzeit deutlich über 46.000 USD bei einer verbleibenden Restlaufzeit von weniger als zwei Wochen, wodurch ein Rücksetzer auf 40.000 USD zwar durch Krypto-Volatilität möglich, aber eher unwahrscheinlich bleibt.",
+        "news_used": [
+          "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - NewsBTC",
+          "Glassnode Sees Bitcoin Stuck in $41,000-$51,000 Range Through Year-End, Says Downtrend Remains Intact - bloomingbit",
+          "Bitcoin Rebounded Toward $51,000 After Dec. 5 Drop to $41,000 - www.tokenpost.com",
+          "Bitcoin Price Prediction 2027: Could BTC Fall Below $40,000 in January? - Coinpaper"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,864.60 (24h range: $44,949.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $40,000.00: -14.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.4d (1-sigma move = +/-13.4%, distance = 1.18 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4497,
+      "ts": "2026-12-23T18:17:16.271500+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4350",
+      "p_blind": "0.6500",
+      "p_blended": "0.5369",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.1069",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves to Yes if any Binance 1-minute BTC/USDT candle high reaches or exceeds $50,000 before the deadline.",
+        "base_rate": 0.55,
+        "bull_case": "Bitcoin is currently trading near $47,261 and has already touched $49,500 within the last 24 hours, requiring less than a 6% move to breach the $50,000 threshold with several days left in December.",
+        "bear_case": "Momentum may stall below psychological resistance, and high volatility could cause a downward correction away from the $50,000 level before the end of the month.",
+        "summary_de": "Bitcoin liegt nahe am Ziel von 50.000 USD und hat kürzlich bereits Kurse von fast 49.500 USD erreicht, womit die Wahrscheinlichkeit eines kurzen Durchbruchs vor Monatsende über 60 Prozent liegt.",
+        "news_used": [
+          "Can Bitcoin price reclaim $50,000 as US core inflation hits a three-year high? - Crypto News",
+          "Bitcoin Price Prediction: Anthropic’s AI Research Sparks a Rally — Can BTC Hit $50,000? - Coin Edition",
+          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,864.60 (24h range: $44,949.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +6.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.4d (1-sigma move = +/-13.4%, distance = 0.48 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 4496,
       "ts": "2026-12-23T18:02:19.472512+00:00",
@@ -4645,7 +4712,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T18:15:51.941131+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Based on Binance BTC/USDT 1-minute high candles between Dec 21 and Dec 27.",
@@ -4981,7 +5048,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T18:15:51.564685+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on Binance 1-minute candle high price for BTC/USDT through 11:59 PM ET on December 31.",
@@ -5265,62 +5332,6 @@
         "summary_de": "Bitcoin liegt derzeit rund 9,6 % über der Marke von 42.000 US-Dollar, was angesichts der hohen Volatilität und der verbleibenden Zeit bis zum 27. Dezember durch statistische Fat Tails durchaus erreichbar bleibt.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $46,463.70 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~89%).\nDistance from live spot to $42,000.00: -9.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-9.9%, distance = 1.02 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 4473,
-      "ts": "2026-12-23T15:47:00.182701+00:00",
-      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
-      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-26T04:59:00+00:00",
-      "market_price": "0.9050",
-      "p_blind": "0.8800",
-      "p_blended": "0.8984",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T17:15:51.494040+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves to No if the US takes specific qualifying military action (airstrike, missile strike directly impacting Iran) by Dec 25, 2026, 11:59 PM IST.",
-        "base_rate": 0.85,
-        "bull_case": "An existing effective ceasefire or de-escalation trend holds through the Christmas holidays, with no unexpected direct US kinetic strikes on Iranian soil.",
-        "bear_case": "Sudden escalation, proxy miscalculation, or retaliatory strikes trigger a US air or missile attack on Iran before the deadline.",
-        "summary_de": "Da keine aktuellen Berichte über US-Militärschläge gegen den Iran vorliegen und die Frist sehr kurz ist, bleibt ein Waffenstillstand am wahrscheinlichen Ende.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4472,
-      "ts": "2026-12-23T15:02:39.417902+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0855",
-      "p_blind": "0.1500",
-      "p_blended": "0.1002",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T16:31:00.752247+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on official head of state status on Dec 31, 2026, relying primarily on official government sources or UN protocol lists.",
-        "base_rate": 0.2,
-        "bull_case": "Delcy Rodríguez is a prominent regime figure and close ally of Nicolás Maduro, making her a plausible successor or interim leader if political shifts occur before the end of 2026.",
-        "bear_case": "Nicolás Maduro remains firmly in control of the executive apparatus and security forces, maintaining his position as head of state without stepping down.",
-        "summary_de": "Solange Nicolás Maduro die Macht in Venezuela behält, ist eine Präsidentschaft von Delcy Rodríguez zum Jahresende 2026 eher unwahrscheinlich, obwohl sie eine engste Vertraute bleibt.",
-        "news_used": []
       }
     }
   ],
@@ -6478,6 +6489,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3372,
+      "ts": "2026-12-23T18:17:17.825220+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1171,
+      "candidates_found": 64,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 89.33,
+      "errors": []
+    },
+    {
       "id": 3371,
       "ts": "2026-12-23T18:02:19.488641+00:00",
       "dry_run": 0,
@@ -6709,18 +6732,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 56.25,
-      "errors": []
-    },
-    {
-      "id": 3352,
-      "ts": "2026-12-23T12:02:15.714904+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1101,
-      "candidates_found": 67,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 67.21,
       "errors": []
     }
   ]
