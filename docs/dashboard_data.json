@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:17:13.753296+00:00",
+  "generated_at": "2026-12-23T16:32:11.251179+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2034,
     "brier_market_score": 0.1586,
     "brier_unique_markets": 331,
-    "total_forecasts": 4481,
+    "total_forecasts": 4483,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -154,13 +154,6 @@
       "equity": 10296.75,
       "cash": 10296.75,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T12:16:53.255805+00:00",
-      "equity": 10296.75,
-      "cash": 9897.06,
-      "deployed_pct": 3.88,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T12:32:04.001398+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T16:32:10.907286+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,67 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4483,
+      "ts": "2026-12-23T16:32:10.902870+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1850",
+      "p_blind": "0.3800",
+      "p_blended": "0.2605",
+      "confidence": "0.6500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0805",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance 1-minute candle high price for BTC/USDT through 11:59 PM ET on December 31.",
+        "base_rate": 0.4,
+        "bull_case": "Bitcoin recently traded near $49.6K and retains high intraday volatility (~88% annualized), leaving enough time for a rapid 12.2% upward spike before year-end.",
+        "bear_case": "BTC has pulled back to around $46,800 with waning momentum and odds below 50% even for $50K, making a push to $52,500 within ~8 days less probable given current market conditions.",
+        "summary_de": "Bitcoin wird nahe 46.800 USD gehandelt und müsste für ein Erreichen von 52.500 USD innerhalb der verbleibenden acht Tage des Monats stark steigen, was angesichts der jüngsten Kursabkühlung unwahrscheinlicher, aber mit hoher Volatilität nicht ausgeschlossen ist.",
+        "news_used": [
+          "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50% - Bitcoin News",
+          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $46,787.60 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $52,500.00: +12.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.5d (1-sigma move = +/-13.5%, distance = 0.85 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4482,
+      "ts": "2026-12-23T16:31:59.883451+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1505",
+      "p_blind": "0.1800",
+      "p_blended": "0.1587",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0087",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute candle Low price during December.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin experiences high volatility with 30-day realized volatility around 88%, and a 14.5% drop from current spot levels ($46,780) is well within historical fat-tail moves over a multi-day span.",
+        "bear_case": "With Bitcoin currently sitting safely above $46,000 and only about a week left in December, the required 14.5% downward flash crash must happen quickly without any active negative macro catalysts.",
+        "summary_de": "Da Bitcoin aktuell bei rund 46.780 USD notiert und nur noch wenige Tage im Dezember verbleiben, ist ein plötzlicher Rücksetzer um 14,5 % auf 40.000 USD zwar durch die hohe Volatilität möglich, aber eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,787.60 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $40,000.00: -14.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.5d (1-sigma move = +/-13.5%, distance = 1.16 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 4481,
       "ts": "2026-12-23T16:17:13.289950+00:00",
@@ -4764,7 +4825,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T16:31:01.976863+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based on the specific post counter on Polymarket's tracker for the exact timeframe between Dec 18 and Dec 25, 2026.",
@@ -4849,7 +4910,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T16:31:00.752247+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution depends on official head of state status on Dec 31, 2026, relying primarily on official government sources or UN protocol lists.",
@@ -4877,7 +4938,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T16:31:01.370382+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear rules based on Binance BTC/USDT 1-minute candle Low prices.",
@@ -4910,7 +4971,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T16:31:00.259468+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET, with style control off.",
@@ -5012,7 +5073,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T16:31:00.872049+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Das Marktresultat hängt vom offiziellen Staatsoberhaupt Venezuelas oder der UN-Anerkennung zum Stichtag ab.",
@@ -5144,7 +5205,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T16:31:01.370382+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules rely strictly on Binance 1-minute candle Low prices for BTC/USDT through 11:59 PM ET on December 31, 2026.",
@@ -5285,72 +5346,6 @@
           "Czechia's cloudiest December in 31 years: lowlands barely saw the sun - Around Prague",
           "Houthis and Yemen government trade blame after strike kills 17"
         ]
-      }
-    },
-    {
-      "id": 4458,
-      "ts": "2026-12-23T12:47:07.870907+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1350",
-      "p_blind": "0.3800",
-      "p_blended": "0.2036",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0736",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T15:45:49.486088+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic has consistently demonstrated top-tier model performance with Claude iterations and strong engineering capabilities in specialized domains.",
-        "bear_case": "OpenAI, Google (Gemini), and open-source models remain extremely competitive, and Google or OpenAI may hold the #1 rank at the exact cutoff time.",
-        "summary_de": "Anthropic konkurriert hart an der Spitze der KI-Modelle, aber die starke Konkurrenz durch OpenAI und Google lässt den Ausgang auf dem Chatbot Arena Leaderboard offen.",
-        "news_used": [
-          "OpenAI and Anthropic pursue costly deals for advanced AI access - Chosunbiz",
-          "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure - Yahoo Finance",
-          "Crypto Morning Brief: NVIDIA Drafts Emergency Succession Plan, Anthropic Publishes Cryptography Research Notebook Repos… - 深潮TechFlow",
-          "Anthropic’s ‘paranoid’ AI agents lie, cheat and deceive more than the company realised - Startup Daily",
-          "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - The Motley Fool",
-          "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working - Yahoo Finance"
-        ]
-      }
-    },
-    {
-      "id": 4457,
-      "ts": "2026-12-23T12:47:05.648740+00:00",
-      "market_id": "0x01de7d75cb6763a9d52af81a9ebb43b14c000000000000000000000000000000",
-      "question": "Will Bitcoin reach $50,000 December 21-27?",
-      "category": "crypto",
-      "end_date": "2026-12-28T05:00:00+00:00",
-      "market_price": "0.3650",
-      "p_blind": "0.6500",
-      "p_blended": "0.4626",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.1026",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T14:15:51.593344+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute candle high price for BTC/USDT during the specified UTC/ET window.",
-        "base_rate": 0.58,
-        "bull_case": "Bitcoin trades near $47,335 and recently touched $49,500, needing less than a 1.5% upward surge to cross $50,000 within the remaining time frame given high cryptocurrency volatility.",
-        "bear_case": "Downward momentum or consolidation below $49,500 prevents the price from reaching the $50,000 threshold before the December 27 deadline.",
-        "summary_de": "Bitcoin handelt nahe der Marke von 47.335 USD und benötigt nur einen geringen Anstieg, um das Ziel von 50.000 USD im verbleibenden Zeitraum zu erreichen.",
-        "news_used": [
-          "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers - RG.org"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,335.20 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +5.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-10.0%, distance = 0.55 sigma): Gaussian one-touch ('dip/reach/hi"
       }
     }
   ],
@@ -6508,6 +6503,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3366,
+      "ts": "2026-12-23T16:32:10.908147+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1108,
+      "candidates_found": 70,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 71.94,
+      "errors": []
+    },
+    {
       "id": 3365,
       "ts": "2026-12-23T16:17:13.294146+00:00",
       "dry_run": 0,
@@ -6741,21 +6748,6 @@
       "duration_sec": 77.19,
       "errors": [
         "Forecaster error for 0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
-    },
-    {
-      "id": 3346,
-      "ts": "2026-12-23T10:32:14.604052+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1101,
-      "candidates_found": 73,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.35,
-      "errors": [
-        "Forecaster error for 0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-        "Forecaster error for 0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     }
   ]
