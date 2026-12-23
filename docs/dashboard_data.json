@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:31:51.959070+00:00",
+  "generated_at": "2026-12-23T08:46:58.565049+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2024,
     "brier_market_score": 0.16,
     "brier_unique_markets": 328,
-    "total_forecasts": 4429,
+    "total_forecasts": 4431,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -160,13 +160,6 @@
       "equity": 9982.58,
       "cash": 9982.58,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T05:31:46.139017+00:00",
-      "equity": 9982.2,
-      "cash": 9897.06,
-      "deployed_pct": 0.85,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T05:46:44.078648+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T08:46:58.188126+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,72 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4431,
+      "ts": "2026-12-23T08:46:58.177854+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2450",
+      "p_blind": "0.3500",
+      "p_blended": "0.2911",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0511",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1m candle High price >= $52,500 by December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin recently touched nearly $49.6K, and high crypto volatility (~88% annualized) combined with heavy fat tails leaves plenty of room for an 11.3% upward spike before December ends.",
+        "bear_case": "Current spot is around $47.2K with fading momentum below $50K odds, and remaining time in December is very short (under 7 days), making a $5.3K rally less likely.",
+        "summary_de": "Bitcoin liegt aktuell bei rund 47.170 USD und müsste innerhalb der restlichen Tage im Dezember noch um über 11 % auf 52.500 USD steigen, was angesichts der nachlassenden Dynamik eine hohe Hürde darstellt.",
+        "news_used": [
+          "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50% - Bitcoin News"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,176.90 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $52,500.00: +11.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.8d (1-sigma move = +/-13.7%, distance = 0.78 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4430,
+      "ts": "2026-12-23T08:46:54.061334+00:00",
+      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+      "question": "Will the U.S. invade Cuba in 2026?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0500",
+      "p_blind": "0.0300",
+      "p_blended": "0.0377",
+      "confidence": "0.9000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0123",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires actual military offensive establishing control over Cuban land territory by Dec 31, 2026; rhetoric or naval blockades do not suffice.",
+        "base_rate": 0.01,
+        "bull_case": "Recent media reports indicate heightened tensions, covert regime change planning by Trump administration officials, and increased US military presence and exercises near Cuba.",
+        "bear_case": "A full-scale amphibious or land invasion of Cuba by the United States would represent an unprecedented geopolitical escalation with massive international and domestic political fallout, making it an extreme tail-risk event.",
+        "summary_de": "Trotz zunehmender Spannungen und Berichten über militärische Übungen in der Nähe von Kuba bleibt eine tatsächliche US-Invasion ein extrem unwahrscheinliches historisches Ereignis.",
+        "news_used": [
+          "Trump vs Cuba: What would happen if the US invaded the island nation? - Firstpost",
+          "US sends more troops, resources near Cuba as tensions grow - KCRA",
+          "Why are tensions high between the US and Cuba right now? - BBC",
+          "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans - The Intercept",
+          "Is Trump Preparing to Attack Cuba During the Holidays? - The New Republic",
+          "‘Cuba Is Not a Threat to Anyone’: Invasion Fears Grow as Pentagon Conducts Training Exercises Off Cuban Coast - Common Dreams"
+        ]
+      }
+    },
     {
       "id": 4429,
       "ts": "2026-12-23T08:16:36.036004+00:00",
@@ -5162,7 +5228,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T06:31:00.317731+00:00",
+      "last_checked_ts": "2026-12-23T08:45:47.839184+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Bestimmt durch das Erreichen von $50.000 auf Binance BTC/USDT im 1-Minuten-Kerzen-High während des definierten Zeitraums.",
@@ -5286,7 +5352,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T06:30:59.986732+00:00",
+      "last_checked_ts": "2026-12-23T08:45:47.535231+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear criteria requiring a named or IMO-numbered commercial merchant vessel to be struck or seized by Houthi forces before the end of the year.",
@@ -5297,64 +5363,6 @@
         "news_used": [
           "What we know about Ukraine's new ballistic missile"
         ]
-      }
-    },
-    {
-      "id": 4406,
-      "ts": "2026-12-23T03:46:38.569666+00:00",
-      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001100",
-      "question": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
-      "category": "politics",
-      "end_date": "2026-12-25T17:00:00+00:00",
-      "market_price": "0.0650",
-      "p_blind": "0.1800",
-      "p_blended": "0.0855",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T08:30:55.571836+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based on the specific Polymarket Xtracker counter between Dec 18 and Dec 25, 2026, excluding direct replies.",
-        "base_rate": 0.25,
-        "bull_case": "Elon Musk's normal posting frequency over an 8-day period can occasionally fall precisely into the 340-359 range if he maintains a steady average of around 45-50 posts per day.",
-        "bear_case": "Tweet counts are highly volatile and dependent on his unpredictable daily engagement, making a specific narrow bin of 20 tweets statistically unlikely compared to all other outcomes.",
-        "summary_de": "Die Wahrscheinlichkeit für exakt 340 bis 359 Tweets ist gering, da Elon Musks Aktivität stark schwankt und schmale Intervalle statistisch schwer zu treffen sind.",
-        "news_used": [
-          "2 SpaceX shares arrive in millions of Trump Accounts for children"
-        ]
-      }
-    },
-    {
-      "id": 4405,
-      "ts": "2026-12-23T03:46:37.403602+00:00",
-      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
-      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-      "category": "geopolitics",
-      "end_date": "2026-12-26T04:59:00+00:00",
-      "market_price": "0.9050",
-      "p_blind": "0.9000",
-      "p_blended": "0.9036",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T06:45:48.763001+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify clear inclusion and exclusion criteria for qualifying military actions (air strikes, surface-to-surface missile strikes impacting Iran).",
-        "base_rate": 0.85,
-        "bull_case": "Current ceasefire has held and no major escalations or strikes have been reported with only two days remaining until the deadline.",
-        "bear_case": "Sudden escalations or intelligence reports could provoke a sudden US air strike or missile strike on Iranian soil before December 25.",
-        "summary_de": "Da der Waffenstillstand bisher gehalten hat und nur noch wenige Tage bis zum Fristende verbleiben, ist ein US-Militärschlag unwahrscheinlich.",
-        "news_used": []
       }
     }
   ],
@@ -6512,6 +6520,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3340,
+      "ts": "2026-12-23T08:46:58.188943+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1146,
+      "candidates_found": 65,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.04,
+      "errors": []
+    },
+    {
       "id": 3339,
       "ts": "2026-12-23T08:31:51.249410+00:00",
       "dry_run": 0,
@@ -6737,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.62,
-      "errors": []
-    },
-    {
-      "id": 3320,
-      "ts": "2026-12-23T03:02:18.659123+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1129,
-      "candidates_found": 70,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 75.17,
       "errors": []
     }
   ]
