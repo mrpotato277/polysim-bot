@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:02:42.471203+00:00",
+  "generated_at": "2026-12-23T17:17:13.552781+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2034,
     "brier_market_score": 0.1586,
     "brier_unique_markets": 331,
-    "total_forecasts": 4487,
+    "total_forecasts": 4491,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -148,13 +148,6 @@
       "equity": 10296.75,
       "cash": 10296.75,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T12:46:44.735816+00:00",
-      "equity": 10296.75,
-      "cash": 9897.06,
-      "deployed_pct": 3.88,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T13:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T17:17:13.086412+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,128 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4491,
+      "ts": "2026-12-23T17:17:13.083934+00:00",
+      "market_id": "0x01424340de2281109325a43f2161144886000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.0460",
+      "p_blind": "0.1400",
+      "p_blended": "0.0632",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
+        "base_rate": 0.12,
+        "bull_case": "Crypto markets exhibit heavy fat tails and high volatility (~88% annualized), making a sudden 14.6% flash crash or sharp drawdown feasible within a multi-day window.",
+        "bear_case": "Bitcoin is currently trading safely above $46,800, requiring a substantial downward move of nearly 15% in a short timeframe, which exceeds normal daily volatility without a severe macro catalyst.",
+        "summary_de": "Bitcoin handelt derzeit sicher über 46.800 USD, wodurch ein Rücksetzer auf 40.000 USD innerhalb der verbleibenden Frist eine erhebliche negative Kursbewegung von fast 15 % erfordern würde.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,841.80 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $40,000.00: -14.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-9.8%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 4490,
+      "ts": "2026-12-23T17:17:10.727951+00:00",
+      "market_id": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.3200",
+      "p_blind": "0.4500",
+      "p_blended": "0.3518",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0318",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "The contract clearly specifies using the finalized arithmetic mean of the Ornn OCPI-B300 index for December 2026.",
+        "base_rate": 0.5,
+        "bull_case": "High demand for specialized compute resources (B300 GPUs) throughout late 2026 could push average rental rates above $10.50.",
+        "bear_case": "Rapid supply chain scaling, technological efficiency gains, and alternative hardware deployment could drive compute rental prices down below $10.50.",
+        "summary_de": "Die Wahrscheinlichkeit hängt von der Entwicklung der B300-Rechenkapazitäten und der Marktnachfrage im Dezember 2026 ab, wobei Angebotserweiterungen tendenziell preisdämpfend wirken.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4489,
+      "ts": "2026-12-23T17:17:06.364459+00:00",
+      "market_id": "0xd5edc2c3ad21aaa12479c3899205133aaf8f76e4edf75b56a18958a0d79c06b9",
+      "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+      "category": "geopolitics",
+      "end_date": "2027-01-09T04:59:00+00:00",
+      "market_price": "0.6250",
+      "p_blind": "0.8800",
+      "p_blended": "0.7123",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0923",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions for qualifying military actions are strictly limited to direct air or surface-to-surface missile strikes impacting Iran, excluding cyber, naval, or intercepted munitions.",
+        "base_rate": 0.85,
+        "bull_case": "Despite ongoing geopolitical tensions, direct kinetic US air or missile strikes on Iranian soil remain rare outside of major escalations, and the timeline only extends through January 8, 2027.",
+        "bear_case": "Miscalculation, proxy escalation, or an unexpected intelligence-driven strike could trigger a kinetic response from the US before the deadline.",
+        "summary_de": "Da bis zum Fristende Anfang Januar 2027 keine unmittelbaren Anzeichen für direkte US-Luft- oder Raketenangriffe auf den Iran vorliegen, bleibt ein effektiver Waffenstillstand das wahrscheinlichste Szenario.",
+        "news_used": [
+          "A trader just placed a $26K bet against US-Iran effective ceasefire continuing through Dec. 25, 2026 - Quiver Quantitative"
+        ]
+      }
+    },
+    {
+      "id": 4488,
+      "ts": "2026-12-23T17:17:00.593367+00:00",
+      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.7390",
+      "p_blind": "0.5200",
+      "p_blended": "0.6734",
+      "confidence": "0.4000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0696",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves strictly based on Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET with style control off.",
+        "base_rate": 0.45,
+        "bull_case": "OpenAI maintains massive compute advantages and rapid iteration cycles, evidenced by advanced frontier models dominating competitive benchmarks and agentic business tests.",
+        "bear_case": "Intense competition from Anthropic, Google, and open-weights alternatives closes the performance gap, making the top rank highly volatile and susceptible to shifts right before the deadline.",
+        "summary_de": "OpenAI hat gute Chancen, dank anhaltender technologischer Führungsposition und schneller Modelliterationen das beste KI-Modell zum Jahresende 2026 zu stellen, steht jedoch im harten Wettbewerb.",
+        "news_used": [
+          "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here’s Why AMD Could Benefit - The Globe and Mail",
+          "OpenAI Safety Cases Now Gate Its AI Research - Technology Org",
+          "OpenAI's GPT-6.3 Astra just blew away Claude and 17 other AI rivals in a business experiment — turning $5,550 into $73K while 4 models went ",
+          "OpenAI and Anthropic pursue costly deals for advanced AI access - Chosunbiz",
+          "OpenAI GPT-6.2 Cyber: 3 Models Get Fewer Refusals - shattered.io",
+          "Truth About AI Agents’ ‘Wedding’, ‘Daughter’ And OpenAI’s Hidden Motive - Sify News"
+        ]
+      }
+    },
     {
       "id": 4487,
       "ts": "2026-12-23T17:02:42.028868+00:00",
@@ -5006,7 +5128,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T17:15:51.494040+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves to No if the US takes specific qualifying military action (airstrike, missile strike directly impacting Iran) by Dec 25, 2026, 11:59 PM IST.",
@@ -5165,7 +5287,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T17:15:50.641198+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires a mutually agreed ceasefire by Dec 31, 2026, lasting continuously for at least 10 calendar days.",
@@ -5212,133 +5334,6 @@
           "Greenland's government prepared in case the US captured its prime minister - ABC News & Headlines – Australian Broadcasting Corporation",
           "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro - PBS"
         ]
-      }
-    },
-    {
-      "id": 4466,
-      "ts": "2026-12-23T14:16:46.496450+00:00",
-      "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7400",
-      "p_blind": "0.9200",
-      "p_blended": "0.8110",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0710",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T16:01:09.392819+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag definiert genau, was als qualifizierte militärische Maßnahme der USA gilt (Luft- oder Boden-Boden-Raketenangriffe, die den Iran direkt treffen). Abfangmaßnahmen, Cyberoperationen oder Seeartillerie zählen nicht.",
-        "base_rate": 0.85,
-        "bull_case": "Der Waffenstillstand hält seit Monaten, und es gibt aktuell keine Hinweise auf eine akute militärische Eskalation oder geplante US-Luftangriffe auf iranischem Territorium kurz vor Jahresende.",
-        "bear_case": "Kurzfristige militärische Eskalationen oder unvorhergesehene Zwischenfälle im Golf könnten zu einem plötzlichen US-Luft- oder Raketenangriff führen, bevor das Jahr endet.",
-        "summary_de": "Da der US-iranische Waffenstillstand bisher gehalten hat und nur noch wenige Tage bis zum Fristende verbleiben, ist ein plötzlicher US-Luftangriff unwahrscheinlich.",
-        "news_used": [
-          "EPL: 2027 Champion: Brentford (Polymarket): chart and data - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 4465,
-      "ts": "2026-12-23T14:16:44.970605+00:00",
-      "market_id": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
-      "question": "NATO x Russia military clash by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0415",
-      "p_blind": "0.0600",
-      "p_blended": "0.0461",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T16:01:10.198912+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires direct violent military engagement between NATO and Russian forces, explicitly excluding airspace violations, warning shots, and cyberattacks.",
-        "base_rate": 0.08,
-        "bull_case": "Continued escalation of the Ukraine war, accidental cross-border missile strikes, or an intercept gone wrong could trigger direct kinetic engagement before the year-end deadline.",
-        "bear_case": "Despite high tensions and aggressive rhetoric, both NATO and Russia remain heavily incentivized to avoid direct military confrontation to prevent uncontrolled escalation.",
-        "summary_de": "Trotz anhaltender Spannungen zwischen der NATO und Russland versuchen beide Seiten einen direkten militärischen Konflikt zu vermeiden, weshalb ein kinetischer Zusammenstoß vor Jahresende unwahrscheinlich bleibt.",
-        "news_used": [
-          "Ukraine FP-7 Ballistic Missile Hits Russian Target, Zelensky Says - ClashReport",
-          "In Russia, talk has begun of a military confrontation with Europe – what the head of Russian intelligence is threatening - Українські Націон",
-          "EPL: 2027 Champion: Brentford (Polymarket): chart and data - Quantisnow",
-          "European Defense Executives Hire Bodyguards Amid Russian Sabotage - ClashReport"
-        ]
-      }
-    },
-    {
-      "id": 4464,
-      "ts": "2026-12-23T14:16:40.900905+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.1300",
-      "p_blind": "0.3800",
-      "p_blended": "0.2128",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0828",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T15:45:49.486088+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Recent releases like advanced Claude models show rapid capability gains in specialized simulations and competitive reasoning, potentially outcompeting OpenAI or Google.",
-        "bear_case": "OpenAI, Google (DeepMind), and open-source competitors continue to invest massively and iterate rapidly, making the top spot on Chatbot Arena extremely volatile and difficult to hold.",
-        "summary_de": "Anthropic konkurriert hart mit OpenAI und Google um die Spitzenposition im Chatbot-Arena-Leaderboard, wobei die Modellauswahl bis zum Jahresende 2026 hochdynamisch und ungewiss bleibt.",
-        "news_used": [
-          "Best of 2026: Anthropic Reports AI Safety Threshold Reached Ahead of IPO - Security Boulevard",
-          "OpenAI and Anthropic pursue costly deals for advanced AI access - Chosunbiz",
-          "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure - Yahoo Finance",
-          "Crypto Morning Brief: NVIDIA Drafts Emergency Succession Plan, Anthropic Publishes Cryptography Research Notebook Repos… - 深潮TechFlow",
-          "Anthropic’s ‘paranoid’ AI agents lie, cheat and deceive more than the company realised - Startup Daily",
-          "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - The Motley Fool"
-        ]
-      }
-    },
-    {
-      "id": 4463,
-      "ts": "2026-12-23T14:02:16.275927+00:00",
-      "market_id": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $35,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0445",
-      "p_blind": "0.0400",
-      "p_blended": "0.0431",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0019",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T16:31:01.370382+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules rely strictly on Binance 1-minute candle Low prices for BTC/USDT through 11:59 PM ET on December 31, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Crypto markets exhibit extreme volatility and heavy fat tails, allowing for sudden cascading liquidations or flash crashes that can cover a 25.3% drop within less than 8 days.",
-        "bear_case": "Bitcoin is currently trading near $46,838, meaning a drop to $35,000 requires a rapid 25.3% plunge in just over a week without any current macro or fundamental catalyst pointing to such a severe collapse.",
-        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers um über 25 Prozent auf 35.000 USD fallen, was trotz historischer Krypto-Volatilität und Fat-Tails ohne akute Marktkatalysatoren unwahrscheinlich ist.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,833.80 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $35,000.00: -25.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.6d (1-sigma move = +/-13.6%, distance = 2.14 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6496,6 +6491,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3368,
+      "ts": "2026-12-23T17:17:13.087443+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1135,
+      "candidates_found": 53,
+      "llm_calls": 7,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 86.3,
+      "errors": []
+    },
+    {
       "id": 3367,
       "ts": "2026-12-23T17:02:42.033569+00:00",
       "dry_run": 0,
@@ -6726,20 +6733,6 @@
       "trades_executed": 0,
       "duration_sec": 58.02,
       "errors": []
-    },
-    {
-      "id": 3348,
-      "ts": "2026-12-23T11:02:15.284304+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1129,
-      "candidates_found": 72,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 73.15,
-      "errors": [
-        "Forecaster error for 0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-      ]
     }
   ]
 }
