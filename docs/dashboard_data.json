@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:32:30.128313+00:00",
+  "generated_at": "2026-12-23T07:46:59.772139+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1662,
-    "brier_resolved_count": 2867,
-    "brier_blind_score": 0.2046,
-    "brier_market_score": 0.1616,
-    "brier_unique_markets": 324,
-    "total_forecasts": 4423,
+    "brier_score": 0.1653,
+    "brier_resolved_count": 2874,
+    "brier_blind_score": 0.2035,
+    "brier_market_score": 0.1607,
+    "brier_unique_markets": 326,
+    "total_forecasts": 4425,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -160,13 +160,6 @@
       "equity": 9985.04,
       "cash": 9985.04,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T04:17:07.965215+00:00",
-      "equity": 9983.56,
-      "cash": 9897.06,
-      "deployed_pct": 0.87,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T04:31:50.563203+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T07:46:59.445631+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,67 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4425,
+      "ts": "2026-12-23T07:46:59.442042+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1150",
+      "p_blind": "0.2800",
+      "p_blended": "0.1508",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on Binance 1-minute candle high price for BTC/USDT before December 31, 11:59 PM ET.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin's high volatility (~88% annualized) means a ~16.3% rally is well within historical multi-day swings, especially during crypto bull runs or short squeezes.",
+        "bear_case": "Current spot is around $47,300 with only about 8 days remaining until the deadline, requiring a significant momentum shift and break above local resistance levels.",
+        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers noch etwa 16 Prozent steigen, was angesichts der hohen Volatilität möglich, aber mangels starker kurzfristiger Katalysatoren unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,309.40 (24h range: $44,792.00 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $55,000.00: +16.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.9d (1-sigma move = +/-13.8%, distance = 1.09 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4424,
+      "ts": "2026-12-23T07:46:57.925870+00:00",
+      "market_id": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
+      "question": "Israel x Iran ceasefire continues through December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.9350",
+      "p_blind": "0.8500",
+      "p_blended": "0.8994",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify clear definitions for qualifying military actions (air strikes, missile/drone strikes directly impacting the other country) before Dec 31, 11:59 PM IRST.",
+        "base_rate": 0.7,
+        "bull_case": "Recent diplomatic meetings between the new Israeli PM Eisenkot and US President Trump indicate no immediate plans for military action against Iran, lowering the likelihood of a strike before the year ends.",
+        "bear_case": "Geopolitical tensions between Israel and Iran remain inherently volatile, and an unannounced retaliatory strike or miscalculation could occur within the remaining days of December.",
+        "summary_de": "Da US-Präsident Trump nach dem Treffen mit dem israelischen Premier Eisenkot erklärte, dass kurzfristig keine Militäraktionen gegen Iran geplant sind, ist ein Fortbestehen des Waffenstillstands bis Jahresende sehr wahrscheinlich.",
+        "news_used": [
+          "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda"
+        ]
+      }
+    },
     {
       "id": 4423,
       "ts": "2026-12-23T07:32:29.692591+00:00",
@@ -4940,7 +5001,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T07:45:51.933717+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binary condition based on Binance 1-minute candle high reaching or exceeding $52,500 before end of December.",
@@ -5031,7 +5092,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T05:01:26.715208+00:00",
+      "last_checked_ts": "2026-12-23T07:45:52.256722+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution is based strictly on Binance 1-minute BTC/USDT high candles between Dec 21 and Dec 27, 2026.",
@@ -5296,68 +5357,6 @@
           "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,302.30 (24h range: $44,595.80 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $42,500.00: -10.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.1d (1-sigma move = +/-13.9%, distance = 0.77 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4400,
-      "ts": "2026-12-23T03:02:15.114010+00:00",
-      "market_id": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0965",
-      "p_blind": "0.1500",
-      "p_blended": "0.1088",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T05:45:52.338092+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution depends on official head of state status on Dec 31, 2026, relying primarily on official government or UN protocol designation.",
-        "base_rate": 0.15,
-        "bull_case": "As a key regime figure and current Vice President, Delcy Rodríguez could ascend to the presidency if Nicolás Maduro steps down or leaves office.",
-        "bear_case": "Nicolás Maduro maintains a tight grip on power despite international pressure, and historical authoritarian continuity heavily favors the incumbent remaining in office.",
-        "summary_de": "Trotz möglicher interner Regierungsänderungen bleibt der Status quo unter Nicolás Maduro historisch am wahrscheinlichsten, weshalb eine Präsidentschaft von Delcy Rodríguez zum Jahresende 2026 ein geringeres, aber plausibles Risiko darstellt.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4399,
-      "ts": "2026-12-23T03:02:11.826376+00:00",
-      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0775",
-      "p_blind": "0.4500",
-      "p_blended": "0.1554",
-      "confidence": "0.6000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T05:45:51.583137+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based strictly on the Chatbot Arena LLM Leaderboard rank with style control off on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.4,
-        "bull_case": "Google's aggressive scaling and recent Gemini advancements position them competitively at the top of the Chatbot Arena leaderboard.",
-        "bear_case": "OpenAI, Anthropic, and open-source competitors consistently push out highly competitive frontier models that frequently edge out Google for the #1 Chatbot Arena spot.",
-        "summary_de": "Googles starke Position im Bereich großer Sprachmodelle bietet Chancen auf den ersten Platz, allerdings bleibt die Konkurrenz durch OpenAI und Anthropic extrem intensiv.",
-        "news_used": [
-          "From Google Gemini To Claude: 5 Best Free ChatGPT Alternatives In 2027 - Mashable India",
-          "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? - The Motley Fool",
-          "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model - The Motley Fool",
-          "Another AI employee leaves Google over frontier pacing concerns - TechCrunch",
-          "Top 10 Best AI Video Generators in 2027: The Tools Worth Using After Sora's Shutdown Reshaped the Market - International Business Times Aust"
-        ]
       }
     }
   ],
@@ -6515,6 +6514,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3336,
+      "ts": "2026-12-23T07:46:59.446352+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1123,
+      "candidates_found": 64,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 70.03,
+      "errors": []
+    },
+    {
       "id": 3335,
       "ts": "2026-12-23T07:32:29.699796+00:00",
       "dry_run": 0,
@@ -6740,18 +6751,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 74.14,
-      "errors": []
-    },
-    {
-      "id": 3316,
-      "ts": "2026-12-23T01:47:08.052518+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1146,
-      "candidates_found": 72,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 82.73,
       "errors": []
     }
   ]
