@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:17:14.995970+00:00",
+  "generated_at": "2026-12-23T23:32:03.664914+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2028,
     "brier_market_score": 0.1582,
     "brier_unique_markets": 332,
-    "total_forecasts": 4537,
+    "total_forecasts": 4539,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -148,13 +148,6 @@
       "equity": 10298.73,
       "cash": 10298.73,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T18:32:07.487505+00:00",
-      "equity": 10298.73,
-      "cash": 10288.06,
-      "deployed_pct": 0.1,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T18:47:33.509009+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T23:32:03.319035+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,63 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4539,
+      "ts": "2026-12-23T23:32:03.316338+00:00",
+      "market_id": "0xfe1c00ef5583143875abb67bef9254a7e1a2afeb48ff83926c3c61ff947a927d",
+      "question": "Will Solana dip to $50 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1480",
+      "p_blind": "0.2200",
+      "p_blended": "0.1669",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0239",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based strictly on Binance SOL/USDT 1-minute candle 'Low' prices up to Dec 31, 2026, 23:59 ET.",
+        "base_rate": 0.25,
+        "bull_case": "Solana trades at $59.15, leaving only a 15.5% drop needed. Given high crypto volatility (approx 84% annualized), sharp flash crashes or macro shocks before year-end could easily breach the $50 mark.",
+        "bear_case": "With only days remaining until year-end and current support holding near $57, the distance of 15.5% requires a significant downward impulse in a very short window, making it less likely to touch $50 before expiry.",
+        "summary_de": "Solana notiert aktuell bei rund 59 USD, wodurch ein Rücksetzer auf 50 USD vor Jahresende bei hoher Krypto-Volatilität durchaus im Bereich des Möglichen liegt, wenn auch die verbleibende Zeit sehr knapp ist.",
+        "news_used": [],
+        "market_data": "SOL/USD live spot (Kraken): $59.15 (24h range: $57.85 - $60.70, 30d realized annualized vol: ~84%).\nDistance from live spot to $50.00: -15.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.2d (1-sigma move = +/-12.6%, distance = 1.33 sigma): Gaussian one-touch ('dip/reach/hit') baseline ~1"
+      }
+    },
+    {
+      "id": 4538,
+      "ts": "2026-12-23T23:32:01.702794+00:00",
+      "market_id": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.2850",
+      "p_blind": "0.5000",
+      "p_blended": "0.3247",
+      "confidence": "0.3000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0447",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on the arithmetic mean of finalized daily settled values of the Ornn OCPI-B300 index for December 2026 as published on data.ornn.com.",
+        "base_rate": 0.5,
+        "bull_case": "High demand for specialized compute resources and AI workloads throughout late 2026 pushes the B300 rental price index consistently above $10.50.",
+        "bear_case": "Rapid efficiency gains, increased supply of competing hardware, or a cyclical cooling in compute demand drags the average rental price below the $10.50 threshold.",
+        "summary_de": "Da keine aktuellen Daten oder Nachrichten zum Dezember 2026 vorliegen, liegt die Wahrscheinlichkeit für einen durchschnittlichen Mietpreis über 10,50 USD auf Basis der Unsicherheit bei 50 Prozent.",
+        "news_used": []
+      }
+    },
+    {
       "id": 4537,
       "ts": "2026-12-23T23:17:14.571987+00:00",
       "market_id": "0x5c275b48d0530e1543d893a10ba14f8d9d1f07fe791f018e1b5fc7c49734f339",
@@ -4579,7 +4636,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T23:30:56.394000+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Index data for December 2026 is based on daily settled values published on data.ornn.com.",
@@ -5287,68 +5344,6 @@
           "Deadly Russian strike on Kyiv damages residential buildings and a school",
           "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers - RG.org",
           "Czechia's cloudiest December in 31 years: lowlands barely saw the sun - Around Prague"
-        ]
-      }
-    },
-    {
-      "id": 4514,
-      "ts": "2026-12-23T19:46:46.911694+00:00",
-      "market_id": "0x761ceb9a1dbb258f8583e7ad91256293a7f1a1b35972f1a06e9778c449649450",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.70?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.9450",
-      "p_blind": "0.2000",
-      "p_blended": "0.8523",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T23:16:06.400887+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag hängt direkt vom Ornn OCPI-H100 Index für den Dezember 2026 ab, der eindeutig definiert und von data.ornn.com beziehbar ist.",
-        "base_rate": 0.25,
-        "bull_case": "Anhaltend hohe Nachfrage nach KI-Infrastruktur könnte die H100-Mietpreise über dem Schwellenwert von 2,70 $ halten.",
-        "bear_case": "Kontinuierlicher technologischer Fortschritt, Effizienzsteigerungen und neuere GPU-Generationen (wie Blackwell) führen zu einem stetigen Preisverfall bei älteren H100-Instanzen.",
-        "summary_de": "Der langfristige Preisverfall von KI-Rechenleistung durch technologische Innovationen spricht dafür, dass der durchschnittliche H100-Mietpreis im Dezember 2026 unter 2,70 Dollar liegen wird.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4513,
-      "ts": "2026-12-23T19:46:44.144029+00:00",
-      "market_id": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0765",
-      "p_blind": "0.4200",
-      "p_blended": "0.1533",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T21:31:00.392110+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on Chatbot Arena leaderboard rank on Dec 31, 2026, 12:00 PM ET with style control off.",
-        "base_rate": 0.35,
-        "bull_case": "Google's rapid iterations (such as Gemini Helium/Hydrogen updates) position them strongly to capture or share the top spot on the Chatbot Arena leaderboard by the end of December 2026.",
-        "bear_case": "OpenAI and Anthropic maintain aggressive release cycles and continue to dominate the top ranks of the Chatbot Arena leaderboard, keeping Google in a competitive struggle for the number one spot.",
-        "summary_de": "Obwohl Google mit neuen Gemini-Modellen stark aufholt, bleibt der Wettbewerb mit OpenAI und Anthropic an der Spitze der Chatbot Arena extrem ausgeglichen.",
-        "news_used": [
-          "Gemini Helium vs Hydrogen – What Google Says Changed - Meteora Web",
-          "OpenAI Went From 3% to Favorite in the Bet on 2026's Best AI Model - Memeburn",
-          "From Google Gemini To Claude: 5 Best Free ChatGPT Alternatives In 2027 - Mashable India",
-          "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? - The Motley Fool",
-          "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model - The Motley Fool"
         ]
       }
     }
@@ -6507,6 +6502,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3390,
+      "ts": "2026-12-23T23:32:03.319953+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1191,
+      "candidates_found": 57,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 69.94,
+      "errors": []
+    },
+    {
       "id": 3389,
       "ts": "2026-12-23T23:17:14.573946+00:00",
       "dry_run": 0,
@@ -6741,18 +6748,6 @@
       "errors": [
         "Forecaster error for 0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 3370,
-      "ts": "2026-12-23T17:47:00.367038+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1124,
-      "candidates_found": 61,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 73.67,
-      "errors": []
     }
   ]
 }
