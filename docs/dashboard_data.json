@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:16:47.115888+00:00",
+  "generated_at": "2026-12-23T11:31:56.505437+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2045,
     "brier_market_score": 0.1595,
     "brier_unique_markets": 329,
-    "total_forecasts": 4451,
+    "total_forecasts": 4453,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -160,13 +160,6 @@
       "equity": 9951.7,
       "cash": 9951.7,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T08:17:14.782235+00:00",
-      "equity": 9953.07,
-      "cash": 9897.06,
-      "deployed_pct": 0.56,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T08:32:17.754983+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T11:31:56.071417+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,75 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4453,
+      "ts": "2026-12-23T11:31:56.056828+00:00",
+      "market_id": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0410",
+      "p_blind": "0.0200",
+      "p_blended": "0.0328",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0082",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Die Regeln beziehen sich eindeutig auf Binance BTC/USDT 1-Minuten-Kerzen bis zum 31. Dezember 2026.",
+        "base_rate": 0.05,
+        "bull_case": "Makroökonomische Schocks oder plötzliche Liquiditätskrisen könnten einen heftigen Flash-Crash auf oder unter $35.000 auslösen.",
+        "bear_case": "Bitcoin handelt derzeit deutlich höher (ca. $47.000) und der verbleibende Zeitraum bis Ende Dezember 2026 ist extrem kurz, sodass ein Absturz um über 25% unwahrscheinlich ist.",
+        "summary_de": "Da Bitcoin aktuell nahe 47.000 USD gehandelt wird und nur noch wenige Tage im Jahr 2026 verbleiben, ist ein plötzlicher Absturz auf 35.000 USD äußerst unwahrscheinlich.",
+        "news_used": [
+          "Where Could Bitcoin End in 2026? - InvestingHaven",
+          "Bitcoin at $47,500 in December? Polymarket Odds Slide to 62% After a $47,437 Near Miss - shattered.io",
+          "Manifold Traders Price 'Will Bitcoin Outperform Altcoins in 2026?' at 34% as Cryptography Fears Reshape the Year - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,072.50 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $35,000.00: -25.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.7d (1-sigma move = +/-13.7%, distance = 2.17 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4452,
+      "ts": "2026-12-23T11:31:52.546079+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2795",
+      "p_blind": "0.4800",
+      "p_blended": "0.3465",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0725",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance 1-minute candle Low price for BTC/USDT through 11:59 PM ET on December 31, 2026.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin is trading in a volatile $41k-$51k range with heavy leverage and recent drops touching $44.8k, making a dip to $42.5k well within reach over the next week given high realized volatility (~88%).",
+        "bear_case": "Bitcoin is currently stabilizing around $47k with strong support near $45k, and a drop of nearly 10% in just a few days requires a significant market shock that may not materialize before the month-end deadline.",
+        "summary_de": "Bitcoin bewegt sich in einer volatilen Spanne mit hoher Hebelwirkung, weshalb ein Rücksetzer auf 42.500 US-Dollar vor Jahresende bei anhaltendem Marktdruck durchaus möglich ist.",
+        "news_used": [
+          "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50% - Bitcoin News",
+          "Bitcoin Coils in $41K-$51K Triangle as Leverage Builds and ETF Outflows Persist - BigGo Finance",
+          "Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News",
+          "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range - Benzinga",
+          "Wintermute Warns a Weekly Close Below $45K Opens BTC's Path Under $40K - CryptoDaily",
+          "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K - Decrypt"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,072.50 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $42,500.00: -9.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.7d (1-sigma move = +/-13.7%, distance = 0.75 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 4451,
       "ts": "2026-12-23T11:16:46.793776+00:00",
@@ -4640,7 +4709,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T11:30:55.202408+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verified US military air, drone, or missile strike hitting Cuban soil by end of year.",
@@ -5273,7 +5342,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T09:01:25.571664+00:00",
+      "last_checked_ts": "2026-12-23T11:30:55.202408+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as a US-initiated drone, missile, or air strike on Cuban terrestrial soil by December 31, 2026.",
@@ -5288,71 +5357,6 @@
           "KeNHA warns of festive traffic on three major highways - 5050 Markets Kenya",
           "Houthis and Yemen government trade blame after strike kills 17",
           "Iran blames US for deadly drone strike in Iraq"
-        ]
-      }
-    },
-    {
-      "id": 4428,
-      "ts": "2026-12-23T08:02:28.873755+00:00",
-      "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7450",
-      "p_blind": "0.8800",
-      "p_blended": "0.7902",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0502",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T10:31:03.768770+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Defined strictly as US-initiated air or surface-to-surface missile strikes impacting Iran by Dec 31, 2026, 23:59 IRST.",
-        "base_rate": 0.85,
-        "bull_case": "With only days remaining until the December 31 deadline and no major escalations reported, current deterrence holds.",
-        "bear_case": "Sudden geopolitical flashpoints or miscalculations could provoke a rapid, kinetic US strike within the remaining timeframe.",
-        "summary_de": "Da nur noch wenige Tage bis zum Jahresende verbleiben und bisher keine militärischen US-Schläge gemeldet wurden, ist ein Fortbestehen des Waffenstillstands sehr wahrscheinlich.",
-        "news_used": [
-          "EPL: 2027 Champion: Brentford (Polymarket): chart and data - Quantisnow"
-        ]
-      }
-    },
-    {
-      "id": 4427,
-      "ts": "2026-12-23T08:02:21.753597+00:00",
-      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.7070",
-      "p_blind": "0.5500",
-      "p_blended": "0.6501",
-      "confidence": "0.5200",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0639",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T10:45:54.408785+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves clearly based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET.",
-        "base_rate": 0.45,
-        "bull_case": "OpenAI maintains a rapid pace of frontier model releases (such as GPT-5 or subsequent advanced architectures) that consistently capture top Elo ratings on LMSYS Chatbot Arena.",
-        "bear_case": "Anthropic, Google, and open-source alternatives are moving aggressively and could surpass OpenAI's leaderboard standing by late 2026.",
-        "summary_de": "OpenAI hat gute Chancen, dank anhaltender Modellinnovationen den Spitzenplatz im LMSYS Chatbot Arena Leaderboard bis Ende Dezember 2026 zu verteidigen.",
-        "news_used": [
-          "OpenAI's GPT-6.3 Astra just blew away Claude and 17 other AI rivals in a business experiment — turning $5,550 into $73K while 4 models went ",
-          "OpenAI and Anthropic pursue costly deals for advanced AI access - Chosunbiz",
-          "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers - The Information",
-          "OpenAI Has Bypassed “Most of Nvidia’s Software Moat,” per SemiAnalysis. That’s Great News for AMD - Yahoo Finance",
-          "“Pay $100 Million If You Want the Best Performance” ... OpenAI and Anthropic Show Their True Colors - 매일경제",
-          "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com"
         ]
       }
     }
@@ -6511,6 +6515,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3350,
+      "ts": "2026-12-23T11:31:56.072760+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1189,
+      "candidates_found": 67,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 62.03,
+      "errors": []
+    },
+    {
       "id": 3349,
       "ts": "2026-12-23T11:16:46.822789+00:00",
       "dry_run": 0,
@@ -6743,18 +6759,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.39,
-      "errors": []
-    },
-    {
-      "id": 3330,
-      "ts": "2026-12-23T06:02:05.280207+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 71,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.69,
       "errors": []
     }
   ]
