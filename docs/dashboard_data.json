@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:17:02.985531+00:00",
+  "generated_at": "2026-12-23T10:32:14.988306+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2045,
     "brier_market_score": 0.1595,
     "brier_unique_markets": 329,
-    "total_forecasts": 4443,
+    "total_forecasts": 4444,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -160,13 +160,6 @@
       "equity": 9912.79,
       "cash": 9912.79,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T07:01:58.376161+00:00",
-      "equity": 9912.79,
-      "cash": 9897.06,
-      "deployed_pct": 0.16,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T07:16:46.108069+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T10:32:14.603232+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4444,
+      "ts": "2026-12-23T10:32:11.754994+00:00",
+      "market_id": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1360",
+      "p_blind": "0.2800",
+      "p_blended": "0.1681",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0321",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based strictly on Binance BTC/USDT 1-minute candle Low prices up to December 31, 2026.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin experiences a sharp macroeconomic shock or liquidity crunch before year-end, driving a swift 15.3% dip to touch $40,000.",
+        "bear_case": "Current spot price remains sufficiently above $40,000 with high realized volatility insufficient to bridge the remaining 15.3% gap within the final days of December.",
+        "summary_de": "Trotz hoher Volatilität im Kryptomarkt liegt der aktuelle Kurs noch ausreichend weit über der Marke von 40.000 US-Dollar, sodass ein Rücksetzer in den letzten Tagen des Jahres zwar möglich, aber statistisch weniger wahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,232.60 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $40,000.00: -15.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.8d (1-sigma move = +/-13.7%, distance = 1.22 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 4443,
       "ts": "2026-12-23T10:17:02.484237+00:00",
@@ -4831,7 +4860,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T10:31:02.303189+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves YES if Díaz-Canel ceases to be President or is removed/detained by Dec 31, 2026 (Eastern Time).",
@@ -4862,7 +4891,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T10:31:03.163697+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Standard Binance 1-minute high/low resolution rule for BTC/USDT spot candles.",
@@ -5055,7 +5084,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T10:31:03.768770+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as US-initiated air or surface-to-surface missile strikes impacting Iran by Dec 31, 2026, 23:59 IRST.",
@@ -5323,40 +5352,6 @@
           "CDC unveils plan to regain measles elimination status amid rising cases - NPR",
           "CDC’s measles elimination plan is short on details but long on time - NBC News",
           "US road back to eliminating measles expected to take years - Chemical & Engineering News"
-        ]
-      }
-    },
-    {
-      "id": 4419,
-      "ts": "2026-12-23T07:02:26.540485+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0830",
-      "p_blind": "0.0100",
-      "p_blended": "0.0429",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0411",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T09:01:25.571664+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires US-initiated aerial bomb, drone, or missile strike on the terrestrial soil of Cuba by December 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions or a kinetic interdiction spillover could theoretically prompt unexpected military action.",
-        "bear_case": "Relations, while strained, show no indications of imminent conventional military strikes against Cuban soil, and the timeline of less than a week leaves virtually no window for such a massive policy shift.",
-        "summary_de": "Die Wahrscheinlichkeit eines US-Militärschlags auf kubanischem Boden innerhalb der nächsten Tage ist extrem gering, da keinerlei Anzeichen für eine derartige Eskalation vorliegen.",
-        "news_used": [
-          "US military kills two people in strike on alleged drug boat in Caribbean",
-          "Nairobi Water sends free bowsers as Dandora pipeline repairs continue - 5050 Markets Kenya",
-          "KeNHA warns of festive traffic on three major highways - 5050 Markets Kenya",
-          "Houthis and Yemen government trade blame after strike kills 17",
-          "Iran blames US for deadly drone strike in Iraq"
         ]
       }
     }
@@ -6515,6 +6510,21 @@
   ],
   "recent_runs": [
     {
+      "id": 3346,
+      "ts": "2026-12-23T10:32:14.604052+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1101,
+      "candidates_found": 73,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.35,
+      "errors": [
+        "Forecaster error for 0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "Forecaster error for 0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 3345,
       "ts": "2026-12-23T10:17:02.490171+00:00",
       "dry_run": 0,
@@ -6740,18 +6750,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.42,
-      "errors": []
-    },
-    {
-      "id": 3326,
-      "ts": "2026-12-23T04:46:58.172676+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1155,
-      "candidates_found": 62,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 71.73,
       "errors": []
     }
   ]
