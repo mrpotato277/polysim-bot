@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:46:47.246574+00:00",
+  "generated_at": "2026-12-23T20:02:40.244097+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2028,
     "brier_market_score": 0.1582,
     "brier_unique_markets": 332,
-    "total_forecasts": 4514,
+    "total_forecasts": 4517,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-16T20:00:00+00:00",
-      "equity": 9989.3,
-      "cash": 9989.3,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-16T21:00:00+00:00",
       "equity": 9993.02,
@@ -154,13 +148,6 @@
       "equity": 10297.84,
       "cash": 10297.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T15:47:22.100906+00:00",
-      "equity": 10297.84,
-      "cash": 10288.06,
-      "deployed_pct": 0.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T16:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T20:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-23T20:02:39.754900+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,97 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4517,
+      "ts": "2026-12-23T20:02:39.752855+00:00",
+      "market_id": "0xd86535990b7809016cd53b7359b8e5d1e0f9001760e2e029b78570c3354b2473",
+      "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8370",
+      "p_blind": "0.0500",
+      "p_blended": "0.5718",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.2672",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires an actual retail sale under $30k to a non-employee by Dec 31, 2026. Announcements or fleet registrations do not count.",
+        "base_rate": 0.05,
+        "bull_case": "Tesla announced a target price of under $30,000 for the Cybercab and has repeatedly stated production is slated to begin before 2027.",
+        "bear_case": "Tesla's vehicle production schedules consistently face major delays, and volume production of the Cybercab with a retail price under $30k by the end of 2026 is extremely unlikely given historical timelines.",
+        "summary_de": "Trotz angekündigter Ziele und optimistischer Zeitpläne von Tesla ist eine tatsächliche Auslieferung und der Verkauf eines Cybercabs an einen regulären Endkunden unter 30.000 US-Dollar bis Ende 2026 aufgrund bekannter Produktionsverzögerungen äußerst unwahrscheinlich.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4516,
+      "ts": "2026-12-23T20:02:34.801016+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0850",
+      "p_blind": "0.3100",
+      "p_blended": "0.1271",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution relies on Binance 1-minute candle High price for BTC/USDT before December 31, 2026, 11:59 PM ET.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin's high historical volatility (88% annualized) combined with heavy crypto fat tails leaves a non-trivial chance of a rapid 16.7% upward spike over the remaining days of December.",
+        "bear_case": "Bitcoin is currently trading around $47,100, requiring a significant and rapid rally of over $7,800 in a very short window of under 8 days without any major bullish catalysts currently in play.",
+        "summary_de": "Trotz hoher historischer Volatilität und Fat-Tail-Verteilung bei Kryptowährungen ist ein Anstieg um rund 16,7% auf 55.000 US-Dollar innerhalb weniger Tage ohne akute positive Katalysatoren eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,109.50 (24h range: $45,371.30 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $55,000.00: +16.7% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.4d (1-sigma move = +/-13.4%, distance = 1.16 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4515,
+      "ts": "2026-12-23T20:02:25.745181+00:00",
+      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+      "question": "US strike on Cuba by December 31?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0865",
+      "p_blind": "0.0100",
+      "p_blended": "0.0441",
+      "confidence": "0.9500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0429",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires verifiable physical impact of a US-initiated strike on Cuban soil by the end of 2026.",
+        "base_rate": 0.01,
+        "bull_case": "Severe geopolitical escalation or sudden crisis could prompt unprecedented US military action against Cuba.",
+        "bear_case": "Diplomatic tensions exist, but a direct military strike on Cuban soil remains an extremely low-probability event without active armed conflict.",
+        "summary_de": "Trotz diplomatischer Spannungen gibt es keine Anzeichen für einen bevorstehenden US-Militärschlag auf kubanischem Territorium.",
+        "news_used": [
+          "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+          "Six killed in South Africa by lightning strike during football match",
+          "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers - RG.org",
+          "Czechia's cloudiest December in 31 years: lowlands barely saw the sun - Around Prague"
+        ]
+      }
+    },
     {
       "id": 4514,
       "ts": "2026-12-23T19:46:46.911694+00:00",
@@ -4878,7 +4969,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T20:01:14.453320+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires the token to be actively and publicly transferable and tradable by December 31, 2026, 11:59 PM ET.",
@@ -5241,92 +5332,6 @@
           "Wintermute Remains Cautious as Bitcoin Falls Below $48,000 Accumulation Level, Expects Range-Bound Trading Ahead of Holiday - TradingView"
         ],
         "market_data": "BTC/USD live spot (Kraken): $46,805.30 (24h range: $44,900.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $42,500.00: -9.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.5d (1-sigma move = +/-13.5%, distance = 0.72 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4492,
-      "ts": "2026-12-23T17:32:16.908643+00:00",
-      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
-      "question": "Will Bitcoin reach $50,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4350",
-      "p_blind": "0.6500",
-      "p_blended": "0.4954",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0654",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T19:45:43.528156+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Standard Binance 1-minute high price check for BTC/USDT before December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.62,
-        "bull_case": "Bitcoin is currently trading near $46,805 and has already tested $49,500 recently; it only requires a modest ~6.8% upside move over the remaining days of December to hit the $50,000 mark on a 1-minute Binance candle.",
-        "bear_case": "With less than a week remaining in the month and momentum stalling below $47,000, Bitcoin might fail to clear the final resistance hurdle before the strict December 31 deadline.",
-        "summary_de": "Bitcoin handelt nahe der Marke von 47.000 USD und benötigt nur einen geringen Anstieg von rund sieben Prozent, um die Zielmarke von 50.000 USD auf Binance vor Jahresende zu berühren.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,805.30 (24h range: $44,900.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.5d (1-sigma move = +/-13.5%, distance = 0.49 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4491,
-      "ts": "2026-12-23T17:17:13.083934+00:00",
-      "market_id": "0x01424340de2281109325a43f2161144886000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $40,000 December 21-27?",
-      "category": "crypto",
-      "end_date": "2026-12-28T05:00:00+00:00",
-      "market_price": "0.0460",
-      "p_blind": "0.1400",
-      "p_blended": "0.0632",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T17:45:52.496410+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
-        "base_rate": 0.12,
-        "bull_case": "Crypto markets exhibit heavy fat tails and high volatility (~88% annualized), making a sudden 14.6% flash crash or sharp drawdown feasible within a multi-day window.",
-        "bear_case": "Bitcoin is currently trading safely above $46,800, requiring a substantial downward move of nearly 15% in a short timeframe, which exceeds normal daily volatility without a severe macro catalyst.",
-        "summary_de": "Bitcoin handelt derzeit sicher über 46.800 USD, wodurch ein Rücksetzer auf 40.000 USD innerhalb der verbleibenden Frist eine erhebliche negative Kursbewegung von fast 15 % erfordern würde.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,841.80 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $40,000.00: -14.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.5d (1-sigma move = +/-9.8%, distance = 1.61 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4490,
-      "ts": "2026-12-23T17:17:10.727951+00:00",
-      "market_id": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
-      "question": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-      "category": "technology",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3200",
-      "p_blind": "0.4500",
-      "p_blended": "0.3518",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0318",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T19:15:53.705293+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "The contract clearly specifies using the finalized arithmetic mean of the Ornn OCPI-B300 index for December 2026.",
-        "base_rate": 0.5,
-        "bull_case": "High demand for specialized compute resources (B300 GPUs) throughout late 2026 could push average rental rates above $10.50.",
-        "bear_case": "Rapid supply chain scaling, technological efficiency gains, and alternative hardware deployment could drive compute rental prices down below $10.50.",
-        "summary_de": "Die Wahrscheinlichkeit hängt von der Entwicklung der B300-Rechenkapazitäten und der Marktnachfrage im Dezember 2026 ab, wobei Angebotserweiterungen tendenziell preisdämpfend wirken.",
-        "news_used": []
       }
     }
   ],
@@ -6484,6 +6489,20 @@
   ],
   "recent_runs": [
     {
+      "id": 3379,
+      "ts": "2026-12-23T20:02:39.755668+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1207,
+      "candidates_found": 52,
+      "llm_calls": 6,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 88.79,
+      "errors": [
+        "Forecaster error for 0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      ]
+    },
+    {
       "id": 3378,
       "ts": "2026-12-23T19:46:46.919405+00:00",
       "dry_run": 0,
@@ -6719,18 +6738,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 70.26,
-      "errors": []
-    },
-    {
-      "id": 3359,
-      "ts": "2026-12-23T14:32:09.544846+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1163,
-      "candidates_found": 79,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 56.12,
       "errors": []
     }
   ]
