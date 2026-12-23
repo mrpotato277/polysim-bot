@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:17:02.345989+00:00",
+  "generated_at": "2026-12-23T01:32:23.233780+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -23,12 +23,12 @@
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
-    "brier_score": 0.1654,
-    "brier_resolved_count": 2767,
-    "brier_blind_score": 0.206,
-    "brier_market_score": 0.1599,
-    "brier_unique_markets": 316,
-    "total_forecasts": 4386,
+    "brier_score": 0.1649,
+    "brier_resolved_count": 2768,
+    "brier_blind_score": 0.2055,
+    "brier_market_score": 0.1595,
+    "brier_unique_markets": 317,
+    "total_forecasts": 4388,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9992.43,
       "cash": 9992.43,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-16T23:02:33.575974+00:00",
-      "equity": 9992.62,
-      "cash": 9897.06,
-      "deployed_pct": 0.96,
-      "source": "bot"
     },
     {
       "ts": "2026-12-16T23:17:30.039420+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T01:32:22.870639+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,70 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4388,
+      "ts": "2026-12-23T01:32:22.868532+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1350",
+      "p_blind": "0.3800",
+      "p_blended": "0.1854",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0554",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves based on Binance BTC/USDT 1-minute high candles reaching or exceeding $55,000 before the end of December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin's high historical volatility combined with strong momentum can easily trigger a 16.4% rally within the remaining days of December, especially given crypto's fat-tailed return distributions.",
+        "bear_case": "Bitcoin is currently trading around $47,268, requiring a swift move past key resistance levels. With only a few days left in December, the time window for such a spike is rapidly closing.",
+        "summary_de": "Bitcoin müsste in den verbleibenden Dezembertagen um etwa 16,4 Prozent steigen, um die Marke von 55.000 US-Dollar zu erreichen; angesichts der hohen Volatilität im Kryptomarkt ist dies zwar möglich, aber zeitlich knapp.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,268.60 (24h range: $44,595.80 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $55,000.00: +16.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.1d (1-sigma move = +/-14.0%, distance = 1.08 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4387,
+      "ts": "2026-12-23T01:32:20.370528+00:00",
+      "market_id": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "category": "tech",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.7065",
+      "p_blind": "0.4800",
+      "p_blended": "0.6338",
+      "confidence": "0.6000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0752",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves strictly by the Chatbot Arena LLM Leaderboard rank on December 31, 2026, 12:00 PM ET, using the style control off table.",
+        "base_rate": 0.45,
+        "bull_case": "OpenAI continues to lead frontier scaling, releasing top-tier models like Ada and next-gen architectures that consistently capture the #1 spot on LMSYS Chatbot Arena.",
+        "bear_case": "Intense competition from Anthropic (e.g., Claude Opus/Sonnet 5.6) and rapid advancements by Google and open-source labs make maintaining the #1 leaderboard spot highly volatile and uncertain.",
+        "summary_de": "OpenAI konkurriert hart mit Anthropic und anderen Laboren um die Spitze der Chatbot Arena, weshalb der Ausgang Ende Dezember 2026 völlig offen ist.",
+        "news_used": [
+          "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers - The Information",
+          "“Pay $100 Million If You Want the Best Performance” ... OpenAI and Anthropic Show Their True Colors - 매일경제",
+          "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
+          "Anthropic, OpenAI and Chinese labs launch new models as AI race intensifies - Invezz",
+          "We played OpenAI's \"Critterz\" video game. Here's how it stacks up - Axios",
+          "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance"
+        ]
+      }
+    },
+    {
       "id": 4386,
       "ts": "2026-12-23T01:17:01.924234+00:00",
       "market_id": "0x0107c2c8864efee8b69ae05ed5e6e5be1f000000000000000000000000000000",
@@ -4579,7 +4643,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T01:31:09.581389+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Binance 1m candle close at 12:00 ET on Dec 25, 2026, clearly defined.",
@@ -5297,70 +5361,6 @@
         "news_used": [
           "2 SpaceX shares arrive in millions of Trump Accounts for children"
         ]
-      }
-    },
-    {
-      "id": 4363,
-      "ts": "2026-12-22T21:16:52.583562+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2000",
-      "p_blind": "0.4000",
-      "p_blended": "0.2784",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0784",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T22:45:46.826498+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely by the Chatbot Arena leaderboard rank on December 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic's recent release of Claude Opus 5.6 and Claude Sonnet 5.6 demonstrates rapid capability gains, positioning them strongly to capture or hold the #1 spot on Chatbot Arena.",
-        "bear_case": "Competitors like OpenAI and Google possess massive compute resources and could release superior models prior to the December 31 deadline, displacing Anthropic.",
-        "summary_de": "Anthropic hat kurz vor Ablauf der Frist neue Claude-5.6-Modelle veröffentlicht, steht jedoch im harten Wettbewerb mit OpenAI und Google um die Spitzenposition im Chatbot Arena Leaderboard.",
-        "news_used": [
-          "Anthropic's internal controls weren't enough to catch rogue AI agents, report says - Yahoo Finance",
-          "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
-          "Anthropic releases Opus 5.6 despite biological weapons risk warning - Protos | Informed crypto news",
-          "Anthropic Revenue Share Hits 45.6% in 2026: The Math - Memeburn",
-          "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns - Invezz",
-          "Why Anthropic shares are down 3% in premarket trading on Tuesday? - Invezz"
-        ]
-      }
-    },
-    {
-      "id": 4362,
-      "ts": "2026-12-22T20:47:25.123793+00:00",
-      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0760",
-      "p_blind": "0.2200",
-      "p_blended": "0.1046",
-      "confidence": "0.7500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-22T23:15:46.343492+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Markt misst den Höchstpreis auf Binance BTC/USDT im 1-Minuten-Chart bis zum Jahresende 2026.",
-        "base_rate": 0.25,
-        "bull_case": "Bitcoin weist eine hohe historische Volatilität auf und eine plötzliche Rallye um 18,2% innerhalb der verbleibenden Tage ist im Krypto-Sektor durchaus möglich.",
-        "bear_case": "Der Spotpreis liegt mit rund 46.540 USD zu weit entfernt, und die verbleibende Zeit bis zum 31. Dezember 2026 ist mit nur gut 9 Tagen extrem kurz, um einen Anstieg von fast 20% zu realisieren.",
-        "summary_de": "Angesichts des aktuellen Spotpreises von rund 46.540 USD und der kurzen verbleibenden Zeit bis Jahresende 2026 ist ein Anstieg auf 55.000 USD statistisch unwahrscheinlich, wenngleich kryptospezifische Volatilität eine geringe Restchance lässt.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $46,540.80 (24h range: $44,580.70 - $46,848.00, 30d realized annualized vol: ~86%).\nDistance from live spot to $55,000.00: +18.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.3d (1-sigma move = +/-13.7%, distance = 1.22 sigma): Gaussian one-touch ('dip/reach/h"
       }
     }
   ],
@@ -6518,6 +6518,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3315,
+      "ts": "2026-12-23T01:32:22.871287+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1121,
+      "candidates_found": 54,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.13,
+      "errors": []
+    },
+    {
       "id": 3314,
       "ts": "2026-12-23T01:17:01.946638+00:00",
       "dry_run": 0,
@@ -6745,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 54.8,
-      "errors": []
-    },
-    {
-      "id": 3295,
-      "ts": "2026-12-22T19:46:53.652706+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1159,
-      "candidates_found": 57,
-      "llm_calls": 4,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 66.7,
       "errors": []
     }
   ]
