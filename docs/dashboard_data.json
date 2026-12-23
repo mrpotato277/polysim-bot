@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:02:20.770699+00:00",
+  "generated_at": "2026-12-23T21:16:43.352211+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2028,
     "brier_market_score": 0.1582,
     "brier_unique_markets": 332,
-    "total_forecasts": 4523,
+    "total_forecasts": 4524,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -148,13 +148,6 @@
       "equity": 10297.84,
       "cash": 10297.84,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T16:47:08.734979+00:00",
-      "equity": 10297.84,
-      "cash": 10288.06,
-      "deployed_pct": 0.09,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T17:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T21:16:43.036624+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4563,6 +4563,35 @@
   ],
   "recent_forecasts": [
     {
+      "id": 4524,
+      "ts": "2026-12-23T21:16:43.023275+00:00",
+      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0785",
+      "p_blind": "0.3100",
+      "p_blended": "0.1188",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary market resolving YES if any 1-minute Binance BTC/USDT candle reaches or exceeds $55,000 before the deadline.",
+        "base_rate": 0.25,
+        "bull_case": "Bitcoin remains highly volatile with significant upside potential, requiring only a 17.3% spike over the remaining days of the year, which is entirely feasible given typical crypto intraday swings and high realized volatility (~88%).",
+        "bear_case": "With only about a week left until the deadline and Bitcoin currently trading well below $55,000 near $46,893, market momentum may stall or fail to generate the necessary sharp upward impulse in the absence of major bullish catalysts.",
+        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Jahres noch um rund 17 Prozent steigen, um die Marke von 55.000 US-Dollar auf Binance zu erreichen. Trotz hoher Volatilität ist ein solcher Anstieg in der kurzen verbleibenden Zeit statistisch weniger wahrscheinlich als eine Seitwärts- oder Abwärtsbewegung.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,893.70 (24h range: $46,075.10 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $55,000.00: +17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.3d (1-sigma move = +/-13.3%, distance = 1.20 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
       "id": 4523,
       "ts": "2026-12-23T21:02:19.920741+00:00",
       "market_id": "0x333455a7be2dad4c981b49d700b80a0497c0274f72be3ab633a9ec020e80e884",
@@ -4579,7 +4608,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T21:15:48.930912+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires direct military engagement or armed exchange between US and Cuban forces, excluding mere warnings or non-violent maneuvers.",
@@ -5229,7 +5258,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T21:15:49.462205+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low price through December 31, 2026, 11:59 PM ET.",
@@ -5304,37 +5333,6 @@
         "summary_de": "Ethereum handelt stabil über 1.500 US-Dollar, und ein Rücksetzer um 17,3% bis Jahresende bleibt bei einer verbleibenden Laufzeit von weniger als einer Woche zwar möglich, aber statistisch eher unwahrscheinlich.",
         "news_used": [],
         "market_data": "ETH/USD live spot (Kraken): $1,511.72 (24h range: $1,465.90 - $1,584.77, 30d realized annualized vol: ~77%).\nDistance from live spot to $1,250.00: -17.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.4d (1-sigma move = +/-11.7%, distance = 1.63 sigma): Gaussian one-touch ('dip/reach/hit')"
-      }
-    },
-    {
-      "id": 4499,
-      "ts": "2026-12-23T18:32:15.597461+00:00",
-      "market_id": "0x01f052b3f8adcdda2005e091503901ab5e000000000000000000000000000000",
-      "question": "Will Ethereum dip to $1,200 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.0750",
-      "p_blind": "0.0700",
-      "p_blended": "0.0735",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T19:01:07.414388+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance 1-minute candle Low price for ETH/USDT during December 2026.",
-        "base_rate": 0.08,
-        "bull_case": "Ethereum is currently trading around $1,511 and has roughly 8 days left in December. A high-volatility crypto drop of about 20.6% is well within historical fat-tail possibilities during sudden market liquidations.",
-        "bear_case": "A 20% drop in less than 9 days requires a severe market-wide crash. With spot currently at $1,511, a breach down to $1,200 needs significant negative catalysts that are not yet priced in.",
-        "summary_de": "Ethereum müsste im verbleibenden Dezember um rund 20 Prozent fallen, um die Marke von 1.200 USD zu erreichen, was angesichts der aktuellen Volatilität ein eher unwahrscheinliches, aber mögliches Tail-Risk-Szenario bleibt.",
-        "news_used": [
-          "Why could Ethereum outperform Bitcoin in the next crypto bull run? - Invezz"
-        ],
-        "market_data": "ETH/USD live spot (Kraken): $1,511.72 (24h range: $1,465.90 - $1,584.77, 30d realized annualized vol: ~77%).\nDistance from live spot to $1,200.00: -20.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.4d (1-sigma move = +/-11.7%, distance = 1.98 sigma): Gaussian one-touch ('dip/reach/hit')"
       }
     }
   ],
@@ -6492,6 +6490,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3383,
+      "ts": "2026-12-23T21:16:43.037517+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1141,
+      "candidates_found": 59,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.09,
+      "errors": []
+    },
+    {
       "id": 3382,
       "ts": "2026-12-23T21:02:19.940676+00:00",
       "dry_run": 0,
@@ -6727,18 +6737,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 86.88,
-      "errors": []
-    },
-    {
-      "id": 3363,
-      "ts": "2026-12-23T15:47:11.374696+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1131,
-      "candidates_found": 81,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 83.75,
       "errors": []
     }
   ]
