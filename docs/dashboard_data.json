@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:46:58.565049+00:00",
+  "generated_at": "2026-12-23T09:03:03.945725+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2024,
     "brier_market_score": 0.16,
     "brier_unique_markets": 328,
-    "total_forecasts": 4431,
+    "total_forecasts": 4434,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-16T09:00:00+00:00",
-      "equity": 9978.96,
-      "cash": 9978.96,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-16T10:00:00+00:00",
       "equity": 9993.62,
@@ -160,13 +154,6 @@
       "equity": 9982.58,
       "cash": 9982.58,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T05:46:44.078648+00:00",
-      "equity": 9963.82,
-      "cash": 9897.06,
-      "deployed_pct": 0.67,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T06:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T09:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-23T09:03:03.572804+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,98 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4434,
+      "ts": "2026-12-23T09:03:03.568375+00:00",
+      "market_id": "0x97181f970f6830042278695d49150c06bcb3f064f95fe5a6b304ca1d26877d67",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1165",
+      "p_blind": "0.3200",
+      "p_blended": "0.1578",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Binance 1-minute high/low resolution rule for BTC/USDT spot candles.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin volatility is high (~88% annualized) and $55,000 is only about 16.4% away with over a week remaining until the end of December 2026, easily reachable via a routine momentum spike.",
+        "bear_case": "Current spot is around $47,231 and macroeconomic weakness or downward momentum could prevent BTC from gaining the required 16.4% in the final days of the year.",
+        "summary_de": "Bitcoin handelt bei rund 47.231 US-Dollar und benötigt einen Anstieg von etwa 16,4 Prozent auf 55.000 US-Dollar, was angesichts der hohen Volatilität und der verbleibenden Tage bis Jahresende möglich, aber angesichts des aktuellen Abwärtstrends kein Selbstläufer ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,231.50 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $55,000.00: +16.4% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.8d (1-sigma move = +/-13.7%, distance = 1.11 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4433,
+      "ts": "2026-12-23T09:02:59.117212+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.2450",
+      "p_blind": "0.4200",
+      "p_blended": "0.3243",
+      "confidence": "0.7500",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0843",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance BTC/USDT 1-minute high candles reaching or exceeding $52,500 before end of December.",
+        "base_rate": 0.45,
+        "bull_case": "Bitcoin recently traded near $49.6K, showing high volatility with strong upward momentum; a quick 11.2% spike to $52.5K is entirely feasible within the remaining days of December given crypto market depth and fat tails.",
+        "bear_case": "Current spot is around $47.2K and fading slightly, meaning a significant rally of over 11% is required in a short timeframe against current market cooling.",
+        "summary_de": "Bitcoin liegt derzeit bei rund 47.200 USD und hat kürzlich die Marke von 49.600 USD getestet, wodurch ein Anstieg auf 52.500 USD bis Monatsende bei hoher Volatilität durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST",
+          "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50% - Bitcoin News"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,231.50 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $52,500.00: +11.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.8d (1-sigma move = +/-13.7%, distance = 0.77 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4432,
+      "ts": "2026-12-23T09:02:55.122377+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.5150",
+      "p_blind": "0.6200",
+      "p_blended": "0.5646",
+      "confidence": "0.7000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0546",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle high price during December.",
+        "base_rate": 0.5,
+        "bull_case": "Bitcoin trades near $47,261 with recent highs touching $49,500, requiring less than a 6% move to breach $50,000 before the end of December with several days remaining.",
+        "bear_case": "Momentum may stall below psychological resistance, and high volatility could cause a downward correction before reaching the $50,000 threshold.",
+        "summary_de": "Bitcoin handelt nahe 47.200 USD und hat im Dezember bereits Höchststände von rund 49.500 USD erreicht, wodurch ein kurzer Ausbruch auf 50.000 USD vor Monatsende durchaus im Bereich des Möglichen liegt.",
+        "news_used": [
+          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $47,231.50 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +5.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.8d (1-sigma move = +/-13.7%, distance = 0.41 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 4431,
       "ts": "2026-12-23T08:46:58.177854+00:00",
@@ -4645,7 +4737,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T09:01:25.571664+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly as a US-initiated drone, missile, or air strike on Cuban terrestrial soil by December 31, 2026.",
@@ -4838,7 +4930,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T09:01:25.571664+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Kriterien definieren einen präzisen militärischen Schlag auf kubanischem Territorium bis zum Jahresende.",
@@ -4968,7 +5060,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T09:01:25.571664+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires US-initiated aerial bomb, drone, or missile strike on the terrestrial soil of Cuba by December 31, 2026.",
@@ -5037,7 +5129,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T09:01:29.932325+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolution strictly based on Binance BTC/USDT 1-minute candle Low prices during the specified date range.",
@@ -5165,7 +5257,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T06:31:00.569182+00:00",
+      "last_checked_ts": "2026-12-23T09:01:25.571664+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires verifiable US-initiated strike on Cuban soil by Dec 31, 2026. Standard reporting standards apply.",
@@ -5270,98 +5362,6 @@
           "Polymarket Odds Today: Doomsday Opening Week, Serbia PM, NBA - RG.org",
           "Crypto airdrops week 52/2026: StandX, Extended, Grass, JUP - CryptoTicker.io",
           "Polymarket Odds Today: Variational Token, Satoshi, NHL Picks - RG.org"
-        ]
-      }
-    },
-    {
-      "id": 4409,
-      "ts": "2026-12-23T04:31:57.731855+00:00",
-      "market_id": "0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000",
-      "question": "Will Bitcoin reach $52,000 December 21-27?",
-      "category": "crypto",
-      "end_date": "2026-12-28T05:00:00+00:00",
-      "market_price": "0.1475",
-      "p_blind": "0.3800",
-      "p_blended": "0.1970",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0500",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T07:45:52.256722+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution is based strictly on Binance 1-minute BTC/USDT high candles between Dec 21 and Dec 27, 2026.",
-        "base_rate": 0.35,
-        "bull_case": "High crypto volatility and potential intraday spikes could push the price up by roughly 10% from current levels during the remaining days of the target window.",
-        "bear_case": "Current spot is around $47,200 with the 24-hour high peaking below $49,500, requiring a significant and rapid upward move with only a few days left in the specified range.",
-        "summary_de": "Der Bitcoin-Kurs notiert aktuell bei rund 47.200 USD und müsste für ein Erreichen der Marke von 52.000 USD im verbleibenden Zeitfenster bis zum 27. Dezember um über zehn Prozent steigen.",
-        "news_used": [],
-        "market_data": "BTC/USD live spot (Kraken): $47,199.90 (24h range: $44,595.80 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $52,000.00: +10.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.0d (1-sigma move = +/-10.3%, distance = 0.94 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4408,
-      "ts": "2026-12-23T04:31:56.315920+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0820",
-      "p_blind": "0.0100",
-      "p_blended": "0.0425",
-      "confidence": "0.9500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0425",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T06:31:00.569182+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verified U.S.-initiated aerial strike impacting Cuban soil by December 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in U.S.-Cuba tensions or a perceived imminent national security threat could prompt unexpected kinetic action.",
-        "bear_case": "Relations, while strained, remain diplomatic/economic with no active military conflict or buildup suggesting an imminent U.S. air strike on Cuba with only a few days remaining in the year.",
-        "summary_de": "Ein US-Luftschlag auf Kuba bis zum Jahresende ist extrem unwahrscheinlich, da es keine aktuellen Anzeichen für einen solchen militärischen Konflikt gibt.",
-        "news_used": [
-          "Blackouts and high prices dim Christmas in Cuba",
-          "KeNHA warns of festive traffic on three major highways - 5050 Markets Kenya",
-          "Houthis and Yemen government trade blame after strike kills 17",
-          "Iran blames US for deadly drone strike in Iraq"
-        ]
-      }
-    },
-    {
-      "id": 4407,
-      "ts": "2026-12-23T04:16:59.797674+00:00",
-      "market_id": "0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000",
-      "question": "Will the Houthis successfully target shipping by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5600",
-      "p_blind": "0.2000",
-      "p_blended": "0.4518",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.1082",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T08:45:47.535231+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Clear criteria requiring a named or IMO-numbered commercial merchant vessel to be struck or seized by Houthi forces before the end of the year.",
-        "base_rate": 0.35,
-        "bull_case": "The Houthis have maintained a persistent capability and stated intent to target Red Sea and surrounding shipping lanes, making sporadic successful kinetic strikes feasible despite naval patrols.",
-        "bear_case": "U.S. and allied defensive operations, combined with significantly degraded Houthi stockpiles and a sustained lull in successful commercial vessel targeting over recent months, reduce the likelihood of a successful strike before the end of the year.",
-        "summary_de": "Trotz historischer Vorfälle und anhaltender Drohungen ist die Wahrscheinlichkeit eines erfolgreichen houthischen Angriffs auf Handelsschiffe bis Jahresende aufgrund internationaler Schutzmaßnahmen und gesunkener Aktivität moderat gering.",
-        "news_used": [
-          "What we know about Ukraine's new ballistic missile"
         ]
       }
     }
@@ -6520,6 +6520,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3341,
+      "ts": "2026-12-23T09:03:03.573340+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1136,
+      "candidates_found": 72,
+      "llm_calls": 4,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 100.2,
+      "errors": []
+    },
+    {
       "id": 3340,
       "ts": "2026-12-23T08:46:58.188943+00:00",
       "dry_run": 0,
@@ -6745,18 +6757,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 93.68,
-      "errors": []
-    },
-    {
-      "id": 3321,
-      "ts": "2026-12-23T03:16:41.737665+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1168,
-      "candidates_found": 52,
-      "llm_calls": 0,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 58.62,
       "errors": []
     }
   ]
