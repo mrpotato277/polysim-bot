@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:17:11.176523+00:00",
+  "generated_at": "2026-12-23T15:47:11.832834+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2034,
     "brier_market_score": 0.1586,
     "brier_unique_markets": 331,
-    "total_forecasts": 4472,
+    "total_forecasts": 4475,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -154,13 +154,6 @@
       "equity": 9937.82,
       "cash": 9937.82,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T11:31:54.972423+00:00",
-      "equity": 9932.34,
-      "cash": 9897.06,
-      "deployed_pct": 0.36,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T11:47:01.274731+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T15:47:11.373886+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,91 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4475,
+      "ts": "2026-12-23T15:47:11.327581+00:00",
+      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001600",
+      "question": "Will Elon Musk post 440-459 tweets from December 18 to December 25, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-25T17:00:00+00:00",
+      "market_price": "0.0910",
+      "p_blind": "0.1200",
+      "p_blended": "0.0981",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on the specific post counter on Polymarket's tracker for the exact timeframe between Dec 18 and Dec 25, 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Elon Musk's posting frequency often spikes during holiday weeks or periods of high public attention, potentially landing in the 440-459 range.",
+        "bear_case": "A range of 20 tweets per day on average (approx. 440-459 over 7.5 days) is unusually high even for Musk, making this specific narrow bin statistically unlikely compared to adjacent lower or higher volumes.",
+        "summary_de": "Die Wahrscheinlichkeit für exakt 440 bis 459 Tweets in diesem spezifischen Zeitraum ist gering, da dieses Volumen extrem hoch ist und historische Verteilungen meist andere Bereiche begünstigen.",
+        "news_used": []
+      }
+    },
+    {
+      "id": 4474,
+      "ts": "2026-12-23T15:47:05.946783+00:00",
+      "market_id": "0x01277136b0fef942721579eab97b5b18b8000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.1650",
+      "p_blind": "0.3800",
+      "p_blended": "0.2126",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0526",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is strictly based on Binance 1-minute BTC/USDT low price reaching or dropping below $42,000 between Dec 21-27, 2026.",
+        "base_rate": 0.35,
+        "bull_case": "High crypto volatility (~89% annualized) and heavy downside fat tails mean a ~9.6% drop from current spot over a multi-day window is well within normal historical distribution parameters.",
+        "bear_case": "Current live spot is $46,463.70 with only a few days remaining until the Dec 27 deadline, requiring a swift correction to breach $42,000 that may not materialize without a major negative catalyst.",
+        "summary_de": "Bitcoin liegt derzeit rund 9,6 % über der Marke von 42.000 US-Dollar, was angesichts der hohen Volatilität und der verbleibenden Zeit bis zum 27. Dezember durch statistische Fat Tails durchaus erreichbar bleibt.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,463.70 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~89%).\nDistance from live spot to $42,000.00: -9.6% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.6d (1-sigma move = +/-9.9%, distance = 1.02 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 4473,
+      "ts": "2026-12-23T15:47:00.182701+00:00",
+      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
+      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-26T04:59:00+00:00",
+      "market_price": "0.9050",
+      "p_blind": "0.8800",
+      "p_blended": "0.8984",
+      "confidence": "0.7500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Market resolves to No if the US takes specific qualifying military action (airstrike, missile strike directly impacting Iran) by Dec 25, 2026, 11:59 PM IST.",
+        "base_rate": 0.85,
+        "bull_case": "An existing effective ceasefire or de-escalation trend holds through the Christmas holidays, with no unexpected direct US kinetic strikes on Iranian soil.",
+        "bear_case": "Sudden escalation, proxy miscalculation, or retaliatory strikes trigger a US air or missile attack on Iran before the deadline.",
+        "summary_de": "Da keine aktuellen Berichte über US-Militärschläge gegen den Iran vorliegen und die Frist sehr kurz ist, bleibt ein Waffenstillstand am wahrscheinlichen Ende.",
+        "news_used": []
+      }
+    },
     {
       "id": 4472,
       "ts": "2026-12-23T15:02:39.417902+00:00",
@@ -4839,7 +4924,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T15:45:49.486088+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -5034,7 +5119,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T15:45:49.486088+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves precisely based on the Chatbot Arena LLM Leaderboard rank on December 31, 2026, at 12:00 PM ET.",
@@ -5100,7 +5185,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T12:45:51.633564+00:00",
+      "last_checked_ts": "2026-12-23T15:45:53.035985+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Market resolves YES if Díaz-Canel ceases to be President or is removed/detained before December 31, based on official info or credible consensus.",
@@ -5264,7 +5349,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T12:31:03.371427+00:00",
+      "last_checked_ts": "2026-12-23T15:45:51.891217+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear resolution rules based on Binance 1-minute BTC/USDT high price.",
@@ -5274,103 +5359,6 @@
         "summary_de": "Bitcoin handelt bei etwa 47.200 USD und müsste innerhalb der verbleibenden Tage um über 10 Prozent steigen, um die Marke von 52.000 USD zu erreichen.",
         "news_used": [],
         "market_data": "BTC/USD live spot (Kraken): $47,219.40 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $52,000.00: +10.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.7d (1-sigma move = +/-10.1%, distance = 0.96 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4450,
-      "ts": "2026-12-23T11:16:45.591631+00:00",
-      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
-      "question": "Will Bitcoin reach $50,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.5150",
-      "p_blind": "0.5800",
-      "p_blended": "0.5440",
-      "confidence": "0.6500",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0340",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T14:45:51.709265+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolution relies strictly on Binance BTC/USDT 1-minute high candles up to December 31, 2026, 11:59 PM ET.",
-        "base_rate": 0.5,
-        "bull_case": "Bitcoin trades around $47,261 with less than 6% remaining to reach $50,000, and recent high volatility plus market momentum provide ample opportunity for a brief spike.",
-        "bear_case": "Macro headwinds or sudden downward pressure could prevent BTC from crossing the $50,000 threshold before the December deadline expires.",
-        "summary_de": "Da Bitcoin bereits bei rund 47.260 US-Dollar notiert und nur noch knapp sechs Prozent zum Erreichen der Marke von 50.000 US-Dollar fehlen, ist ein kurzzeitiger Ausbruch bis Jahresende wahrscheinlich.",
-        "news_used": [
-          "Bitcoin Price Prediction: Anthropic’s AI Research Sparks a Rally — Can BTC Hit $50,000? - Coin Edition",
-          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,219.40 (24h range: $44,895.70 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +5.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.7d (1-sigma move = +/-13.7%, distance = 0.42 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4449,
-      "ts": "2026-12-23T11:16:44.093982+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0800",
-      "p_blind": "0.0100",
-      "p_blended": "0.0425",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0385",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T14:15:51.832103+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verified US military air, drone, or missile strike hitting Cuban soil by end of year.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden escalation in US-Cuba tensions or kinetic action related to counter-narcotics or regional deterrence.",
-        "bear_case": "No historical precedent for direct US kinetic strikes on Cuban territory in modern decades; diplomatic channels and economic sanctions remain the primary tools.",
-        "summary_de": "Ein US-Militärschlag auf kubanischem Gebiet ist extrem unwahrscheinlich, da es keine aktuellen Anzeichen für eine solche Eskalation gibt.",
-        "news_used": [
-          "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-          "US military kills two people in strike on alleged drug boat in Caribbean",
-          "Nairobi Water sends free bowsers as Dandora pipeline repairs continue - 5050 Markets Kenya",
-          "Czechia's cloudiest December in 31 years: lowlands barely saw the sun - Around Prague",
-          "Houthis and Yemen government trade blame after strike kills 17",
-          "Iran blames US for deadly drone strike in Iraq"
-        ]
-      }
-    },
-    {
-      "id": 4448,
-      "ts": "2026-12-23T11:02:12.462348+00:00",
-      "market_id": "0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000",
-      "question": "Will the Houthis successfully target shipping by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.5200",
-      "p_blind": "0.4000",
-      "p_blended": "0.4865",
-      "confidence": "0.7000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0335",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T14:15:51.351935+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires verifiable kinetic strike or seizure of a commercial ship by Houthi forces before Dec 31, 2026, 23:59 AST, identified by name or IMO number in credible reporting.",
-        "base_rate": 0.35,
-        "bull_case": "Historical persistence of Houthi maritime attacks in the Red Sea and Gulf of Aden, alongside ongoing geopolitical tensions, demonstrates sustained capability and intent to target commercial shipping.",
-        "bear_case": "Increased international naval protection, potential de-escalation agreements, or degraded Houthi stockpiles could prevent successful strikes through the end of 2026.",
-        "summary_de": "Aufgrund historischer Präzedenzfälle und anhaltender maritimer Bedrohungen im Roten Meer besteht eine moderate Wahrscheinlichkeit für erfolgreiche Houthi-Angriffe auf Handelsschiffe bis Jahresende 2026.",
-        "news_used": [
-          "What we know about Ukraine's new ballistic missile"
-        ]
       }
     }
   ],
@@ -6528,6 +6516,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3363,
+      "ts": "2026-12-23T15:47:11.374696+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1131,
+      "candidates_found": 81,
+      "llm_calls": 5,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 83.75,
+      "errors": []
+    },
+    {
       "id": 3362,
       "ts": "2026-12-23T15:17:10.709105+00:00",
       "dry_run": 0,
@@ -6762,18 +6762,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 58.58,
-      "errors": []
-    },
-    {
-      "id": 3343,
-      "ts": "2026-12-23T09:46:55.827848+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1144,
-      "candidates_found": 54,
-      "llm_calls": 5,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 74.3,
       "errors": []
     }
   ]
