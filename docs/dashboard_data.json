@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:32:30.304398+00:00",
+  "generated_at": "2026-12-23T03:46:38.827196+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2063,
     "brier_market_score": 0.1612,
     "brier_unique_markets": 319,
-    "total_forecasts": 4404,
+    "total_forecasts": 4406,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -166,13 +166,6 @@
       "equity": 9987.15,
       "cash": 9987.15,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T01:02:27.309351+00:00",
-      "equity": 9987.15,
-      "cash": 9897.06,
-      "deployed_pct": 0.9,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T01:16:40.920700+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T03:46:38.572178+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,64 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4406,
+      "ts": "2026-12-23T03:46:38.569666+00:00",
+      "market_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000001100",
+      "question": "Will Elon Musk post 340-359 tweets from December 18 to December 25, 2026?",
+      "category": "politics",
+      "end_date": "2026-12-25T17:00:00+00:00",
+      "market_price": "0.0650",
+      "p_blind": "0.1800",
+      "p_blended": "0.0855",
+      "confidence": "0.6000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolution is based on the specific Polymarket Xtracker counter between Dec 18 and Dec 25, 2026, excluding direct replies.",
+        "base_rate": 0.25,
+        "bull_case": "Elon Musk's normal posting frequency over an 8-day period can occasionally fall precisely into the 340-359 range if he maintains a steady average of around 45-50 posts per day.",
+        "bear_case": "Tweet counts are highly volatile and dependent on his unpredictable daily engagement, making a specific narrow bin of 20 tweets statistically unlikely compared to all other outcomes.",
+        "summary_de": "Die Wahrscheinlichkeit für exakt 340 bis 359 Tweets ist gering, da Elon Musks Aktivität stark schwankt und schmale Intervalle statistisch schwer zu treffen sind.",
+        "news_used": [
+          "2 SpaceX shares arrive in millions of Trump Accounts for children"
+        ]
+      }
+    },
+    {
+      "id": 4405,
+      "ts": "2026-12-23T03:46:37.403602+00:00",
+      "market_id": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
+      "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+      "category": "geopolitics",
+      "end_date": "2026-12-26T04:59:00+00:00",
+      "market_price": "0.9050",
+      "p_blind": "0.9000",
+      "p_blended": "0.9036",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules specify clear inclusion and exclusion criteria for qualifying military actions (air strikes, surface-to-surface missile strikes impacting Iran).",
+        "base_rate": 0.85,
+        "bull_case": "Current ceasefire has held and no major escalations or strikes have been reported with only two days remaining until the deadline.",
+        "bear_case": "Sudden escalations or intelligence reports could provoke a sudden US air strike or missile strike on Iranian soil before December 25.",
+        "summary_de": "Da der Waffenstillstand bisher gehalten hat und nur noch wenige Tage bis zum Fristende verbleiben, ist ein US-Militärschlag unwahrscheinlich.",
+        "news_used": []
+      }
+    },
     {
       "id": 4404,
       "ts": "2026-12-23T03:32:29.739723+00:00",
@@ -5252,7 +5310,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T00:46:12.339842+00:00",
+      "last_checked_ts": "2026-12-23T03:45:48.014922+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Binance 1-minute BTC/USDT high candles through Dec 31, 2026.",
@@ -5295,76 +5353,6 @@
           "Bitcoin Price Prediction 2027: $10K Crash or $100K Rally? - Bitcoin Foundation"
         ],
         "market_data": "BTC/USD live spot (Kraken): $48,023.90 (24h range: $44,595.80 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $60,000.00: +24.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 9.2d (1-sigma move = +/-14.0%, distance = 1.58 sigma): Gaussian one-touch ('dip/reach/h"
-      }
-    },
-    {
-      "id": 4381,
-      "ts": "2026-12-22T23:16:37.701727+00:00",
-      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0445",
-      "p_blind": "0.0100",
-      "p_blended": "0.0196",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0244",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T01:15:53.880232+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Der Vertrag erfordert eine tatsächliche militärische Offensive zur Kontrolle kubanischen Territoriums bis zum 31. Dezember 2026. Bloße Drohungen oder Manöver reichen nicht aus.",
-        "base_rate": 0.01,
-        "bull_case": "Aktuelle Medienberichte und Truppenbewegungen nahe Kuba erzeugen Sorgen über eine mögliche US-Intervention in einer angespannten geopolitischen Lage.",
-        "bear_case": "Eine vollständige militärische Invasion eines souveränen Staates in der Karibik durch die USA ist historisch beispiellos in der Neuzeit (seit der Bucht der Schweine) und hätte katastrophale diplomatische, politische und wirtschaftliche Folgen, was die Wahrscheinlichkeit extrem gering macht.",
-        "summary_de": "Trotz aktueller Spannungen und Medienberichte über US-Militärübungen in der Nähe von Kuba bleibt eine tatsächliche militärische Invasion extrem unwahrscheinlich.",
-        "news_used": [
-          "Why are tensions high between the US and Cuba right now? - BBC",
-          "Breaking News - The New Republic",
-          "Is Trump Preparing to Attack Cuba During the Holidays? - The New Republic",
-          "US holds military drills near Cuba as tensions grow - AFP.com",
-          "Top Democrat says a US invasion of Cuba would be an ‘invitation to disaster’ - Winn FM",
-          "Cuba on edge as US military buildup sparks invasion fears - The Independent"
-        ]
-      }
-    },
-    {
-      "id": 4380,
-      "ts": "2026-12-22T23:02:00.569260+00:00",
-      "market_id": "0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.2050",
-      "p_blind": "0.4000",
-      "p_blended": "0.2776",
-      "confidence": "0.6000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0776",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T01:45:50.035712+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves precisely based on the Chatbot Arena Leaderboard rank with style control off on Dec 31, 2026, at 12:00 PM ET.",
-        "base_rate": 0.35,
-        "bull_case": "Anthropic continues rapid model iterations, releasing competitive models like Claude Opus 5.6 and maintaining a strong research trajectory toward top-tier chatbot arena performance.",
-        "bear_case": "Competitors like OpenAI and Google possess massive compute advantages and frequent flagship releases, often outperforming Anthropic at the absolute peak of the Chatbot Arena leaderboard.",
-        "summary_de": "Anthropic konkurriert stark im Bereich der LLMs mit neuen Veröffentlichungen wie Claude 5.6, bleibt jedoch angesichts der aggressiven Konkurrenz durch OpenAI und Google bei der Spitzenposition auf der Chatbot Arena unsicher.",
-        "news_used": [
-          "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - The Motley Fool",
-          "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET",
-          "Anthropic AI safety risks exposed as METR finds gaps in internal oversight - Invezz",
-          "Anthropic releases Opus 5.6 despite biological weapons risk warning - Protos | Informed crypto news",
-          "Anthropic Revenue Share Hits 45.6% in 2026: The Math - Memeburn",
-          "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns - Invezz"
-        ]
       }
     }
   ],
@@ -6522,6 +6510,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3323,
+      "ts": "2026-12-23T03:46:38.573163+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1159,
+      "candidates_found": 58,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 53.32,
+      "errors": []
+    },
+    {
       "id": 3322,
       "ts": "2026-12-23T03:32:29.743152+00:00",
       "dry_run": 0,
@@ -6749,18 +6749,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 76.98,
-      "errors": []
-    },
-    {
-      "id": 3303,
-      "ts": "2026-12-22T22:02:27.280438+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1217,
-      "candidates_found": 62,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 79.67,
       "errors": []
     }
   ]
