@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:02:35.757128+00:00",
+  "generated_at": "2026-12-23T05:31:57.637688+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2057,
     "brier_market_score": 0.1607,
     "brier_unique_markets": 320,
-    "total_forecasts": 4410,
+    "total_forecasts": 4411,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -160,13 +160,6 @@
       "equity": 9982.26,
       "cash": 9982.26,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-17T02:16:54.201026+00:00",
-      "equity": 9980.89,
-      "cash": 9897.06,
-      "deployed_pct": 0.84,
-      "source": "bot"
     },
     {
       "ts": "2026-12-17T02:32:09.731688+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-23T05:31:57.233188+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4411,
+      "ts": "2026-12-23T05:31:57.228769+00:00",
+      "market_id": "0x01de7d75cb6763a9d52af81a9ebb43b14c000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.3450",
+      "p_blind": "0.6200",
+      "p_blended": "0.4185",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0785",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Bestimmt durch das Erreichen von $50.000 auf Binance BTC/USDT im 1-Minuten-Kerzen-High während des definierten Zeitraums.",
+        "base_rate": 0.55,
+        "bull_case": "Der Kurs notiert nahe bei $46.963 und hat kürzlich bereits $49.500 berührt; ein kurzer Aufwärtsspike um rund 1% reicht aus, um die Marke zu knacken.",
+        "bear_case": "Der Zeitraum läuft bald ab (bis 27. Dezember), und ohne neue bullische Makro-Impulse könnte der Kurs unter der Widerstandsmarke von $50.000 verharren.",
+        "summary_de": "Da Bitcoin bereits nahe an der Marke von 50.000 US-Dollar gehandelt wird und nur ein minimaler Anstieg erforderlich ist, liegt eine hohe Wahrscheinlichkeit vor, dass das Ziel im verbleibenden Zeitraum erreicht wird.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $46,963.90 (24h range: $44,595.80 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +6.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 5.0d (1-sigma move = +/-10.3%, distance = 0.61 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 4410,
       "ts": "2026-12-23T04:46:58.165990+00:00",
@@ -4792,7 +4821,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T05:30:59.045559+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules specify Binance 1-minute candle Low price <= $42,500 through Dec 31, 2026, 11:59 PM ET. Standard, unambiguous crypto resolution source.",
@@ -4863,7 +4892,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T05:30:59.045559+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Auflösung erfolgt eindeutig über Binance 1-Minuten-Kerzen für BTC/USDT bis zum Monatsende.",
@@ -5055,7 +5084,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-23T05:30:58.461337+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Die Regeln beziehen sich klar und eindeutig auf Binance BTC/USDT 1-Minuten-Kerzen.",
@@ -5241,7 +5270,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-23T02:30:53.764489+00:00",
+      "last_checked_ts": "2026-12-23T05:30:58.031756+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by US air/missile strikes directly impacting Iran, excluding interceptions and cyber/ground actions.",
@@ -5316,42 +5345,6 @@
           "We played OpenAI's \"Critterz\" video game. Here's how it stacks up - Axios",
           "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model - Yahoo Finance"
         ]
-      }
-    },
-    {
-      "id": 4386,
-      "ts": "2026-12-23T01:17:01.924234+00:00",
-      "market_id": "0x0107c2c8864efee8b69ae05ed5e6e5be1f000000000000000000000000000000",
-      "question": "Will the price of Bitcoin be above $44,000 on December 25?",
-      "category": "crypto",
-      "end_date": "2026-12-25T17:00:00+00:00",
-      "market_price": "0.8850",
-      "p_blind": "0.7800",
-      "p_blended": "0.8502",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-23T04:15:54.893362+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1m candle close at 12:00 ET on Dec 25, 2026, clearly defined.",
-        "base_rate": 0.7,
-        "bull_case": "Bitcoin currently trades comfortably above $47,000, giving it a cushion of over 7% with less than 3 days until expiration.",
-        "bear_case": "High crypto volatility (~88% annualized) and recent sharp swings could trigger a rapid flash crash below $44,000 within the remaining 3 days.",
-        "summary_de": "Bitcoin handelt derzeit über 47.000 US-Dollar und bietet damit einen komfortablen Puffer von über 7 Prozent gegenüber der Schwelle von 44.000 US-Dollar vor Ablauf in drei Tagen.",
-        "news_used": [
-          "Here’s what happened in crypto today",
-          "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView",
-          "BTC price on Dec 22, 2026 at 7am EST? | Prediction Markets - Coinbase",
-          "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-          "Bitcoin Price Prediction: Can BTC Hold $44K as IBIT Shorts Surge? - Cryptonews.net",
-          "Litecoin Price Jumps 25% in Two Weeks. Can LTC Hit $50 by Year End? - NewsBTC"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,383.90 (24h range: $44,595.80 - $49,500.00, 30d realized annualized vol: ~88%).\nDistance from live spot to $44,000.00: -7.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 2.7d (1-sigma move = +/-7.5%, distance = 0.98 sigma): Gaussian one-touch ('dip/reach/hit"
       }
     }
   ],
@@ -6509,6 +6502,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3328,
+      "ts": "2026-12-23T05:31:57.234636+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1151,
+      "candidates_found": 71,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 61.41,
+      "errors": []
+    },
+    {
       "id": 3327,
       "ts": "2026-12-23T05:02:35.311041+00:00",
       "dry_run": 0,
@@ -6734,18 +6739,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 63.14,
-      "errors": []
-    },
-    {
-      "id": 3308,
-      "ts": "2026-12-22T23:16:37.718580+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1146,
-      "candidates_found": 52,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 52.91,
       "errors": []
     }
   ]
