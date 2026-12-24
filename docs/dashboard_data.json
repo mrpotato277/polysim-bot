@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:32:31.505324+00:00",
+  "generated_at": "2026-12-24T05:47:11.682707+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2011,
     "brier_market_score": 0.1568,
     "brier_unique_markets": 335,
-    "total_forecasts": 4573,
+    "total_forecasts": 4575,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -148,13 +148,6 @@
       "equity": 10294.28,
       "cash": 10294.28,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T00:16:38.845179+00:00",
-      "equity": 10294.28,
-      "cash": 10288.06,
-      "deployed_pct": 0.06,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T00:32:06.760979+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T05:47:11.226157+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,63 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4575,
+      "ts": "2026-12-24T05:47:11.214831+00:00",
+      "market_id": "0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.1005",
+      "p_blind": "0.3000",
+      "p_blended": "0.1394",
+      "confidence": "0.7000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Binary resolution based strictly on Binance 1-minute high candles for BTC/USDT during the specified date range.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin experiences a sharp volatility spike driven by holiday liquidity thinning, rapidly covering the ~9.5% gap to $52,000.",
+        "bear_case": "Current spot price is around $47,500 with limited time left in the date range, making a ~9.5% surge improbable without a major catalyst.",
+        "summary_de": "Der aktuelle Bitcoin-Preis liegt rund 9,5 Prozent unter der Marke von 52.000 USD, weshalb ein Erreichen dieses Höchststands innerhalb der verbleibenden Zeit bei geringer Volatilität unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,491.90 (24h range: $46,075.10 - $47,548.90, 30d realized annualized vol: ~88%).\nDistance from live spot to $52,000.00: +9.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-9.2%, distance = 0.98 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
+    {
+      "id": 4574,
+      "ts": "2026-12-24T05:47:09.752042+00:00",
+      "market_id": "0xd86535990b7809016cd53b7359b8e5d1e0f9001760e2e029b78570c3354b2473",
+      "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+      "category": "technology",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8255",
+      "p_blind": "0.0500",
+      "p_blended": "0.5576",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "-0.2634",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires at least one bona fide retail sale of a Cybercab for $30k or less before Dec 31, 2026.",
+        "base_rate": 0.1,
+        "bull_case": "Tesla accelerates robotaxi production and manages to deliver a few early units to retail customers under $30k in late 2026.",
+        "bear_case": "Tesla's production timelines historically slip significantly, and volume manufacturing for the Cybercab is not expected until 2027 or later, making retail sales in 2026 extremely unlikely.",
+        "summary_de": "Tesla hat die Massenproduktion des Cybercabs für 2026 angekündigt, doch angesichts historischer Verzögerungen und der kurzen verbleibenden Zeit ist ein tatsächlicher Verkauf an einen regulären Endkunden für unter 30.000 USD bis Ende 2026 höchst unwahrscheinlich.",
+        "news_used": []
+      }
+    },
     {
       "id": 4573,
       "ts": "2026-12-24T05:32:31.063524+00:00",
@@ -5171,7 +5228,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-24T03:01:10.407285+00:00",
+      "last_checked_ts": "2026-12-24T05:45:53.001270+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Defined strictly by US air or surface missile strike impacting Iran before the end of 2026; excludes intercepted munitions, cyber, and proxy activity.",
@@ -5317,70 +5374,6 @@
           "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers - RG.org"
         ],
         "market_data": "BTC/USD live spot (Kraken): $47,082.10 (24h range: $46,075.10 - $47,466.80, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +6.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.1d (1-sigma move = +/-9.4%, distance = 0.64 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 4550,
-      "ts": "2026-12-24T01:46:39.334701+00:00",
-      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
-      "question": "Will Bitcoin reach $50,000 in December?",
-      "category": "crypto",
-      "end_date": "2027-01-01T05:00:00+00:00",
-      "market_price": "0.4450",
-      "p_blind": "0.5800",
-      "p_blended": "0.4938",
-      "confidence": "0.6500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0538",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T04:46:04.272579+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle high price during December 2026.",
-        "base_rate": 0.55,
-        "bull_case": "Bitcoin is currently trading near $47,261 with high volatility, requiring only a modest ~6% upside move over the remaining days of December to breach the $50,000 threshold.",
-        "bear_case": "With only a week left in December and spot prices below $47,100, upward momentum could stall, keeping BTC under the $50,000 mark.",
-        "summary_de": "Bitcoin handelt nahe 47.200 USD, wodurch ein Anstieg um sechs Prozent bis Jahresende im Bereich des Möglichen liegt.",
-        "news_used": [
-          "Prediction: Can XRP Reach $2 in 2027 if Bitcoin Stays Below $50,000? - 24/7 Wall St.",
-          "A trader just placed a $11K bet against Bitcoin reaching $50,000 in December - Quiver Quantitative",
-          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,082.10 (24h range: $46,075.10 - $47,466.80, 30d realized annualized vol: ~88%).\nDistance from live spot to $50,000.00: +6.2% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 8.1d (1-sigma move = +/-13.2%, distance = 0.46 sigma): Gaussian one-touch ('dip/reach/hi"
-      }
-    },
-    {
-      "id": 4549,
-      "ts": "2026-12-24T01:31:52.756374+00:00",
-      "market_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "question": "Will Variational launch a token by December 31, 2026?",
-      "category": "crypto",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.3845",
-      "p_blind": "0.1500",
-      "p_blended": "0.3011",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0929",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T04:46:06.682504+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires actual public token launch and tradability by Dec 31, 2026, 11:59 PM ET, not merely an announcement.",
-        "base_rate": 0.4,
-        "bull_case": "Derivatives protocols frequently launch tokens to decentralize and incentivize volume, and current prediction market activity shows ongoing speculation.",
-        "bear_case": "No official token generation event has been confirmed or scheduled by Variational as the deadline approaches, and regulatory caution may delay plans.",
-        "summary_de": "Da Variational bisher keinen Token offiziell eingeführt hat und die Frist Ende Dezember 2026 abläuft, ist ein erfolgreicher Start vor dem Stichtag unwahrscheinlich.",
-        "news_used": [
-          "A trader just placed a $10K bet against Variational launching a token by December 31, 2026 - Quiver Quantitative",
-          "Polymarket Odds Today: Doomsday Opening Week, Serbia PM, NBA - RG.org"
-        ]
       }
     }
   ],
@@ -6538,6 +6531,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3411,
+      "ts": "2026-12-24T05:47:11.227028+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1104,
+      "candidates_found": 62,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 80.84,
+      "errors": []
+    },
+    {
       "id": 3410,
       "ts": "2026-12-24T05:32:31.067535+00:00",
       "dry_run": 0,
@@ -6765,18 +6770,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 53.53,
-      "errors": []
-    },
-    {
-      "id": 3391,
-      "ts": "2026-12-23T23:47:00.309635+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1176,
-      "candidates_found": 63,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 74.22,
       "errors": []
     }
   ]
