@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:16:56.490816+00:00",
+  "generated_at": "2026-12-24T14:31:56.277576+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,7 +28,7 @@
     "brier_blind_score": 0.2006,
     "brier_market_score": 0.1564,
     "brier_unique_markets": 336,
-    "total_forecasts": 4624,
+    "total_forecasts": 4625,
     "circuit_breaker_active": false
   },
   "category_exposure": {
@@ -142,13 +142,6 @@
       "equity": 10295.17,
       "cash": 10295.17,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T08:47:04.751059+00:00",
-      "equity": 10294.28,
-      "cash": 10288.06,
-      "deployed_pct": 0.06,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T09:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T14:31:56.011557+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,38 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4625,
+      "ts": "2026-12-24T14:31:55.993615+00:00",
+      "market_id": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0605",
+      "p_blind": "0.1200",
+      "p_blended": "0.0796",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Eindeutige Datenquelle (Binance BTC/USDT 1-Minuten-Kerzen) für den Zeitraum Dezember 2026.",
+        "base_rate": 0.15,
+        "bull_case": "Hohe Volatilität im Kryptomarkt und fat tails können plötzliche Abverkäufe bis auf 40.000 USD auslösen.",
+        "bear_case": "Bitcoin handelt stabil über 48.000 USD und es verbleibt nur noch rund eine Woche im Dezember, was die Wahrscheinlichkeit eines 17%-Dips verringert.",
+        "summary_de": "Da Bitcoin aktuell bei rund 48.200 USD notiert und nur noch wenige Tage im Dezember verbleiben, ist ein plötzlicher Rücksetzer auf 40.000 USD bei historischer Volatilität eher unwahrscheinlich.",
+        "news_used": [
+          "Russia’s largest bank Sberbank rolls out crypto trading",
+          "Bitcoin $42,000 Dip Odds Fall to 15% on Polymarket After Quantum-Fear Rebound - shattered.io"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $48,229.20 (24h range: $46,075.10 - $48,702.80, 30d realized annualized vol: ~89%).\nDistance from live spot to $40,000.00: -17.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 7.6d (1-sigma move = +/-12.8%, distance = 1.46 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
     {
       "id": 4624,
       "ts": "2026-12-24T14:16:56.131721+00:00",
@@ -4770,7 +4802,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T14:31:02.727528+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Index definitions and resolution source are clearly specified via Ornn OCPI-H100.",
@@ -5314,41 +5346,6 @@
         "summary_de": "Aufgrund von Teslas bekannter historischer Verzögerung bei Produktionsstarts ist die kommerzielle Auslieferung eines Cybercabs unter 30.000 US-Dollar an Endkunden bis Ende 2026 extrem unwahrscheinlich.",
         "news_used": [
           "Tesla Cybercab: why MKBHD may have to shave his head - Techish Kenya"
-        ]
-      }
-    },
-    {
-      "id": 4600,
-      "ts": "2026-12-24T10:02:32.702973+00:00",
-      "market_id": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
-      "question": "Will the U.S. invade Cuba in 2026?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0410",
-      "p_blind": "0.0200",
-      "p_blended": "0.0276",
-      "confidence": "0.9000",
-      "catalyst_freshness": "breaking_lt_6h",
-      "edge_net": "0.0134",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T14:01:10.617163+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires formal military offensive to establish control over Cuban land territory by Dec 31, 2026.",
-        "base_rate": 0.01,
-        "bull_case": "Trump administration rhetoric and recent reports suggest extreme pressure or potential planning against Havana, raising tail risks.",
-        "bear_case": "An actual amphibious or land invasion of Cuba remains an extreme, highly disruptive military option with virtually zero precedent in modern US-Cuban policy, facing massive domestic and congressional pushback.",
-        "summary_de": "Trotz jüngster rhetorischer Spannungen und Medienberichte bleibt eine tatsächliche US-Invasion auf Kuba äußerst unwahrscheinlich, da die politischen und militärischen Kosten unproportional hoch wären.",
-        "news_used": [
-          "Inside Cuba's Military Strategy To Resist A Possible US Attack As Trump Threatens Havana - The Times of India",
-          "Cuba’s limited military still likely to resist in the event of a U.S. invasion - The Japan Times",
-          "US weighs Cuba attack as analysts warn of resistance and occupation risks - Chosunbiz",
-          "GOP Sen. Moran joins Democrats in warning Trump against invading Cuba without Congress' approval - Spectrum News",
-          "Cuba and the limits of Carney’s ‘values-based realism’ - Canadian Dimension",
-          "Invading Cuba won’t work, and Rubio knows it— so why risk American lives? | Letters - Miami Herald"
         ]
       }
     }
@@ -6507,6 +6504,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3438,
+      "ts": "2026-12-24T14:31:56.012673+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1108,
+      "candidates_found": 59,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 55.43,
+      "errors": []
+    },
+    {
       "id": 3437,
       "ts": "2026-12-24T14:16:56.143597+00:00",
       "dry_run": 0,
@@ -6736,18 +6745,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 84.52,
-      "errors": []
-    },
-    {
-      "id": 3418,
-      "ts": "2026-12-24T08:32:11.671242+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1107,
-      "candidates_found": 66,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 73.62,
       "errors": []
     }
   ]
