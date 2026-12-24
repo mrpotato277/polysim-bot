@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:02:06.714552+00:00",
+  "generated_at": "2026-12-24T15:16:47.610431+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10294.28,
-    "reconciled_equity_usd": 10294.28,
+    "equity_usd": 10508.5,
+    "reconciled_equity_usd": 10508.49852,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 6.22,
-    "deployed_pct": 0.06,
-    "total_pnl_usd": 294.28,
-    "total_pnl_pct": 2.94,
-    "unrealized_pnl_usd": -214.22,
+    "positions_value_usd": 220.43852,
+    "deployed_pct": 2.1,
+    "total_pnl_usd": 508.5,
+    "total_pnl_pct": 5.08,
+    "unrealized_pnl_usd": 0.0,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2006,
     "brier_market_score": 0.1564,
     "brier_unique_markets": 336,
-    "total_forecasts": 4628,
+    "total_forecasts": 4630,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 6.22
+    "other": 220.44
   },
   "equity_curve": [
     {
@@ -142,13 +142,6 @@
       "equity": 10294.28,
       "cash": 10294.28,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T09:32:23.961689+00:00",
-      "equity": 10292.5,
-      "cash": 10288.06,
-      "deployed_pct": 0.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T10:00:00+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T15:16:47.027264+00:00",
+      "equity": 10508.5,
+      "cash": 10288.06,
+      "deployed_pct": 2.1,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.0035,
-      "current_value": 6.22,
-      "unrealized_pnl": -214.22,
+      "current_price": 0.124,
+      "current_value": 220.43852,
+      "unrealized_pnl": 0.0,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,70 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4630,
+      "ts": "2026-12-24T15:16:47.018616+00:00",
+      "market_id": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1135",
+      "p_blind": "0.1800",
+      "p_blended": "0.1366",
+      "confidence": "0.7500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Bestimmt durch Binance 1-Minuten-Kerzen des BTC/USDT-Paares bis zum Monatsende.",
+        "base_rate": 0.2,
+        "bull_case": "Krypto-Märkte weisen eine hohe Volatilität mit fetten Tails auf, und ein schneller Rücksetzer um 14% innerhalb der verbleibenden Tage ist im Rahmen historischer Schwankungen möglich.",
+        "bear_case": "Bitcoin handelt stabil nahe 49.300 USD, und der Abstand von knapp 14% zu 42.500 USD erfordert einen massiven Einbruch bei nur noch knapp einer Woche Restlaufzeit im Dezember.",
+        "summary_de": "Mit Bitcoin knapp unter 50.000 USD und weniger als einer Woche verbleibender Zeit im Dezember ist ein Rücksetzer um fast 14% auf 42.500 USD angesichts der aktuellen Spanne unwahrscheinlich, aber wegen der Krypto-Volatilität nicht ausgeschlossen.",
+        "news_used": [
+          "Bitcoin $42,000 Dip Odds Fall to 15% on Polymarket After Quantum-Fear Rebound - shattered.io",
+          "go1000 - Howl.link",
+          "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50% - Bitcoin News",
+          "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range - Benzinga"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $49,361.30 (24h range: $46,075.10 - $49,858.20, 30d realized annualized vol: ~90%).\nDistance from live spot to $42,500.00: -13.9% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 7.6d (1-sigma move = +/-13.0%, distance = 1.15 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4629,
+      "ts": "2026-12-24T15:16:42.021854+00:00",
+      "market_id": "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f",
+      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.8450",
+      "p_blind": "0.9200",
+      "p_blended": "0.8716",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0316",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Definitions are specific regarding qualifying kinetic military actions (air strikes, surface-to-surface missile strikes directly impacting Iran), excluding proxies, cyber, and intercepts.",
+        "base_rate": 0.85,
+        "bull_case": "With only a week remaining until the end of December 2026 and no major active direct US military strikes against Iran reported recently, historical restraint makes a sudden escalation within the final days unlikely.",
+        "bear_case": "Geopolitical tensions remain volatile, and an unexpected escalatory event or miscalculation could trigger a qualifying US air or missile strike against Iran before the year ends.",
+        "summary_de": "Da nur noch wenige Tage bis zum Fristende verbleiben und bislang keine US-Luftangriffe auf den Iran verzeichnet wurden, bleibt die Wahrscheinlichkeit eines anhaltenden Waffenstillstands sehr hoch.",
+        "news_used": [
+          "A trader just placed a $26K bet against US-Iran effective ceasefire continuing through Dec. 25, 2026 - Quiver Quantitative"
+        ]
+      }
+    },
     {
       "id": 4628,
       "ts": "2026-12-24T15:02:06.388057+00:00",
@@ -4579,7 +4643,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T15:15:48.459016+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Resolves based strictly on Chatbot Arena rank at December 31, 2026, 12:00 PM ET.",
@@ -4642,7 +4706,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T15:15:48.356110+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "The market resolves based on whether 4 distinct affairs are reported by December 31, 2026. The baseline starts at 3.",
@@ -4807,7 +4871,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T15:15:48.356110+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules explicitly state the count starts at three (Alice Huang, Kimberly Powell, and the unnamed Reuters employee) and needs four reported total by Dec 31, meaning only one additional reported affair is required.",
@@ -5288,68 +5352,6 @@
         "bear_case": "A $130M second weekend is historically rare and requires an astronomical opening weekend (likely $250M+) coupled with an exceptionally rare hold above 50%, posing significant execution risk.",
         "summary_de": "Ein Einspielresultat von mindestens 130 Millionen US-Dollar am zweiten Wochenende ist historisch sehr selten und erfordert extrem starke Publikumszahlen sowie aussergewöhnliche Feiertagseffekte.",
         "news_used": []
-      }
-    },
-    {
-      "id": 4605,
-      "ts": "2026-12-24T11:02:55.725263+00:00",
-      "market_id": "0x018ae80769ccd308c712e6439455a2878f000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $44,000 December 21-27?",
-      "category": "crypto",
-      "end_date": "2026-12-28T05:00:00+00:00",
-      "market_price": "0.1050",
-      "p_blind": "0.1800",
-      "p_blended": "0.1316",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0000",
-      "strategy_type": "carry_rejected",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T13:45:47.849694+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Binance 1-minute BTC/USDT low price candle during the specified date range.",
-        "base_rate": 0.32,
-        "bull_case": "Crypto volatility remains exceptionally high, and sudden flash dips or liquidations could push the price down by 8.5% within the remaining timeframe.",
-        "bear_case": "Bitcoin is currently trading near $48,093 and has rebounded strongly, making a drop below $44,000 in the final hours unlikely without a severe macro shock.",
-        "summary_de": "Da Bitcoin aktuell deutlich über der Marke von 44.000 US-Dollar notiert und sich nach jüngsten Ängsten erholt hat, ist ein Rücksetzer in den verbleibenden Stunden eher unwahrscheinlich.",
-        "news_used": [
-          "Bitcoin $42,000 Dip Odds Fall to 15% on Polymarket After Quantum-Fear Rebound - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $48,093.50 (24h range: $46,075.10 - $48,348.10, 30d realized annualized vol: ~89%).\nDistance from live spot to $44,000.00: -8.5% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.7d (1-sigma move = +/-9.0%, distance = 0.99 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 4604,
-      "ts": "2026-12-24T10:47:16.251635+00:00",
-      "market_id": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-      "question": "Russia military action against an EU country by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0400",
-      "p_blind": "0.0300",
-      "p_blended": "0.0368",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0032",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T15:01:06.605168+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires direct Russian state-initiated air or missile strike on an EU member state, excluding proxy/mercenary actions, by Dec 31, 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Escalation in the Ukraine war could lead to stray missiles or deliberate limited strikes on EU border states (e.g., Poland, Baltics) by Russian armed forces.",
-        "bear_case": "Direct conventional military strikes by Russia against NATO/EU territory would trigger Article 5 and a catastrophic wider war, which Moscow has consistently sought to avoid despite severe rhetoric.",
-        "summary_de": "Ein direkter konventioneller Angriff Russlands mit Raketen oder Drohnen auf ein EU-Land bleibt trotz des Ukraine-Kriegs unwahrscheinlich, da Moskau eine direkte militärische Konfrontation mit der NATO vermeidet.",
-        "news_used": [
-          "A trader just placed a $10K bet against Russia military action against an EU country by 2027 - Quiver Quantitative",
-          "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
-        ]
       }
     }
   ],
@@ -6507,6 +6509,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3441,
+      "ts": "2026-12-24T15:16:47.028540+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1145,
+      "candidates_found": 66,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 60.83,
+      "errors": []
+    },
+    {
       "id": 3440,
       "ts": "2026-12-24T15:02:06.407918+00:00",
       "dry_run": 0,
@@ -6736,18 +6750,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 106.9,
-      "errors": []
-    },
-    {
-      "id": 3421,
-      "ts": "2026-12-24T09:34:20.831252+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1110,
-      "candidates_found": 61,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 190.21,
       "errors": []
     }
   ]
