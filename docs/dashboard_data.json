@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:16:47.610431+00:00",
+  "generated_at": "2026-12-24T15:32:17.906613+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -11,15 +11,15 @@
   },
   "kpis": {
     "starting_balance_usd": 10000.0,
-    "equity_usd": 10508.5,
-    "reconciled_equity_usd": 10508.49852,
+    "equity_usd": 10294.28,
+    "reconciled_equity_usd": 10294.28,
     "equity_discrepancy_usd": 0.0,
     "cash_usd": 10288.06,
-    "positions_value_usd": 220.43852,
-    "deployed_pct": 2.1,
-    "total_pnl_usd": 508.5,
-    "total_pnl_pct": 5.08,
-    "unrealized_pnl_usd": 0.0,
+    "positions_value_usd": 6.22,
+    "deployed_pct": 0.06,
+    "total_pnl_usd": 294.28,
+    "total_pnl_pct": 2.94,
+    "unrealized_pnl_usd": -214.22,
     "total_trades": 674,
     "win_rate_pct": 62.5,
     "max_drawdown_pct": -25.22,
@@ -28,11 +28,11 @@
     "brier_blind_score": 0.2006,
     "brier_market_score": 0.1564,
     "brier_unique_markets": 336,
-    "total_forecasts": 4630,
+    "total_forecasts": 4632,
     "circuit_breaker_active": false
   },
   "category_exposure": {
-    "other": 220.44
+    "other": 6.22
   },
   "equity_curve": [
     {
@@ -148,13 +148,6 @@
       "equity": 10292.5,
       "cash": 10292.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T10:17:10.234336+00:00",
-      "equity": 10292.5,
-      "cash": 10288.06,
-      "deployed_pct": 0.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T10:32:06.384403+00:00",
@@ -4542,6 +4535,13 @@
       "cash": 10288.06,
       "deployed_pct": 2.1,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T15:32:17.521530+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4552,9 +4552,9 @@
       "outcome": "Yes",
       "quantity": 1777.73,
       "avg_entry_price": 0.124,
-      "current_price": 0.124,
-      "current_value": 220.43852,
-      "unrealized_pnl": 0.0,
+      "current_price": 0.0035,
+      "current_value": 6.22,
+      "unrealized_pnl": -214.22,
       "p_yes": 0.2499,
       "p_blended": 0.2499,
       "edge_net": 0.0,
@@ -4562,6 +4562,67 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4632,
+      "ts": "2026-12-24T15:32:17.519229+00:00",
+      "market_id": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.4400",
+      "p_blind": "0.5800",
+      "p_blended": "0.4905",
+      "confidence": "0.6500",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0505",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules rely on Binance BTC/USDT 1-minute high prices before the final deadline of Dec 31, 2027 (wait, the contract specifies December of the current year 2026 based on timestamps, resolution deadline Jan 1 2027). Standard rules.",
+        "base_rate": 0.6,
+        "bull_case": "Bitcoin is currently near $49,400 with high intraday volatility (~90% annualized), requiring only a ~6.3% move upward within the remaining week to touch $52,500 on Binance.",
+        "bear_case": "Recent momentum stalled near $49.6K and odds slipped, meaning a rapid push through resistance to $52.5K may not happen before year-end without a fresh catalyst.",
+        "summary_de": "Bitcoin handelt nahe 49.400 US-Dollar und benötigt einen Anstieg von rund 6,3 Prozent, um die Marke von 52.500 US-Dollar vor Jahresende zu erreichen. Angesichts der hohen Volatilität und der verbleibenden Tage ist dies durchaus wahrscheinlich, wenngleich der Widerstand kurzfristig stark ist.",
+        "news_used": [
+          "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50% - Bitcoin News",
+          "Bitcoin Trades at $47,261 as December $50,000 Odds Reach 49.5% - TOKENPOST"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $49,387.00 (24h range: $46,249.80 - $49,858.20, 30d realized annualized vol: ~90%).\nDistance from live spot to $52,500.00: +6.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 7.6d (1-sigma move = +/-13.0%, distance = 0.47 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
+    {
+      "id": 4631,
+      "ts": "2026-12-24T15:32:13.176494+00:00",
+      "market_id": "0x01870ba75efdeab8adabf717a6c7545c26000000000000000000000000000000",
+      "question": "Will Bitcoin reach $54,000 December 21-27?",
+      "category": "crypto",
+      "end_date": "2026-12-28T05:00:00+00:00",
+      "market_price": "0.1190",
+      "p_blind": "0.2800",
+      "p_blended": "0.1556",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Der Vertrag prüft, ob eine Binance 1-Minuten-Kerze für BTC/USDT zwischen dem 21. und 27. Dezember einen Höchstpreis von mindestens $54.000 erreicht hat.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin zeigt eine hohe Volatilität mit 30-Tage-Schwankungen um 90 %, was einen schnellen Preisanstieg von rund 9,3 % innerhalb des verbleibenden Zeitfensters möglich macht.",
+        "bear_case": "Der aktuelle Spot-Preis liegt bei knapp $49.387, und der zeitliche Spielraum bis zum Fristende am 28. Dezember ist extrem kurz, sodass ein Anstieg um über 9 % in kurzer Zeit statistisch unwahrscheinlich bleibt.",
+        "summary_de": "Trotz hoher historischer Volatilität ist ein Preissprung auf über 54.000 US-Dollar kurz vor Ablauf des Zeitfensters am 28. Dezember statistisch eher unwahrscheinlich.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $49,387.00 (24h range: $46,249.80 - $49,858.20, 30d realized annualized vol: ~90%).\nDistance from live spot to $54,000.00: +9.3% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 3.6d (1-sigma move = +/-8.9%, distance = 1.00 sigma): Gaussian one-touch ('dip/reach/hit"
+      }
+    },
     {
       "id": 4630,
       "ts": "2026-12-24T15:16:47.018616+00:00",
@@ -4741,7 +4802,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T15:31:05.476582+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Eindeutige Datenquelle (Binance BTC/USDT 1-Minuten-Kerzen) für den Zeitraum Dezember 2026.",
@@ -5292,66 +5353,6 @@
           "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
           "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers - RG.org"
         ]
-      }
-    },
-    {
-      "id": 4607,
-      "ts": "2026-12-24T11:03:03.630637+00:00",
-      "market_id": "0x1d916047bbca1be9808076a0590c17ff113fb92986a4b4bc7f0f962642158827",
-      "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-      "category": "tech",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.8105",
-      "p_blind": "0.8500",
-      "p_blended": "0.8276",
-      "confidence": "0.8000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0176",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T13:45:49.325109+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Die Zählung basiert strikt auf dem offiziellen CDC-Messles-Zähler für das Jahr 2026.",
-        "base_rate": 0.05,
-        "bull_case": "Aktuelle Berichte zeigen, dass die Masernfälle im Jahr 2026 kurz vor der Marke von 10.000 stehen und saisonale Feiertagsreisewellen zu einem leichten Anstieg führen könnten.",
-        "bear_case": "Historisch gesehen sind 10.000 Fälle in den USA extrem selten (letzte große Epidemien lagen weit darunter), und die Fallzahlen könnten kurz vor Jahresende knapp unter der Schwelle stagnieren.",
-        "summary_de": "Da aktuelle Berichte von fast 10.000 Masernfällen in den USA im Jahr 2026 kurz vor dem Jahresende berichten, ist ein Erreichen der Marke von 10.000 hochwahrscheinlich.",
-        "news_used": [
-          "Measles cases near 10,000 in U.S. in 2026, and concerns rise with holidays - Chief Healthcare Executive",
-          "CDC unveils plan to regain measles elimination status amid rising cases - NPR",
-          "CDC’s measles elimination plan is short on details but long on time - NBC News"
-        ]
-      }
-    },
-    {
-      "id": 4606,
-      "ts": "2026-12-24T11:02:59.931961+00:00",
-      "market_id": "0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803400",
-      "question": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
-      "category": "culture",
-      "end_date": "2026-12-27T12:00:00+00:00",
-      "market_price": "0.8200",
-      "p_blind": "0.4000",
-      "p_blended": "0.7351",
-      "confidence": "0.6000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0849",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T14:15:51.076198+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Market resolves based on official Box Office Mojo or The Numbers domestic second weekend figures for Avengers: Doomsday.",
-        "base_rate": 0.45,
-        "bull_case": "As a major MCU event film releasing around the Christmas holiday corridor, multi-generational demand and holiday weekdays can propel second-weekend holds past $130M.",
-        "bear_case": "A $130M second weekend is historically rare and requires an astronomical opening weekend (likely $250M+) coupled with an exceptionally rare hold above 50%, posing significant execution risk.",
-        "summary_de": "Ein Einspielresultat von mindestens 130 Millionen US-Dollar am zweiten Wochenende ist historisch sehr selten und erfordert extrem starke Publikumszahlen sowie aussergewöhnliche Feiertagseffekte.",
-        "news_used": []
       }
     }
   ],
@@ -6509,6 +6510,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3442,
+      "ts": "2026-12-24T15:32:17.522576+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1102,
+      "candidates_found": 62,
+      "llm_calls": 3,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 75.8,
+      "errors": []
+    },
+    {
       "id": 3441,
       "ts": "2026-12-24T15:16:47.028540+00:00",
       "dry_run": 0,
@@ -6738,18 +6751,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 88.79,
-      "errors": []
-    },
-    {
-      "id": 3422,
-      "ts": "2026-12-24T09:47:56.035896+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1142,
-      "candidates_found": 67,
-      "llm_calls": 1,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 106.9,
       "errors": []
     }
   ]
