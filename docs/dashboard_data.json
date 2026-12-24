@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:46:46.897792+00:00",
+  "generated_at": "2026-12-24T14:02:07.965886+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2006,
     "brier_market_score": 0.1564,
     "brier_unique_markets": 336,
-    "total_forecasts": 4621,
+    "total_forecasts": 4622,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-17T14:00:00+00:00",
-      "equity": 10297.64,
-      "cash": 10297.64,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-17T15:00:00+00:00",
       "equity": 10297.84,
@@ -142,13 +136,6 @@
       "equity": 10295.17,
       "cash": 10295.17,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T07:46:42.169331+00:00",
-      "equity": 10295.17,
-      "cash": 10288.06,
-      "deployed_pct": 0.07,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T08:00:00+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T14:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-24T14:02:07.651723+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,35 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4622,
+      "ts": "2026-12-24T14:02:07.636735+00:00",
+      "market_id": "0x01c6d5c1e3a99c35427885037bbbf2e44b000000000000000000000000000000",
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.6800",
+      "p_blind": "0.8300",
+      "p_blended": "0.7307",
+      "confidence": "0.8000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0507",
+      "strategy_type": "news_lag",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Rules explicitly rely on Binance 1-minute candle High price for BTC/USDT before the end of December 2026.",
+        "base_rate": 0.81,
+        "bull_case": "Bitcoin is currently trading near $48,500 and only needs a modest ~3.1% upward spike over the remaining days of December to hit the $50,000 threshold on Binance 1-minute candles, supported by high crypto volatility.",
+        "bear_case": "With less than a week left in December, Bitcoin might face resistance below $50,000 or consolidate downwards, failing to generate the necessary high-frequency wick to touch the target.",
+        "summary_de": "Bitcoin liegt nahe am Ziel von 50.000 USD und hat bei hoher historischer Volatilität gute Chancen, die Marke in den verbleibenden Dezembertagen per Docht zu erreichen.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $48,498.30 (24h range: $46,075.10 - $48,702.80, 30d realized annualized vol: ~89%).\nDistance from live spot to $50,000.00: +3.1% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 7.6d (1-sigma move = +/-12.9%, distance = 0.24 sigma): Gaussian one-touch ('dip/reach/hi"
+      }
+    },
     {
       "id": 4621,
       "ts": "2026-12-24T13:46:46.423966+00:00",
@@ -4642,7 +4671,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T14:01:11.084729+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Token must be actively and publicly transferable and tradable by December 31, 2026, 11:59 PM ET.",
@@ -4950,7 +4979,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T14:01:10.617163+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires actual commencement of a military offensive intended to establish control over Cuban land territory by December 31, 2026.",
@@ -5236,7 +5265,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-24T11:01:28.100886+00:00",
+      "last_checked_ts": "2026-12-24T14:01:10.617163+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires formal military offensive to establish control over Cuban land territory by Dec 31, 2026.",
@@ -5314,34 +5343,6 @@
         "bull_case": "OpenAI historically dominates frontier reasoning benchmarks and has consistently recaptured top leaderboard spots with releases like GPT-4o and subsequent reasoning models.",
         "bear_case": "Intense competition from Google (DeepMind), Anthropic, and open-source ecosystems creates high variance, meaning other labs can easily surpass OpenAI by late 2026.",
         "summary_de": "Aufgrund des intensiven Wettbewerbs im Bereich der Sprachmodelle bleibt offen, ob OpenAI Ende 2026 den Spitzenplatz auf der Chatbot Arena halten oder zurückgewinnen kann.",
-        "news_used": []
-      }
-    },
-    {
-      "id": 4597,
-      "ts": "2026-12-24T09:34:14.056051+00:00",
-      "market_id": "0x589999f82d52ad2488966376163597d04b8dc230bbdddc9bcfc83fbc39ad34d1",
-      "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
-      "category": "politics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0535",
-      "p_blind": "0.0100",
-      "p_blended": "0.0320",
-      "confidence": "0.9000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0260",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T11:31:00.247749+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires physical custody or detention by US government personnel by December 31, 2026; standard definition of arrest/detention applies.",
-        "base_rate": 0.01,
-        "bull_case": "Sudden collapse of the Cuban regime or a direct US military intervention could theoretically lead to the apprehension of top leadership.",
-        "bear_case": "Miguel Díaz-Canel remains protected within Cuba or allied states, and no active US military invasion or extraordinary rendition of a sitting head of state is underway or imminent.",
-        "summary_de": "Es gibt keine Anzeichen für eine bevorstehende US-Invasion oder Verhaftung des kubanischen Staatschefs, weshalb ein Eintreten dieses Szenarios extrem unwahrscheinlich ist.",
         "news_used": []
       }
     }
@@ -6500,6 +6501,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3436,
+      "ts": "2026-12-24T14:02:07.652731+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1142,
+      "candidates_found": 61,
+      "llm_calls": 1,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 59.73,
+      "errors": []
+    },
+    {
       "id": 3435,
       "ts": "2026-12-24T13:46:46.426911+00:00",
       "dry_run": 0,
@@ -6729,18 +6742,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 90.34,
-      "errors": []
-    },
-    {
-      "id": 3416,
-      "ts": "2026-12-24T07:47:14.361043+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1115,
-      "candidates_found": 68,
-      "llm_calls": 3,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 86.06,
       "errors": []
     }
   ]
