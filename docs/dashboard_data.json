@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:47:14.795726+00:00",
+  "generated_at": "2026-12-24T08:17:15.779117+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2011,
     "brier_market_score": 0.1568,
     "brier_unique_markets": 335,
-    "total_forecasts": 4590,
+    "total_forecasts": 4592,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-17T08:00:00+00:00",
-      "equity": 9951.7,
-      "cash": 9951.7,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-17T09:00:00+00:00",
       "equity": 9947.59,
@@ -148,13 +142,6 @@
       "equity": 10294.28,
       "cash": 10294.28,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T02:32:02.515443+00:00",
-      "equity": 10294.28,
-      "cash": 10288.06,
-      "deployed_pct": 0.06,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T02:46:48.820454+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T08:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-24T08:17:15.398624+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,69 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4592,
+      "ts": "2026-12-24T08:17:15.392192+00:00",
+      "market_id": "0x01e366d7e03ffc550146d7d19aafdf6aec000000000000000000000000000000",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.1050",
+      "p_blind": "0.2800",
+      "p_blended": "0.1391",
+      "confidence": "0.6500",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Resolves based on Binance 1-minute candle high for BTC/USDT before the end of December 2026.",
+        "base_rate": 0.35,
+        "bull_case": "Bitcoin exhibits high historical volatility (~89% annualized) and needs a ~14.8% move from current levels (~$47,930) with approximately 7.5 days remaining, which is well within historical short-term outlier moves for crypto.",
+        "bear_case": "With spot trading around $47,930 and only about a week left in December, a ~15% upward surge requires significant momentum or a sudden catalyst, which currently lacks strong macro backing.",
+        "summary_de": "Bitcoin müsste in der verbleibenden Woche des Dezembers noch rund 15 Prozent steigen, was angesichts der hohen Krypto-Volatilität möglich, aber mangels aktueller Katalysatoren eher unwahrscheinlich ist.",
+        "news_used": [],
+        "market_data": "BTC/USD live spot (Kraken): $47,929.70 (24h range: $46,075.10 - $47,999.50, 30d realized annualized vol: ~89%).\nDistance from live spot to $55,000.00: +14.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 7.9d (1-sigma move = +/-13.0%, distance = 1.06 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4591,
+      "ts": "2026-12-24T08:17:10.842386+00:00",
+      "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+      "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "category": "geopolitics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0430",
+      "p_blind": "0.0500",
+      "p_blended": "0.0464",
+      "confidence": "0.8000",
+      "catalyst_freshness": "breaking_lt_6h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "medium",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires the ceasefire to go into effect by Dec 31, 2026 and remain continuously in effect for at least 10 calendar days, extending past the deadline.",
+        "base_rate": 0.15,
+        "bull_case": "A short Christmas/New Year ceasefire has just been initiated, creating political momentum and precedent for an extended truce before the end of the year.",
+        "bear_case": "The current truce is only a temporary 48-hour holiday pause, and there is no indication of a sustained, 10-day continuous ceasefire required for resolution by December 31.",
+        "summary_de": "Obwohl eine kurzfristige Weihnachtswaffenruhe in Kraft getreten ist, ist eine dauerhafte Feuerpause von mindestens zehn Tagen bis zum Jahresende höchst unwahrscheinlich.",
+        "news_used": [
+          "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+          "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "MP Arakhamia names exact time of ceasefire for both Christmas holidays and New Year - The New Voice of Ukraine",
+          "Arakhamia releases revised timeline for ceasefire with russia - Ukranews",
+          "Ukraine sees no signs Russia is preparing for holiday ceasefire - The New Voice of Ukraine"
+        ]
+      }
+    },
     {
       "id": 4590,
       "ts": "2026-12-24T07:47:14.346611+00:00",
@@ -4643,7 +4706,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T08:15:48.877818+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Requires official public tradability and transferability of a token by the deadline.",
@@ -5208,7 +5271,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T08:15:49.722742+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Clear definition requiring public release of Meta's Muse Spark 1.4+ by December 31, 2026, 11:59 PM ET.",
@@ -5283,67 +5346,6 @@
           "OpenAI and Anthropic pursue costly deals for advanced AI access - Chosunbiz",
           "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure - Yahoo Finance",
           "Crypto Morning Brief: NVIDIA Drafts Emergency Succession Plan, Anthropic Publishes Cryptography Research Notebook Repos… - 深潮TechFlow"
-        ]
-      }
-    },
-    {
-      "id": 4567,
-      "ts": "2026-12-24T05:02:33.685616+00:00",
-      "market_id": "0x018ae80769ccd308c712e6439455a2878f000000000000000000000000000000",
-      "question": "Will Bitcoin dip to $44,000 December 21-27?",
-      "category": "crypto",
-      "end_date": "2026-12-28T05:00:00+00:00",
-      "market_price": "0.1850",
-      "p_blind": "0.2800",
-      "p_blended": "0.2176",
-      "confidence": "0.7000",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0376",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T07:30:56.948260+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Rules specify Binance BTC/USDT 1-minute candle Low prices from Dec 21 to Dec 27, 2026.",
-        "base_rate": 0.4,
-        "bull_case": "High volatility in crypto markets and fat tails leave open the possibility of a sharp flash crash or wick down to $44,000 before the end of the date range.",
-        "bear_case": "Bitcoin is currently trading safely above $47,000 with only a couple of days left in the specified date range, making a drop of nearly 7% increasingly unlikely.",
-        "summary_de": "Da Bitcoin aktuell deutlich über 47.000 US-Dollar gehandelt wird und nur noch wenige Tage im Zeitfenster verbleiben, ist ein Rücksetzer auf 44.000 US-Dollar unwahrscheinlich geworden.",
-        "news_used": [
-          "Bitcoin $42,000 Dip Odds Fall to 15% on Polymarket After Quantum-Fear Rebound - shattered.io"
-        ],
-        "market_data": "BTC/USD live spot (Kraken): $47,202.50 (24h range: $46,075.10 - $47,445.40, 30d realized annualized vol: ~88%).\nDistance from live spot to $44,000.00: -6.8% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 4.0d (1-sigma move = +/-9.2%, distance = 0.76 sigma): Gaussian one-touch ('dip/reach/hit"
-      }
-    },
-    {
-      "id": 4566,
-      "ts": "2026-12-24T05:02:32.013701+00:00",
-      "market_id": "0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803400",
-      "question": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
-      "category": "culture",
-      "end_date": "2026-12-27T12:00:00+00:00",
-      "market_price": "0.8450",
-      "p_blind": "0.7200",
-      "p_blended": "0.8169",
-      "confidence": "0.6500",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0331",
-      "strategy_type": "news_lag",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Resolves based on official second weekend domestic box office figures from The Numbers or Box Office Mojo by late January 2027.",
-        "base_rate": 0.7,
-        "bull_case": "As a major Marvel tentpole release, Avengers: Doomsday is expected to command massive audience turnout, making a $130M+ second weekend highly achievable despite typical drops.",
-        "bear_case": "If the film suffers from front-loading or poor word-of-mouth, second-weekend drops could be steeper than average, falling below the $130M threshold.",
-        "summary_de": "Als großer Marvel-Blockbuster verfügt Avengers: Doomsday über ausreichend Zugkraft, um an seinem zweiten Wochenende die Marke von 130 Millionen US-Dollar zu erreichen.",
-        "news_used": [
-          "What Is Disney Hiding About the ‘Avengers: Doomsday’ Budget? - World of Reel"
         ]
       }
     }
@@ -6502,6 +6504,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3417,
+      "ts": "2026-12-24T08:17:15.399468+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1107,
+      "candidates_found": 63,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 90.34,
+      "errors": []
+    },
+    {
       "id": 3416,
       "ts": "2026-12-24T07:47:14.361043+00:00",
       "dry_run": 0,
@@ -6727,18 +6741,6 @@
       "trades_attempted": 0,
       "trades_executed": 0,
       "duration_sec": 50.03,
-      "errors": []
-    },
-    {
-      "id": 3397,
-      "ts": "2026-12-24T01:46:40.813901+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1145,
-      "candidates_found": 65,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 54.03,
       "errors": []
     }
   ]
