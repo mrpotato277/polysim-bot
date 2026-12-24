@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:47:31.392313+00:00",
+  "generated_at": "2026-12-24T17:02:18.458149+00:00",
   "dry_run": false,
   "model": "gemini-3.5-flash-lite",
   "risk_limits": {
@@ -28,19 +28,13 @@
     "brier_blind_score": 0.2007,
     "brier_market_score": 0.1572,
     "brier_unique_markets": 337,
-    "total_forecasts": 4638,
+    "total_forecasts": 4640,
     "circuit_breaker_active": false
   },
   "category_exposure": {
     "other": 6.22
   },
   "equity_curve": [
-    {
-      "ts": "2026-12-17T17:00:00+00:00",
-      "equity": 10298.73,
-      "cash": 10298.73,
-      "source": "polysim"
-    },
     {
       "ts": "2026-12-17T18:00:00+00:00",
       "equity": 10298.73,
@@ -154,13 +148,6 @@
       "equity": 10292.5,
       "cash": 10292.5,
       "source": "polysim"
-    },
-    {
-      "ts": "2026-12-18T12:02:08.776397+00:00",
-      "equity": 10292.5,
-      "cash": 10288.06,
-      "deployed_pct": 0.04,
-      "source": "bot"
     },
     {
       "ts": "2026-12-18T12:31:52.706885+00:00",
@@ -4542,6 +4529,19 @@
       "cash": 10288.06,
       "deployed_pct": 0.06,
       "source": "bot"
+    },
+    {
+      "ts": "2026-12-24T17:00:00+00:00",
+      "equity": 10294.28,
+      "cash": 10294.28,
+      "source": "polysim"
+    },
+    {
+      "ts": "2026-12-24T17:02:18.093094+00:00",
+      "equity": 10294.28,
+      "cash": 10288.06,
+      "deployed_pct": 0.06,
+      "source": "bot"
     }
   ],
   "open_positions": [
@@ -4562,6 +4562,68 @@
     }
   ],
   "recent_forecasts": [
+    {
+      "id": 4640,
+      "ts": "2026-12-24T17:02:18.084782+00:00",
+      "market_id": "0x01fee1cce52be924730cca9a7f9af535d3000000000000000000000000000000",
+      "question": "Will Bitcoin reach $60,000 in December?",
+      "category": "crypto",
+      "end_date": "2027-01-01T05:00:00+00:00",
+      "market_price": "0.0520",
+      "p_blind": "0.1800",
+      "p_blended": "0.0882",
+      "confidence": "0.8000",
+      "catalyst_freshness": "recent_24h",
+      "edge_net": "0.0000",
+      "strategy_type": "carry_rejected",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Standard Binance 1-minute high price condition for BTC/USDT through the end of December.",
+        "base_rate": 0.2,
+        "bull_case": "Bitcoin options open interest is heavily concentrated around the $60,000 call strike, and extreme crypto volatility could trigger a rapid squeeze within the remaining days of December.",
+        "bear_case": "Bitcoin is currently trading near $49,583, requiring a swift rally of over 21% in less than 8 days, which exceeds normal short-term volatility expectations even with crypto fat tails.",
+        "summary_de": "Bitcoin müsste in den verbleibenden Tagen des Dezembers ausgehend von rund 49.580 USD um über 21 Prozent steigen, was angesichts der kurzen Restlaufzeit trotz hoher Volatilität unwahrscheinlich ist.",
+        "news_used": [
+          "Bitcoin options open interest reaches $31.06 billion as $60,000 call leads trading - TOKENPOST"
+        ],
+        "market_data": "BTC/USD live spot (Kraken): $49,583.20 (24h range: $46,705.20 - $49,918.90, 30d realized annualized vol: ~91%).\nDistance from live spot to $60,000.00: +21.0% (NOTE: crypto has heavy fat tails and Polymarket resolution source e.g. Binance/Chainlink may differ by ~0.1-0.2%).\nQuantitative volatility reference over 7.5d (1-sigma move = +/-13.0%, distance = 1.47 sigma): Gaussian one-touch ('dip/reach/h"
+      }
+    },
+    {
+      "id": 4639,
+      "ts": "2026-12-24T17:02:13.023562+00:00",
+      "market_id": "0x589999f82d52ad2488966376163597d04b8dc230bbdddc9bcfc83fbc39ad34d1",
+      "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
+      "category": "politics",
+      "end_date": "2027-01-01T04:59:00+00:00",
+      "market_price": "0.0420",
+      "p_blind": "0.0100",
+      "p_blended": "0.0270",
+      "confidence": "0.9000",
+      "catalyst_freshness": "stale_or_none",
+      "edge_net": "0.0170",
+      "strategy_type": "carry",
+      "resolution_risk": "low",
+      "resolved_outcome": null,
+      "brier_score": null,
+      "last_checked_ts": "",
+      "reasoning": {
+        "model": "gemini-3.5-flash-lite",
+        "resolution_note": "Requires physical U.S. government custody/detention of Miguel Díaz-Canel by Dec 31, 2026, explicitly excluding voluntary visits or voluntary surrender.",
+        "base_rate": 0.01,
+        "bull_case": "Escalating geopolitical tensions and aggressive rhetoric from the incoming U.S. administration could theoretically precipitate a sudden military or covert operation against Cuban leadership.",
+        "bear_case": "Historically, direct U.S. military intervention or the physical capture of a sitting foreign head of state without a major declared war is extremely rare and faces immense geopolitical obstacles.",
+        "summary_de": "Die physische Festnahme eines ausländischen Staatsoberhauptes durch die USA ist historisch äußerst selten, sodass trotz wachsender diplomatischer Spannungen ein Eintritt bis Jahresende extrem unwahrscheinlich bleibt.",
+        "news_used": [
+          "Cuba Offers Russia and China ‘Strategic Assets,’ Either Forestalling or Encouraging American Takeover - The New York Sun",
+          "Miguel Diaz-Canel: The Cuban president in Trump’s crosshairs vowing ‘hell on earth’ if US attacks - The Independent"
+        ]
+      }
+    },
     {
       "id": 4638,
       "ts": "2026-12-24T16:47:30.440692+00:00",
@@ -4766,7 +4828,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "",
+      "last_checked_ts": "2026-12-24T17:01:07.947363+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Rules rely on Binance BTC/USDT 1-minute high prices before the final deadline of Dec 31, 2027 (wait, the contract specifies December of the current year 2026 based on timestamps, resolution deadline Jan 1 2027). Standard rules.",
@@ -5212,7 +5274,7 @@
       "resolution_risk": "low",
       "resolved_outcome": null,
       "brier_score": null,
-      "last_checked_ts": "2026-12-24T14:31:02.727528+00:00",
+      "last_checked_ts": "2026-12-24T17:01:06.227047+00:00",
       "reasoning": {
         "model": "gemini-3.5-flash-lite",
         "resolution_note": "Index definitions and resolution source are clearly specified via Ornn OCPI-H100.",
@@ -5283,74 +5345,6 @@
           "Manchester City vs Newcastle United Box Score - December 26, 2026 - The Athletic - The New York Times",
           "Premier League Boxing Day 2026 Schedule: Fixtures, Kickoff Times & TV Channels - Stadium Rant",
           "Newcastle United vs Manchester City Prediction and Betting Tips | December 26th 2026 - Sportskeeda"
-        ]
-      }
-    },
-    {
-      "id": 4615,
-      "ts": "2026-12-24T12:46:49.534234+00:00",
-      "market_id": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-      "question": "US strike on Cuba by December 31?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0720",
-      "p_blind": "0.0400",
-      "p_blended": "0.0573",
-      "confidence": "0.7500",
-      "catalyst_freshness": "recent_24h",
-      "edge_net": "0.0147",
-      "strategy_type": "carry",
-      "resolution_risk": "low",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T15:45:52.008180+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires US-initiated aerial bomb, drone, or missile strike on Cuban soil by December 31, 2026, officially announced or credibly reported.",
-        "base_rate": 0.02,
-        "bull_case": "Recent media reports indicate incoming administration officials or advisers are actively discussing potential military action or pressure tactics regarding Cuba.",
-        "bear_case": "A direct military strike on Cuban sovereign territory is an unprecedented, extremely high-escalation action with severe geopolitical fallout, making it highly improbable within a short timeframe.",
-        "summary_de": "Trotz aktueller Berichte über interne Beratungen bleibt ein direkter US-Luft- oder Drohnenangriff auf Kuba vor Jahresende äußerst unwahrscheinlich, da die Hürde für eine derartige militärische Eskalation enorm hoch ist.",
-        "news_used": [
-          "Israeli strike kills two in Gaza as children’s hospital generator fails",
-          "Is the USNS Comfort going to Cuba? Not on its announced route, which starts in Panama - Nacionale",
-          "Muturi asks ICC to open Nairobi office before 2027 election - 5050 Markets Kenya",
-          "Trump weighs Cuba strikes as advisors urge caution: Report - The Hawk",
-          "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-          "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers - RG.org"
-        ]
-      }
-    },
-    {
-      "id": 4614,
-      "ts": "2026-12-24T12:16:39.953610+00:00",
-      "market_id": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-      "question": "Russia military action against an EU country by December 31, 2026?",
-      "category": "geopolitics",
-      "end_date": "2027-01-01T04:59:00+00:00",
-      "market_price": "0.0400",
-      "p_blind": "0.0300",
-      "p_blended": "0.0368",
-      "confidence": "0.8000",
-      "catalyst_freshness": "stale_or_none",
-      "edge_net": "0.0032",
-      "strategy_type": "carry",
-      "resolution_risk": "medium",
-      "resolved_outcome": null,
-      "brier_score": null,
-      "last_checked_ts": "2026-12-24T15:01:06.605168+00:00",
-      "reasoning": {
-        "model": "gemini-3.5-flash-lite",
-        "resolution_note": "Requires direct Russian state-armed-forces air or missile strike on an EU member state before end of 2026, excluding proxies or Belarus.",
-        "base_rate": 0.05,
-        "bull_case": "Escalation between Russia and NATO/EU continues to accelerate, with stray or intentional missile/drone incursions crossing into EU airspace and occasionally striking territory.",
-        "bear_case": "Despite ongoing conflict in Ukraine, Russia carefully avoids direct kinetic military strikes against NATO/EU members to prevent triggering Article 5 or a wider war.",
-        "summary_de": "Ein direkter russischer Luft- oder Raketenangriff auf ein EU-Land bleibt trotz hoher Spannungen unwahrscheinlich, da Moskau eine direkte Konfrontation mit der NATO vermeidet.",
-        "news_used": [
-          "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-          "Russia military action against EU country by...? Odds and Predictions - MLQ.ai",
-          "A trader just placed a $10K bet against Russia military action against an EU country by 2027 - Quiver Quantitative",
-          "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
         ]
       }
     }
@@ -6509,6 +6503,18 @@
   ],
   "recent_runs": [
     {
+      "id": 3448,
+      "ts": "2026-12-24T17:02:18.093873+00:00",
+      "dry_run": 0,
+      "markets_scanned": 1103,
+      "candidates_found": 65,
+      "llm_calls": 2,
+      "trades_attempted": 0,
+      "trades_executed": 0,
+      "duration_sec": 74.32,
+      "errors": []
+    },
+    {
       "id": 3447,
       "ts": "2026-12-24T16:47:30.446762+00:00",
       "dry_run": 0,
@@ -6739,18 +6745,6 @@
       "errors": [
         "Forecaster error for 0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2: All Gemini models failed for forecast: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
-    },
-    {
-      "id": 3428,
-      "ts": "2026-12-24T11:16:50.767825+00:00",
-      "dry_run": 0,
-      "markets_scanned": 1103,
-      "candidates_found": 62,
-      "llm_calls": 2,
-      "trades_attempted": 0,
-      "trades_executed": 0,
-      "duration_sec": 64.95,
-      "errors": []
     }
   ]
 }
